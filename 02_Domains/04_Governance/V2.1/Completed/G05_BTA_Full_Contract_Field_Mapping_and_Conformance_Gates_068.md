@@ -1,46 +1,24 @@
 # G-05 — BTA Full Contract Field Mapping and Conformance Gates 068
 
-**Status:** source-based contract recovery and conformance design; no claim of executing the complete BTA contract.
+Residual field-level interface detail for Governance V2.2 §§28.10–28.12 and 54.26. The controlling portable contract remains BTA v1.0; this note does not establish complete conformance.
 
 ## Actual portable contract
 
 BTA Portable Module v1.0 §23 defines **28 named fields**:
 `TransitionID`, `ObjectOrFunctionRefs`, `Scope`, `TransitionClass`, `ObjectCardinality`, `ParticipatingOwnerRefs`, `PriorValidStateRefs`, `TransitionBasisRefs`, `TransitionPhaseRefs`, `TransitionStateRefs`, `PendingStateRefs`, `CompletionConditionRefs`, `ProtectedUnresolvedStateRefs`, `NonPropagationRules`, `ValidationRefs`, `RelationalEffectRefs`, `ExternalConsequenceRefs`, `SurvivingDutyRefs`, `SurvivingValueRefs`, `TerminatedAuthorityRefs`, `ReleasedResourceRefs`, `DependencyRefs`, `TemporalRelationRefs`, `RecoveryRefs`, `NextStateRefs`, `ReversibilityState`, `UncertaintyOrDisputeState`, `Provenance`.
 
-The portable contract explicitly states fields are **materially optional unless required by the host profile**. Thus a full-field presence requirement would contradict BTA v1.0. A conformant adapter must distinguish omitted/irrelevant, unknown, and materially required-but-missing fields.
-
-## Legacy machine-readable test object
+## Legacy machine-readable mapping
 
 `02_Domains/03_Research/Development_Archive/Portable_Modules/Bounded_Transition_Architecture/03_Pre_PMEDG_Testing/BTA Machine-Readable Transfer Test 003 — Blind Test Brief and Transition Object.md` includes a concrete YAML `BoundedTransitionContract` object. Some names differ from graduated v1.0: `ParticipatingStateSystemRefs` vs `ParticipatingOwnerRefs`, `TransitionEpochOrPhaseRefs` vs `TransitionPhaseRefs`, `ScopedValidationRefs` vs `ValidationRefs`, `ExternalityReviewRefs` vs `ExternalConsequenceRefs`, `ClockTransitionRelationRefs` vs `TemporalRelationRefs`, `RollbackOrRecoveryRefs` vs `RecoveryRefs`.
 
-**Compatibility caution:** These are candidate mapping pairs, not proven synonyms. In particular an externality *review* is not necessarily the same as an external *consequence*. A parser must preserve the original key, semantics and provenance; reject ambiguous conversion rather than silently rename it.
+These are proposed semantic comparisons, not proven synonyms. Externality review is not necessarily external consequence. Apply the legacy preservation and material-optional-field rules in §54.26.
 
-## Proposed host-specific conformance gates
+## Remaining host conformance requirements
 
-1. Parse source object and retain original keys, owner references and nested state values.
-2. Verify transition identity, bounded scope, represented owners and consequential basis where materially necessary.
-3. Preserve each independent dimension; do not infer completion, permission, authority, recovery or rights restoration from a different completed dimension.
-4. Identify unresolved and pending completion conditions without forcing synchronous closure.
-5. Treat explicit terminated authority as non-active; do not infer authority from presence of a transition basis reference.
-6. Validate provenance, dependency and temporal relations only within their defined owner-system meanings.
-7. Require owner-system verification of lawful emergency activation, operational expiry, current resource state and queued-action eligibility.
-8. Route ambiguous legacy fields for review; do not convert unknown semantics into authoritative decisions.
-9. Retain event/transition history when invalidation, partial crossing or rollback occurs.
-10. Fail closed on a material missing prerequisite while leaving unrelated actions eligible under their own conditions.
-
-## Concrete next test vectors
-
-- **V1:** full legacy YAML object round-trips without data loss.
-- **V2:** a versioned mapping produces graduated portable keys while preserving unmatched original keys.
-- **V3:** conflicting `TerminatedAuthorityRefs` and a purported active authority cannot activate a power.
-- **V4:** completed service operation with pending privileged access cannot propagate access.
-- **V5:** expiry during a paused Clock does not terminate surviving recovery duties.
-- **V6:** a branch with unknown material temporal ordering remains unresolved, not artificially serialised.
-- **V7:** unknown material dependency prevents consequential execution but not independent work.
-- **V8:** malformed or absent provenance for high-consequence transition is explicitly flagged.
-
-## Disposition
-
-The prior schema-shaped adapter 067 tested only a small subset of these fields. **Do not describe it as complete BTA conformance.** Next implementation should use the source YAML fixture, preserve its legacy vocabulary and report any semantic mapping ambiguities explicitly.
+- Preserve nested state values and unmatched original keys through lossless round-trip and versioned mapping; retain original semantics and provenance.
+- Verify consequential basis and represented owners where materially necessary. A transition basis reference cannot establish authority, and conflicting active-authority claims cannot override explicit terminated authority.
+- Preserve independent pending dimensions and completion conditions without forcing synchronous closure. Validate dependency and temporal relations only within their owner-system meanings; unknown material temporal ordering remains unresolved, not artificially serialised.
+- Verify current resource state and queued-action eligibility through competent owners; flag malformed or absent provenance for high-consequence transitions.
+- Full field-level host conformance remains to be designed. Adapter 067 covers only a subset; use the source YAML for implementation checks and report mapping ambiguities explicitly.
 
 Sources: BTA Portable Module v1.0 §§5–27; BTA Machine-Readable Transfer Test 003; Governance G-05 059–067.
