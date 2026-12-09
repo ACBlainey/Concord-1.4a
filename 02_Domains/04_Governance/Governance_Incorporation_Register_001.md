@@ -51,8 +51,8 @@ Do not count row numbers alone as completion. Report source comparison coverage,
 
 - Setup: 9 December 2026, ChatGPT under Alexander C. Blainey's instruction.
 - Baseline: `1ac58b54454e459ba3379236770565b16e06985e`; 178 PENDING source entries, 24 REFERENCE entries, 0 incorporation comparisons performed, 0 incorporation claims.
-- Current verified coverage: 1 of 178 source comparisons completed (GOV-INC-180, CLOSED unchanged as COVERED + KEEP_DEPENDENCY); 177 PENDING, 24 REFERENCE, zero outstanding incorporation claims. No MAPPED material identified in this pilot; zero new operational transfers or source removals.
-- Next action: select a pending substantive architectural source for the next bounded trial. The smallest-source pilot was a local README; the missing-content mapping, operational transfer and destructive cleanup branches remain untested. Do not report the entire procedure validated from this case.
+- Current verified coverage: 2 of 178 source comparisons completed (GOV-INC-180 retained; GOV-INC-152 redundant source removed); 176 PENDING, 24 REFERENCE, zero outstanding incorporation claims. No MAPPED material identified in this pilot; zero new operational transfers, one source removal.
+- Next action: select a pending substantive architectural source for the next bounded trial. The README pilot established justified retention and GOV-INC-152 exercised verified source deletion with both registries and handoff. Missing-content mapping and operational transfer remain untested. Do not report the entire procedure validated from this case.
 - Operational incorporation and source pruning have not been performed by this setup. Existing pruning history remains in the master registry and handoff 002.
 
 ## Source queue
@@ -212,7 +212,7 @@ Paths are relative to the repository root. Baseline blob is the live observed ve
 | GOV-INC-149 | `02_Domains/04_Governance/V2.1/visual aids/01 Steward Eligibility and Authority.md` | `f7fc7c893538b1a770782ed9f015627d635b86bd` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-150 | `02_Domains/04_Governance/V2.1/visual aids/02 Triad Formation and Alternates.md` | `5c43e46531f8c4b4f0e22bef6e27004a7d0d526a` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-151 | `02_Domains/04_Governance/V2.1/visual aids/03 Independent Voting State Machine.md` | `fc752d2477dc64d8f1ebc7d6d81f30a76c30ecd1` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-152 | `02_Domains/04_Governance/V2.1/visual aids/04 Voting Outcomes and Confidence.md` | `d3a95846649e47c4bdfaa713d057ef1fbaeb1da3` | IN_REVIEW | Claim GOV-INC-152-20261209; ChatGPT-Governance-Incorporation; UTC 2026-12-09; 373-byte next smallest pending source. |
+| GOV-INC-152 | `02_Domains/04_Governance/V2.1/visual aids/04 Voting Outcomes and Confidence.md` | `d3a95846649e47c4bdfaa713d057ef1fbaeb1da3` | CLOSED | COVERED; source removed after verified redundancy. Claim GOV-INC-152-20261209 released; [material record](#gov-inc-152--voting-outcomes-and-confidence). No missing material. |
 | GOV-INC-153 | `02_Domains/04_Governance/V2.1/visual aids/05 Emergency Voting Exception.md` | `4b35335f52f2baf733a17e6c9062e05677f30af1` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-154 | `02_Domains/04_Governance/V2.1/visual aids/06 Expanded Multi-Triad Voting.md` | `c9ba77b77ad254a5e79be5b94a90f51862000d3d` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-155 | `02_Domains/04_Governance/V2.2/Incorporate/.gitkeep` | `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` | REFERENCE | Empty infrastructure marker; no architectural content. |
@@ -290,8 +290,30 @@ Final disposition: **CLOSED; source unchanged, COVERED + KEEP_DEPENDENCY**. Ever
 
 Procedure result: smallest-source selection, durable exclusive claim, full comparison, exact destination recording and justified retention were exercised. Operational addition, source deletion, multi-writer conflict recovery and interruption recovery were not exercised. The next trial should use a substantive source; do not add redundant operational prose merely to manufacture a transfer test.
 
+
+### GOV-INC-152 — Voting outcomes and confidence
+
+ChatGPT-Governance-Incorporation-20261209, UTC 2026-12-09. Author requested next-smallest pending source. Complete current tree matched to pending rows: source `02_Domains/04_Governance/V2.1/visual aids/04 Voting Outcomes and Confidence.md`, 373 bytes, blob `d3a95846649e47c4bdfaa713d057ef1fbaeb1da3`. Entire Mermaid diagram read; retained full original in Concord-1.3 is 830 characters, blob `704e29f7ee507fcb66996c85b8004bde55ba8e1f`, with exactly the same diagram plus earlier explanatory prose. Current history: import `04cad9db3e478106906175204afc8f46d19b5785` and verified prior prose-prune `5cd5959d3a35ba8ec4a8e514da81faaae47a16f8`. No native architecture added after import in that file history.
+
+All destination references below mean `02_Domains/04_Governance/V2.2/Section_02_Chapters_011-020.md`, §12.0 Consolidated triadic governance rule, read in full file, blob `2282a261a7598dc6594bb51f603f337f6c00af7b`.
+
+| Source unit | Finding | Exact living destination / proposed insertion point | Requirements or gap | Verification / outstanding action |
+|---|---|---|---|---|
+| Three votes committed before ordinary outcome | COVERED | §12.0, Decision completion and emergency exception | All three official ballots required for ordinary completion; emergency exception separately bounded. | Destination unchanged and reread after deletion; no insertion. |
+| 3/3 = 100%, 2/3 ≈ 66.7%, 1/3 ≈ 33.3%, 0/3 = 0% For support | COVERED | §12.0, All three votes and outcome-confidence metric | Count divided by three; zero follows directly from that stated formula. Metric is ballot support, not correctness probability. | Formula and explicit 3/2/1 cases present; no transfer. |
+| Three or two For votes → Approved | COVERED | §12.0, Determinacy versus execution and Decision completion and emergency exception | Two valid For ballots determine a mathematical majority; complete lawful forum, third ballot and independent effect conditions remain required. | Source chart adds no mechanism. |
+| One or zero For votes → Not approved | COVERED, limited abstraction | §12.0, Determinacy versus execution | No For majority does not distinguish Against majority from Unresolved. Destination explicitly preserves both states; do not copy chart as a complete outcome classifier. | No architectural omission; no new rule introduced. |
+| Final and irrevocable | COVERED, scope clarified | §12.0, Independent, single-use ballots; Determinacy versus execution | Committed ballots cannot be changed; separate review/new decisions remain lawful. Chart terminal must not imply that a valid Unresolved event prevents future lawful resolution. | Current operative rule already contains the needed qualification. |
+| Mermaid presentation retained under earlier visual-aid KEEP | No unique architecture; redundant source removed | Same published destination and source archived in V1.3 | Prior KEEP explicitly deferred outcome-state audit; current comparison resolves that hold for this diagram. No operational consumer identified. | Plain and percent-encoded exact-filename searches returned no results; V2.1 README has no diagram link. Bounded search, not exhaustive corpus certification. |
+
+Claim `GOV-INC-152-20261209`: incorporation claim `54a31d22ea81c7aa311a6363bdbd4cdc6ca77a10`, master claim `47a3e9b613166c76b978151f4fe429d01bc38201`, both reread. Live instructions acknowledged `87681950f3aa51cca1d65bcfd0146c467784cf0b`. Deletion `528df4b6d938934c123543893abded4f3f32997a` verified absent using complete live recursive tree; full V1.3 source reread intact and V2.2 destination unchanged. Master release `6806941d44cf429905b1861c8f37328342898c3f` reread REMOVED/COMPLETED. Handoff append `87b43c2c6e5905a5a6486ed56a5b1ef219918291` independently reread with complete earlier contents preserved. Final source action: **removed**. No MAPPED items, new operational transfer or unresolved claim. Closure will be independently reread.
+
+Procedure result: exact clause crosswalk and safe destructive cleanup exercised in addition to prior retention case. Missing-content transfer, concurrent-write conflict and interruption recovery remain untested.
+
 ## Progress
 
 - 2026-12-09 — Created this domain-specific pilot register from the complete live Governance tree and reconciled master pruning rows. Recorded all 202 retained baseline files without assigning semantic completion. Added the comparison/incorporation/cleanup procedure and exact-destination requirement. No source or operational architecture changed.
 
 - 2026-12-09 — Pilot GOV-INC-180: smallest PENDING source (230 bytes) fully compared with V2.2 README, exact three-sentence coverage recorded; retained unchanged for local Work-folder guidance. Claim released into CLOSED; 1/178 compared, 177 pending. Missing-content transfer and pruning branches remain to be tested.
+
+- 2026-12-09 — GOV-INC-152 CLOSED: 373-byte voting diagram completely covered in V2.2 §12.0; V1.3 preservation, live deletion, master release and handoff independently verified. 2/178 comparisons complete, 176 pending, no incorporation claims. No operational transfer required.
