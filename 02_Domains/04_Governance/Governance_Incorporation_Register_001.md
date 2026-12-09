@@ -51,7 +51,7 @@ Do not count row numbers alone as completion. Report source comparison coverage,
 
 - Setup: 9 December 2026, ChatGPT under Alexander C. Blainey's instruction.
 - Baseline: `1ac58b54454e459ba3379236770565b16e06985e`; 178 PENDING source entries, 24 REFERENCE entries, 0 incorporation comparisons performed, 0 incorporation claims.
-- Current verified coverage: 2 of 178 source comparisons completed (GOV-INC-180 retained; GOV-INC-152 redundant source removed); 176 PENDING, 24 REFERENCE, zero outstanding incorporation claims. No MAPPED material identified in this pilot; zero new operational transfers, one source removal.
+- Current verified coverage: 3 of 178 source comparisons completed (GOV-INC-180 and GOV-INC-026 retained; GOV-INC-152 redundant source removed); 175 PENDING, 24 REFERENCE, zero outstanding incorporation claims. No MAPPED material identified in this pilot; zero new operational transfers, one source removal.
 - Next action: select a pending substantive architectural source for the next bounded trial. The README pilot established justified retention and GOV-INC-152 exercised verified source deletion with both registries and handoff. Missing-content mapping and operational transfer remain untested. Do not report the entire procedure validated from this case.
 - Operational incorporation and source pruning have not been performed by this setup. Existing pruning history remains in the master registry and handoff 002.
 
@@ -86,7 +86,7 @@ Paths are relative to the repository root. Baseline blob is the live observed ve
 | GOV-INC-023 | `02_Domains/04_Governance/V2.1/Completed/G04_Shared_Competence_Lifecycle_and_Consent_Boundaries_052.md` | `f425431be01818a9a6b7d877d4c41cffb1f81f19` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-024 | `02_Domains/04_Governance/V2.1/Completed/G04_Shared_Competence_Nonhierarchical_GTP_Mesh_Candidate_051.md` | `8352acd999a12995680e6b24b17037a161548e7c` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-025 | `02_Domains/04_Governance/V2.1/Completed/G05 — Bounded Governance, Continuity and Recovery Integration 001.md` | `5a2a4664b9152f5a8f74cfe70ba5b79e9a44da6c` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-026 | `02_Domains/04_Governance/V2.1/Completed/G05 — Custody Reconciliation Protocol 002.md` | `e80d58e35f2a5515b88853cb170f2ce35466f9fa` | IN_REVIEW | GOV-INC-026-20261209; ChatGPT-Governance-Incorporation; UTC 2026-12-09; next-smallest source, custody owner/interface boundary. |
+| GOV-INC-026 | `02_Domains/04_Governance/V2.1/Completed/G05 — Custody Reconciliation Protocol 002.md` | `e80d58e35f2a5515b88853cb170f2ce35466f9fa` | CLOSED | COVERED + KEEP_DEPENDENCY; unchanged. Existing design questions remain in V2.2; no new incorporation gap. Claim GOV-INC-026-20261209 released; [material record](#gov-inc-026--custody-reconciliation-companion). |
 | GOV-INC-027 | `02_Domains/04_Governance/V2.1/Completed/G05_Bounded_Emergency_Preservation_and_Restoration_Candidate_053.md` | `838068fd637beace60615317c909b66b50268fb3` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-028 | `02_Domains/04_Governance/V2.1/Completed/G05_BTA_Full_Contract_Field_Mapping_and_Conformance_Gates_068.md` | `f8134637f798db83c5ed9e5e619489e215b1b800` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-029 | `02_Domains/04_Governance/V2.1/Completed/G05_Constitutional_Emergency_GTP_Mesh_and_Civilisational_Clock_Crosswalk_058.md` | `1b164cfcef3fc34f9d886ee1eceb80084ccc9aa4` | PENDING | Not evaluated for incorporation. |
@@ -310,6 +310,24 @@ Claim `GOV-INC-152-20261209`: incorporation claim `54a31d22ea81c7aa311a6363bdbd4
 
 Procedure result: exact clause crosswalk and safe destructive cleanup exercised in addition to prior retention case. Missing-content transfer, concurrent-write conflict and interruption recovery remain untested.
 
+
+### GOV-INC-026 — Custody reconciliation companion
+
+ChatGPT-Governance-Incorporation-20261209, UTC 2026-12-09. Author continuation follows increasing live source size: `02_Domains/04_Governance/V2.1/Completed/G05 — Custody Reconciliation Protocol 002.md`, 570 UTF-8 bytes / 562 characters, current/baseline blob `e80d58e35f2a5515b88853cb170f2ce35466f9fa`. Complete source and related original/destination read. Claim `GOV-INC-026-20261209` committed `c36e2770d5e9e494c7b413463609c9a6f01002af` and independently reread.
+
+Destination for all protocol units: `02_Domains/04_Governance/V2.2/Section_06_Chapters_051-060.md`, §54.26 Decision Record, subheading **Custody Reconciliation — Independent Owner Projections**, blob `e2941897bbb0afec48342ac3ed9eae4462e25854`.
+
+| Source unit | Finding | Exact living destination / proposed insertion point | Requirements or gap | Verification / outstanding action |
+|---|---|---|---|---|
+| Protocol and negative invariants incorporated | COVERED | §54.26, Custody Reconciliation — Independent Owner Projections: Protocol boundary steps 1–8 and Negative invariants | Intake, independent owner transition/acknowledgement, revision checks, partial delivery, idempotency, dispute/revocation, emergency separation; no new mandate, custody inheritance, automatic discharge or central rewriting. | Compared all eight original protocol steps and all eight negative invariants with destination; complete semantic coverage, no insertion. |
+| Remaining constitutional owner and operational interface resolution | COVERED as an existing open design requirement | §54.26, G05 Stage 091 — Public and restricted continuing-duty projections, Required interfaces; G05 Transition Effects and Correction, Architecture to be designed — owner-enforced implementation; §54.37, Multi-Owner Acknowledgement Contract | Required interfaces name Historical, Continuity/competent duty owner, wrappers and Civil Contact functions. Constitutional competence, authenticated owner attestations, executable enforcement and independent review remain to be designed. §54.37 explicitly says the caller owner list is not an authoritative owner registry. These are unresolved design obligations, not existing implementation or authority grants. | No additional omission identified in this short source. Detailed owner identity/registry and deployment design remain open in the operational text; this review does not resolve them. |
+| Reconciliation is not a deployed authority service; attestations remain unimplemented | COVERED | §54.26, Evidence and limits and Stage 091; §54.37 Multi-Owner Acknowledgement Contract | Fixture inputs/booleans do not authenticate authority or establish deployed secure services. | Destination preserves limits and future validation; no insertion. |
+| Companion relationship with G05 Integration 001 and local navigation | KEEP_DEPENDENCY | `02_Domains/04_Governance/V2.1/Completed/G05 — Bounded Governance, Continuity and Recovery Integration 001.md`, paragraph after Stage-to-interface map; `02_Domains/04_Governance/V2.1/README.md`, G05 integration continuation | Integration 001 explicitly names this companion; V2.1 README lists it as the custody-reconciliation source. Keep the short source while those live references and unresolved interface package remain. | Consumers read in full: Integration 001 blob `5a2a4664b9152f5a8f74cfe70ba5b79e9a44da6c`; README blob `517ab44c228497587dc6d16010699968db657c1f`. No broken links introduced. |
+
+V1.3 exact-path full original independently read, blob `ca2a24110a25dc13ae0046e79e93e74dff663a98`. It contains the complete protocol, invariants and prior incorporation question. Current reduced source differs through prior selective prune `d2f69fab5d23a6829f052213c95d4c7d9bc07b5d` after original import `04cad9db3e478106906175204afc8f46d19b5785`; source/history distinguished rather than assuming identical original/current blobs. Prior master-row retention specifically identifies owner/interface question and README navigation.
+
+Final disposition: **CLOSED source comparison, COVERED + KEEP_DEPENDENCY, unchanged**. No new MAPPED provision, operational transfer, source edit/deletion, master pruning claim or pruning handoff append. Master KEEP/COMPLETED remains its earlier pruning disposition. CLOSED records complete accounting of this source; it does not certify completion of the owner/interface design work already recorded in operational Governance. Claim released; closure and unchanged source/destination to be reread.
+
 ## Progress
 
 - 2026-12-09 — Created this domain-specific pilot register from the complete live Governance tree and reconciled master pruning rows. Recorded all 202 retained baseline files without assigning semantic completion. Added the comparison/incorporation/cleanup procedure and exact-destination requirement. No source or operational architecture changed.
@@ -317,3 +335,5 @@ Procedure result: exact clause crosswalk and safe destructive cleanup exercised 
 - 2026-12-09 — Pilot GOV-INC-180: smallest PENDING source (230 bytes) fully compared with V2.2 README, exact three-sentence coverage recorded; retained unchanged for local Work-folder guidance. Claim released into CLOSED; 1/178 compared, 177 pending. Missing-content transfer and pruning branches remain to be tested.
 
 - 2026-12-09 — GOV-INC-152 CLOSED: 373-byte voting diagram completely covered in V2.2 §12.0; V1.3 preservation, live deletion, master release and handoff independently verified. 2/178 comparisons complete, 176 pending, no incorporation claims. No operational transfer required.
+
+- 2026-12-09 — GOV-INC-026 CLOSED unchanged: custody protocol and remaining design obligations already covered in §§54.26/54.37; two live navigation consumers justify retaining the short companion. 3/178 source comparisons complete, 175 pending; no active incorporation claim. No new architecture or operational transfer.
