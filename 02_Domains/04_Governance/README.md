@@ -8,6 +8,10 @@
 
 See [Governance V2.2](V2.2/README.md) and its published sections for current governance architecture.
 
+## Retained-source incorporation — Governance pilot
+
+Use the [Governance incorporation register and procedure](Governance_Incorporation_Register_001.md) to work through retained sources against current V2.2. It inventories every retained baseline file and separately records comparison, exact missing-material destinations, verified incorporation and source cleanup. Completed pruning KEEP rows do not establish incorporation. Start with a manual pilot before applying the method to other domains; keep existing pruning schedules stopped.
+
 ## Persistent function
 
 This domain provides legitimate collective direction, decision, delegation, administration and stewardship within constitutional bounds.
