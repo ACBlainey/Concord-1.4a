@@ -27,9 +27,9 @@ When evidence conflicts, record the conflict and resolve it on its merits. A sou
 - Keep genuinely novel constitutional powers, unresolved legal thresholds or contradictory rules marked for authorial resolution.
 - Validate targeted section changes and preserve untouched sections; retain historical provenance.
 
-## Immediate G-05 application
+## G-05 source recovery
 
-The previously recovered `PH-02 — Emergency Governance and Emergency Operations.md` contains a substantive **Emergency Authority Envelope (EAE)**, legitimacy/activation/exercise gates, advisory/directive/compulsory separation, and contextual deviation safeguards. `Phase D4 — Holder, Conflict, Support, Exit and Emergency Foundations 001.md` preserves emergency constitutional standing, minimum deviation and sunset. **These architectural components must not be excluded because of non-canonical headers.** Reconcile and incorporate them into V2.1, checking earlier versions for missing related architecture.
+The Emergency Authority Envelope, separate legitimacy/activation/exercise gates, advisory/directive/compulsory distinctions, contextual deviation, minimum interference, rights continuity and sunset are incorporated into Governance V2.2 §§24.11 and 28.10–12. Retain the recovery sources `PH-02 — Emergency Governance and Emergency Operations.md` and `Phase D4 — Holder, Conflict, Support, Exit and Emergency Foundations 001.md`; check earlier versions for missing related architecture regardless of historical header status.
 
 This rule **does not** turn every draft example into enacted legal power. It removes status-label gatekeeping while retaining evidence-based scrutiny of what was actually established, what remains undecided, and what later authorial direction changes.
 
