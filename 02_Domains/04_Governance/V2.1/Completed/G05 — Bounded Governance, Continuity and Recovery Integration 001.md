@@ -18,7 +18,7 @@ Residual integration detail for Governance V2.2 §§28.4.1–28.4.2, 28.10–28.
 | 086 | Cumulative exposure | Union and longest uninterrupted control for one controller; flag review, not illegality |
 | 087 | Distributed exposure | Union across controllers and concurrent-controller counts; detect de facto aggregate restrictions |
 
-The map preserves the navigation used by the V2.2 G05 stage references and the companion `G05 — Custody Reconciliation Protocol 002.md`. Unit-level fixture evidence does not establish owner-system integration.
+The map resolves the V2.2 G05 stage references. Custody reconciliation is specified in V2.2 §54.26, Custody Reconciliation — Independent Owner Projections. Unit-level fixture evidence does not establish owner-system integration.
 
 ## Residual implementation requirements
 
@@ -27,5 +27,3 @@ The map preserves the navigation used by the V2.2 G05 stage references and the c
 - **Continuing duties:** implement durable transactional custody storage, concurrent update and conflict resolution, privacy enforcement, retention and archival chain of custody. Specify lawful issue, revocation, contestation and appeal of protective mandates; an orphan-duty model cannot autonomously intervene.
 - **BTA conformance:** reject duplicate YAML keys, preserve the actual 28-field contract and resolve legacy-semantic differences under host-specific requirements (see Integration 068). Verify actual owner acceptance contracts and independently progressing emergency time.
 - **Integrated owner interfaces:** resolve end-to-end BTA/KCS/GTP/emergency interactions including overlapping mandates, surviving duties, tamper, concurrency, expiry and privacy. Steward qualification and appointment remain governed by the legitimate Stewardship Selection and Allocation architecture, not by local adapters.
-
-The general constitutional invariants and continuity/recovery lifecycle are incorporated in V2.2 §§28.4.1–28.4.2. Chapter 54 preserves the operational boundaries for custody, transitions, cumulative/distributed control and resource collisions. Remaining detailed interfaces require competent owner and constitutional resolution, not a new coordinating authority.
