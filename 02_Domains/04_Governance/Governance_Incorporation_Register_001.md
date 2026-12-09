@@ -51,7 +51,8 @@ Do not count row numbers alone as completion. Report source comparison coverage,
 
 - Setup: 9 December 2026, ChatGPT under Alexander C. Blainey's instruction.
 - Baseline: `1ac58b54454e459ba3379236770565b16e06985e`; 178 PENDING source entries, 24 REFERENCE entries, 0 incorporation comparisons performed, 0 incorporation claims.
-- Next action: perform one manual source-comparison pilot using the first PENDING entry, or an author-selected small retained source. Check the procedure against actual saved results before expanding to other domains.
+- Current verified coverage: 1 of 178 source comparisons completed (GOV-INC-180, CLOSED unchanged as COVERED + KEEP_DEPENDENCY); 177 PENDING, 24 REFERENCE, zero outstanding incorporation claims. No MAPPED material identified in this pilot; zero new operational transfers or source removals.
+- Next action: select a pending substantive architectural source for the next bounded trial. The smallest-source pilot was a local README; the missing-content mapping, operational transfer and destructive cleanup branches remain untested. Do not report the entire procedure validated from this case.
 - Operational incorporation and source pruning have not been performed by this setup. Existing pruning history remains in the master registry and handoff 002.
 
 ## Source queue
@@ -239,7 +240,7 @@ Paths are relative to the repository root. Baseline blob is the live observed ve
 | GOV-INC-177 | `02_Domains/04_Governance/V2.2/Section_21_Chapters_201-210.md` | `45788f835895b63c2fa2d12f687e1d244a9c1f8b` | REFERENCE | Current operational comparison destination/index; not a new pruning assignment. |
 | GOV-INC-178 | `02_Domains/04_Governance/V2.2/Section_22_Chapters_211-215.md` | `3934afa003cf2acfc4a007413304d947d37b3411` | REFERENCE | Current operational comparison destination/index; not a new pruning assignment. |
 | GOV-INC-179 | `02_Domains/04_Governance/V2.2/Work/Clarifications.md` | `aa83043823c7d30f76c8e1657391d9cb0d52dfd7` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-180 | `02_Domains/04_Governance/V2.2/Work/README.md` | `4ad215480d77a531ffaccc35e62be3f94a1ee596` | IN_REVIEW | ChatGPT-Governance-Incorporation-20261209; UTC 2026-12-09; claim GOV-INC-PILOT-180-20261209; source 4ad215480d77a531ffaccc35e62be3f94a1ee596; author selected smallest pending source (230 bytes). Comparison only until coverage/provenance/dependencies established. |
+| GOV-INC-180 | `02_Domains/04_Governance/V2.2/Work/README.md` | `4ad215480d77a531ffaccc35e62be3f94a1ee596` | CLOSED | COVERED + KEEP_DEPENDENCY; unchanged. Claim GOV-INC-PILOT-180-20261209 released; see [material record](#gov-inc-180--work-folder-readme-pilot). No transfer or pruning required. |
 | GOV-INC-181 | `02_Domains/04_Governance/V2.2/Work/Section_01_C11_Recheck_Findings.md` | `9cc22390c6b47c39093f7bbb65d5ff365b981206` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-182 | `02_Domains/04_Governance/V2.2/Work/Section_01_Chapters_001-010.md` | `63b4c5b47ba184753beabfd97a536d6736402116` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-183 | `02_Domains/04_Governance/V2.2/Work/Section_01_Integrated_Rewrite.md` | `b132972da4baf970b71b443fff249ba13189bd06` | PENDING | Not evaluated for incorporation. |
@@ -272,8 +273,25 @@ Use this table inside each record, adding only substantive units needed to accou
 | Source unit | Finding | Exact living destination / proposed insertion point | Requirements or gap | Verification / outstanding action |
 |---|---|---|---|---|
 
-No material records yet.
+### GOV-INC-180 — Work folder README pilot
+
+Worker ChatGPT-Governance-Incorporation-20261209, UTC 2026-12-09. Author requested the smallest source. Complete tree `20cf75ec4d80b389a79e1ace17f0b7c88b430893` was not truncated; all 178 PENDING entries were matched to live blob sizes. Selected `02_Domains/04_Governance/V2.2/Work/README.md`, 230 bytes, the smallest pending file. Current and baseline blob `4ad215480d77a531ffaccc35e62be3f94a1ee596`; source read in full. Claim `GOV-INC-PILOT-180-20261209` saved in commit `90f12920ed16df44256ee8a215d03e15810efe3e` and independently reread before closure.
+
+| Source unit | Finding | Exact living destination / proposed insertion point | Requirements or gap | Verification / outstanding action |
+|---|---|---|---|---|
+| Sentence 1: working sections and essential integration notes belong here during assembly | COVERED | `02_Domains/04_Governance/V2.2/README.md`, Structure bullet 2; Section-by-section method step 4 | Parent explicitly assigns working sections/comparisons/integration notes to Work and a single existing working section. No missing requirement. | Parent read completely, blob `01e77edcd8c1b18c8e59b86256e8d01451fd3fa0`; no insertion required. |
+| Sentence 2: minimise files and edit existing working sections in place | COVERED | Same destination, Structure bullet 3 and paragraph immediately after Section-by-section method | Preserves minimum-file rule, reuse of working sections and restriction on parallel integration drafts. No missing requirement. | Same saved destination read; no transfer needed. |
+| Sentence 3: completed text assembled in the parent V2.2 folder | COVERED | Same destination, opening paragraph and Structure bullet 1 | Published 22 sections in parent preserve final-text location. Future assembly tense in Work README is historical workflow context; it does not override the parent's current operational designation. | Complete tree shows 22 published sections outside Work. |
+| Local folder entry point for all three instructions | KEEP_DEPENDENCY | Source remains `02_Domains/04_Governance/V2.2/Work/README.md` | Specific use is in-folder editing guidance for 23 other retained Work files, including Clarifications and working sections. Parent README explicitly routes intermediate material to this folder. Functional navigation justifies this small repeated instruction; it is not a new operational rule. | Current tree lists 24 Work files including this README. Prior master-row retention GOV-PROCEDURE-20261109-COORD-002 names the same function. Keep unchanged. |
+
+Source-survival check: exact same-path Concord-1.3 original independently read, same blob and complete text as current V1.4a. File-specific history has only import commit `04cad9db3e478106906175204afc8f46d19b5785`. No post-import change detected in that history. This is evidence for this file, not general clearance of protected material.
+
+Final disposition: **CLOSED; source unchanged, COVERED + KEEP_DEPENDENCY**. Every sentence accounted for; no MAPPED content, design question, owner referral or source evidence gap. No operational/source edit, master pruning claim or pruning handoff append is needed because no pruning occurred. Master KEEP/COMPLETED remains its earlier pruning disposition, not a new incorporation claim. Closure will be independently read back.
+
+Procedure result: smallest-source selection, durable exclusive claim, full comparison, exact destination recording and justified retention were exercised. Operational addition, source deletion, multi-writer conflict recovery and interruption recovery were not exercised. The next trial should use a substantive source; do not add redundant operational prose merely to manufacture a transfer test.
 
 ## Progress
 
 - 2026-12-09 — Created this domain-specific pilot register from the complete live Governance tree and reconciled master pruning rows. Recorded all 202 retained baseline files without assigning semantic completion. Added the comparison/incorporation/cleanup procedure and exact-destination requirement. No source or operational architecture changed.
+
+- 2026-12-09 — Pilot GOV-INC-180: smallest PENDING source (230 bytes) fully compared with V2.2 README, exact three-sentence coverage recorded; retained unchanged for local Work-folder guidance. Claim released into CLOSED; 1/178 compared, 177 pending. Missing-content transfer and pruning branches remain to be tested.
