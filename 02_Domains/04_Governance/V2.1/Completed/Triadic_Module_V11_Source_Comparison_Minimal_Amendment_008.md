@@ -41,17 +41,9 @@ Where three original positions are each exercised through a constituent triad, t
 
 Record original position, authority source, decision question, constituent appointments, quorum, identity, independence, conflicts, internal positions, resultant, review, expiry and termination. A mathematical majority from an invalid forum cannot acquire legal effect. This companion does not itself authorise substitution or create a quorum rule.
 
-## Compatibility classification
+## Compatibility boundary
 
-| Source provision | Proposed amendment | Assessment |
-|---|---|---|
-| Three equal positions (§2) | Substitute outputs one equal position | Compatible; additive |
-| Majority/no-majority (§6) | Resolve internal triad using same rule | Compatible, subject to valid quorum |
-| Abstention diagnostic (§§8–9) | Preserve abstention cause; distinguish resultant U | Compatible if terminology stays separate |
-| Safety boundary (§10) | Invalid/no-majority forum cannot force state change | Compatible |
-| Portable implementation (§18) | Optional authorisation and provenance step | Compatible; not mandatory for ordinary triads |
-| Modular independence (§§17,21) | GTP-independent generic substitution interface | Compatible |
-| Experimental status (§22) | Requires independent PMEDG tests | Compatible |
+C-008-01–05 are additive to the source §§2, 6, 8–10 and 18: optional substitution, not a requirement for ordinary triads; validity and abstention causes remain distinct from arithmetic. The generic interface is independent of GTP geometry (§§17,21) and requires independent PMEDG validation (§22). Governance V2.2 §§12.0i and 12.9.3–4 incorporate the governance-specific mechanism, but the current portable module is unchanged from the cited V1.1 blob and lacks this explicit interface.
 
 ## Recommended placement
 
