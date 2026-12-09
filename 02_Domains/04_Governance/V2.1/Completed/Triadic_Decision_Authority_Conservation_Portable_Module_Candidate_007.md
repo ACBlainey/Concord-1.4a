@@ -4,7 +4,7 @@
 
 ## 1. Core invariant
 
-An independently authorised expanded triad supplies **one resultant** for **one original decision position** (one of three), preserving its voting weight and bounded mandate. No fourth position or extra original-level votes are created.
+An independently authorised expanded triad supplies **one resultant** for **one original decision position** (one of three), preserving its voting weight and bounded mandate. No fourth position or extra original-level votes are created. For P=(P1,P2,P3), let Q=(Q1,Q2,Q3) substitute for P2; P1 and P3 remain unchanged.
 
 **Authority conservation:** Authority(resultant(Q)) ≤ Authority(P2), and weight(resultant(Q) at original level) = weight(P2). Any substantive restriction on P2 persists through the substitution. The equality of weight does not imply automatic eligibility or jurisdiction; a substitution must be authorised separately.
 
