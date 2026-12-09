@@ -239,7 +239,7 @@ Paths are relative to the repository root. Baseline blob is the live observed ve
 | GOV-INC-177 | `02_Domains/04_Governance/V2.2/Section_21_Chapters_201-210.md` | `45788f835895b63c2fa2d12f687e1d244a9c1f8b` | REFERENCE | Current operational comparison destination/index; not a new pruning assignment. |
 | GOV-INC-178 | `02_Domains/04_Governance/V2.2/Section_22_Chapters_211-215.md` | `3934afa003cf2acfc4a007413304d947d37b3411` | REFERENCE | Current operational comparison destination/index; not a new pruning assignment. |
 | GOV-INC-179 | `02_Domains/04_Governance/V2.2/Work/Clarifications.md` | `aa83043823c7d30f76c8e1657391d9cb0d52dfd7` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-180 | `02_Domains/04_Governance/V2.2/Work/README.md` | `4ad215480d77a531ffaccc35e62be3f94a1ee596` | PENDING | Not evaluated for incorporation. |
+| GOV-INC-180 | `02_Domains/04_Governance/V2.2/Work/README.md` | `4ad215480d77a531ffaccc35e62be3f94a1ee596` | IN_REVIEW | ChatGPT-Governance-Incorporation-20261209; UTC 2026-12-09; claim GOV-INC-PILOT-180-20261209; source 4ad215480d77a531ffaccc35e62be3f94a1ee596; author selected smallest pending source (230 bytes). Comparison only until coverage/provenance/dependencies established. |
 | GOV-INC-181 | `02_Domains/04_Governance/V2.2/Work/Section_01_C11_Recheck_Findings.md` | `9cc22390c6b47c39093f7bbb65d5ff365b981206` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-182 | `02_Domains/04_Governance/V2.2/Work/Section_01_Chapters_001-010.md` | `63b4c5b47ba184753beabfd97a536d6736402116` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-183 | `02_Domains/04_Governance/V2.2/Work/Section_01_Integrated_Rewrite.md` | `b132972da4baf970b71b443fff249ba13189bd06` | PENDING | Not evaluated for incorporation. |
