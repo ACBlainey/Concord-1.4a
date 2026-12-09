@@ -212,7 +212,7 @@ Paths are relative to the repository root. Baseline blob is the live observed ve
 | GOV-INC-149 | `02_Domains/04_Governance/V2.1/visual aids/01 Steward Eligibility and Authority.md` | `f7fc7c893538b1a770782ed9f015627d635b86bd` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-150 | `02_Domains/04_Governance/V2.1/visual aids/02 Triad Formation and Alternates.md` | `5c43e46531f8c4b4f0e22bef6e27004a7d0d526a` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-151 | `02_Domains/04_Governance/V2.1/visual aids/03 Independent Voting State Machine.md` | `fc752d2477dc64d8f1ebc7d6d81f30a76c30ecd1` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-152 | `02_Domains/04_Governance/V2.1/visual aids/04 Voting Outcomes and Confidence.md` | `d3a95846649e47c4bdfaa713d057ef1fbaeb1da3` | PENDING | Not evaluated for incorporation. |
+| GOV-INC-152 | `02_Domains/04_Governance/V2.1/visual aids/04 Voting Outcomes and Confidence.md` | `d3a95846649e47c4bdfaa713d057ef1fbaeb1da3` | IN_REVIEW | Claim GOV-INC-152-20261209; ChatGPT-Governance-Incorporation; UTC 2026-12-09; 373-byte next smallest pending source. |
 | GOV-INC-153 | `02_Domains/04_Governance/V2.1/visual aids/05 Emergency Voting Exception.md` | `4b35335f52f2baf733a17e6c9062e05677f30af1` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-154 | `02_Domains/04_Governance/V2.1/visual aids/06 Expanded Multi-Triad Voting.md` | `c9ba77b77ad254a5e79be5b94a90f51862000d3d` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-155 | `02_Domains/04_Governance/V2.2/Incorporate/.gitkeep` | `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` | REFERENCE | Empty infrastructure marker; no architectural content. |
