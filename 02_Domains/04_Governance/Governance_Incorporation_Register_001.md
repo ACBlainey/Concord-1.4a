@@ -245,23 +245,23 @@ Paths are relative to the repository root. Baseline blob is the live observed ve
 | GOV-INC-182 | `02_Domains/04_Governance/V2.2/Work/Section_01_Chapters_001-010.md` | `63b4c5b47ba184753beabfd97a536d6736402116` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-183 | `02_Domains/04_Governance/V2.2/Work/Section_01_Integrated_Rewrite.md` | `b132972da4baf970b71b443fff249ba13189bd06` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-184 | `02_Domains/04_Governance/V2.2/Work/Section_02_Chapters_011-020.md` | `23d7d2d2bbc5809b82b68d040c3a9c5875140c43` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-185 | `02_Domains/04_Governance/V2.2/Work/Section_04_Chapters_031-040_Working.md` | `e7887e4791ad1848c085f0d41dba22694dddb00d` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-186 | `02_Domains/04_Governance/V2.2/Work/Section_05_Chapters_041-050_Working.md` | `1aa212bfcfe9d3747b6d7f7e72744b2f6faa304e` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-187 | `02_Domains/04_Governance/V2.2/Work/Section_06_Chapters_051-060_Working.md` | `e2941897bbb0afec48342ac3ed9eae4462e25854` | PENDING | Not evaluated for incorporation. |
+| GOV-INC-185 | `02_Domains/04_Governance/V2.2/Work/Section_04_Chapters_031-040_Working.md` | `e7887e4791ad1848c085f0d41dba22694dddb00d` | IN_REVIEW | GOV-DUP-WORK-20261210; author-approved exact-copy deletion; published V2.2 and V1.3 source blobs identical. |
+| GOV-INC-186 | `02_Domains/04_Governance/V2.2/Work/Section_05_Chapters_041-050_Working.md` | `1aa212bfcfe9d3747b6d7f7e72744b2f6faa304e` | IN_REVIEW | GOV-DUP-WORK-20261210; author-approved exact-copy deletion; published V2.2 and V1.3 source blobs identical. |
+| GOV-INC-187 | `02_Domains/04_Governance/V2.2/Work/Section_06_Chapters_051-060_Working.md` | `e2941897bbb0afec48342ac3ed9eae4462e25854` | IN_REVIEW | GOV-DUP-WORK-20261210; author-approved exact-copy deletion; published V2.2 and V1.3 source blobs identical. |
 | GOV-INC-188 | `02_Domains/04_Governance/V2.2/Work/Section_07_Chapters_061-070_Working.md` | `e5eb838eeea23253ee67dabfc39e6a839ab536ae` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-189 | `02_Domains/04_Governance/V2.2/Work/Section_08_Chapters_071-080_Working.md` | `1a7c6cc37a44fd0a2090a0d38ba05e2ba945fce5` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-190 | `02_Domains/04_Governance/V2.2/Work/Section_09_Chapters_081-090_Working.md` | `e4cae89ca46183aeb6860bec2a8650d1f1505573` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-191 | `02_Domains/04_Governance/V2.2/Work/Section_10_Chapters_091-100_Working.md` | `eadff3d423286ec28147979711b06087c95f9d0f` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-192 | `02_Domains/04_Governance/V2.2/Work/Section_11_Chapters_101-110_Working.md` | `6f1f1f0965fdd8602f32b0e83948b8f490012b5a` | PENDING | Not evaluated for incorporation. |
+| GOV-INC-191 | `02_Domains/04_Governance/V2.2/Work/Section_10_Chapters_091-100_Working.md` | `eadff3d423286ec28147979711b06087c95f9d0f` | IN_REVIEW | GOV-DUP-WORK-20261210; author-approved exact-copy deletion; published V2.2 and V1.3 source blobs identical. |
+| GOV-INC-192 | `02_Domains/04_Governance/V2.2/Work/Section_11_Chapters_101-110_Working.md` | `6f1f1f0965fdd8602f32b0e83948b8f490012b5a` | IN_REVIEW | GOV-DUP-WORK-20261210; author-approved exact-copy deletion; published V2.2 and V1.3 source blobs identical. |
 | GOV-INC-193 | `02_Domains/04_Governance/V2.2/Work/Section_12_Chapters_111-120_Working.md` | `7b6118519828f8ebeecef907a8c6224e4388963d` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-194 | `02_Domains/04_Governance/V2.2/Work/Section_13_Chapters_121-130_Working.md` | `40297ba5f2c7f9be739d445d359509b91a634fd7` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-195 | `02_Domains/04_Governance/V2.2/Work/Section_14_Chapters_131-140_Working.md` | `9f063cca3da5bb95b703b484be7d5dd4a60cd9b5` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-196 | `02_Domains/04_Governance/V2.2/Work/Section_15_Chapters_141-150_Working.md` | `edbef9fc0c0e5b2b07e5e453f4ba6d60494129a4` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-197 | `02_Domains/04_Governance/V2.2/Work/Section_16_Chapters_151-160_Working.md` | `a29aa0fd003015877a0a5fb7541c3f2ca1d181a5` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-198 | `02_Domains/04_Governance/V2.2/Work/Section_17_Chapters_161-170_Working.md` | `3968e36d8416ee3616e4610a3b585d95e0ec2e03` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-199 | `02_Domains/04_Governance/V2.2/Work/Section_18_Chapters_171-180_Working.md` | `922d1501dbd676d2fd603a7e20c90444da190e0a` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-200 | `02_Domains/04_Governance/V2.2/Work/Section_19_Chapters_181-190_Working.md` | `c22ba8b21adece4cfce560039fcd95c3e3ebc782` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-201 | `02_Domains/04_Governance/V2.2/Work/Section_20_Chapters_191-200_Working.md` | `4693ca6e3d14cdf9d79e6e04833f078c0ba84ac8` | PENDING | Not evaluated for incorporation. |
+| GOV-INC-194 | `02_Domains/04_Governance/V2.2/Work/Section_13_Chapters_121-130_Working.md` | `40297ba5f2c7f9be739d445d359509b91a634fd7` | IN_REVIEW | GOV-DUP-WORK-20261210; author-approved exact-copy deletion; published V2.2 and V1.3 source blobs identical. |
+| GOV-INC-195 | `02_Domains/04_Governance/V2.2/Work/Section_14_Chapters_131-140_Working.md` | `9f063cca3da5bb95b703b484be7d5dd4a60cd9b5` | IN_REVIEW | GOV-DUP-WORK-20261210; author-approved exact-copy deletion; published V2.2 and V1.3 source blobs identical. |
+| GOV-INC-196 | `02_Domains/04_Governance/V2.2/Work/Section_15_Chapters_141-150_Working.md` | `edbef9fc0c0e5b2b07e5e453f4ba6d60494129a4` | IN_REVIEW | GOV-DUP-WORK-20261210; author-approved exact-copy deletion; published V2.2 and V1.3 source blobs identical. |
+| GOV-INC-197 | `02_Domains/04_Governance/V2.2/Work/Section_16_Chapters_151-160_Working.md` | `a29aa0fd003015877a0a5fb7541c3f2ca1d181a5` | IN_REVIEW | GOV-DUP-WORK-20261210; author-approved exact-copy deletion; published V2.2 and V1.3 source blobs identical. |
+| GOV-INC-198 | `02_Domains/04_Governance/V2.2/Work/Section_17_Chapters_161-170_Working.md` | `3968e36d8416ee3616e4610a3b585d95e0ec2e03` | IN_REVIEW | GOV-DUP-WORK-20261210; author-approved exact-copy deletion; published V2.2 and V1.3 source blobs identical. |
+| GOV-INC-199 | `02_Domains/04_Governance/V2.2/Work/Section_18_Chapters_171-180_Working.md` | `922d1501dbd676d2fd603a7e20c90444da190e0a` | IN_REVIEW | GOV-DUP-WORK-20261210; author-approved exact-copy deletion; published V2.2 and V1.3 source blobs identical. |
+| GOV-INC-200 | `02_Domains/04_Governance/V2.2/Work/Section_19_Chapters_181-190_Working.md` | `c22ba8b21adece4cfce560039fcd95c3e3ebc782` | IN_REVIEW | GOV-DUP-WORK-20261210; author-approved exact-copy deletion; published V2.2 and V1.3 source blobs identical. |
+| GOV-INC-201 | `02_Domains/04_Governance/V2.2/Work/Section_20_Chapters_191-200_Working.md` | `4693ca6e3d14cdf9d79e6e04833f078c0ba84ac8` | IN_REVIEW | GOV-DUP-WORK-20261210; author-approved exact-copy deletion; published V2.2 and V1.3 source blobs identical. |
 | GOV-INC-202 | `02_Domains/04_Governance/V2.2/Work/Section_21_Chapters_201-210_Working.md` | `b5d7431ad0717dedf9c476da3b59e0ed2704d03b` | PENDING | Not evaluated for incorporation. |
 
 ## Material records
