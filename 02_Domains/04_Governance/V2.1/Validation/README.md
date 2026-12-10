@@ -1,10 +1,12 @@
 # Governance validation interfaces and outstanding requirements
 
-This directory contains experimental Governance fixtures, not a deployed runtime, constitutional approval or an authority service. Fixture success does not establish interoperability, provenance integrity, complete specification coverage or production readiness. Current operational rules are in Governance V2.2; historical fixture behaviour cannot override them.
+> **Fixture retirement — 10 December 2026:** By explicit author instruction, all 76 Python development fixtures/tests in this directory and their 40 associated GitHub test workflows have been retired from Concord-1.4a. Their byte-identical originals remain at the same paths in Concord-1.3. No Python fixture here is a live runtime, current test target or source of authority. The CTP workflow is unrelated and remains. The requirements and limitations below are retained for future design/incorporation; retirement does not mean they are implemented or fully incorporated. See the Governance incorporation register, retirement record GOV-RETIRE-PY-20261210.
+
+This directory formerly contained experimental Governance fixtures. Those archived fixtures were not a deployed runtime, constitutional approval or an authority service. Fixture success does not establish interoperability, provenance integrity, complete specification coverage or production readiness. Current operational rules are in Governance V2.2; historical fixture behaviour cannot override them.
 
 ## Validation boundaries
 
-- A configured workflow invokes a stage-specific unittest pattern. Check the actual selected files and revision; an earlier run does not validate later additions. Keep distinct fixture scopes separate rather than treating aggregate pass counts as architectural coverage.
+- The retired workflows invoked stage-specific unittest patterns. Check the actual selected files and revision; an earlier run does not validate later additions. Keep distinct fixture scopes separate rather than treating aggregate pass counts as architectural coverage.
 - In-memory examples and an in-process lock test local behaviour only. They do not establish multi-process transaction isolation, distributed consensus, durable recovery or external-effect idempotency.
 - SQLite transactions, persisted ballots, action claims, correlated acknowledgements and restart tests can establish local properties. Two SQLite files and simulated dropped delivery, acknowledgements or crashes are not authenticated network transport, real partition tests or fault-injected distributed execution.
 - A synthetic host ledger entry is not an irreversible physical effect. Atomic local receipt/effect persistence does not test a crash after an external irreversible effect but before durable receipt recording. No fixture establishes physical-world exactly-once execution.
