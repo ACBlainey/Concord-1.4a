@@ -67,7 +67,7 @@ Paths are relative to the repository root. Baseline blob is the live observed ve
 | GOV-INC-004 | `02_Domains/04_Governance/Expanded Triadic Governance — Validation and Source Reconciliation 002.md` | `4559237a1652c4261694dd61b8ab84d52d4e308b` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-005 | `02_Domains/04_Governance/Expanded_Triadic_Governance_and_Continuity_Protocol_Reconstruction_001 (1).md` | `14b825d3c9a08563fd04b1d50dbfc9e6609f4d1c` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-006 | `02_Domains/04_Governance/Governance Operating Boundary and Authority Lifecycle — Source Resolution 001.md` | `18849ea2dd2070c745e7219aa7c98274884c965b` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-007 | `02_Domains/04_Governance/Governance V2 Canonical.md` | `c65a269fdc95b79a8b815bb6ec7381529a6c151f` | PENDING | Not evaluated for incorporation. |
+| GOV-INC-007 | `02_Domains/04_Governance/Governance V2 Canonical.md` | `c65a269fdc95b79a8b815bb6ec7381529a6c151f` | IN_REVIEW | GOV-INC-007-AUTHOR-20261210; author explicitly directs superseded V2 deletion; verifying exact archived identity, no exhaustive semantic audit claimed. |
 | GOV-INC-008 | `02_Domains/04_Governance/GTP Spatial Triadic Governance — V1.2 Architecture Recovery 001.md` | `ac8b335fd261e32e32a4c738d67d11382e37749f` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-009 | `02_Domains/04_Governance/README.md` | `7760f44699879fece17484a07e4cc660b2cf3d18` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-010 | `02_Domains/04_Governance/V1 Governance Component Recovery Map 001.md` | `7e6d4a7688e2aee26032bbececb88c0911ae8784` | PENDING | Not evaluated for incorporation. |
