@@ -51,7 +51,7 @@ Do not count row numbers alone as completion. Report source comparison coverage,
 
 - Setup: 9 December 2026, ChatGPT under Alexander C. Blainey's instruction.
 - Baseline: `1ac58b54454e459ba3379236770565b16e06985e`; 178 PENDING source entries, 24 REFERENCE entries, 0 incorporation comparisons performed, 0 incorporation claims.
-- Current verified coverage: 5 of 178 source comparisons performed (4 CLOSED, GOV-INC-025 REVIEWED with incorporation outstanding); 173 PENDING, 24 REFERENCE, zero outstanding incorporation claims. GOV-INC-025 has MAPPED implementation detail, not yet transferred; zero new operational transfers, one source removal, and two additional sources selectively pruned.
+- Current verified coverage: 6 of 178 source dispositions recorded (5 source comparisons plus 1 explicit author-directed supersession; 5 CLOSED, GOV-INC-025 REVIEWED with incorporation outstanding); 172 PENDING, 24 REFERENCE, zero outstanding incorporation claims. GOV-INC-025 has MAPPED implementation detail, not yet transferred; zero new operational transfers, two source removals (one author-directed supersession), and two additional sources selectively pruned.
 - Next action: select a pending substantive architectural source for the next bounded trial. The README pilot established justified retention and GOV-INC-152 exercised verified source deletion with both registries and handoff. Missing-content mapping and operational transfer remain untested. Do not report the entire procedure validated from this case.
 - Operational incorporation and source pruning have not been performed by this setup. Existing pruning history remains in the master registry and handoff 002.
 
@@ -67,7 +67,7 @@ Paths are relative to the repository root. Baseline blob is the live observed ve
 | GOV-INC-004 | `02_Domains/04_Governance/Expanded Triadic Governance — Validation and Source Reconciliation 002.md` | `4559237a1652c4261694dd61b8ab84d52d4e308b` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-005 | `02_Domains/04_Governance/Expanded_Triadic_Governance_and_Continuity_Protocol_Reconstruction_001 (1).md` | `14b825d3c9a08563fd04b1d50dbfc9e6609f4d1c` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-006 | `02_Domains/04_Governance/Governance Operating Boundary and Authority Lifecycle — Source Resolution 001.md` | `18849ea2dd2070c745e7219aa7c98274884c965b` | PENDING | Not evaluated for incorporation. |
-| GOV-INC-007 | `02_Domains/04_Governance/Governance V2 Canonical.md` | `c65a269fdc95b79a8b815bb6ec7381529a6c151f` | IN_REVIEW | GOV-INC-007-AUTHOR-20261210; author explicitly directs superseded V2 deletion; verifying exact archived identity, no exhaustive semantic audit claimed. |
+| GOV-INC-007 | `02_Domains/04_Governance/Governance V2 Canonical.md` | `c65a269fdc95b79a8b815bb6ec7381529a6c151f` | CLOSED | SUPERSEDED by explicit author direction; source removed and exact archive verified. Claim GOV-INC-007-AUTHOR-20261210 released; [record](#gov-inc-007--author-directed-superseded-v2-removal). No exhaustive integration audit claimed. |
 | GOV-INC-008 | `02_Domains/04_Governance/GTP Spatial Triadic Governance — V1.2 Architecture Recovery 001.md` | `ac8b335fd261e32e32a4c738d67d11382e37749f` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-009 | `02_Domains/04_Governance/README.md` | `7760f44699879fece17484a07e4cc660b2cf3d18` | PENDING | Not evaluated for incorporation. |
 | GOV-INC-010 | `02_Domains/04_Governance/V1 Governance Component Recovery Map 001.md` | `7e6d4a7688e2aee26032bbececb88c0911ae8784` | PENDING | Not evaluated for incorporation. |
@@ -365,6 +365,18 @@ Shared verification: incorporation claim `e1a94ee72c1fd5e4f95163eee7150d4a1f6e72
 
 **Update to GOV-INC-026 dependency assessment:** Both author-selected consumer pointers now go directly to §54.26. A further actual operational citation remains in Section06 §56.19, G05 Custody and Surviving Obligations: “G05 Custody Reconciliation 002.” That citation was independently observed; earlier two-consumer evidence was not exhaustive. The companion remains architecturally redundant, with navigation cleanup pending. Replace the operative citation with the already incorporated §54.26 location and check other live consumers before removal. Do not treat mutually referring retained sources as proof of unique architecture. Earlier CLOSED comparison for026 does not certify that this later dependency cleanup is complete.
 
+
+### GOV-INC-007 — Author-directed superseded V2 removal
+
+On 10 December 2026, Alexander C. Blainey explicitly instructed that `02_Domains/04_Governance/Governance V2 Canonical.md` is redundant because replaced by V2.1/V2.2 and may be deleted. This later source-specific direction overrides the earlier master KEEP rationale requiring a broad semantic-survival comparison. No independent full 215-chapter source-to-clause comparison is claimed.
+
+| Source unit | Finding | Exact living destination / proposed insertion point | Requirements or gap | Verification / outstanding action |
+|---|---|---|---|---|
+| Entire superseded V2 source | SUPERSEDED by explicit author direction | Current operational `02_Domains/04_Governance/V2.2/README.md` and its 22 published sections; V2.1 remains retained intermediate source material | Author identifies replacement and authorises local deletion. This disposition does not certify every historical clause individually incorporated. | Deleted 1,356,860-byte V1.4a file in `a88a9718a11d76be089ac9dfe367cbfae95eec7e`; absence independently verified in complete live tree. |
+| Full archived source and source-index link | Preserved provenance | Exact same path in `ACBlainey/Concord-1.3`; V2.1 README source link now points to pinned archive | Before deletion, complete nontruncated V1.4a/V1.3 trees showed identical blob `c65a269fdc95b79a8b815bb6ec7381529a6c151f` and byte size. Archive rechecked after deletion with same blob. | Index edit `85b717124f2e68ac43d23a40041617e78e86a649` independently reread; full archived bytes preserved by identical Git object identity. Historical source citations remain archival provenance. Exact-name search failed to expose even a known index link, so no exhaustive reference/dependency clearance asserted. |
+
+Claims `09d33f31914369e3e789d126b655bf02249331c9` and `7a5864c7578bea8520adbb6613407ec73bb608cf` reread before deletion; master release `3d71d84e135c9f1cccad747efe5dc5154944fc2c` reread REMOVED/COMPLETED; handoff `44c4c5d6b3527999592bd62c73d0d6a93e2b20ec` reread preserving all existing contents. Final **CLOSED, SUPERSEDED, removed**; source comparison is author-directed disposition, not a new claim of comprehensive semantic verification. Current V2.2 architecture and preserved repositories unchanged. Claim released; closure to be reread.
+
 ## Progress
 
 - 2026-12-09 — Created this domain-specific pilot register from the complete live Governance tree and reconciled master pruning rows. Recorded all 202 retained baseline files without assigning semantic completion. Added the comparison/incorporation/cleanup procedure and exact-destination requirement. No source or operational architecture changed.
@@ -376,3 +388,5 @@ Shared verification: incorporation claim `e1a94ee72c1fd5e4f95163eee7150d4a1f6e72
 - 2026-12-09 — GOV-INC-026 CLOSED unchanged: custody protocol and remaining design obligations already covered in §§54.26/54.37; two live navigation consumers justify retaining the short companion. 3/178 source comparisons complete, 175 pending; no active incorporation claim. No new architecture or operational transfer.
 
 - 2026-12-09 — Author-selected pair GOV-INC-025/055 reviewed: 6731 characters removed total, both custody references redirected to operational §54.26. 025 REVIEWED with exact missing-specificity placements; 055 CLOSED as concise source index. 5/178 comparisons performed (4 CLOSED, 1 REVIEWED), 173 pending, no active claims. Companion026 has another operational citation at §56.19; later pointer cleanup remains.
+
+- 2026-12-10 — GOV-INC-007 CLOSED on explicit author direction: superseded V2 deleted, exact archived copy verified, known source-index link redirected. Queue now 5 CLOSED / 1 REVIEWED / 172 PENDING / 24 REFERENCE, no active incorporation claims. Distinguish five source comparisons from one author-directed supersession.
