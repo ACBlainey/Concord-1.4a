@@ -1,0 +1,120 @@
+{
+  "version": "0.13.0",
+  "regime": "scarce",
+  "regrowth": 0.08,
+  "strategy": "independent",
+  "landscape": "fixed",
+  "modes": {
+    "personal": [
+      "personal",
+      0,
+      "cell"
+    ],
+    "raw_free": [
+      "truthful",
+      0,
+      "cell"
+    ],
+    "raw_costly": [
+      "truthful",
+      1,
+      "cell"
+    ],
+    "regional_free": [
+      "truthful",
+      0,
+      "region"
+    ],
+    "regional_costly": [
+      "truthful",
+      1,
+      "region"
+    ],
+    "sham_costly": [
+      "sham",
+      1,
+      "cell"
+    ]
+  },
+  "base_config": {
+    "width": 40,
+    "height": 28,
+    "initial_population": 60,
+    "initial_energy": 14,
+    "max_energy": 40,
+    "metabolism": 2,
+    "food_capacity": 8,
+    "intake": 4,
+    "regrowth": 0.16,
+    "season_length": 0,
+    "season_high": 0.28,
+    "season_low": 0.04,
+    "season_offset": 0,
+    "shock_start": 150,
+    "shock_duration": 0,
+    "shock_regrowth": 0.04,
+    "birth_threshold": 24,
+    "birth_probability": 0.1,
+    "max_age": 100,
+    "strategy": "independent",
+    "share_amount": 4,
+    "share_cost": 1,
+    "donor_reserve": 18,
+    "recipient_threshold": 8,
+    "storage_mode": "private",
+    "contribution_pct": 0,
+    "reserve_policy": "reactive",
+    "protected_per_person": 10,
+    "landscape": "uniform",
+    "patch_width": 5,
+    "patch_height": 7,
+    "patch_period": 50,
+    "information_mode": "random",
+    "regional_learning": false,
+    "report_kind": "cell",
+    "message_cost": 0,
+    "memory_capacity": 24,
+    "memory_ttl": 6,
+    "message_range": 4,
+    "message_period": 5,
+    "storage_capacity": 0,
+    "deposit_threshold": 24,
+    "withdraw_threshold": 8,
+    "storage_rate": 4,
+    "storage_deposit_cost": 1,
+    "storage_withdraw_cost": 1
+  },
+  "steps": 500,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "verified_disabled_learning": 2,
+  "verified_disabled_learning_full_trajectory": true,
+  "baseline_hashes": {
+    "manifest.json": "15e629337a3f9a2485c8f325f396f943b3a58411703dd06b0bd7da7fe04069f7",
+    "timeseries.csv.gz": "33ac4a3cd15eb6a8c3085b8223900a9711b07917ddad86903265cfbc1709826d",
+    "population_trajectories.csv.gz": "39b83c6535b5d0b1bb42dba91048bd8947165f9c6f89a4e94d69645782f533b3",
+    "summary.csv": "24d5b0239569077a92f66cceb8a5ff5eb12049e53ce711a8b477886d990f92b9",
+    "founders.csv.gz": "f344ddf84edff163dca5c5142f383e4fceb1ddbb06a11138f03e88f168593230"
+  },
+  "sample_every": 25
+}
