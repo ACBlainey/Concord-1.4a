@@ -1,0 +1,118 @@
+{
+  "version": "0.7.0",
+  "scenario": "severe",
+  "base_config": {
+    "width": 40,
+    "height": 28,
+    "initial_population": 60,
+    "initial_energy": 14,
+    "max_energy": 40,
+    "metabolism": 2,
+    "food_capacity": 8,
+    "intake": 4,
+    "regrowth": 0.16,
+    "season_length": 0,
+    "season_high": 0.28,
+    "season_low": 0.04,
+    "season_offset": 0,
+    "shock_start": 150,
+    "shock_duration": 0,
+    "shock_regrowth": 0.04,
+    "birth_threshold": 24,
+    "birth_probability": 0.1,
+    "max_age": 100,
+    "strategy": "independent",
+    "share_amount": 4,
+    "share_cost": 1,
+    "donor_reserve": 18,
+    "recipient_threshold": 8,
+    "storage_mode": "private",
+    "storage_capacity": 0,
+    "deposit_threshold": 24,
+    "withdraw_threshold": 8,
+    "storage_rate": 4,
+    "storage_deposit_cost": 1,
+    "storage_withdraw_cost": 1
+  },
+  "season_length": 50,
+  "high": 0.32,
+  "low": 0.0,
+  "mean_probability": 0.16,
+  "modes": {
+    "none": [
+      "private",
+      0
+    ],
+    "private": [
+      "private",
+      40
+    ],
+    "inherited": [
+      "inherited",
+      40
+    ],
+    "pooled": [
+      "pooled",
+      40
+    ]
+  },
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "strategies": [
+    "independent",
+    "sharing",
+    "mixed",
+    "reciprocal",
+    "mixed_reciprocal"
+  ],
+  "steps": 500,
+  "baseline_hashes": {
+    "none": {
+      "manifest.json": "4281b890230efa6e796f768cb2604e4e4fcdb753e757081dfe55e136bbd5819f",
+      "summary.csv": "d2904ec097b860e64d94cfaef480ce83bcd50a83c23f2f5df1021817d06d55cf",
+      "population_trajectories.csv.gz": "cc617b5a374b266aed23b42ab97c7194e51c53952113471905ab68dde99506f4",
+      "timeseries.csv.gz": "c5354da304ef61fbac81c41523aa779918ee71e520a58b588514939235f63e2c"
+    },
+    "private": {
+      "manifest.json": "f79b77e7bf95b29f0e83a9197f99fcc37fee9dc57c5c01613cd0cb8becb94e5c",
+      "summary.csv": "2b012d23064285e8662809b8c8ca2eaf00de922e75e5dd82d1b38c3ab24bf839",
+      "population_trajectories.csv.gz": "805a830ec9b58a495fbbd49d4afc6e671b06690cc82c37ad9f3e60e6853db1e5",
+      "timeseries.csv.gz": "4dcea1a7331e443de654549fcaeddc78b88a3eb022dd273f98ccc8af14a8fd86"
+    },
+    "inherited": {
+      "manifest.json": "d5fc7545cf690e350bbd0dca7ecd5411c9620b99476ab1681caa11801f30a805",
+      "summary.csv": "f8979822acbba2fed110e6127dc603eb0f404c0d328e68639f0d11cc70f3931e",
+      "population_trajectories.csv.gz": "3e40e98c174d42031e5c864a73a2fda8ce288caa151f6c2f0dab807abfbee25e",
+      "timeseries.csv.gz": "92a7a03f00a3f97de1ffed62e8202b7340a222b89a4e42680eae611bf9f141c0"
+    },
+    "pooled": {
+      "manifest.json": "f4355bf6656166c51ad1f2a1867ba198848219385b4b713ae7f0bea37e36940e",
+      "summary.csv": "b7d482f6b046f2f008903b72f920dba810f8bdb5e41b22dd3c4e3961ea6006fd",
+      "population_trajectories.csv.gz": "1d97dca38b1257d6971e7beb2222c98cd8abab4085204d03f12f58335c475b69",
+      "timeseries.csv.gz": "f583c393a651d3517e0f881a84b7cfe442981a3430d129e63ffa789e05df608d"
+    }
+  },
+  "verified_constant_controls": 20,
+  "verified_each_tick": true,
+  "sample_every": 25
+}
