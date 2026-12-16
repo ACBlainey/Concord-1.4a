@@ -1,0 +1,469 @@
+"""Concord artificial life anticipatory resource management v0.8.0. Standard library only."""
+from dataclasses import dataclass, asdict, field
+import random
+
+VERSION = "0.8.0"
+TYPES = ("independent", "sharing", "reciprocal")
+TREATMENTS = ("independent", "sharing", "mixed", "reciprocal", "mixed_reciprocal")
+
+
+@dataclass(frozen=True)
+class Config:
+    width: int = 40
+    height: int = 28
+    initial_population: int = 60
+    initial_energy: int = 14
+    max_energy: int = 40
+    metabolism: int = 2
+    food_capacity: int = 8
+    intake: int = 4
+    regrowth: float = 0.16
+    season_length: int = 0  # zero disables seasons
+    season_high: float = 0.28
+    season_low: float = 0.04
+    season_offset: int = 0
+    shock_start: int = 150  # number of completed ticks before shock
+    shock_duration: int = 0
+    shock_regrowth: float = 0.04
+    birth_threshold: int = 24
+    birth_probability: float = 0.10
+    max_age: int = 100
+    strategy: str = "independent" 
+    share_amount: int = 4
+    share_cost: int = 1
+    donor_reserve: int = 18
+    recipient_threshold: int = 8
+    storage_mode: str = "private"  # private, inherited, pooled
+    reserve_policy: str = "reactive"  # reactive, fixed, seasonal
+    protected_per_person: int = 10
+    storage_capacity: int = 0  # zero disables store, preserving Version 004
+    deposit_threshold: int = 24
+    withdraw_threshold: int = 8
+    storage_rate: int = 4
+    storage_deposit_cost: int = 1
+    storage_withdraw_cost: int = 1
+
+    def __post_init__(self):
+        for name in ("width", "height", "initial_population", "initial_energy",
+                     "max_energy", "metabolism", "food_capacity", "intake",
+                     "birth_threshold", "max_age", "share_amount", "share_cost", "donor_reserve", "recipient_threshold", "shock_start", "shock_duration", "storage_capacity", "deposit_threshold", "withdraw_threshold", "storage_rate", "storage_deposit_cost", "storage_withdraw_cost", "season_length", "season_offset", "protected_per_person"):
+            if type(getattr(self, name)) is not int:
+                raise ValueError(f"{name} must be an integer")
+        if min(self.width, self.height) < 2:
+            raise ValueError("world dimensions must be at least 2")
+        if not 0 <= self.initial_population <= self.width * self.height:
+            raise ValueError("initial_population exceeds world capacity or is negative")
+        if not 0 < self.initial_energy <= self.max_energy:
+            raise ValueError("require 0 < initial_energy <= max_energy")
+        if not 0 < self.metabolism or self.intake < 0 or self.food_capacity < 0:
+            raise ValueError("invalid metabolism, intake or food capacity")
+        if not 2 <= self.birth_threshold <= self.max_energy or self.max_age < 1:
+            raise ValueError("invalid birth threshold or max age")
+        if self.season_length < 0 or self.season_offset < 0:
+            raise ValueError("season length and offset must be nonnegative")
+        if (self.season_length and self.shock_duration) or (not self.season_length and self.season_offset):
+            raise ValueError("season and shock schedules are mutually exclusive in Version 007")
+        if self.season_length and self.season_offset >= 2*self.season_length:
+            raise ValueError("season_offset must be smaller than the cycle")
+        if not 0 <= self.season_low <= self.season_high <= 1:
+            raise ValueError("invalid season rates")
+        if self.shock_start < 0 or self.shock_duration < 0:
+            raise ValueError("shock start and duration must be nonnegative")
+        if not all(0 <= p <= 1 for p in (self.regrowth, self.shock_regrowth, self.birth_probability)):
+            raise ValueError("probabilities must be in [0,1]")
+        if self.strategy not in TREATMENTS:
+            raise ValueError("invalid strategy")
+        if self.share_amount < 1 or self.share_cost < 0:
+            raise ValueError("invalid sharing amount or cost")
+        if self.reserve_policy not in ("reactive","fixed","seasonal"):
+            raise ValueError("invalid reserve policy")
+        if self.protected_per_person < 0:
+            raise ValueError("invalid protected reserve")
+        if self.reserve_policy != "reactive" and not 0 < self.protected_per_person <= self.storage_capacity:
+            raise ValueError("protected reserve must be within enabled capacity")
+        if self.reserve_policy == "seasonal" and not self.season_length:
+            raise ValueError("seasonal policy requires periodic environment")
+        if self.storage_mode not in ("private", "inherited", "pooled"):
+            raise ValueError("invalid storage mode")
+        if (self.storage_capacity < 0 or self.storage_rate < 1 or
+                min(self.storage_deposit_cost, self.storage_withdraw_cost) < 0):
+            raise ValueError("invalid storage capacity, rate or cost")
+        if not 0 < self.withdraw_threshold < self.deposit_threshold <= self.max_energy and self.storage_capacity:
+            raise ValueError("require 0 < withdraw threshold < deposit threshold <= body capacity")
+        if not 0 <= self.recipient_threshold < self.donor_reserve <= self.max_energy:
+            raise ValueError("require 0 <= recipient threshold < donor reserve <= max energy")
+
+
+@dataclass
+class Organism:
+    id: int
+    x: int
+    y: int
+    energy: int
+    age: int = 0
+    strategy: str = "independent"
+    # Positive = net energy given to this individual; negative = net received.
+    balance: dict = field(default_factory=dict)
+    reserve: int = 0
+    parent_id: int | None = None
+
+
+class World:
+    """Hard boundaries, one organism per cell, random sequential activation."""
+
+    def __init__(self, config: Config, seed: int):
+        self.c = config
+        self.seed = seed
+        self.rng = random.Random(seed)
+        self.environment_rng = random.Random(f"{seed}:environment")
+        self.assignment_rng = random.Random(f"{seed}:assignment")
+        self.share_rng = random.Random(f"{seed}:sharing")
+        self.tick = 0
+        self.food = [self.rng.randrange(config.food_capacity + 1)
+                     for _ in range(config.width * config.height)]
+        self.agents = {}
+        self.occupied = {}
+        self.next_id = 0
+        self.births = self.starved = self.aged = 0
+        self.energy_eaten = self.energy_regrown = self.energy_spent = self.energy_lost = 0
+        self.dead_age_sum = 0
+        self.storage_deposited = self.storage_withdrawn = self.storage_cost = self.storage_lost = 0
+        self.deposit_count = self.withdraw_count = 0
+        self.pool = 0
+        self.bequeathed = self.pool_overflow_lost = 0
+        self.protection_limited_requests = self.protection_withheld_energy = 0
+        self.emergency_release_count = self.emergency_release_energy = 0
+        self.transfer_count = self.energy_transferred = self.transfer_cost = 0
+        self.received = dict.fromkeys(TYPES, 0)
+        self.given = dict.fromkeys(TYPES, 0)
+        self.blocked_candidates = self.blocked_turns = 0
+        self.reciprocal_transfers = self.repaid_energy = 0
+        self.strategy_births = dict.fromkeys(TYPES, 0)
+        self.strategy_deaths = dict.fromkeys(TYPES, 0)
+        self.strategy_dead_age = dict.fromkeys(TYPES, 0)
+        cells = self.rng.sample(range(len(self.food)), config.initial_population)
+        coop = ("reciprocal" if config.strategy in ("reciprocal", "mixed_reciprocal")
+                else "sharing")
+        n_coop = (config.initial_population if config.strategy in ("sharing","reciprocal")
+                  else config.initial_population // 2 if config.strategy in ("mixed","mixed_reciprocal") else 0)
+        coop_cells = set(self.assignment_rng.sample(cells, n_coop))
+        for cell in cells:
+            self._add(cell % config.width, cell // config.width, config.initial_energy,
+                      coop if cell in coop_cells else "independent")
+        self.initial_counts = {k: sum(a.strategy == k for a in self.agents.values()) for k in TYPES}
+        self.initial_food = sum(self.food)
+        self.initial_body_energy = sum(a.energy for a in self.agents.values())
+
+    def _add(self, x, y, energy, strategy="independent", parent_id=None):
+        a = Organism(self.next_id, x, y, energy, strategy=strategy, parent_id=parent_id)
+        self.next_id += 1
+        assert (x, y) not in self.occupied
+        self.agents[a.id] = a
+        self.occupied[x, y] = a.id
+        return a
+
+    def _empty_neighbours(self, a):
+        return [(x, y) for x, y in ((a.x-1, a.y), (a.x+1, a.y),
+                                   (a.x, a.y-1), (a.x, a.y+1))
+                if 0 <= x < self.c.width and 0 <= y < self.c.height
+                and (x, y) not in self.occupied]
+
+    def _die(self, a, starvation):
+        self.energy_lost += a.energy
+        # Inherited-private treatment transfers title only to living direct offspring.
+        # No sharing of accounts during life; overflow or no eligible heir is lost.
+        if self.c.storage_mode == "inherited":
+            for child in sorted(self.agents.values(), key=lambda b:b.id):
+                if child.parent_id == a.id and child.id != a.id:
+                    amount = min(a.reserve, self.c.storage_capacity-child.reserve)
+                    a.reserve -= amount
+                    child.reserve += amount
+                    self.bequeathed += amount
+                    if not a.reserve:
+                        break
+        self.storage_lost += a.reserve
+        self.dead_age_sum += a.age
+        self.strategy_deaths[a.strategy] += 1
+        self.strategy_dead_age[a.strategy] += a.age
+        if starvation:
+            self.starved += 1
+        else:
+            self.aged += 1
+        del self.occupied[a.x, a.y]
+        del self.agents[a.id]
+        if self.c.storage_mode == "pooled":
+            # Same aggregate capacity as privately equipped living organisms.
+            overflow = max(0, self.pool-self.c.storage_capacity*len(self.agents))
+            self.pool -= overflow
+            self.storage_lost += overflow
+            self.pool_overflow_lost += overflow
+        for survivor in self.agents.values():
+            survivor.balance.pop(a.id, None)
+
+    def _share(self, a):
+        """One costly local offer; reciprocal donors condition only on observed bilateral aid."""
+        c = self.c
+        if a.strategy == "independent" or a.energy < c.donor_reserve + c.share_cost + 1:
+            return
+        ids = [self.occupied[pos] for pos in ((a.x-1,a.y),(a.x+1,a.y),
+                 (a.x,a.y-1),(a.x,a.y+1)) if pos in self.occupied]
+        candidates = [self.agents[i] for i in ids
+                      if self.agents[i].energy <= c.recipient_threshold]
+        if not candidates:
+            return
+        if a.strategy == "reciprocal":
+            eligible = [b for b in candidates if a.balance.get(b.id, 0) <= 0]
+            self.blocked_candidates += len(candidates) - len(eligible)
+            if not eligible:
+                self.blocked_turns += 1
+                return
+            candidates = eligible
+        target = self.share_rng.choice(candidates)
+        amount = min(c.share_amount, a.energy-c.donor_reserve-c.share_cost,
+                     c.max_energy-target.energy)
+        if amount <= 0:
+            return
+        a.energy -= amount + c.share_cost
+        target.energy += amount
+        self.transfer_count += 1
+        self.energy_transferred += amount
+        self.transfer_cost += c.share_cost
+        self.received[target.strategy] += amount
+        self.given[a.strategy] += amount
+        if a.strategy == "reciprocal":
+            self.reciprocal_transfers += 1
+            old = a.balance.get(target.id, 0)
+            self.repaid_energy += min(amount, max(0, -old))
+            a.balance[target.id] = old + amount
+        if target.strategy == "reciprocal":
+            target.balance[a.id] = target.balance.get(a.id, 0) - amount
+
+    def _deposit(self, a):
+        """Move existing energy after sharing and reproduction, paying handling cost."""
+        c = self.c
+        if not c.storage_capacity:
+            return
+        room = (c.storage_capacity*len(self.agents)-self.pool if c.storage_mode=="pooled"
+                else c.storage_capacity-a.reserve)
+        amount = min(c.storage_rate, room,
+                     a.energy-c.deposit_threshold-c.storage_deposit_cost)
+        if amount > 0:
+            a.energy -= amount + c.storage_deposit_cost
+            if c.storage_mode == "pooled":
+                self.pool += amount
+            else:
+                a.reserve += amount
+            self.storage_deposited += amount
+            self.storage_cost += c.storage_deposit_cost
+            self.deposit_count += 1
+
+    def _withdraw(self, a):
+        """Draw from the private reserve before paying metabolism, if energy is low."""
+        c = self.c
+        if not c.storage_capacity:
+            return
+        available = self.pool if c.storage_mode=="pooled" else a.reserve
+        desired = max(0,min(c.storage_rate, available-c.storage_withdraw_cost,
+                            c.withdraw_threshold-a.energy))
+        floor = self.protected_floor()
+        discretionary = max(0,min(desired, available-floor-c.storage_withdraw_cost)) if floor else desired
+        amount = discretionary
+        if floor and a.energy <= c.metabolism:
+            # Immediate starvation override; ordinary withdrawal rate/cost still applies.
+            amount = desired
+            if amount>discretionary:
+                self.emergency_release_count+=1
+                self.emergency_release_energy+=amount-discretionary
+        if amount<desired:
+            self.protection_limited_requests+=1
+            self.protection_withheld_energy+=desired-amount
+        if amount > 0:
+            if c.storage_mode == "pooled":
+                self.pool -= amount+c.storage_withdraw_cost
+            else:
+                a.reserve -= amount+c.storage_withdraw_cost
+            a.energy += amount
+            self.storage_withdrawn += amount
+            self.storage_cost += c.storage_withdraw_cost
+            self.withdraw_count += 1
+
+    def protected_floor(self):
+        """Actual protected floor of the accessible store (not free energy).
+        Seasonal policy is supplied perfect calendar phase, not a learned forecast.
+        """
+        c=self.c
+        if c.reserve_policy=="reactive" or (c.reserve_policy=="seasonal" and self.phase()=="winter"):
+            return 0
+        return c.protected_per_person*(len(self.agents) if c.storage_mode=="pooled" else 1)
+
+    def phase(self):
+        """Phase of the most recently completed tick; tick zero is initial."""
+        c = self.c
+        if c.season_length:
+            position = (max(0,self.tick-1)+c.season_offset) % (2*c.season_length)
+            return "summer" if position < c.season_length else "winter"
+        if not c.shock_duration:
+            return "control"
+        if self.tick <= c.shock_start:
+            return "pre_shock"
+        if self.tick <= c.shock_start + c.shock_duration:
+            return "shock"
+        return "recovery"
+
+    def current_regrowth(self):
+        phase=self.phase()
+        if phase=="summer":
+            return self.c.season_high
+        if phase=="winter":
+            return self.c.season_low
+        return self.c.shock_regrowth if phase=="shock" else self.c.regrowth
+
+    def step(self):
+        """Regrow, then each organism present at tick start acts once.
+        Newborns may occupy space but do not act until the next tick.
+        """
+        c = self.c
+        self.tick += 1
+        rate = self.current_regrowth()
+        for i, v in enumerate(self.food):
+            draw = self.environment_rng.random()  # one draw per cell even when full
+            if v < c.food_capacity and draw < rate:
+                self.food[i] += 1
+                self.energy_regrown += 1
+        ids = list(self.agents)
+        self.rng.shuffle(ids)
+        for aid in ids:
+            a = self.agents[aid]
+            a.age += 1
+            self._withdraw(a)
+            spent = min(a.energy, c.metabolism)
+            a.energy -= spent
+            self.energy_spent += spent
+            if a.energy == 0:
+                self._die(a, True)
+                continue
+            if a.age >= c.max_age:
+                self._die(a, False)
+                continue
+            x, y = self.rng.choice(self._empty_neighbours(a) + [(a.x, a.y)])
+            del self.occupied[a.x, a.y]
+            a.x, a.y = x, y
+            self.occupied[x, y] = aid
+            i = y * c.width + x
+            eaten = min(self.food[i], c.intake, c.max_energy - a.energy)
+            self.food[i] -= eaten
+            a.energy += eaten
+            self.energy_eaten += eaten
+            self._share(a)
+            if a.energy >= c.birth_threshold and self.rng.random() < c.birth_probability:
+                free = self._empty_neighbours(a)
+                if free:
+                    x, y = self.rng.choice(free)
+                    share = a.energy // 2
+                    a.energy -= share
+                    self._add(x, y, share, a.strategy, parent_id=a.id)
+                    self.births += 1
+                    self.strategy_births[a.strategy] += 1
+            self._deposit(a)
+
+    def stats(self):
+        n = len(self.agents)
+        deaths = self.starved + self.aged
+        energy = sum(a.energy for a in self.agents.values())
+        by_type = {}
+        for k in TYPES:
+            d = self.strategy_deaths[k]
+            by_type.update({f"{k}_population": sum(a.strategy == k for a in self.agents.values()),
+                            f"{k}_births": self.strategy_births[k], f"{k}_deaths": d,
+                            f"{k}_mean_completed_lifespan": self.strategy_dead_age[k]/d if d else None})
+        return dict(tick=self.tick, phase=self.phase(), regrowth_rate=self.current_regrowth(), population=n, births=self.births, **by_type,
+                    transfer_count=self.transfer_count, energy_transferred=self.energy_transferred,
+                    transfer_cost=self.transfer_cost, **{f"to_{k}": self.received[k] for k in TYPES},
+                    **{f"from_{k}": self.given[k] for k in TYPES},
+                    reciprocal_transfers=self.reciprocal_transfers, repaid_energy=self.repaid_energy,
+                    blocked_candidates=self.blocked_candidates, blocked_turns=self.blocked_turns,
+                    starvation_deaths=self.starved, age_deaths=self.aged,
+                    food=sum(self.food), body_energy=energy,
+                    stored_energy=self.pool+sum(a.reserve for a in self.agents.values()),
+                    store_holders=sum(a.reserve>0 for a in self.agents.values()),
+                    pool_energy=self.pool, bequeathed=self.bequeathed,
+                    protected_floor=self.protected_floor(),
+                    protection_limited_requests=self.protection_limited_requests,
+                    protection_withheld_energy=self.protection_withheld_energy,
+                    emergency_release_count=self.emergency_release_count,
+                    emergency_release_energy=self.emergency_release_energy,
+                    pool_overflow_lost=self.pool_overflow_lost,
+                    pool_access_population=n if self.c.storage_mode=="pooled" else 0,
+                    storage_deposited=self.storage_deposited, storage_withdrawn=self.storage_withdrawn,
+                    storage_cost=self.storage_cost, storage_lost=self.storage_lost,
+                    deposit_count=self.deposit_count, withdraw_count=self.withdraw_count,
+                    mean_energy=energy/n if n else None,
+                    mean_living_age=sum(a.age for a in self.agents.values())/n if n else None,
+                    mean_completed_lifespan=self.dead_age_sum/deaths if deaths else None,
+                    energy_eaten=self.energy_eaten, energy_regrown=self.energy_regrown,
+                    energy_spent=self.energy_spent, energy_lost=self.energy_lost)
+
+    def check(self):
+        assert len(self.occupied) == len(self.agents)
+        assert all(self.occupied[a.x, a.y] == a.id and 0 < a.energy <= self.c.max_energy
+                   and 0 <= a.age < self.c.max_age
+                   and 0 <= a.x < self.c.width and 0 <= a.y < self.c.height
+                   for a in self.agents.values())
+        assert all(0 <= v <= self.c.food_capacity for v in self.food)
+        assert len(self.agents) == self.c.initial_population + self.births - self.starved - self.aged
+        assert sum(self.food) == self.initial_food + self.energy_regrown - self.energy_eaten
+        assert all(0 <= a.reserve <= self.c.storage_capacity for a in self.agents.values())
+        assert 0 <= self.pool <= self.c.storage_capacity*len(self.agents)
+        assert self.pool == 0 or self.c.storage_mode == "pooled"
+        assert self.c.storage_mode != "pooled" or all(a.reserve == 0 for a in self.agents.values())
+        assert self.pool+sum(a.reserve for a in self.agents.values()) == (
+            self.storage_deposited-self.storage_withdrawn-self.storage_lost
+            -self.withdraw_count*self.c.storage_withdraw_cost)
+        assert self.storage_cost == (self.deposit_count*self.c.storage_deposit_cost+
+                                     self.withdraw_count*self.c.storage_withdraw_cost)
+        assert self.pool+sum(a.energy+a.reserve for a in self.agents.values()) == (
+            self.initial_body_energy + self.energy_eaten - self.energy_spent - self.energy_lost
+            - self.transfer_cost - self.storage_cost - self.storage_lost)
+        assert self.energy_transferred == sum(self.received.values()) == sum(self.given.values())
+        assert self.transfer_cost == self.c.share_cost * self.transfer_count
+        assert self.given["independent"] == 0
+        assert 0 <= self.repaid_energy <= self.given["reciprocal"]
+        for k in TYPES:
+            assert sum(a.strategy == k for a in self.agents.values()) == (
+                self.initial_counts[k] + self.strategy_births[k] - self.strategy_deaths[k])
+        for a in self.agents.values():
+            assert a.strategy == "reciprocal" or not a.balance
+            for bid, balance in a.balance.items():
+                assert bid != a.id and bid in self.agents
+                b = self.agents[bid]
+                if b.strategy == "reciprocal":
+                    assert b.balance.get(a.id, 0) == -balance
+
+    def frame(self):
+        return dict(stats=self.stats(), food=self.food.copy(),
+                    agents=[[a.x, a.y, a.energy, a.age, a.strategy, a.reserve] for a in self.agents.values()])
+
+
+def simulate(config, seed, steps, sample_every=1, frames=False, verify=False):
+    if steps < 0 or sample_every < 1:
+        raise ValueError("steps must be nonnegative and sample_every positive")
+    world = World(config, seed)
+    history = [world.stats()]
+    snapshots = [world.frame()] if frames else []
+    peak = len(world.agents)
+    extinction = 0 if not world.agents else None
+    for _ in range(steps):
+        world.step()
+        if verify:
+            world.check()
+        peak = max(peak, len(world.agents))
+        if extinction is None and not world.agents:
+            extinction = world.tick
+        if world.tick % sample_every == 0 or world.tick == steps:
+            history.append(world.stats())
+            if frames:
+                snapshots.append(world.frame())
+    return dict(version=VERSION, seed=seed, config=asdict(config), steps=steps,
+                sample_every=sample_every, peak_population=peak,
+                extinction_tick=extinction, survived_horizon=extinction is None,
+                history=history, frames=snapshots)

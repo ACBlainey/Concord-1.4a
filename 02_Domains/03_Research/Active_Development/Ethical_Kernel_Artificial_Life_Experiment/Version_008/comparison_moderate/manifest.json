@@ -1,0 +1,102 @@
+{
+  "version": "0.8.0",
+  "scenario": "moderate",
+  "base_config": {
+    "width": 40,
+    "height": 28,
+    "initial_population": 60,
+    "initial_energy": 14,
+    "max_energy": 40,
+    "metabolism": 2,
+    "food_capacity": 8,
+    "intake": 4,
+    "regrowth": 0.16,
+    "season_length": 0,
+    "season_high": 0.28,
+    "season_low": 0.04,
+    "season_offset": 0,
+    "shock_start": 150,
+    "shock_duration": 0,
+    "shock_regrowth": 0.04,
+    "birth_threshold": 24,
+    "birth_probability": 0.1,
+    "max_age": 100,
+    "strategy": "independent",
+    "share_amount": 4,
+    "share_cost": 1,
+    "donor_reserve": 18,
+    "recipient_threshold": 8,
+    "storage_mode": "private",
+    "reserve_policy": "reactive",
+    "protected_per_person": 10,
+    "storage_capacity": 0,
+    "deposit_threshold": 24,
+    "withdraw_threshold": 8,
+    "storage_rate": 4,
+    "storage_deposit_cost": 1,
+    "storage_withdraw_cost": 1
+  },
+  "season_length": 50,
+  "high": 0.28,
+  "low": 0.04,
+  "mean_probability": 0.16,
+  "modes": {
+    "private": [
+      "private",
+      40
+    ],
+    "inherited": [
+      "inherited",
+      40
+    ],
+    "pooled": [
+      "pooled",
+      40
+    ]
+  },
+  "policies": [
+    "fixed",
+    "seasonal"
+  ],
+  "protected_per_person": 10,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "strategies": [
+    "independent",
+    "sharing",
+    "mixed",
+    "reciprocal",
+    "mixed_reciprocal"
+  ],
+  "steps": 500,
+  "baseline_hashes": {
+    "manifest.json": "d7f3858bd8c51e97b466f8f719cf0e6c829d2ae9bf34759e3aea0d78bb748bcd",
+    "summary.csv": "2ba3888e5c9b5327cb5a89ac746082db72a1990ee6c4e84c6990762bd64a983a",
+    "population_trajectories.csv.gz": "d723703584b8e522b14e207f4c0beedee5595c4dad0a3fe35b7162b31bb1a9c6",
+    "timeseries.csv.gz": "e21b3811fb8fc3c34e29565addee5fa43051c2522daec703f050b8266bf33ece",
+    "annual.csv.gz": "eb7481822b73adb72f47a6256a3defbe079d64186d4abf883fd97a5d6534e7d4"
+  },
+  "verified_reactive_controls": 15,
+  "verified_each_tick": true,
+  "sample_every": 25
+}
