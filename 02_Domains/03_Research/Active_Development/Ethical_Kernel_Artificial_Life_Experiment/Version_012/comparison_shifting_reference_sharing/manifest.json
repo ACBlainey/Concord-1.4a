@@ -1,0 +1,108 @@
+{
+  "version": "0.12.0",
+  "regime": "reference",
+  "regrowth": 0.16,
+  "strategy": "sharing",
+  "landscape": "shifting",
+  "modes": {
+    "random": [
+      "random",
+      0
+    ],
+    "personal": [
+      "personal",
+      0
+    ],
+    "truthful_free": [
+      "truthful",
+      0
+    ],
+    "truthful_costly": [
+      "truthful",
+      1
+    ],
+    "sham_costly": [
+      "sham",
+      1
+    ]
+  },
+  "base_config": {
+    "width": 40,
+    "height": 28,
+    "initial_population": 60,
+    "initial_energy": 14,
+    "max_energy": 40,
+    "metabolism": 2,
+    "food_capacity": 8,
+    "intake": 4,
+    "regrowth": 0.16,
+    "season_length": 0,
+    "season_high": 0.28,
+    "season_low": 0.04,
+    "season_offset": 0,
+    "shock_start": 150,
+    "shock_duration": 0,
+    "shock_regrowth": 0.04,
+    "birth_threshold": 24,
+    "birth_probability": 0.1,
+    "max_age": 100,
+    "strategy": "independent",
+    "share_amount": 4,
+    "share_cost": 1,
+    "donor_reserve": 18,
+    "recipient_threshold": 8,
+    "storage_mode": "private",
+    "contribution_pct": 0,
+    "reserve_policy": "reactive",
+    "protected_per_person": 10,
+    "landscape": "uniform",
+    "patch_width": 5,
+    "patch_height": 7,
+    "patch_period": 50,
+    "information_mode": "random",
+    "message_cost": 0,
+    "memory_capacity": 24,
+    "memory_ttl": 6,
+    "message_range": 4,
+    "message_period": 5,
+    "storage_capacity": 0,
+    "deposit_threshold": 24,
+    "withdraw_threshold": 8,
+    "storage_rate": 4,
+    "storage_deposit_cost": 1,
+    "storage_withdraw_cost": 1
+  },
+  "steps": 500,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "verified_uniform": 0,
+  "verified_uniform_full_trajectory": true,
+  "baseline_hashes": {
+    "manifest.json": "0b52139ff3bd6ececfb4f2215335d757c01663d33c5dd9d2d531d3085866170c",
+    "timeseries.csv.gz": "72494a91eaba787a5f5c8c9b15ac8d4b1e04de17d28eff34fda612b414034e06",
+    "population_trajectories.csv.gz": "8648dc223f1d0bbbd72bc1f0196ba55493f0a0502782643d55de4282f61d0744",
+    "summary.csv": "61c4d8e68f8261b713b7b99d54d471346cfa3e82351985859d2f67eb8a622fb4",
+    "founders.csv.gz": "148265cb1fc6cd29e27d34a5b240e3b0076efb7d0375670cadd66fa101619988"
+  },
+  "sample_every": 25
+}
