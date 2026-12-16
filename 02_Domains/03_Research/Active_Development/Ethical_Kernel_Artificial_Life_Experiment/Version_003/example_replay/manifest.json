@@ -1,0 +1,29 @@
+{
+  "model_version": "0.3.0",
+  "mode": "replay",
+  "seeds": [
+    1
+  ],
+  "config": {
+    "width": 40,
+    "height": 28,
+    "initial_population": 60,
+    "initial_energy": 14,
+    "max_energy": 40,
+    "metabolism": 2,
+    "food_capacity": 8,
+    "intake": 4,
+    "regrowth": 0.16,
+    "birth_threshold": 24,
+    "birth_probability": 0.1,
+    "max_age": 100,
+    "strategy": "mixed_reciprocal",
+    "share_amount": 4,
+    "share_cost": 1,
+    "donor_reserve": 18,
+    "recipient_threshold": 8
+  },
+  "steps": 300,
+  "sample_every": 5,
+  "verified_each_tick": true
+}
