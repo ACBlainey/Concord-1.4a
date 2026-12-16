@@ -1,0 +1,10 @@
+regime,strategy,runs,surviving,mean_observed_survival_ticks,mean_final_population,mean_completed_lifespan,mean_transfers,mean_sharing_population,mean_independent_population
+scarce,independent,20,17,447.1,11,40.82379903229855,0,0,11
+scarce,sharing,20,19,487.55,14.85,42.00940752923787,19.65,14.85,0
+scarce,mixed,20,18,485.7,16.5,42.011430079446015,6.9,4.9,11.6
+reference,independent,20,20,500,53.4,50.46884346109805,0,0,53.4
+reference,sharing,20,20,500,52.45,52.09333507955255,102.65,52.45,0
+reference,mixed,20,20,500,50.2,50.6547494147396,42.35,15.2,35
+abundant,independent,20,20,500,91.85,54.698294821411054,0,0,91.85
+abundant,sharing,20,20,500,87.75,57.7862521662967,261.45,87.75,0
+abundant,mixed,20,20,500,85.9,56.284354573594854,114.8,29.55,56.35
