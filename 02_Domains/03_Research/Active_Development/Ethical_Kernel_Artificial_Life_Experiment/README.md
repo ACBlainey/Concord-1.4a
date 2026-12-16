@@ -23,7 +23,7 @@ Develop incrementally:
 3. Different behavioural directives, limited memory, reciprocity, group formation and collective perception.
 4. Disruptions, recovery, mixed strategies, and later operational representations of selected or combined ethical principles.
 
-The ten existing principles in [Blainey's Laws — The Ethical Kernel](../../../01_Constitutional_Core/Blainey%27s%20Laws%20%E2%80%94%20The%20Ethical%20Kernel.md) are not changed by this research. A simulated rule is an operational abstraction, not the full principle itself or a determination of moral standing.
+The ten existing principles in [Blainey's Laws — The Ethical Kernel](../../../../01_Constitutional_Core/Blainey%27s%20Laws%20%E2%80%94%20The%20Ethical%20Kernel.md) are not changed by this research. A simulated rule is an operational abstraction, not the full principle itself or a determination of moral standing.
 
 ## Research discipline
 
