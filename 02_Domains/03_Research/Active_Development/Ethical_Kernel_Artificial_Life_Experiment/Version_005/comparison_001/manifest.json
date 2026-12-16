@@ -1,0 +1,95 @@
+{
+  "version": "0.5.0",
+  "base_config": {
+    "width": 40,
+    "height": 28,
+    "initial_population": 60,
+    "initial_energy": 14,
+    "max_energy": 40,
+    "metabolism": 2,
+    "food_capacity": 8,
+    "intake": 4,
+    "regrowth": 0.16,
+    "shock_start": 150,
+    "shock_duration": 0,
+    "shock_regrowth": 0.04,
+    "birth_threshold": 24,
+    "birth_probability": 0.1,
+    "max_age": 100,
+    "strategy": "independent",
+    "share_amount": 4,
+    "share_cost": 1,
+    "donor_reserve": 18,
+    "recipient_threshold": 8,
+    "storage_capacity": 40,
+    "deposit_threshold": 24,
+    "withdraw_threshold": 8,
+    "storage_rate": 4,
+    "storage_deposit_cost": 1,
+    "storage_withdraw_cost": 1
+  },
+  "baseline_hashes": {
+    "manifest.json": "4281b890230efa6e796f768cb2604e4e4fcdb753e757081dfe55e136bbd5819f",
+    "summary.csv": "d2904ec097b860e64d94cfaef480ce83bcd50a83c23f2f5df1021817d06d55cf",
+    "population_trajectories.csv.gz": "cc617b5a374b266aed23b42ab97c7194e51c53952113471905ab68dde99506f4",
+    "timeseries.csv.gz": "c5354da304ef61fbac81c41523aa779918ee71e520a58b588514939235f63e2c"
+  },
+  "verified_disabled_controls": 25,
+  "scenarios": {
+    "control": [
+      0,
+      0.16
+    ],
+    "reduced_50": [
+      50,
+      0.04
+    ],
+    "reduced_100": [
+      100,
+      0.04
+    ],
+    "zero_50": [
+      50,
+      0.0
+    ],
+    "zero_100": [
+      100,
+      0.0
+    ]
+  },
+  "shock_start": 150,
+  "control_virtual_window": 100,
+  "strategies": [
+    "independent",
+    "sharing",
+    "mixed",
+    "reciprocal",
+    "mixed_reciprocal"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "steps": 500,
+  "sample_every": 25,
+  "verified_each_tick": true,
+  "exact_population_trajectories": true
+}
