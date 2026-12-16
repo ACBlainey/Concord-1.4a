@@ -1,0 +1,2 @@
+seed,peak_population,extinction_tick,survived_horizon,tick,population,births,starvation_deaths,age_deaths,food,body_energy,mean_energy,mean_living_age,mean_completed_lifespan,energy_eaten,energy_regrown,energy_spent,energy_lost
+1,64,,True,300,38,253,227,48,6042,603,15.868421052631579,36.36842105263158,49.18545454545455,30149,31602,29725,661
