@@ -1,0 +1,145 @@
+{
+  "version": "0.22.0",
+  "scale": "broad",
+  "strategy": "sharing",
+  "modes": {
+    "concentrated_local": [
+      "concentrated",
+      "local"
+    ],
+    "concentrated_shared": [
+      "concentrated",
+      "shared"
+    ],
+    "concentrated_committed": [
+      "concentrated",
+      "committed"
+    ],
+    "dispersed_local": [
+      "dispersed",
+      "local"
+    ],
+    "dispersed_shared": [
+      "dispersed",
+      "shared"
+    ],
+    "dispersed_committed": [
+      "dispersed",
+      "committed"
+    ]
+  },
+  "comparators": {
+    "no_opportunity": [
+      "v17",
+      "regional_free",
+      false
+    ],
+    "persistent_context": [
+      "v21",
+      "persistent_free_zero",
+      true
+    ]
+  },
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "steps": 500,
+  "base_config": {
+    "width": 40,
+    "height": 28,
+    "initial_population": 60,
+    "initial_energy": 14,
+    "max_energy": 40,
+    "metabolism": 2,
+    "food_capacity": 8,
+    "intake": 4,
+    "regrowth": 0.08,
+    "season_length": 0,
+    "season_high": 0.28,
+    "season_low": 0.04,
+    "season_offset": 0,
+    "shock_start": 150,
+    "shock_duration": 0,
+    "shock_regrowth": 0.04,
+    "birth_threshold": 24,
+    "birth_probability": 0.1,
+    "max_age": 100,
+    "strategy": "sharing",
+    "share_amount": 4,
+    "share_cost": 1,
+    "donor_reserve": 18,
+    "recipient_threshold": 8,
+    "storage_mode": "private",
+    "contribution_pct": 0,
+    "reserve_policy": "reactive",
+    "protected_per_person": 10,
+    "landscape": "fixed",
+    "patch_width": 20,
+    "patch_height": 14,
+    "patch_period": 50,
+    "information_mode": "truthful",
+    "planning": true,
+    "forward_evaluation": true,
+    "regional_objectives": true,
+    "regional_learning": true,
+    "report_kind": "region",
+    "report_distortion": "none",
+    "calibration": "none",
+    "coordination": "none",
+    "persistent_agreements": false,
+    "coordination_cost": 1,
+    "message_cost_interval": 1,
+    "opportunity_ecology": "none",
+    "opportunity_policy": "local",
+    "message_cost": 0,
+    "memory_capacity": 24,
+    "memory_ttl": 6,
+    "message_range": 12,
+    "message_period": 5,
+    "storage_capacity": 0,
+    "deposit_threshold": 24,
+    "withdraw_threshold": 8,
+    "storage_rate": 4,
+    "storage_deposit_cost": 1,
+    "storage_withdraw_cost": 1
+  },
+  "baseline_hashes": {
+    "v17": {
+      "manifest.json": "af1eeb85f88bfeadb1a58101fe3c46267d0caa5b0176cf78d0e532a4b7f0b746",
+      "timeseries.csv.gz": "9f56578308b573a61e24c5814bc5ed5bc7c583b3dd7d3252a091d7aaf1d670c0",
+      "population_trajectories.csv.gz": "6855b3a386a51527b1342adc819d3d8d067ecfbac0ac57b8d5d1480c5f9d75dc",
+      "summary.csv": "05855b37ac7f1701e9c48e7acd8c1fe6e1747b1c90d26c3b8f8cc7d9012cf027",
+      "founders.csv.gz": "e6c920d9c1ac4028d0b9e905e85b4f2d4860e607a6c920c9ebdbdd6c53e9c6b5"
+    },
+    "v21": {
+      "manifest.json": "425e7be13e8361cb7cb0171472866ad8d19bfbd25b94313a86aacc85c093bead",
+      "timeseries.csv.gz": "bb9b7483a023dd7649c5a299ed70636fdae4a2348ae55c788244fb230a1d9d7c",
+      "population_trajectories.csv.gz": "ac5535e1fe4ddb07e86910d0c9bcd2450d7444b38754d1427e95038be3fa6cc5",
+      "summary.csv": "81b9952d63865693ac300f35bec2116106afc72bdaff278df90d4ea77fb8490f",
+      "founders.csv.gz": "28766c03935080fe0b7942f59e783f9f8b6d6906a0a73b05233ce147d2bf29dc"
+    }
+  },
+  "verified_regressions": 2,
+  "sample_every": 25,
+  "pulse_schedule_matched": true,
+  "gross_opportunity_input": 2520
+}
