@@ -1,0 +1,54 @@
+"""V034 reserve-target allocation comparison; one climate/scale batch."""
+import argparse,csv,gzip,json,statistics as st
+from pathlib import Path
+from model import Config,simulate,VERSION
+def read(p):
+    with (gzip.open if p.suffix==".gz" else open)(p,"rt",newline="") as f:return list(csv.DictReader(f))
+def write(p,rows):
+    with (gzip.open if p.suffix==".gz" else open)(p,"wt",newline="") as f:
+        if rows:
+            w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+def main():
+    p=argparse.ArgumentParser();p.add_argument("--scale",choices=("fine","broad"),required=True);p.add_argument("--climate",choices=("moderate","severe"),required=True);p.add_argument("--out",type=Path,required=True);p.add_argument("--v33",type=Path,default=Path("../alife_v033"));a=p.parse_args();a.out.mkdir(exist_ok=False)
+    # Archived baseline trajectories and common sampled fields at each 20th tick.
+    prior={};prior_stats={}
+    d=a.v33/f"comparison_{a.scale}_{a.climate}"
+    for r in read(d/"population_trajectories.csv.gz"):
+        prior[r["arm"],r["mode"],r["breeding"],int(r["seed"])]=r
+    for r in read(d/"timeseries.csv.gz"):
+        prior_stats[r["arm"],r["mode"],r["breeding"],int(r["seed"]),int(r["tick"])]=r
+    pw,ph=(5,7) if a.scale=="fine" else (20,14)
+    base=dict(regrowth=.08,strategy="sharing",information_mode="truthful",message_cost=0,landscape="fixed",regional_learning=True,report_kind="region",patch_width=pw,patch_height=ph,message_range=12,planning=True,forward_evaluation=True,regional_objectives=True,opportunity_ecology="concentrated",opportunity_policy="shared",coordination="none")
+    if a.climate!="constant":base.update(seasonal_ecology=a.climate,season_length=40,season_high=.12 if a.climate=="moderate" else .16,season_low=.04 if a.climate=="moderate" else 0)
+    summary=[];windows=[];series=[];trajectories=[];episodes=[];founders=[];groups=[];facilities=[];alerts=[];signatures={};schedule={}
+    mkeys=("target_allocation_checks","target_allocation_limited","target_allocation_units","target_stock_sum","target_requirement_sum","reserve_birth_attempts","reserve_birth_shortfalls","reserve_birth_blocked","reserve_birth_stock_sum","reserve_birth_target_sum","rotation_units","rotation_events","rotation_only_cost","rotation_remaining_life","ordinary_policy_blocked","ordinary_deposited","ordinary_consumed","ordinary_expired","ordinary_lost","ordinary_cost","ordinary_deposits","ordinary_eligible","ordinary_harvest","preservation_turns","preservation_opportunity_turns","preservation_small_harvest","preservation_eligible","preservation_capacity_bound","preservation_affordability_bound","preservation_facility_bound","preservation_capacity_lost_units","preservation_affordability_lost_units","preservation_full_agent_ticks","preservation_living_agent_ticks","breeding_eligible","breeding_blocked","births","starvation_deaths","age_deaths","opportunity_input","opportunity_recovered","opportunity_expired","energy_eaten","energy_regrown","renewal_attempts","renewal_blocked","actual_consumption","preservation_deposited","preservation_consumed","preservation_aged_consumed","preservation_expired","preservation_cost","preservation_lost","preservation_starvation_averted","joint_formed","facility_setup","facility_processed")
+    for mode in ("none","joint"):
+      for breeding in (False,True):
+       for arm,capacity in (("base",12),("reserve",12),("target",12),("both",12)):
+        for seed in range(1,11):
+            cfg=Config(**base,mobilisation=mode,preservation="preserved",infrastructure="shared",seasonal_breeding=breeding,anticipatory_preservation=False,preservation_extension=64,preservation_surcharge=0,preservation_capacity=capacity,ordinary_preservation=True,seasonal_ordinary_preservation=False,reserve_rotation="expiry",reserve_aware_breeding=arm in ("reserve","both"),reserve_target_allocation=arm in ("target","both"))
+            r=simulate(cfg,seed,400,1,verify=True);h=r["history"];f=r["founders"]
+            sig=[tuple(x[k] for k in ("id","x","y","initial_local_food","low_opportunity","strategy")) for x in f];assert signatures.setdefault(seed,sig)==sig
+            pulse=[tuple(x[k] for k in ("tick","x","y","input")) for x in r["opportunities"]];assert len(pulse)==50 and h[-1]["opportunity_input"]==2000 and schedule.setdefault(seed,pulse)==pulse
+            for start in range(0,400,80):assert h[start+80]["opportunity_input"]-h[start]["opportunity_input"]==400
+            if arm in ("base","reserve"):
+                oldarm=str(int(breeding))
+                assert all(str(t["population"])==prior[arm,mode,oldarm,seed][str(t["tick"])] for t in h)
+                for t in h[::20]:
+                    old=prior_stats[arm,mode,oldarm,seed,t["tick"]]
+                    assert all(v==("" if t[k] is None else str(t[k])) for k,v in old.items() if k in t),(mode,arm,seed,t["tick"],[(k,v,t.get(k)) for k,v in old.items() if k in t and v!=("" if t[k] is None else str(t[k]))])
+            meta=dict(scale=a.scale,strategy="sharing",climate=a.climate,mode=mode,arm=arm,breeding=int(breeding),capacity=capacity,extension=64,surcharge=0,ordinary_enabled=1,seasonal_ordinary=0,rotation_mode="expiry",reserve_aware=int(arm in ("reserve","both")),reserve_target=int(arm in ("target","both")),seed=seed)
+            summary.append(dict(**meta,population_ticks=sum(t["population"] for t in h),survived=r["survived_horizon"],extinction_tick=r["extinction_tick"],peak_population=r["peak_population"],**h[-1]))
+            for start in range(0,400,40):
+                end=start+40;pop=h[start]["population"];endpop=h[end]["population"]
+                windows.append(dict(**meta,year=start//80+1,season="summer" if start%80==0 else "winter",start=start,end=end,start_population=pop,end_population=endpop,
+                    nadir=min(t["population"] for t in h[start:end+1]),population_ticks=sum(t["population"] for t in h[start+1:end+1]),retention=endpop/pop if pop else None,
+                    start_ordinary_stock=h[start]["ordinary_stock"],end_ordinary_stock=h[end]["ordinary_stock"],start_stock=h[start]["preservation_stock"],end_stock=h[end]["preservation_stock"],start_body=h[start]["body_energy"],end_body=h[end]["body_energy"],start_stock_per_capita=h[start]["preservation_stock"]/pop if pop else None,end_stock_per_capita=h[end]["preservation_stock"]/endpop if endpop else None,start_food=h[start]["food"],end_food=h[end]["food"],**{k:h[end][k]-h[start][k] for k in mkeys}))
+            series.extend(dict(**meta,**t) for t in h if t["tick"]%20==0)
+            trajectories.append(dict(**meta,**{str(t["tick"]):t["population"] for t in h}))
+            founders.extend(dict(**meta,**{("founder_strategy" if k=="strategy" else k):v for k,v in x.items()}) for x in f)
+            episodes.extend(dict(**meta,**x) for x in r["opportunities"]);groups.extend(dict(**meta,**x) for x in r["joint_events"]);facilities.extend(dict(**meta,**x) for x in r["facilities"]);alerts.extend(dict(**meta,**x) for x in r["alerts"])
+        print(a.scale,a.climate,mode,breeding,arm,"10 verified",flush=True)
+    for name,rows in (("summary.csv",summary),("windows.csv",windows),("timeseries.csv.gz",series),("population_trajectories.csv.gz",trajectories),("founders.csv.gz",founders),("episodes.csv.gz",episodes),("groups.csv.gz",groups),("facilities.csv.gz",facilities),("alerts.csv.gz",alerts)):write(a.out/name,rows)
+    (a.out/"manifest.json").write_text(json.dumps(dict(version=VERSION,scale=a.scale,climate=a.climate,steps=400,seeds=list(range(1,11)),runs=len(summary),base=base,exact_baseline_regressions=80),indent=2)+"\n")
+if __name__=="__main__":main()
