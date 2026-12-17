@@ -1,0 +1,34 @@
+{
+  "version": "0.23.0",
+  "scale": "fine",
+  "strategy": "independent",
+  "settings": [
+    [
+      6,
+      1,
+      20
+    ]
+  ],
+  "base": {
+    "regrowth": 0.08,
+    "strategy": "independent",
+    "information_mode": "truthful",
+    "message_cost": 0,
+    "landscape": "fixed",
+    "regional_learning": true,
+    "report_kind": "region",
+    "patch_width": 5,
+    "patch_height": 7,
+    "message_range": 12,
+    "planning": true,
+    "forward_evaluation": true,
+    "regional_objectives": true,
+    "opportunity_ecology": "concentrated",
+    "opportunity_policy": "shared",
+    "coordination": "none"
+  },
+  "steps": 500,
+  "predecessor_model_sha256": "e1946f9259462bc3579d87bcd3cb84bdcf84a569ef71c292422681ea56779fa4",
+  "exact_regression": true,
+  "runs": 60
+}
