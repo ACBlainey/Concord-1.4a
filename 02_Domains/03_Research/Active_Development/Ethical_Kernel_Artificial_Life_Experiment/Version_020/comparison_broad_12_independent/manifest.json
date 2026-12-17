@@ -1,0 +1,127 @@
+{
+  "version": "0.20.0",
+  "scale": "broad",
+  "strategy": "independent",
+  "modes": {
+    "faithful_handshake": [
+      "none",
+      "none",
+      "handshake"
+    ],
+    "faithful_sectors": [
+      "none",
+      "none",
+      "sectors"
+    ],
+    "mixed_handshake": [
+      "mixed",
+      "pooled",
+      "handshake"
+    ],
+    "mixed_sectors": [
+      "mixed",
+      "pooled",
+      "sectors"
+    ]
+  },
+  "comparators": {
+    "faithful_archive": "V017 regional_costly",
+    "mixed_archive": "V019 mixed_pooled",
+    "sectors": "matched handshake and archive"
+  },
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "steps": 500,
+  "base_config": {
+    "width": 40,
+    "height": 28,
+    "initial_population": 60,
+    "initial_energy": 14,
+    "max_energy": 40,
+    "metabolism": 2,
+    "food_capacity": 8,
+    "intake": 4,
+    "regrowth": 0.08,
+    "season_length": 0,
+    "season_high": 0.28,
+    "season_low": 0.04,
+    "season_offset": 0,
+    "shock_start": 150,
+    "shock_duration": 0,
+    "shock_regrowth": 0.04,
+    "birth_threshold": 24,
+    "birth_probability": 0.1,
+    "max_age": 100,
+    "strategy": "independent",
+    "share_amount": 4,
+    "share_cost": 1,
+    "donor_reserve": 18,
+    "recipient_threshold": 8,
+    "storage_mode": "private",
+    "contribution_pct": 0,
+    "reserve_policy": "reactive",
+    "protected_per_person": 10,
+    "landscape": "fixed",
+    "patch_width": 20,
+    "patch_height": 14,
+    "patch_period": 50,
+    "information_mode": "truthful",
+    "planning": true,
+    "forward_evaluation": true,
+    "regional_objectives": true,
+    "regional_learning": true,
+    "report_kind": "region",
+    "report_distortion": "none",
+    "calibration": "none",
+    "coordination": "none",
+    "message_cost": 1,
+    "memory_capacity": 24,
+    "memory_ttl": 6,
+    "message_range": 12,
+    "message_period": 5,
+    "storage_capacity": 0,
+    "deposit_threshold": 24,
+    "withdraw_threshold": 8,
+    "storage_rate": 4,
+    "storage_deposit_cost": 1,
+    "storage_withdraw_cost": 1
+  },
+  "baseline_hashes": {
+    "faithful": {
+      "manifest.json": "0514fe747489935c6cdf96bd848a87da035f5b9b7237fd0f996846b39f87837b",
+      "timeseries.csv.gz": "82f2baa5c7600ba389cc4c243df019413a6616a7a7e93d19a3059ba19419083a",
+      "population_trajectories.csv.gz": "d5e5fde515a02a9da57e5100dbfa27541f26469dbeeb384238d512b936e7ad40",
+      "summary.csv": "30f5d3240ac33090d39424cbb28e5a938025c4e8518c27c8dfe14dea2188e66a",
+      "founders.csv.gz": "32400b64eeda0a2b0dd93da1ece6886be32a9bfa71d5a288fffc782871c3825f"
+    },
+    "mixed": {
+      "manifest.json": "91f9e15bf8343c147b8a965a6444166d6e683bbe4ba37239e6727e0f18044376",
+      "timeseries.csv.gz": "b42160f5ca612bebde6cdec18bb87892ce20ed2ab3397c934a5762a4f18a5792",
+      "population_trajectories.csv.gz": "fa67db48f7af3f480561a0ac752d22cd2e374cb0f549c06ab3c91f388d308c3e",
+      "summary.csv": "6137aac2d15b483d3f6d6034a574664ce70d6b99d124ac5881fd66aa7c1b817d",
+      "founders.csv.gz": "719d82f4d7c6f6e5380496867cf598cbf359ee6c9937faac134ceaddf9de16c0"
+    }
+  },
+  "verified_regressions": 2,
+  "sample_every": 25
+}
