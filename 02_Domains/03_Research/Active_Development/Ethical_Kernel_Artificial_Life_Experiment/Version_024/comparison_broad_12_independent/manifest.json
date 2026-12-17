@@ -1,0 +1,38 @@
+{
+  "version": "0.24.0",
+  "scale": "broad",
+  "strategy": "independent",
+  "steps": 500,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "runs": 60,
+  "base": {
+    "regrowth": 0.08,
+    "strategy": "independent",
+    "information_mode": "truthful",
+    "message_cost": 0,
+    "landscape": "fixed",
+    "regional_learning": true,
+    "report_kind": "region",
+    "patch_width": 20,
+    "patch_height": 14,
+    "message_range": 12,
+    "planning": true,
+    "forward_evaluation": true,
+    "regional_objectives": true,
+    "opportunity_ecology": "concentrated",
+    "opportunity_policy": "shared",
+    "coordination": "none"
+  },
+  "exact_baseline_regressions": 20
+}

@@ -1,0 +1,35 @@
+# Version 024 — Preservation and resource longevity
+Concord 1.4a · Ethical Kernel Artificial-Life Experiment · 17 December 2026 · 0.24.0
+
+Continues [Version 023](../Version_023/README.md) and the author's observation that food preservation extends availability through time, with group economies of scale and recurring hardship expected to amplify the benefit. Fixed [protocol](PROTOCOL.md) committed with code and tests before batch results. The present experiment isolates explicit dated private food inventory, separate from early abstract energetic reserve. No added production, shared stock, infrastructure, seasonal or shock changes. Concentrated cache pulses, 40 units per 8 ticks, naturally edible for six ticks, 2,520 total over 500 ticks. Joint mobilisation and periodic sharing remain as V023.
+
+Provision arms: immediate consumption (none), raw carrying (original natural expiry), preservation (natural expiry +24 ticks). Same 12-unit individual lot capacity, at most two harvested units allocated per eligible harvest, one energy unit handling charge, minimum retained body energy 12, no storage of ordinary forage. Raw and preserved handling costs deliberately equal for matched shelf-life contrast; actual total processing cost varies endogenously. Don't deposit if no opportunity to eat before deadline; the fixed surplus trigger is intentionally simple and not season- or forecast-aware. Withdrawal up to four (combined wild harvest + reserve draw constrained to old intake cap), oldest expiry first before metabolism when energy below 8. No withdrawal energy charge. Private lots expire or are lost on death; group actors do not share the lots or process jointly. Energy harvested (`energy_eaten` historical metric) includes units stored; `actual_consumption` subtracts deposits and adds draws. Storage and body mass/energy balances checked at every tick. Six new tests and 144 inherited tests passed. 80 exact V023 no-carry population trajectories and all common 25-tick sampled fields reproduced; all seeds matched on founder signatures and resource pulse schedule. 240 runs, four geographic/transfer strata × ten seeds × two mobilisation modes × three provision modes.
+
+## Observations
+
+All 240 populations survived 500 ticks. Equal-strata means (40 runs per arm); cumulative population is occupancy, not survival duration.
+
+| Collection | Provision | Deposited | Consumed from store | Consumed after natural expiry | Processing energy | Change in population-ticks vs own no-carry |
+|---|---|---:|---:|---:|---:|---:|
+| Individual | No carry | 0 | 0 | 0 | 0 | reference |
+| Individual | Raw | 286.85 | 0.03 | 0 | 158.88 | -0.84% |
+| Individual | Preserved | 335.75 | 129.15 | 129.10 | 187.33 | -0.23% |
+| Joint | No carry | 0 | 0 | 0 | 0 | reference |
+| Joint | Raw | 315.28 | 0.03 | 0 | 174.30 | -1.05% |
+| Joint | Preserved | 370.30 | 154.60 | 154.60 | 206.63 | -1.26% |
+
+Preserved units eaten average 15.37 ticks after harvest for individual collectors, 14.95 for joint; raw units average 5 ticks (only one raw unit consumed in each arm across all forty runs). In preservation arms, individual stored 169.95 units expired, 20.53 lost on death and 16.13 remained at horizon; joint 173.78 expired, 22.25 lost and 19.68 remained. Recovery of concentrated stock remained approximately 30.59% individual preserved and 33.94% joint preserved. Of deposited units, about 38.47%/41.75% respectively consumed. Current cost per unit later consumed is high; 187.33 processing energy for 129.15 eaten in individual preserved; 206.63 for 154.60 eaten joint. Processing alone costs more than reserve energy eventually drawn, without counting ordinary-forage opportunity cost.
+
+Preserved vs raw population effects +0.61% individual and -0.21% joint. Compared to no-carry, population change -0.23% individual, -1.26% joint (18/40 and 8/40 pairs positive). Actual consumption relative to no-carry +84.40 individual, -349.83 joint. Joint vs individual with no-carry +0.56% population, with preservation -0.48%. Joint preservation delivers +25.50 units eaten after natural expiry compared to individual preservation, but incremental population-tick interaction vs raw -181.63; vs no-carry -230.83. No compounding population advantage demonstrated here.
+
+Mean starvation deaths: individual no-carry 562.60, raw 550.90, preserved 548.78; joint no-carry 567.68, raw 549.05, preserved 544.93. Per 1,000 population-ticks: 25.26 / 24.95 / 24.70 and 25.35 / 24.78 / 24.64, respectively. Counts and normalized rates improve descriptively but population occupancy and births fall relative to no-carry; no individual immediate-starvation rescue events were recorded by the specific pre-metabolism threshold metric. Lower starvation rates do not establish longer lifespans or increased survival probability. Results not statistically inferential.
+
+## Interpretation and next experimental question
+
+Preservation demonstrably transfers edible material across the original expiry boundary, and larger joint collection throughput delivers more use of such material. But the constant renewal setting offers few periods when preserved food is needed enough to repay processing costs; storing reactively at a fixed surplus threshold can also generate avoidable waste. Raw handling control deliberately carries the same cost and policy where viable, even though shorter expiry makes its returns unusually poor; not a realistic optimized short-life alternative. These findings reveal the conditions under which preservation may become beneficial, rather than establishing that storage is always advantageous.
+
+Version 025 should compare independent processing to shared fixed-cost processing available voluntarily to anyone, matched physical food/energy budgets, actual capacity constraints and processing losses (not a blanket group yield multiplier). Then reintroduce seasonal renewal (026), prolonged adverse-condition disruptions (027), and eventually mixed heritable behaviour (028). Preserve this result and do not tune 024 after examining outcomes. Tests of storage under hardship should compare adjusted storage policies explicitly, as the current fixed threshold ignores forecasts.
+
+## Reproduction
+
+`python -m unittest test_model test_mobilisation test_preservation -q`; `python compare.py --scale broad --strategy sharing --v23 ../Version_023 --out rerun` (or all four scale/strategy combinations; analysis expects comparison directory names). `python analyse.py` generates pooled contrasts, per-stratum summaries, paired differences and interaction pairs. Exact trajectories, 25-tick time series, founder records, cache episodes, group and alert event tables and manifests in each batch folder. Replay example: extract example_replay/replay.html.gz; recreate `python run.py replay --config example_config.json --seed 1 --steps 300 --sample-every 5 --out rerun_replay --verify`. Node mocked DOM/canvas controls checked, not a real browser. Replay includes stored inventory and consumption beyond natural expiry metrics. One sample is illustrative only.
