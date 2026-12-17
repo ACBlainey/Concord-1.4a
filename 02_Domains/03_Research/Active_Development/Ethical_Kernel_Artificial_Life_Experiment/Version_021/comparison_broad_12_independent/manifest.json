@@ -1,0 +1,200 @@
+{
+  "version": "0.21.0",
+  "scale": "broad",
+  "strategy": "independent",
+  "modes": {
+    "no_near": [
+      1,
+      10,
+      "none",
+      false,
+      1
+    ],
+    "temporary_near": [
+      1,
+      10,
+      "sectors",
+      false,
+      1
+    ],
+    "temporary_free": [
+      0,
+      1,
+      "sectors",
+      false,
+      1
+    ],
+    "persistent_paid": [
+      1,
+      1,
+      "sectors",
+      true,
+      1
+    ],
+    "persistent_near": [
+      1,
+      10,
+      "sectors",
+      true,
+      1
+    ],
+    "persistent_free": [
+      0,
+      1,
+      "sectors",
+      true,
+      1
+    ],
+    "persistent_free_zero": [
+      0,
+      1,
+      "sectors",
+      true,
+      0
+    ]
+  },
+  "comparators": {
+    "no_paid": [
+      "v17",
+      "regional_costly",
+      [
+        1,
+        1,
+        "none",
+        false,
+        1
+      ]
+    ],
+    "no_free": [
+      "v17",
+      "regional_free",
+      [
+        0,
+        1,
+        "none",
+        false,
+        1
+      ]
+    ],
+    "temporary_paid": [
+      "v20",
+      "faithful_sectors",
+      [
+        1,
+        1,
+        "sectors",
+        false,
+        1
+      ]
+    ],
+    "personal": [
+      "v17",
+      "personal",
+      [
+        0,
+        1,
+        "none",
+        false,
+        1
+      ]
+    ]
+  },
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "steps": 500,
+  "base_config": {
+    "width": 40,
+    "height": 28,
+    "initial_population": 60,
+    "initial_energy": 14,
+    "max_energy": 40,
+    "metabolism": 2,
+    "food_capacity": 8,
+    "intake": 4,
+    "regrowth": 0.08,
+    "season_length": 0,
+    "season_high": 0.28,
+    "season_low": 0.04,
+    "season_offset": 0,
+    "shock_start": 150,
+    "shock_duration": 0,
+    "shock_regrowth": 0.04,
+    "birth_threshold": 24,
+    "birth_probability": 0.1,
+    "max_age": 100,
+    "strategy": "independent",
+    "share_amount": 4,
+    "share_cost": 1,
+    "donor_reserve": 18,
+    "recipient_threshold": 8,
+    "storage_mode": "private",
+    "contribution_pct": 0,
+    "reserve_policy": "reactive",
+    "protected_per_person": 10,
+    "landscape": "fixed",
+    "patch_width": 20,
+    "patch_height": 14,
+    "patch_period": 50,
+    "information_mode": "truthful",
+    "planning": true,
+    "forward_evaluation": true,
+    "regional_objectives": true,
+    "regional_learning": true,
+    "report_kind": "region",
+    "report_distortion": "none",
+    "calibration": "none",
+    "coordination": "none",
+    "persistent_agreements": false,
+    "coordination_cost": 1,
+    "message_cost_interval": 1,
+    "message_cost": 1,
+    "memory_capacity": 24,
+    "memory_ttl": 6,
+    "message_range": 12,
+    "message_period": 5,
+    "storage_capacity": 0,
+    "deposit_threshold": 24,
+    "withdraw_threshold": 8,
+    "storage_rate": 4,
+    "storage_deposit_cost": 1,
+    "storage_withdraw_cost": 1
+  },
+  "baseline_hashes": {
+    "v17": {
+      "manifest.json": "0514fe747489935c6cdf96bd848a87da035f5b9b7237fd0f996846b39f87837b",
+      "timeseries.csv.gz": "82f2baa5c7600ba389cc4c243df019413a6616a7a7e93d19a3059ba19419083a",
+      "population_trajectories.csv.gz": "d5e5fde515a02a9da57e5100dbfa27541f26469dbeeb384238d512b936e7ad40",
+      "summary.csv": "30f5d3240ac33090d39424cbb28e5a938025c4e8518c27c8dfe14dea2188e66a",
+      "founders.csv.gz": "32400b64eeda0a2b0dd93da1ece6886be32a9bfa71d5a288fffc782871c3825f"
+    },
+    "v20": {
+      "manifest.json": "95fa62d66f5c198b838890cef5a8eae83849cabcd3ae5ed4b520295b3d89e62e",
+      "timeseries.csv.gz": "7f7fc9b075a19bd9fc0f0ddf802dffc929cfd766aebc89cb9504d6dae724d048",
+      "population_trajectories.csv.gz": "a2b68bc6dd3bb13cd40c3b9ce82e0d23cfce6b2d365040124ab77be724af96fc",
+      "summary.csv": "c0f47fcb80e8ef9a519fae57434db5acbbb663485fa7853792b6b8ac18a19f06",
+      "founders.csv.gz": "f3e4e8a34ae9b3fc9c9faab8ff3c872b4fec9e31130ba74347bc38348b476a19"
+    }
+  },
+  "verified_regressions": 4,
+  "sample_every": 25
+}
