@@ -1,0 +1,13 @@
+breeding,arm,n_scheduled,n_start_alive,n_end_alive,mean_start_population,mean_end_population,mean_retention
+0,feasible_split_requested,80,80,80,17.875,14.7,0.8506928857819853
+0,feasible_split_forecast_requested,80,77,75,32.2125,18.7875,0.7412779647624294
+0,feasible_split_risk_requested,80,79,77,28.2625,16.5375,0.7755374854879095
+0,deferred_feasible_split_requested,80,80,80,17.875,14.7,0.8506928857819853
+0,deferred_feasible_split_forecast_requested,80,77,75,32.2125,18.7875,0.7412779647624294
+0,deferred_feasible_split_risk_requested,80,79,77,28.2625,16.5375,0.7755374854879095
+1,feasible_split_requested,80,80,80,17.875,14.7,0.8506928857819853
+1,feasible_split_forecast_requested,80,80,80,14.2375,12.9625,0.921650019831147
+1,feasible_split_risk_requested,80,80,80,16.6875,14.2,0.8728846535739169
+1,deferred_feasible_split_requested,80,80,80,17.875,14.7,0.8506928857819853
+1,deferred_feasible_split_forecast_requested,80,80,80,14.2375,12.9625,0.921650019831147
+1,deferred_feasible_split_risk_requested,80,80,80,16.6875,14.2,0.8728846535739169
