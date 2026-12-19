@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concord | Artificial life laboratory</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111820;color:#ebf1f7;font:15px system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:25px}
+header{border-bottom:1px solid #34414d;padding-bottom:16px;margin-bottom:20px}h1{font-size:27px;margin:4px 0}h2{font-size:16px;margin:0 0 12px}p{margin:6px 0;color:#b7c5d2}small{color:#b7c5d2}.layout{display:grid;grid-template-columns:1.6fr 1fr;gap:16px}.panel{background:#1b2530;border:1px solid #3c4955;border-radius:10px;padding:16px;min-width:0}
+canvas{width:100%;display:block;background:#0c151c;border-radius:6px}.metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:18px}.metric{background:#243340;border-radius:6px;padding:12px}.metric strong{display:block;font-size:24px;font-variant-numeric:tabular-nums}.metric small{display:block;margin-top:4px}
+.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:12px}button,select{background:#293a4b;color:#fff;border:1px solid #586b80;border-radius:6px;padding:9px 12px;font:inherit}button{cursor:pointer}button:hover{background:#38536c}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #e2ae4b}input[type=range]{width:100%;accent-color:#efbb6d;margin:12px 0}#tick{font-variant-numeric:tabular-nums}.legend{display:flex;gap:16px;align-items:center;margin-top:12px;flex-wrap:wrap}.dot{background:#64b8ff;border:1px solid white;border-radius:50%;display:inline-block;width:12px;height:12px;margin-right:6px}.square{background:#a69b69;display:inline-block;width:12px;height:12px;margin-right:6px}.params{margin:14px 0 0;font-size:13px;line-height:1.6}.params div{display:flex;justify-content:space-between;gap:6px;border-bottom:1px solid #34414d;padding:4px 0}.params dd{margin:0;font-variant-numeric:tabular-nums}
+@media(max-width:760px){.layout{grid-template-columns:1fr}main{padding:12px}}
+</style>
+<main>
+<header><small>CONCORD · ARTIFICIAL LIFE RESEARCH · GEOGRAPHIC RESOURCE VARIATION</small><h1>Artificial life laboratory</h1><p id="info"></p><p id="phase"></p></header>
+<div class="layout">
+<section class="panel">
+<h2>Environment</h2><canvas id="world" aria-label="Grid of organisms and food"></canvas>
+<div class="legend"><span><i class="dot"></i>Independent (circle)</span><span><i class="dot" style="background:#efbb6d;border-radius:2px"></i>Sharing (square)</span><span><i class="dot" style="background:#c5a2ff;border-radius:0;transform:rotate(45deg)"></i>Reciprocal (diamond)</span><span><i class="square"></i>Food (brighter = more)</span><span><i class="square" style="background:#ef5c68"></i>Short-lived resource</span><span>Solid tile outline: high renewal · dashed tile outline: low renewal</span></div>
+<label for="seek" id="tick">Tick</label><input type="range" id="seek" min="0" value="0" aria-label="Replay position">
+<div class="controls"><button id="play">Play</button><button id="back">Previous</button><button id="next">Next</button><button id="reset">Reset</button><label for="speed">Speed</label><select id="speed"><option value="2">2 frames/s</option><option value="10" selected>10 frames/s</option><option value="30">30 frames/s</option><option value="60">60 frames/s</option></select></div>
+<p><small>Recorded simulation replay. Playback speed does not change model behaviour.</small></p>
+</section>
+<section class="panel">
+<h2>Population</h2><div class="metrics">
+<div class="metric"><strong id="pop">0</strong><small>Living organisms</small></div>
+<div class="metric"><strong id="food">0</strong><small>Ordinary food</small></div>
+<div class="metric"><strong id="births">0</strong><small>Births</small></div>
+<div class="metric"><strong id="deaths">0</strong><small>Deaths</small></div>
+<div class="metric"><strong id="sharers">0</strong><small>Unconditional sharers</small></div>
+<div class="metric"><strong id="reciprocal">0</strong><small>Reciprocal organisms</small></div><div class="metric"><strong id="repaid">0</strong><small>Organisms in high renewal</small></div><div class="metric"><strong id="stored">0</strong><small>Messages sent</small></div><div class="metric"><strong id="pooled">0</strong><small>Packets received</small></div><div class="metric"><strong id="protected">0</strong><small>Altered reports</small></div><div class="metric"><strong id="emergency">0</strong><small>Regional objectives completed</small></div><div class="metric"><strong id="withdrawn">0</strong><small>Communication energy cost</small></div><div class="metric"><strong id="transfers">0</strong><small>Costly transfers</small></div><div class="metric"><strong id="cache">0</strong><small>Opportunity stock</small></div><div class="metric"><strong id="recovered">0</strong><small>Recovered opportunity energy</small></div></div><div class="metric"><strong id="groups">0</strong><small>Joint plans formed</small></div><div class="metric"><strong id="arrivals">0</strong><small>Joint slot arrivals</small></div><div class="metric"><strong id="foodlots">0</strong><small>Carried food stock</small></div><div class="metric"><strong id="latefood">0</strong><small>Food eaten after natural expiry</small></div><div class="metric"><strong id="facilities">0</strong><small>Processing stations built</small></div><div class="metric"><strong id="reuse">0</strong><small>Station reuses</small></div><div class="metric"><strong id="renewal">0</strong><small>Realised renewal</small></div><div class="metric"><strong id="blockedrenewal">0</strong><small>Renewal blocked by saturation</small></div><canvas id="plot" width="420" height="190" aria-label="Population over time"></canvas>
+<p><small>Solid line: total population · dashed: unconditional sharing · dotted: reciprocal · shaded interval: winter or shock</small></p><p id="status"></p><dl class="params" id="params"></dl>
+</section></div>
+<p><small>Version 026: Recurring summer and winter change ordinary renewal and cache stock, with the same nominal annual renewal and exact gross cache budget as the constant environment. Organisms observe food, not fertility. Regional estimates are inferred from local stock observations and can be stale; they do not reveal renewal rates. Red outlines mark currently available high-yield opportunities. White dashed lines link active joint-plan members to their intended collection slots; they are not access reservations. Small white squares identify active processing sites. Dated private food lots retain their natural deadline or extend it through preservation; no extra food is created. The replay displays aggregate message metrics; it does not depict transmission paths. No full ethical kernel or general cognition is modelled. This replay records one seed, not a general conclusion.</small></p>
+</main>
+<script>
+const data = /*__DATA__*/null;
+const f = data.frames, c = data.config;
+const $ = id=>document.getElementById(id);
+let index=0, timer=null;
+const w=$('world'), ctx=w.getContext('2d'), plot=$('plot'), p=plot.getContext('2d');
+w.width=c.width*15;w.height=c.height*15;
+$('seek').max=f.length-1;
+$('info').textContent='Model '+data.version+' · seed '+data.seed+' · '+c.width+' × '+c.height+' cells · '+data.steps+' ticks · '+c.information_mode+' · message cost '+c.message_cost;
+Object.entries(c).forEach(([k,v])=>{const row=document.createElement('div');const dt=document.createElement('dt');const dd=document.createElement('dd');dt.textContent=k.replaceAll('_',' ');dd.textContent=v;row.append(dt,dd);$('params').append(row)});
+function render(){
+const frame=f[index],s=frame.stats, cell=15;
+ctx.fillStyle='#101b25';ctx.fillRect(0,0,w.width,w.height);
+frame.food.forEach((v,i)=>{if(v>0){const t=v/Math.max(1,c.food_capacity);ctx.fillStyle='rgb('+Math.round(45+130*t)+','+Math.round(49+120*t)+','+Math.round(39+61*t)+')';ctx.fillRect((i%c.width)*cell+1,Math.floor(i/c.width)*cell+1,cell-2,cell-2)}});
+if(frame.patch_mask){for(let y=0;y<c.height;y+=c.patch_height){for(let x=0;x<c.width;x+=c.patch_width){
+const high=frame.patch_mask[y*c.width+x];ctx.lineWidth=high?2:1;ctx.strokeStyle=high?"#f4f4e8":"#a0a0a0";ctx.setLineDash(high?[]:[4,5]);
+ctx.strokeRect(x*cell+1,y*cell+1,c.patch_width*cell-2,c.patch_height*cell-2);
+}}ctx.setLineDash([]);}
+(frame.opportunities||[]).forEach(([x,y,stock,expiry])=>{ctx.strokeStyle="#ef5c68";ctx.lineWidth=3;ctx.strokeRect(x*cell+2,y*cell+2,cell-4,cell-4)});
+(frame.facility_sites||[]).forEach(([x,y,left])=>{ctx.fillStyle="#ffffff";ctx.fillRect(x*cell+5,y*cell+5,5,5)});
+(frame.joint_slots||[]).forEach(([x,y,sx,sy])=>{ctx.strokeStyle="#ffffff";ctx.lineWidth=1.5;ctx.setLineDash([3,3]);ctx.beginPath();ctx.moveTo((x+.5)*cell,(y+.5)*cell);ctx.lineTo((sx+.5)*cell,(sy+.5)*cell);ctx.stroke();ctx.setLineDash([]);ctx.strokeRect(sx*cell+4,sy*cell+4,cell-8,cell-8)});
+frame.agents.forEach(([x,y,e,age,strategy,reserve])=>{ctx.beginPath();if(strategy==="reciprocal"){ctx.moveTo(x*cell+7.5,y*cell+1.5);ctx.lineTo(x*cell+13.5,y*cell+7.5);ctx.lineTo(x*cell+7.5,y*cell+13.5);ctx.lineTo(x*cell+1.5,y*cell+7.5);ctx.closePath();ctx.fillStyle="#c5a2ff"}else if(strategy==="sharing"){ctx.rect(x*cell+2.5,y*cell+2.5,10,10);ctx.fillStyle='#efbb6d'}else{ctx.arc(x*cell+7.5,y*cell+7.5,5,0,Math.PI*2);ctx.fillStyle='#64b8ff'}ctx.fill();ctx.lineWidth=1;ctx.strokeStyle='#e9f4ff';ctx.stroke();ctx.fillStyle='#101b25';ctx.fillRect(x*cell+3,y*cell+11,9,2);ctx.fillStyle='#fff';ctx.fillRect(x*cell+3,y*cell+11,9*e/c.max_energy,2)});
+$('phase').textContent='Phase: '+s.phase.replaceAll('_',' ')+' · resource regrowth '+(100*s.regrowth_rate).toFixed(1)+'% nominal mean per cell per tick · '+c.landscape;$('tick').textContent='Tick '+s.tick+' / '+data.steps;$('seek').value=index;
+$('pop').textContent=s.population;$('food').textContent=s.food;$('births').textContent=s.births;$('deaths').textContent=s.starvation_deaths+s.age_deaths;
+$('sharers').textContent=s.sharing_population;$('stored').textContent=s.messages_sent;$('pooled').textContent=s.messages_received;$('protected').textContent=s.semantic_modified;$('emergency').textContent=s.region_completions;$('withdrawn').textContent=s.message_energy;$('transfers').textContent=s.transfer_count;$('reciprocal').textContent=s.reciprocal_population;$('repaid').textContent=s.high_patch_population??0;
+$('renewal').textContent=s.energy_regrown??0;$('blockedrenewal').textContent=s.renewal_blocked??0;$('facilities').textContent=s.facility_setup??0;$('reuse').textContent=s.facility_reuse??0;$('foodlots').textContent=s.preservation_stock??0;$('latefood').textContent=s.preservation_aged_consumed??0;$('groups').textContent=s.joint_formed??0;$('arrivals').textContent=s.joint_arrivals??0;$('cache').textContent=s.opportunity_residual??0;$('recovered').textContent=s.opportunity_recovered??0;
+$('status').textContent=s.population===0?'Population extinct at tick '+data.extinction_tick:'Starvation deaths: '+s.starvation_deaths+' · age deaths: '+s.age_deaths;
+p.clearRect(0,0,420,190);const xmax=Math.max(1,data.steps),ymax=Math.max(1,data.peak_population);
+const X=t=>35+370*t/xmax,Y=n=>155-130*n/ymax;
+if(c.season_length>0){
+p.fillStyle='#59432b';
+for(let start=c.season_length-c.season_offset;start<data.steps;start+=2*c.season_length){
+const begin=Math.max(0,start),end=Math.min(data.steps,start+c.season_length);
+if(end>begin)p.fillRect(X(begin),20,X(end)-X(begin),135);
+}
+}else if(c.shock_duration>0&&c.shock_start<data.steps){p.fillStyle='#59432b';p.fillRect(X(c.shock_start),20,X(Math.min(data.steps,c.shock_start+c.shock_duration))-X(c.shock_start),135);}
+p.strokeStyle='#657585';p.beginPath();p.moveTo(35,20);p.lineTo(35,155);p.lineTo(405,155);p.stroke();
+p.fillStyle='#b7c5d2';p.font='12px system-ui';p.fillText('0',20,159);p.fillText(ymax,2,25);p.fillText('0',35,175);p.fillText(xmax,380,175);
+p.strokeStyle='#64b8ff';p.lineWidth=2;p.beginPath();data.history.forEach((v,i)=>{if(i===0)p.moveTo(X(v.tick),Y(v.population));else p.lineTo(X(v.tick),Y(v.population))});p.stroke();
+p.strokeStyle='#efbb6d';p.lineWidth=2;p.setLineDash([5,3]);p.beginPath();data.history.forEach((v,i)=>{if(i===0)p.moveTo(X(v.tick),Y(v.sharing_population));else p.lineTo(X(v.tick),Y(v.sharing_population))});p.stroke();p.setLineDash([1,3]);p.strokeStyle='#c5a2ff';p.beginPath();data.history.forEach((v,i)=>{if(i===0)p.moveTo(X(v.tick),Y(v.reciprocal_population));else p.lineTo(X(v.tick),Y(v.reciprocal_population))});p.stroke();p.setLineDash([]);p.strokeStyle='#e9f4ff';p.lineWidth=1;p.beginPath();p.moveTo(X(s.tick),20);p.lineTo(X(s.tick),155);p.stroke();
+}
+function stop(){if(timer!==null)clearInterval(timer);timer=null;$('play').textContent='Play'}
+function start(){if(index===f.length-1)index=0;render();if(f.length<2)return;$('play').textContent='Pause';timer=setInterval(()=>{index=Math.min(index+1,f.length-1);render();if(index===f.length-1)stop()},1000/Number($('speed').value))}
+$('play').onclick=()=>timer===null?start():stop();$('next').onclick=()=>{stop();index=Math.min(f.length-1,index+1);render()};$('back').onclick=()=>{stop();index=Math.max(0,index-1);render()};$('reset').onclick=()=>{stop();index=0;render()};$('seek').oninput=()=>{stop();index=Number($('seek').value);render()};$('speed').onchange=()=>{if(timer!==null){stop();start()}};
+render();
+</script>
+
