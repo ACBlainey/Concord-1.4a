@@ -1,0 +1,540 @@
+{
+  "source_revision": "878b035b6ff8c82f2ac93dfa2343aed3b9675448",
+  "input_verification": "git hash-object matched each retrieved archival file",
+  "source_files": [
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/PROTOCOL.md",
+      "sha": "5c700e1c79d463a96fd8c0931f6157930fbc7b71"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/README.md",
+      "sha": "ab1daaaa45ca04647cc55b793a47933b4f50401c"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/analyse.py",
+      "sha": "bfeeb9038ce9d2a1200d2cf45b3aaf16d21b8221"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/compare.py",
+      "sha": "63050b9be1b4308d77f5575b0e04481989529268"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/conditional.py",
+      "sha": "4a4ac4fe630254cd74abba11843a7ff0dbca0af7"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/example_config.json",
+      "sha": "3c8cda507e86bfde190c571a7c2154c75ac3bf3b"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/legacy_compare.py",
+      "sha": "5186957ca98fabe29e86e042e746fa85accd0c50"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/model.py",
+      "sha": "169f412c96971428f8583c1e9b672938dd10a0a5"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/observe.py",
+      "sha": "366251a550fdf21d4433a7489d7aeb70306afab9"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/replay_template.html",
+      "sha": "465c683c922f094ae46ba3190d6b2e040056325b"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/run.py",
+      "sha": "083c1a66ddaf82adddb4693767e29d7d78ba6cce"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_amplitude.py",
+      "sha": "632afd5529f116e7c3b028ccfa75d907696774c3"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_cadence.py",
+      "sha": "91b4ecc0eac944a6453d179d0c290a3a65d9a14a"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_capacity.py",
+      "sha": "da9c0b45c007841ffd52d41740facf5f690a2be8"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_conditional.py",
+      "sha": "8cd62f30f14666468e699a2d9580ece3b11058bb"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_cooperation_factorial.py",
+      "sha": "61e02f34f4cd7f2031a0b48befa685b80306c042"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_deferred_development.py",
+      "sha": "e03427200910a26974ecfa7b1612d696b000c679"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_dose.py",
+      "sha": "8e432a0e0ea278430b2ec7168a2bf7c910e95ae0"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_expansion.py",
+      "sha": "02b3845c5cb49033189ef71753441f52cbf4f5c6"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_feasible_expansion.py",
+      "sha": "f9e7ae439bc8ebdf03094244308c192e82f076d2"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_forecast.py",
+      "sha": "ec88b597ee963b25400ba2f932d3c3f74140c88b"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_infrastructure.py",
+      "sha": "b9b84ea7c3aa1493ee6133f9865b525880d161ea"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_longevity.py",
+      "sha": "91a402365c9a4343c0ed21d9daed023307f7d8e3"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_mobilisation.py",
+      "sha": "270df0edf84dbaeb9ad35d20f0c71b3d0cb3f31a"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_model.py",
+      "sha": "a737676173e5f3478d2f8a15d8d8514b90df1010"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_ordinary.py",
+      "sha": "ad635189180da178d2eb7764c9d4b1506bfb9fd5"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_preservation.py",
+      "sha": "03271ff8af384b371ae48460e478aaa158e1162b"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_replay.cjs",
+      "sha": "497e64bc286aa54b5a518d0d88a59c239cc346b8"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_reserve_birth.py",
+      "sha": "da544901d58d9a47ee8845cfc73b37f5626694ee"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_risk_forecast.py",
+      "sha": "7ed2f18cf0c86902de921334917407dbb455d73b"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_rotation.py",
+      "sha": "01d6d0c8a7843f4128292e3b54daaafbd788a303"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_seasonal_ecology.py",
+      "sha": "1f9c18147d6eefdec29df69a3b8b59890ebc6a43"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_seasonal_ordinary.py",
+      "sha": "b5fc0ba45278dacf006e94ce473987d2ddb02b92"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_seasonal_planning.py",
+      "sha": "b1bd7f92a15e312df65e2c404d9cc4eee408be36"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_split_reserve.py",
+      "sha": "659b43319434703cc367857fb04b39194cf7397e"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_target.py",
+      "sha": "abab2fb068fb146ce878824696bb49c966fdbd2f"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/test_variable_winter.py",
+      "sha": "588c6054ec4e73a3c1cdc98565b87abd15039c77"
+    }
+  ],
+  "comparison_files": [
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_055_C100/episodes.csv.gz",
+      "sha": "bf5a4065076efe96eec8d1e60ad9c0402471d717"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_055_C100/founders.csv.gz",
+      "sha": "a95adff9c2c6fdf9cb62753eec7933f041bf695d"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_055_C100/renewal_trajectories.csv.gz",
+      "sha": "9963f45af016b1848ca4033c55357cdedba3bbb2"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_055_C100/summary.csv",
+      "sha": "646398816dd78d1f444f8d1d5e7c1c03a8072cc5"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_055_C500/episodes.csv.gz",
+      "sha": "8d3b196badcd86f9f8c8d4975847b6370a036ad0"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_055_C500/founders.csv.gz",
+      "sha": "6fdf190f3f81aa52e5e8b42fef25f99429438e49"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_055_C500/renewal_trajectories.csv.gz",
+      "sha": "e11c837b7115d1dfdd65fb3956b8c38b02b801ac"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_055_C500/summary.csv",
+      "sha": "6330e11856d3b98e32f277d9cf7fbf196fda3a13"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_055_P100/episodes.csv.gz",
+      "sha": "ebacf8685c870d5bc97881f3055f25df80b0ec07"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_055_P100/founders.csv.gz",
+      "sha": "c5dbd6ee10c65b3afa8caee0db967a0e24fc6464"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_055_P100/renewal_trajectories.csv.gz",
+      "sha": "86560dfec144d45637ec54be683cbbcdabff3ced"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_055_P100/summary.csv",
+      "sha": "d8b6b0ae90e2426f86ddf6a673297ed00a8f57ef"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_055_P500/episodes.csv.gz",
+      "sha": "16ef4dcf62af4df812c1f16307622409937318ba"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_055_P500/founders.csv.gz",
+      "sha": "3bdfb0572c26395f7b765b86e18b40483760a894"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_055_P500/renewal_trajectories.csv.gz",
+      "sha": "7910cd468646f21ff7c38f440b7174cbf27d214b"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_055_P500/summary.csv",
+      "sha": "c816f9fb11d8703ea1c2e0e3357ceab735ca32e2"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_065_C100/episodes.csv.gz",
+      "sha": "2b76805ccf180d259012e114e2ee1fbfec8d0a3d"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_065_C100/founders.csv.gz",
+      "sha": "798f0fbd9c36873137732c476fa1dcc94905c842"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_065_C100/renewal_trajectories.csv.gz",
+      "sha": "6a6697c9a5da6ee8120df1d5cf52ede7aa854f35"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_065_C100/summary.csv",
+      "sha": "eae80ffd6035a05cdbbb3bb1757e03b8568db008"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_065_C500/episodes.csv.gz",
+      "sha": "4396153b260c059fba5a7bee1c653b66986a3301"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_065_C500/founders.csv.gz",
+      "sha": "feb64982a8eaafa80ea47100ac30b1d5e55c6614"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_065_C500/renewal_trajectories.csv.gz",
+      "sha": "b7ddb2c2d17a88b83a64b2c6f9bb8cb1234f0ed4"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_065_C500/summary.csv",
+      "sha": "a0d71c9ba1a38bddb11bf14ee1ed355ec6a70c19"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_065_P100/episodes.csv.gz",
+      "sha": "654662438d816bbe987bdea513168f344ed9bcf9"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_065_P100/founders.csv.gz",
+      "sha": "499001b49c4c0563fd3f756b3e465e03ec959e16"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_065_P100/renewal_trajectories.csv.gz",
+      "sha": "62f71decb7601b39134d076961fb05f8cf45b01f"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_065_P100/summary.csv",
+      "sha": "f7156715c8c87671a3dd9e0ef88db58fedc02d7e"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_065_P500/episodes.csv.gz",
+      "sha": "73b29d8abc70cdb3e1b2c7959fa6eda6af147bad"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_065_P500/founders.csv.gz",
+      "sha": "20a18d76cab48d54fdbee8462d6a8defa8cb1d65"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_065_P500/renewal_trajectories.csv.gz",
+      "sha": "f4eaab3ac5faebded6d503ca05fe1cf5644ec5dd"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_065_P500/summary.csv",
+      "sha": "0676e8f3f87f7a860d6742e3976b61bc33dedba1"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_075_C100/episodes.csv.gz",
+      "sha": "0b149a0057abc132800258acb01d9cc7e220d583"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_075_C100/founders.csv.gz",
+      "sha": "89974512169d368b4848b9e2dfdaa5f6177eaebb"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_075_C100/renewal_trajectories.csv.gz",
+      "sha": "b836a8bb4cbd8e6243d66fe977084c2daf634b23"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_075_C100/summary.csv",
+      "sha": "029abe1caca146d037d79e29fecf537418122c89"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_075_C500/episodes.csv.gz",
+      "sha": "1022c0c8bcf1a48c5b291f531abbcfc1775b757e"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_075_C500/founders.csv.gz",
+      "sha": "2774ebae4ffc38ccb83a90cde27ef16e5f524fe6"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_075_C500/renewal_trajectories.csv.gz",
+      "sha": "e492cbf571669d2910e72179fe14d53c242fb122"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_075_C500/summary.csv",
+      "sha": "149ec97d7589c31cf803c225cb14c515cd6dfcca"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_075_P100/episodes.csv.gz",
+      "sha": "038e1483098bb25cbd45b5dd928c9c52a1ce2ec6"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_075_P100/founders.csv.gz",
+      "sha": "c3c845e3c0946a250ebe7f43b64e97d375320e78"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_075_P100/renewal_trajectories.csv.gz",
+      "sha": "762c972d117f417c73c48e62a5db8b75830f8d53"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_075_P100/summary.csv",
+      "sha": "d2d55a47ff632ef3125e20c0da00d11588a84817"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_075_P500/episodes.csv.gz",
+      "sha": "807c904a96ccf4fb8c6933c4ab9522b49f707369"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_075_P500/founders.csv.gz",
+      "sha": "ed447f9bfcdeb9736d872f5c8d5cabfe95930256"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_075_P500/renewal_trajectories.csv.gz",
+      "sha": "481c38e9ebe7a066d93757d0c9d7c8f6bb8f5f5b"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_broad_075_P500/summary.csv",
+      "sha": "7c0841fc5181d7f0ae0c60f17116290f98a05902"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_055_C100/episodes.csv.gz",
+      "sha": "995d052dd8384839a321f2a0eb5794117103763d"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_055_C100/founders.csv.gz",
+      "sha": "bc312601e1acbc7eb6a6343754c8a141e24b2ee4"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_055_C100/renewal_trajectories.csv.gz",
+      "sha": "73465493a19e0e321d60e049b4ad4969702396cb"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_055_C100/summary.csv",
+      "sha": "dd10c590cb337ff8d9f1b379373c114fb7bdeb13"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_055_C500/episodes.csv.gz",
+      "sha": "5b83b1888b9961353d0c6512cba69adb6607df9a"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_055_C500/founders.csv.gz",
+      "sha": "e4f3e6176dc2f20bb55846cf0e66109cbf05558e"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_055_C500/renewal_trajectories.csv.gz",
+      "sha": "4b47cefb3e571243f5db7a2f0771cc64ecef1192"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_055_C500/summary.csv",
+      "sha": "9ffd2317b77858e3eb3597a03ca19ff3e3adb817"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_055_P100/episodes.csv.gz",
+      "sha": "0d3174abd00207ad7901619bd10a716996e0c878"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_055_P100/founders.csv.gz",
+      "sha": "516f7964fe27af42724cf820865e6a1ab8dbe635"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_055_P100/renewal_trajectories.csv.gz",
+      "sha": "6609385a51d3130a8dadafd40fb854b8c72c34f6"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_055_P100/summary.csv",
+      "sha": "9adefffbe95aef6b4ef4319e05ae18973c9f4445"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_055_P500/episodes.csv.gz",
+      "sha": "11c2d6921f6945b912aa94b58d5afed3954cd9d3"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_055_P500/founders.csv.gz",
+      "sha": "8d71f59968583d9f52b407e810e79b7745aaab4b"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_055_P500/renewal_trajectories.csv.gz",
+      "sha": "b41d98f7dbf39e4f1af659eb85fbeebc4a1fe93e"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_055_P500/summary.csv",
+      "sha": "a9f079c04e07d7beac55ee3fe3a05fcf34727e77"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_065_C100/episodes.csv.gz",
+      "sha": "20e51c1e21176db033949ede97b29026ce270cb6"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_065_C100/founders.csv.gz",
+      "sha": "bd0292c805643ab41abb38c025d64a2f7f72e499"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_065_C100/renewal_trajectories.csv.gz",
+      "sha": "0d7b519b2e2706a5dafd1afd10b92a44058bd131"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_065_C100/summary.csv",
+      "sha": "9997733930aab6e058c52bf423eae2d86311d64d"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_065_C500/episodes.csv.gz",
+      "sha": "1a540b6e5d1c6a11c1988aaec7d905679b089aec"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_065_C500/founders.csv.gz",
+      "sha": "84a53af1ad1c9b8498aec88eeee7ff2cc06a3ee6"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_065_C500/renewal_trajectories.csv.gz",
+      "sha": "1c416ff12cc34aa558eca68dfda6d4cc8bb050aa"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_065_C500/summary.csv",
+      "sha": "8ebf384d888a68c7fae801dbd97808c1c6a1d7f8"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_065_P100/episodes.csv.gz",
+      "sha": "09d79a67f417bd81b1be22768deeae27e0d80c31"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_065_P100/founders.csv.gz",
+      "sha": "0ca876b7d6108fb6e5ded1f05f7424a051efd200"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_065_P100/renewal_trajectories.csv.gz",
+      "sha": "6dc9d63b9cb08acded59fa0e2d3997dcda652718"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_065_P100/summary.csv",
+      "sha": "386b9b4c54c45f9912c3e4250dcc43e82a62312e"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_065_P500/episodes.csv.gz",
+      "sha": "41dccf2a5a317f55b156e41273824cdfb2542448"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_065_P500/founders.csv.gz",
+      "sha": "b08f8ec84d3c40c4f00873db683b7ada6147b591"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_065_P500/renewal_trajectories.csv.gz",
+      "sha": "7c2aeb63ea54e1a1099c7d7bc9957a2c5c0ef3da"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_065_P500/summary.csv",
+      "sha": "7d68984234b5a9e290faa25465f5b4f4fe0d2a96"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_075_C100/episodes.csv.gz",
+      "sha": "0a1c0a3508fcd9014a70fb80663403e15028ca75"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_075_C100/founders.csv.gz",
+      "sha": "9a5b5e2eca4aa5605abaf11a7fab2a5b8b142326"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_075_C100/renewal_trajectories.csv.gz",
+      "sha": "bf1c17027989d3441b72fdd07fabfde8214a84c3"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_075_C100/summary.csv",
+      "sha": "61eb12c990135f1f16d200a333500d9efc18f992"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_075_C500/episodes.csv.gz",
+      "sha": "47915b839f2029987c516ecd2774f20759212ad3"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_075_C500/founders.csv.gz",
+      "sha": "648b8385d158d734c2b33100d1f7abb53375a4ae"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_075_C500/renewal_trajectories.csv.gz",
+      "sha": "3907413fe455235a9ee7c3db261bc6023ea57b1a"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_075_C500/summary.csv",
+      "sha": "4c6e51bcef3788757b17c08b66fb6275cc9a3de0"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_075_P100/episodes.csv.gz",
+      "sha": "8c25c26c1e9d57ade99b5861f26a0cac88032bd8"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_075_P100/founders.csv.gz",
+      "sha": "0fad2fe95c36375277509026e83bce7d18cf36e9"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_075_P100/renewal_trajectories.csv.gz",
+      "sha": "f72792d445a069f1db15861da351cf244c34dcd9"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_075_P100/summary.csv",
+      "sha": "08bcbee0ce308f6cb17351166dfbcea8ae53ce82"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_075_P500/episodes.csv.gz",
+      "sha": "646f5686cd2c3edbf2cb0af3b6961078beb0fe53"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_075_P500/founders.csv.gz",
+      "sha": "de8cade7079c2ad4f40e70864c1efe5c7c9a4218"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_075_P500/renewal_trajectories.csv.gz",
+      "sha": "9b0c4cd3a6413ce1c814694c6c4a00267f9f2639"
+    },
+    {
+      "path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_050/comparison_fine_075_P500/summary.csv",
+      "sha": "5ebe093b1bfb5edcde53fd7952e350b70c6c3277"
+    }
+  ]
+}
