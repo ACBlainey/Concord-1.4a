@@ -1,0 +1,17 @@
+arm,threshold,first_crossing_amplitude,previous_amplitude,previous_survival,crossing_survival,status
+A,first_failure,80,100,40,39,crossed
+A,below_90pct,60,80,39,29,crossed
+A,below_50pct,40,60,29,13,crossed
+A,zero_survival,20,40,13,0,crossed
+B,first_failure,80,100,40,37,crossed
+B,below_90pct,60,80,37,33,crossed
+B,below_50pct,40,60,33,7,crossed
+B,zero_survival,0,20,1,0,crossed
+C,first_failure,80,100,40,39,crossed
+C,below_90pct,60,80,39,32,crossed
+C,below_50pct,40,60,32,11,crossed
+C,zero_survival,0,20,2,0,crossed
+D,first_failure,80,100,40,39,crossed
+D,below_90pct,60,80,39,31,crossed
+D,below_50pct,40,60,31,14,crossed
+D,zero_survival,20,40,14,0,crossed
