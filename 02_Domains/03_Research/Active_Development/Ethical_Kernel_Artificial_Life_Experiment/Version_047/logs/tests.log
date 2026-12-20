@@ -1,0 +1,67 @@
+======================================================================
+ERROR: test_nested_exogenous_renewal (test_amplitude.AmplitudeTests.test_nested_exogenous_renewal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/cce0e7352d29/V047/test_amplitude.py", line 17, in test_nested_exogenous_renewal
+    r=simulate(config("fine","expiry",False,"D",amp),1,80,verify=True,world_class=ObservedWorld)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: config() takes 4 positional arguments but 5 were given
+
+======================================================================
+ERROR: test_matched_birth_founder_and_pulse_signatures (test_cooperation_factorial.CooperationFactorialTests.test_matched_birth_founder_and_pulse_signatures)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/cce0e7352d29/V047/test_cooperation_factorial.py", line 29, in test_matched_birth_founder_and_pulse_signatures
+    a=simulate(config("broad","expiry",True,"A"),3,80,verify=True,world_class=ObservedWorld)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cce0e7352d29/V047/compare.py", line 27, in config
+    base=base_config(scale,"expiry",False,arm_for(info,dose),amplitude)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cce0e7352d29/V047/compare.py", line 25, in base_config
+    return Config(renewal_amplitude_pct=amplitude,regrowth=.08,strategy=strategy,information_mode=info,message_cost=0,landscape="fixed",regional_learning=True,report_kind="region",patch_width=pw,patch_height=ph,message_range=12,planning=True,forward_evaluation=True,regional_objectives=True,opportunity_ecology="concentrated",opportunity_policy="shared",coordination="none",mobilisation="none",seasonal_ecology="moderate",season_length=40,season_high=.12,season_low=.04,preservation="preserved",infrastructure="shared",seasonal_breeding=breeding,anticipatory_preservation=False,preservation_extension=24,preservation_surcharge=0,preservation_capacity=12,ordinary_preservation=True,seasonal_ordinary_preservation=False,reserve_rotation=rotation,reserve_aware_breeding=True,reserve_target_allocation=True,expansion_reserve="requested",split_reserve_accounting=True,feasible_expansion_requests=True,deferred_development=True,experiential_forecast=False,risk_sensitive_forecast=False,variable_winter=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 84, in __init__
+  File "/workspace/scratch/cce0e7352d29/V047/model.py", line 96, in __post_init__
+    raise ValueError("renewal amplitude must be integer percentage 0–100")
+ValueError: renewal amplitude must be integer percentage 0–100
+
+======================================================================
+ERROR: test_observer_is_passive (test_cooperation_factorial.CooperationFactorialTests.test_observer_is_passive)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/cce0e7352d29/V047/test_cooperation_factorial.py", line 19, in test_observer_is_passive
+    c=config("fine","expiry",False,"D")
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cce0e7352d29/V047/compare.py", line 27, in config
+    base=base_config(scale,"expiry",False,arm_for(info,dose),amplitude)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cce0e7352d29/V047/compare.py", line 25, in base_config
+    return Config(renewal_amplitude_pct=amplitude,regrowth=.08,strategy=strategy,information_mode=info,message_cost=0,landscape="fixed",regional_learning=True,report_kind="region",patch_width=pw,patch_height=ph,message_range=12,planning=True,forward_evaluation=True,regional_objectives=True,opportunity_ecology="concentrated",opportunity_policy="shared",coordination="none",mobilisation="none",seasonal_ecology="moderate",season_length=40,season_high=.12,season_low=.04,preservation="preserved",infrastructure="shared",seasonal_breeding=breeding,anticipatory_preservation=False,preservation_extension=24,preservation_surcharge=0,preservation_capacity=12,ordinary_preservation=True,seasonal_ordinary_preservation=False,reserve_rotation=rotation,reserve_aware_breeding=True,reserve_target_allocation=True,expansion_reserve="requested",split_reserve_accounting=True,feasible_expansion_requests=True,deferred_development=True,experiential_forecast=False,risk_sensitive_forecast=False,variable_winter=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 84, in __init__
+  File "/workspace/scratch/cce0e7352d29/V047/model.py", line 96, in __post_init__
+    raise ValueError("renewal amplitude must be integer percentage 0–100")
+ValueError: renewal amplitude must be integer percentage 0–100
+
+======================================================================
+ERROR: test_personal_opportunity_allowed_and_no_remote_routes (test_cooperation_factorial.CooperationFactorialTests.test_personal_opportunity_allowed_and_no_remote_routes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/cce0e7352d29/V047/test_cooperation_factorial.py", line 8, in test_personal_opportunity_allowed_and_no_remote_routes
+    r=simulate(config("fine","none",False,"A"),1,100,verify=True,world_class=ObservedWorld)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cce0e7352d29/V047/compare.py", line 27, in config
+    base=base_config(scale,"expiry",False,arm_for(info,dose),amplitude)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/cce0e7352d29/V047/compare.py", line 25, in base_config
+    return Config(renewal_amplitude_pct=amplitude,regrowth=.08,strategy=strategy,information_mode=info,message_cost=0,landscape="fixed",regional_learning=True,report_kind="region",patch_width=pw,patch_height=ph,message_range=12,planning=True,forward_evaluation=True,regional_objectives=True,opportunity_ecology="concentrated",opportunity_policy="shared",coordination="none",mobilisation="none",seasonal_ecology="moderate",season_length=40,season_high=.12,season_low=.04,preservation="preserved",infrastructure="shared",seasonal_breeding=breeding,anticipatory_preservation=False,preservation_extension=24,preservation_surcharge=0,preservation_capacity=12,ordinary_preservation=True,seasonal_ordinary_preservation=False,reserve_rotation=rotation,reserve_aware_breeding=True,reserve_target_allocation=True,expansion_reserve="requested",split_reserve_accounting=True,feasible_expansion_requests=True,deferred_development=True,experiential_forecast=False,risk_sensitive_forecast=False,variable_winter=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 84, in __init__
+  File "/workspace/scratch/cce0e7352d29/V047/model.py", line 96, in __post_init__
+    raise ValueError("renewal amplitude must be integer percentage 0–100")
+ValueError: renewal amplitude must be integer percentage 0–100
+
+----------------------------------------------------------------------
+Ran 254 tests in 26.811s
+
+FAILED (errors=4)
