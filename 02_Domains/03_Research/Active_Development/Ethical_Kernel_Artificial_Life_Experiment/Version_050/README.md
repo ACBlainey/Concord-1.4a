@@ -1,0 +1,39 @@
+# Version 050 — Conditional reporting: selection versus periodic transmission
+20 December 2026. Concord Ethical Kernel Artificial Life Experiment.
+
+## Provenance and execution
+
+Continuation of V049 commit `61262575b738c2fb9f0984bff46cbe2699b08009`. The protocol was registered before comparative execution at commit `b4cd62698e5bf3d4fe59a849f6bb1108b334cf63`. The unchanged model and observer were hash-checked against V049; the conditional policy is isolated in `conditional.py`. All 144 reused archived input files were checked against GitHub blob hashes; V049 is not edited. V050 retains 48 new output batches: 1200 newly executed matched records (240 bridge conditional + 960 all-policy fresh), augmented by 720 V049 bridge periodic records (see data_origins.csv). Bridge seeds 501–510, fresh seeds 601–610, both scales per seed. 20 paired configurations per set/context/policy, only 10 independent seed clusters. Total 1920 run records. All 265 automated tests passed (logs/tests.log), all 1920 exogenous signatures matched, 960 same-context renewal records checked and 80 adjacent per-tick renewal nesting comparisons passed. No parameter retuning or stopping on results.
+
+See PROTOCOL.md for exact hypotheses, gate mechanics and predeclared thresholds. World physics, recipient choice, payload ranking, scheduling and capacity are unchanged; communication is energetically free. Renewal at 75%, 65%, 55%, direct aid cap 0 or 4. Five positive periodic frequencies plus off, two conditional policies.
+
+## Results
+
+C100 (one nominal slot in five ticks) reduced attempted messages per 1000 population-ticks by 36.1–37.1% versus P100 across bridge/fresh contexts. C500 (one slot per tick) reduced that measure by 80.4–81.0% versus P500. No-payload/no-change suppression comprised 34.7–35.6% of eligible scheduled-slot accounting for C100 and 76.3–78.5% for C500 (denominator all slots, including energy-blocked slots); the two denominators differ from the traffic contrast. The sender-wide bounded ledger changes timing/selection and reduces actual dissemination, not communication capacity. Regional-report novelty per attempted packet increases in every context against same-schedule periodic, but absolute novel regional reports and remote plan starts per 1000 population-ticks decrease in every context. Thus a higher efficiency ratio is not equivalent to maintaining useful flow.
+
+Predeclared joint planning candidate: at least 20% traffic reduction, survival delta not below −5 percentage points, population-ticks and mature-cohort lifespan ratios >=95%, in both bridge and fresh independently. Four of twelve policy/context combinations repeated: C100 at 75%/aid4, 65%/aid4, 55%/aid0; C500 at 55%/aid0. No universal optimum.
+
+| Renewal / aid | Policy | Bridge survival delta (pp) | Fresh survival delta (pp) | Bridge/fresh population-tick change | Bridge/fresh lifespan change | Bridge/fresh traffic reduction |
+|---|---|---:|---:|---|---|---|
+| 75 / 4 | C100 | +5 | +5 | −2.1% / +2.7% | −0.4% / −0.9% | 36.6% / 37.1% |
+| 65 / 4 | C100 | +5 | +35 | +6.0% / +15.1% | +1.2% / +2.4% | 36.4% / 36.8% |
+| 55 / 0 | C100 | +5 | −5 | +6.1% / −0.9% | +1.2% / +1.4% | 36.7% / 36.8% |
+| 55 / 0 | C500 | +5 | +10 | +0.4% / −0.6% | +0.3% / −2.0% | 80.6% / 80.8% |
+
+The largest repeated candidate is C100 65% aid4: bridge P100 15/20 versus C100 16/20, fresh P100 11/20 versus C100 18/20. Fresh paired seed-cluster bootstrap survival difference +35pp [20,50], population-ticks +750 [163,1317], cohort lifespan +1.35 [−0.58,3.33] ticks. Exploratory descriptive intervals, not corrected for multiple comparisons; only ten fresh seed clusters. This suggests policy/aid/context interaction for later factorial confirmation, not proof of synergy. C500 at 75% aid4 is adverse: bridge −10pp, fresh −30pp (fresh bootstrap [−50,−10]). C100 also loses 20pp at 65% aid0 fresh. At 55% aid0 C500 meets the permissive joint criterion but fresh lifespan change −1.06 ticks [−1.97,−0.24]; lower traffic is not costless. Inspect the adverse cases as well as candidates.
+
+## Approximate realised-traffic comparisons
+
+All C100 contexts are closest to P050 (C100 is 23.4–25.4 attempts/1000 population-ticks higher). All C500 are closest to P100 (C500 is 4.3–8.2 attempts/1000 population-ticks lower). The latter is the stronger approximation. C500 versus P100 raises novel regional reports per attempted packet by 0.036–0.057, and remote plans started per 1000 population-ticks by 0.99–2.50, in all twelve set/context combinations. Survival differences range from −25pp to +20pp; even greater novelty and remote planning do not guarantee survival. These are traffic-selected controls, not equalised traffic or causal mediation. C100 versus P050 likewise increases remote plan starts, but mostly uses more traffic. Compare also the brackets and off conditions; underlying resource and planning restrictions remain fixed.
+
+## Interpretation and next research
+
+There is an operational distinction between capacity, scheduled opportunity, admission, successful delivery, recipient novelty, successful action, and downstream outcomes. Sender novelty is not equivalent to recipient novelty: a report suppressed after one admission may have been valuable to a different recipient, and admitted is not guaranteed delivered. The original top-ranked positive-only report selection also cannot explicitly convey depletion or give a lower-ranked changed region priority. These are gaps to distinguish before designing an optimal dissemination policy. The gate thresholds, bounded state, selected renewal levels and descriptive planning margins were choices registered in advance, not empirically optimal. No energy, compute, ledger memory or acknowledgements cost is charged; the reduced traffic is not measured energetic saving.
+
+Next proposed pass: independently seed a recipient-aware delivery/knowledge experiment, retaining fixed periodic and V050 sender-wide controls. Distinguish sender change from known-recipient freshness, account for confirmation as explicit messages rather than omniscient receiver-state access, and preserve bounded memory. Measure dissemination coverage, staleness, newly informed recipients and action utility alongside survival/occupancy. Start with a narrow recipient-aware change only; then evaluate heartbeat/request-response or transmission/processing costs separately. Keep unmodified negative/adverse cases in comparison. This is proposed, not executed.
+
+A.C. Blainey identifies possible cross-domain consequences for resource planning, civic communications, metrics, disaster planning, and AI design; retain these for later evaluation under Structural Informatics. Communication capacity and information need may be distinct dimensions of planning, and recipient-relative novelty matters. These are reusable hypotheses, not demonstrations of real-world efficacy or permission implications.
+
+## Reproduction
+
+In this directory run `python -m unittest discover`; for each scale fine/broad, amplitude 75/65/55 and policy P000/P025/P050/P100/P250/P500/C100/C500 run `python compare.py --scale fine --amplitude 65 --policy C100 --out comparison_fine_065_C100` substituting the corresponding values. Each batch writes complete summary, founder/lifetime/opportunity/facility records, per-tick population/renewal trajectories, 20-tick series, 40-tick windows and manifest. Temporary per-run checkpoints are restart caches (not separately archived; reproducible using the same runner). Run `python analyse.py --prior ../Version_049` against V049 archived batches (local path during run was ../V049). The 13 root CSVs retain outcome tables, strata, gate accounting, traffic matches, candidate flags, paired contrasts and descriptive cluster bootstrap, signature/renewal controls and data origins. No raw conversation archive included.
