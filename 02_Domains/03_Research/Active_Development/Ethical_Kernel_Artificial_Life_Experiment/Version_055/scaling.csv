@@ -1,0 +1,13 @@
+seed_set,amplitude,aid_cap,first_poll3,first_poll5,first_poll10,nondecreasing,strict_increase,constant
+bridge,65,0,5,5,10,1,0,0
+bridge,65,4,10,5,5,0,0,0
+bridge,55,0,10,5,5,0,0,0
+bridge,55,4,5,5,5,1,0,1
+fresh,65,0,5,5,10,1,0,0
+fresh,65,4,10,5,10,0,0,0
+fresh,55,0,5,5,5,1,0,1
+fresh,55,4,5,5,10,1,0,0
+pooled,65,0,5,5,10,1,0,0
+pooled,65,4,10,5,10,0,0,0
+pooled,55,0,5,5,5,1,0,1
+pooled,55,4,5,5,5,1,0,1

@@ -1,0 +1,534 @@
+{
+  "source_commit": "cb256391235930f50e37dd2390060c6f721cf293",
+  "source_path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_054/",
+  "verified_blobs": [
+    {
+      "path": "addressed.py",
+      "sha": "a323c1e8b4eae92f46bc0710a48b748c09ab50d5"
+    },
+    {
+      "path": "analyse.py",
+      "sha": "bfeeb9038ce9d2a1200d2cf45b3aaf16d21b8221"
+    },
+    {
+      "path": "analyse051.py",
+      "sha": "6d4fe343661a42a580e2a05b6d9d75a2f6df7d3b"
+    },
+    {
+      "path": "analyse052.py",
+      "sha": "5721e5b6ec083ba40ea8a398bbc65e5fa00539b2"
+    },
+    {
+      "path": "analyse053.py",
+      "sha": "d020d34faa5b43643dbe98781fa0410fb1107f69"
+    },
+    {
+      "path": "analyse054.py",
+      "sha": "677bc3b8c0153f7031781c821d08457d1fdc1189"
+    },
+    {
+      "path": "archive_inputs.json",
+      "sha": "d29764ad67f597339c7df7cfc2c86b311aef8628"
+    },
+    {
+      "path": "compare.py",
+      "sha": "63050b9be1b4308d77f5575b0e04481989529268"
+    },
+    {
+      "path": "compare051.py",
+      "sha": "4ab642077f768c84629372928d25b72f07d65757"
+    },
+    {
+      "path": "compare052.py",
+      "sha": "f756e7193fc2c595044eeebf5be408418fe08444"
+    },
+    {
+      "path": "compare053.py",
+      "sha": "f2fbac86807cde1d078bcbbc205fe781dead9416"
+    },
+    {
+      "path": "compare054.py",
+      "sha": "d6e9f109ebc64d59426f5f3a7ddf12097fb3fb5c"
+    },
+    {
+      "path": "conditional.py",
+      "sha": "4a4ac4fe630254cd74abba11843a7ff0dbca0af7"
+    },
+    {
+      "path": "example_config.json",
+      "sha": "3c8cda507e86bfde190c571a7c2154c75ac3bf3b"
+    },
+    {
+      "path": "group.py",
+      "sha": "00ef8053e904973dba65c077df4e7481c2d32daf"
+    },
+    {
+      "path": "legacy_compare.py",
+      "sha": "5186957ca98fabe29e86e042e746fa85accd0c50"
+    },
+    {
+      "path": "model.py",
+      "sha": "169f412c96971428f8583c1e9b672938dd10a0a5"
+    },
+    {
+      "path": "observe.py",
+      "sha": "366251a550fdf21d4433a7489d7aeb70306afab9"
+    },
+    {
+      "path": "publication.py",
+      "sha": "153f15797a278969652aafd6ff4f89dea0bb9407"
+    },
+    {
+      "path": "replay_template.html",
+      "sha": "465c683c922f094ae46ba3190d6b2e040056325b"
+    },
+    {
+      "path": "retention.py",
+      "sha": "de0f964495c6b6de001ab04c726004788f1f8a6e"
+    },
+    {
+      "path": "run.py",
+      "sha": "083c1a66ddaf82adddb4693767e29d7d78ba6cce"
+    },
+    {
+      "path": "test_addressed.py",
+      "sha": "6721af807660c9ba7e3d6592b05c3a766e6e749e"
+    },
+    {
+      "path": "test_amplitude.py",
+      "sha": "632afd5529f116e7c3b028ccfa75d907696774c3"
+    },
+    {
+      "path": "test_cadence.py",
+      "sha": "91b4ecc0eac944a6453d179d0c290a3a65d9a14a"
+    },
+    {
+      "path": "test_capacity.py",
+      "sha": "da9c0b45c007841ffd52d41740facf5f690a2be8"
+    },
+    {
+      "path": "test_conditional.py",
+      "sha": "8cd62f30f14666468e699a2d9580ece3b11058bb"
+    },
+    {
+      "path": "test_cooperation_factorial.py",
+      "sha": "61e02f34f4cd7f2031a0b48befa685b80306c042"
+    },
+    {
+      "path": "test_deferred_development.py",
+      "sha": "e03427200910a26974ecfa7b1612d696b000c679"
+    },
+    {
+      "path": "test_dose.py",
+      "sha": "8e432a0e0ea278430b2ec7168a2bf7c910e95ae0"
+    },
+    {
+      "path": "test_expansion.py",
+      "sha": "02b3845c5cb49033189ef71753441f52cbf4f5c6"
+    },
+    {
+      "path": "test_feasible_expansion.py",
+      "sha": "f9e7ae439bc8ebdf03094244308c192e82f076d2"
+    },
+    {
+      "path": "test_forecast.py",
+      "sha": "ec88b597ee963b25400ba2f932d3c3f74140c88b"
+    },
+    {
+      "path": "test_group.py",
+      "sha": "a86dc3bbff37eecf4fcc82e73ad6ea0e94ccf434"
+    },
+    {
+      "path": "test_infrastructure.py",
+      "sha": "b9b84ea7c3aa1493ee6133f9865b525880d161ea"
+    },
+    {
+      "path": "test_longevity.py",
+      "sha": "91a402365c9a4343c0ed21d9daed023307f7d8e3"
+    },
+    {
+      "path": "test_mobilisation.py",
+      "sha": "270df0edf84dbaeb9ad35d20f0c71b3d0cb3f31a"
+    },
+    {
+      "path": "test_model.py",
+      "sha": "a737676173e5f3478d2f8a15d8d8514b90df1010"
+    },
+    {
+      "path": "test_ordinary.py",
+      "sha": "ad635189180da178d2eb7764c9d4b1506bfb9fd5"
+    },
+    {
+      "path": "test_preservation.py",
+      "sha": "03271ff8af384b371ae48460e478aaa158e1162b"
+    },
+    {
+      "path": "test_publication.py",
+      "sha": "b626b251aa2fd60e7987a0b35c4c444d65f61dda"
+    },
+    {
+      "path": "test_replay.cjs",
+      "sha": "497e64bc286aa54b5a518d0d88a59c239cc346b8"
+    },
+    {
+      "path": "test_reserve_birth.py",
+      "sha": "da544901d58d9a47ee8845cfc73b37f5626694ee"
+    },
+    {
+      "path": "test_retention.py",
+      "sha": "68753eafe4ec6c27427cf1a9f0484b881dadceb5"
+    },
+    {
+      "path": "test_risk_forecast.py",
+      "sha": "7ed2f18cf0c86902de921334917407dbb455d73b"
+    },
+    {
+      "path": "test_rotation.py",
+      "sha": "01d6d0c8a7843f4128292e3b54daaafbd788a303"
+    },
+    {
+      "path": "test_seasonal_ecology.py",
+      "sha": "1f9c18147d6eefdec29df69a3b8b59890ebc6a43"
+    },
+    {
+      "path": "test_seasonal_ordinary.py",
+      "sha": "b5fc0ba45278dacf006e94ce473987d2ddb02b92"
+    },
+    {
+      "path": "test_seasonal_planning.py",
+      "sha": "b1bd7f92a15e312df65e2c404d9cc4eee408be36"
+    },
+    {
+      "path": "test_split_reserve.py",
+      "sha": "659b43319434703cc367857fb04b39194cf7397e"
+    },
+    {
+      "path": "test_target.py",
+      "sha": "abab2fb068fb146ce878824696bb49c966fdbd2f"
+    },
+    {
+      "path": "test_variable_winter.py",
+      "sha": "588c6054ec4e73a3c1cdc98565b87abd15039c77"
+    },
+    {
+      "path": "comparison_broad_055_B5/episodes.csv.gz",
+      "sha": "f94060da7ef90b395be48993afb79e8a5981bbf7"
+    },
+    {
+      "path": "comparison_broad_055_B5/founders.csv.gz",
+      "sha": "fc46495bf5a9d11110348b12173c7dfff7bff554"
+    },
+    {
+      "path": "comparison_broad_055_B5/renewal_trajectories.csv.gz",
+      "sha": "ff30a2fa40a60adb89fa3ab82c845eed84b63df0"
+    },
+    {
+      "path": "comparison_broad_055_B5/summary.csv",
+      "sha": "2f48281c510c22730828335cffbbf43595fc9d6d"
+    },
+    {
+      "path": "comparison_broad_055_L05/episodes.csv.gz",
+      "sha": "6672c833108811679141cc65110779b6f0aa37eb"
+    },
+    {
+      "path": "comparison_broad_055_L05/founders.csv.gz",
+      "sha": "05b8a9e2bafbf040b8706912f799fe89686a1ca5"
+    },
+    {
+      "path": "comparison_broad_055_L05/renewal_trajectories.csv.gz",
+      "sha": "d4f06f2282546589acd907a2d95204d02f5bbeef"
+    },
+    {
+      "path": "comparison_broad_055_L05/summary.csv",
+      "sha": "bc62bd8f5390b1316e93967b3f0153bf35e525f4"
+    },
+    {
+      "path": "comparison_broad_055_L03/episodes.csv.gz",
+      "sha": "98610e499bd5ff30b66ba95ce110f2ec379363ca"
+    },
+    {
+      "path": "comparison_broad_055_L03/founders.csv.gz",
+      "sha": "c99579c99c77e404689baf36f19d767f540d3df8"
+    },
+    {
+      "path": "comparison_broad_055_L03/renewal_trajectories.csv.gz",
+      "sha": "997d78910fcf4a26396ccd2f8552fbe102be59ad"
+    },
+    {
+      "path": "comparison_broad_055_L03/summary.csv",
+      "sha": "5b9d956bb7c571c768273530ad37899b22c5eab9"
+    },
+    {
+      "path": "comparison_broad_065_B5/episodes.csv.gz",
+      "sha": "3d0cd78d2a69dc4f0a2981495c766e05fa2a56f9"
+    },
+    {
+      "path": "comparison_broad_065_B5/founders.csv.gz",
+      "sha": "0cb88c553448c535d6c92312eff31ed001989d38"
+    },
+    {
+      "path": "comparison_broad_065_B5/renewal_trajectories.csv.gz",
+      "sha": "218394942c64fcca54270070b7c94757a87524fc"
+    },
+    {
+      "path": "comparison_broad_065_B5/summary.csv",
+      "sha": "adca0a8be7dd6065d224712bb015856c353525e4"
+    },
+    {
+      "path": "comparison_broad_055_T5/episodes.csv.gz",
+      "sha": "9521fa90a16ddd54de1185b42f83e90d449f95f9"
+    },
+    {
+      "path": "comparison_broad_055_T5/founders.csv.gz",
+      "sha": "11a5f17fc9d6ed2ef4f9807c29af587adcc4e908"
+    },
+    {
+      "path": "comparison_broad_055_T5/renewal_trajectories.csv.gz",
+      "sha": "ed615e612b4203a06f5cd54465536d3e78b7c64a"
+    },
+    {
+      "path": "comparison_broad_055_T5/summary.csv",
+      "sha": "3f3849606e6dcfb864e5a34458a8bd7a0629c871"
+    },
+    {
+      "path": "comparison_broad_055_L10/episodes.csv.gz",
+      "sha": "bd5af6aab33be40680adea56bb4da62fe81e96b5"
+    },
+    {
+      "path": "comparison_broad_055_L10/founders.csv.gz",
+      "sha": "519b07839bc621b8c1cd102ba58ed46e2d37d714"
+    },
+    {
+      "path": "comparison_broad_055_L10/renewal_trajectories.csv.gz",
+      "sha": "35118f7daae2c5494cb91126014f14af1dd4561d"
+    },
+    {
+      "path": "comparison_broad_055_L10/summary.csv",
+      "sha": "f4588e15f04bbf704d2b07f464d8b025fb8369f4"
+    },
+    {
+      "path": "comparison_broad_065_L05/episodes.csv.gz",
+      "sha": "26ab73ebbafada0aae1e191abc40a0d6bd657331"
+    },
+    {
+      "path": "comparison_broad_065_L05/founders.csv.gz",
+      "sha": "187270da134e2cf2de1e8cf7996bcabf86377062"
+    },
+    {
+      "path": "comparison_broad_065_L05/renewal_trajectories.csv.gz",
+      "sha": "5c17aac3e6f21de4171cf8177feddd9a6210b79b"
+    },
+    {
+      "path": "comparison_broad_065_L05/summary.csv",
+      "sha": "d76251e47246fccebba849320538f35451c7295a"
+    },
+    {
+      "path": "comparison_broad_065_T5/episodes.csv.gz",
+      "sha": "09d4b5c76d573584d09b163cef8a832110dafbf2"
+    },
+    {
+      "path": "comparison_broad_065_T5/founders.csv.gz",
+      "sha": "6da340dbbb621d5b63cd4f052c5de8b6953a7139"
+    },
+    {
+      "path": "comparison_broad_065_T5/renewal_trajectories.csv.gz",
+      "sha": "d7723c8c08583886b50ea8bb8cf3e5d67d02ec24"
+    },
+    {
+      "path": "comparison_broad_065_T5/summary.csv",
+      "sha": "03fe108089da398bcfc50aa3b09535706ed9757d"
+    },
+    {
+      "path": "comparison_fine_055_B5/episodes.csv.gz",
+      "sha": "6cd3f3651509497af15c788ebc835ed9f2115ff8"
+    },
+    {
+      "path": "comparison_fine_055_B5/founders.csv.gz",
+      "sha": "3b4070ecb6b39381bfda06faf89e89a1693d3e6f"
+    },
+    {
+      "path": "comparison_fine_055_B5/renewal_trajectories.csv.gz",
+      "sha": "fdac1b61e35106fe362bfbc0d1d1ceed69fbc36d"
+    },
+    {
+      "path": "comparison_fine_055_B5/summary.csv",
+      "sha": "81afc687d0a259ebacf0ef5077a9f7f9409e9bb3"
+    },
+    {
+      "path": "comparison_broad_065_L10/episodes.csv.gz",
+      "sha": "43b9f14c3ddb3b4aabf0fce03c3d4e68122d9c26"
+    },
+    {
+      "path": "comparison_broad_065_L10/founders.csv.gz",
+      "sha": "34897463d2e37ba99658a657c27ba1eb6e46d797"
+    },
+    {
+      "path": "comparison_broad_065_L10/renewal_trajectories.csv.gz",
+      "sha": "12c3cfd9b6257b3c4b435910cafb1ea85e1d6de1"
+    },
+    {
+      "path": "comparison_broad_065_L10/summary.csv",
+      "sha": "fd12d8dbd4abc82c2b4c2c2709c088c9edca11a1"
+    },
+    {
+      "path": "comparison_broad_065_L03/episodes.csv.gz",
+      "sha": "6c5daee7405c117200b37e3efec0b72008a706ed"
+    },
+    {
+      "path": "comparison_broad_065_L03/founders.csv.gz",
+      "sha": "44870ba9e39ffcb99a976063b954a896de71a186"
+    },
+    {
+      "path": "comparison_broad_065_L03/renewal_trajectories.csv.gz",
+      "sha": "083269a362860a0eeee2c9b08c2e10d906ce18e3"
+    },
+    {
+      "path": "comparison_broad_065_L03/summary.csv",
+      "sha": "60e889c091e513b813c5a8099b7857c27a557f4e"
+    },
+    {
+      "path": "comparison_fine_055_L03/episodes.csv.gz",
+      "sha": "677cd39f4143363aef04db463cda69da6303e2f9"
+    },
+    {
+      "path": "comparison_fine_055_L03/founders.csv.gz",
+      "sha": "ff6dcda085c204caa0b5d0f8185866368e9926cb"
+    },
+    {
+      "path": "comparison_fine_055_L03/renewal_trajectories.csv.gz",
+      "sha": "1a72fd2a17119b7ca52e128236b4660b7c80648d"
+    },
+    {
+      "path": "comparison_fine_055_L03/summary.csv",
+      "sha": "3720fc152a242af9e93dee85e49ad4612e904cc3"
+    },
+    {
+      "path": "comparison_fine_055_L10/episodes.csv.gz",
+      "sha": "c53700e0d68a4768cfef9ee6c401e6379bb89594"
+    },
+    {
+      "path": "comparison_fine_055_L10/founders.csv.gz",
+      "sha": "a70313ae7b2074495ca02b95e870ea2af02c132f"
+    },
+    {
+      "path": "comparison_fine_055_L10/renewal_trajectories.csv.gz",
+      "sha": "93005c2e4ba39228f02aca7ea2e9e0a3f692de45"
+    },
+    {
+      "path": "comparison_fine_055_L10/summary.csv",
+      "sha": "d053072206705a811a888128602fdb870373735c"
+    },
+    {
+      "path": "comparison_fine_065_L05/episodes.csv.gz",
+      "sha": "f3c08baf8fa16e959fceade0be385774111e216e"
+    },
+    {
+      "path": "comparison_fine_065_L05/founders.csv.gz",
+      "sha": "2fd52d30b2a587237768d1d3dce47bef5e954c5d"
+    },
+    {
+      "path": "comparison_fine_065_L05/renewal_trajectories.csv.gz",
+      "sha": "0ce348747b7cc3e3ccf8146043d80fc4a3171ce2"
+    },
+    {
+      "path": "comparison_fine_065_L05/summary.csv",
+      "sha": "7b9a254f5575a35cfc3afce6ad7096a44099df74"
+    },
+    {
+      "path": "comparison_fine_065_B5/episodes.csv.gz",
+      "sha": "75c5c74df6f848df06d913fb087d9cfc25cc85e1"
+    },
+    {
+      "path": "comparison_fine_065_B5/founders.csv.gz",
+      "sha": "a1a68c5c51f53537d768516821eb8810a39569f5"
+    },
+    {
+      "path": "comparison_fine_065_B5/renewal_trajectories.csv.gz",
+      "sha": "acf5ca719581db0adbe967f229e11ee8612d462b"
+    },
+    {
+      "path": "comparison_fine_065_B5/summary.csv",
+      "sha": "8fe294317bc102fb293866b00a7293e1e580f008"
+    },
+    {
+      "path": "comparison_fine_065_L03/episodes.csv.gz",
+      "sha": "9133d32ab230f81108c0437b6274742e9bd77450"
+    },
+    {
+      "path": "comparison_fine_065_L03/founders.csv.gz",
+      "sha": "dfa3d1ddb6c30f9b17959007447d73c1c7baeb9a"
+    },
+    {
+      "path": "comparison_fine_065_L03/renewal_trajectories.csv.gz",
+      "sha": "85b3b8414e539226263a1eba26bc03d1d55a8169"
+    },
+    {
+      "path": "comparison_fine_065_L03/summary.csv",
+      "sha": "9c60970bd2a5a6c5252bd21e24869a712c6a695e"
+    },
+    {
+      "path": "comparison_fine_055_T5/episodes.csv.gz",
+      "sha": "53c2940e540d02a64e3393adc4d6449e420ee954"
+    },
+    {
+      "path": "comparison_fine_055_T5/founders.csv.gz",
+      "sha": "8a597b2bf27afef31b3fb554e8d1a320632ff711"
+    },
+    {
+      "path": "comparison_fine_055_T5/renewal_trajectories.csv.gz",
+      "sha": "cb7970725a395e907d49e3d997b2acf804ce3a75"
+    },
+    {
+      "path": "comparison_fine_055_T5/summary.csv",
+      "sha": "fb464a25efe6bde6bfa583d280ee28645c7dcb5b"
+    },
+    {
+      "path": "comparison_fine_055_L05/episodes.csv.gz",
+      "sha": "46cc364f5475b8e7ef701bb8d4f7d096935ed707"
+    },
+    {
+      "path": "comparison_fine_055_L05/founders.csv.gz",
+      "sha": "55a925b819c7e4db9849ed103d2a71384a0da2ec"
+    },
+    {
+      "path": "comparison_fine_055_L05/renewal_trajectories.csv.gz",
+      "sha": "1a72fd2a17119b7ca52e128236b4660b7c80648d"
+    },
+    {
+      "path": "comparison_fine_055_L05/summary.csv",
+      "sha": "7278caa7e975f432fe977bd572ad59dfca50d575"
+    },
+    {
+      "path": "comparison_fine_065_T5/episodes.csv.gz",
+      "sha": "152584e7bf2a09173a566c1aca8a5df17bd06b97"
+    },
+    {
+      "path": "comparison_fine_065_T5/founders.csv.gz",
+      "sha": "3072c4f78c241a4e48be6a5334b471a6799e2f61"
+    },
+    {
+      "path": "comparison_fine_065_T5/renewal_trajectories.csv.gz",
+      "sha": "4a1b6aa66ddfde8b472cff5ebca63edf67d00c5c"
+    },
+    {
+      "path": "comparison_fine_065_T5/summary.csv",
+      "sha": "a4edd20d93826675cfe4b7619bfcdf0b919020d6"
+    },
+    {
+      "path": "comparison_fine_065_L10/episodes.csv.gz",
+      "sha": "f4cb670e85af54c65445c11195d4f63a7b4b3f98"
+    },
+    {
+      "path": "comparison_fine_065_L10/founders.csv.gz",
+      "sha": "ae945c0b9663c84c7598d4fa6bc7ed3b357d74b5"
+    },
+    {
+      "path": "comparison_fine_065_L10/renewal_trajectories.csv.gz",
+      "sha": "cc8260382bba3854443b6f25e8c0642690b50a0e"
+    },
+    {
+      "path": "comparison_fine_065_L10/summary.csv",
+      "sha": "f9f874c0842e66d3459d846d47607af1b094c9da"
+    }
+  ]
+}
