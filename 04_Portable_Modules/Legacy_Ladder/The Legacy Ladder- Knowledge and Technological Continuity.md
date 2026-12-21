@@ -928,6 +928,12 @@ And civilisation itself provides the largest possible Legacy Ladder.
 
 ---
 
+## Supporting evidence and application (21 December 2026)
+
+[Legacy Ladder Evidence 001 — Operational Redundancy and Resilience](Legacy_Ladder_Evidence_001_Operational_Redundancy_and_Resilience.md) records controlled artificial-life experiments V059–V060 supporting a distinction between operational redundancy and resilience redundancy under a specified failure, and applies the continuity question to the UK's digital telephone transition. It provides reproducible simulation evidence, separately sourced real-world context, explicit limitations, and recovery-planning considerations relevant to Sections 18–22. The findings do not establish a universal requirement to preserve historical implementations, nor do they demonstrate physical civilisational collapse.
+
+---
+
 ## Status
 
 **Proposed portable module.**
