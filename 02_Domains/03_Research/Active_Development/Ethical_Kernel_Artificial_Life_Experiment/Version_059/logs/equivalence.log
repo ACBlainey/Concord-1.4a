@@ -1,0 +1,3 @@
+T12F15 T12F20 summary runs 160 rows 37551 exact except policy 37551 reason-neutral 37551 fields ['policy']
+T12F20 T12Foff summary runs 160 rows 37551 exact except policy 37551 reason-neutral 37551 fields ['policy']
+T21F20 T21Foff summary runs 160 rows 37513 exact except policy 34313 reason-neutral 37513 fields ['policy', 'pull_fallback', 'pull_reply_fallback', 'pull_reply_stale', 'pull_stale']
