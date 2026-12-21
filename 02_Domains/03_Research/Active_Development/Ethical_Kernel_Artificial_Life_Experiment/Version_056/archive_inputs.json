@@ -1,0 +1,382 @@
+{
+  "source_commit": "ed9e2642a7de42fd503b4b33f7ca63de11f46365",
+  "source_path": "02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Version_055/",
+  "verified_blobs": [
+    {
+      "path": "addressed.py",
+      "sha": "a323c1e8b4eae92f46bc0710a48b748c09ab50d5"
+    },
+    {
+      "path": "analyse.py",
+      "sha": "bfeeb9038ce9d2a1200d2cf45b3aaf16d21b8221"
+    },
+    {
+      "path": "analyse051.py",
+      "sha": "6d4fe343661a42a580e2a05b6d9d75a2f6df7d3b"
+    },
+    {
+      "path": "analyse052.py",
+      "sha": "5721e5b6ec083ba40ea8a398bbc65e5fa00539b2"
+    },
+    {
+      "path": "analyse053.py",
+      "sha": "d020d34faa5b43643dbe98781fa0410fb1107f69"
+    },
+    {
+      "path": "analyse054.py",
+      "sha": "677bc3b8c0153f7031781c821d08457d1fdc1189"
+    },
+    {
+      "path": "analyse055.py",
+      "sha": "bc5651714c1c5d0cbbabb205afbb3e6fba0cc789"
+    },
+    {
+      "path": "archive_inputs.json",
+      "sha": "6e9c8469ec1813563fffc8a1900a8bb35a9308f5"
+    },
+    {
+      "path": "compare.py",
+      "sha": "63050b9be1b4308d77f5575b0e04481989529268"
+    },
+    {
+      "path": "compare051.py",
+      "sha": "4ab642077f768c84629372928d25b72f07d65757"
+    },
+    {
+      "path": "compare052.py",
+      "sha": "f756e7193fc2c595044eeebf5be408418fe08444"
+    },
+    {
+      "path": "compare053.py",
+      "sha": "f2fbac86807cde1d078bcbbc205fe781dead9416"
+    },
+    {
+      "path": "compare054.py",
+      "sha": "d6e9f109ebc64d59426f5f3a7ddf12097fb3fb5c"
+    },
+    {
+      "path": "compare055.py",
+      "sha": "49b7a28ca5b35e942171d342e988a7661716c935"
+    },
+    {
+      "path": "conditional.py",
+      "sha": "4a4ac4fe630254cd74abba11843a7ff0dbca0af7"
+    },
+    {
+      "path": "crossed.py",
+      "sha": "a6ee7776901ef0c8a009dd7624fbe239b3944c01"
+    },
+    {
+      "path": "example_config.json",
+      "sha": "3c8cda507e86bfde190c571a7c2154c75ac3bf3b"
+    },
+    {
+      "path": "group.py",
+      "sha": "00ef8053e904973dba65c077df4e7481c2d32daf"
+    },
+    {
+      "path": "legacy_compare.py",
+      "sha": "5186957ca98fabe29e86e042e746fa85accd0c50"
+    },
+    {
+      "path": "model.py",
+      "sha": "169f412c96971428f8583c1e9b672938dd10a0a5"
+    },
+    {
+      "path": "observe.py",
+      "sha": "366251a550fdf21d4433a7489d7aeb70306afab9"
+    },
+    {
+      "path": "publication.py",
+      "sha": "153f15797a278969652aafd6ff4f89dea0bb9407"
+    },
+    {
+      "path": "replay_template.html",
+      "sha": "465c683c922f094ae46ba3190d6b2e040056325b"
+    },
+    {
+      "path": "retention.py",
+      "sha": "de0f964495c6b6de001ab04c726004788f1f8a6e"
+    },
+    {
+      "path": "run.py",
+      "sha": "083c1a66ddaf82adddb4693767e29d7d78ba6cce"
+    },
+    {
+      "path": "run_all055.sh",
+      "sha": "df9817e2f6a7c4b3d7378fff80c12f698165eb4c"
+    },
+    {
+      "path": "test_addressed.py",
+      "sha": "6721af807660c9ba7e3d6592b05c3a766e6e749e"
+    },
+    {
+      "path": "test_amplitude.py",
+      "sha": "632afd5529f116e7c3b028ccfa75d907696774c3"
+    },
+    {
+      "path": "test_cadence.py",
+      "sha": "91b4ecc0eac944a6453d179d0c290a3a65d9a14a"
+    },
+    {
+      "path": "test_capacity.py",
+      "sha": "da9c0b45c007841ffd52d41740facf5f690a2be8"
+    },
+    {
+      "path": "test_conditional.py",
+      "sha": "8cd62f30f14666468e699a2d9580ece3b11058bb"
+    },
+    {
+      "path": "test_cooperation_factorial.py",
+      "sha": "61e02f34f4cd7f2031a0b48befa685b80306c042"
+    },
+    {
+      "path": "test_crossed.py",
+      "sha": "c0b438956875aca73f7f9f0a3158b1e01388463f"
+    },
+    {
+      "path": "test_deferred_development.py",
+      "sha": "e03427200910a26974ecfa7b1612d696b000c679"
+    },
+    {
+      "path": "test_dose.py",
+      "sha": "8e432a0e0ea278430b2ec7168a2bf7c910e95ae0"
+    },
+    {
+      "path": "test_expansion.py",
+      "sha": "02b3845c5cb49033189ef71753441f52cbf4f5c6"
+    },
+    {
+      "path": "test_feasible_expansion.py",
+      "sha": "f9e7ae439bc8ebdf03094244308c192e82f076d2"
+    },
+    {
+      "path": "test_forecast.py",
+      "sha": "ec88b597ee963b25400ba2f932d3c3f74140c88b"
+    },
+    {
+      "path": "test_group.py",
+      "sha": "a86dc3bbff37eecf4fcc82e73ad6ea0e94ccf434"
+    },
+    {
+      "path": "test_infrastructure.py",
+      "sha": "b9b84ea7c3aa1493ee6133f9865b525880d161ea"
+    },
+    {
+      "path": "test_longevity.py",
+      "sha": "91a402365c9a4343c0ed21d9daed023307f7d8e3"
+    },
+    {
+      "path": "test_mobilisation.py",
+      "sha": "270df0edf84dbaeb9ad35d20f0c71b3d0cb3f31a"
+    },
+    {
+      "path": "test_model.py",
+      "sha": "a737676173e5f3478d2f8a15d8d8514b90df1010"
+    },
+    {
+      "path": "test_ordinary.py",
+      "sha": "ad635189180da178d2eb7764c9d4b1506bfb9fd5"
+    },
+    {
+      "path": "test_preservation.py",
+      "sha": "03271ff8af384b371ae48460e478aaa158e1162b"
+    },
+    {
+      "path": "test_publication.py",
+      "sha": "b626b251aa2fd60e7987a0b35c4c444d65f61dda"
+    },
+    {
+      "path": "test_replay.cjs",
+      "sha": "497e64bc286aa54b5a518d0d88a59c239cc346b8"
+    },
+    {
+      "path": "test_reserve_birth.py",
+      "sha": "da544901d58d9a47ee8845cfc73b37f5626694ee"
+    },
+    {
+      "path": "test_retention.py",
+      "sha": "68753eafe4ec6c27427cf1a9f0484b881dadceb5"
+    },
+    {
+      "path": "test_risk_forecast.py",
+      "sha": "7ed2f18cf0c86902de921334917407dbb455d73b"
+    },
+    {
+      "path": "test_rotation.py",
+      "sha": "01d6d0c8a7843f4128292e3b54daaafbd788a303"
+    },
+    {
+      "path": "test_seasonal_ecology.py",
+      "sha": "1f9c18147d6eefdec29df69a3b8b59890ebc6a43"
+    },
+    {
+      "path": "test_seasonal_ordinary.py",
+      "sha": "b5fc0ba45278dacf006e94ce473987d2ddb02b92"
+    },
+    {
+      "path": "test_seasonal_planning.py",
+      "sha": "b1bd7f92a15e312df65e2c404d9cc4eee408be36"
+    },
+    {
+      "path": "test_split_reserve.py",
+      "sha": "659b43319434703cc367857fb04b39194cf7397e"
+    },
+    {
+      "path": "test_target.py",
+      "sha": "abab2fb068fb146ce878824696bb49c966fdbd2f"
+    },
+    {
+      "path": "test_variable_winter.py",
+      "sha": "588c6054ec4e73a3c1cdc98565b87abd15039c77"
+    },
+    {
+      "path": "verify_bundles.py",
+      "sha": "c6216273591cf99ff722cc7c597eded787ae5522"
+    },
+    {
+      "path": "comparison_broad_065_P03R10/manifest.json",
+      "sha": "1977528cf65688b4c635c0581ebd7a13c4f10621"
+    },
+    {
+      "path": "comparison_broad_065_P03R10/summary.csv",
+      "sha": "20da3fa6c25b0495a5ea6e9d47004cbbb3ae4e29"
+    },
+    {
+      "path": "comparison_broad_065_P03R10/trajectories.tar.gz",
+      "sha": "9c3dd6649653d69fd163786b4fec2004363f09ab"
+    },
+    {
+      "path": "comparison_broad_055_L10/manifest.json",
+      "sha": "cdb49af7538b045772e41df802a3fc3746e3cfc8"
+    },
+    {
+      "path": "comparison_broad_055_L10/summary.csv",
+      "sha": "95ea2e8bfbf07b5a6c359c71463de8cb6d95a351"
+    },
+    {
+      "path": "comparison_broad_055_L10/trajectories.tar.gz",
+      "sha": "2129db869ae6229ddf78e44c4c957a9d6d561a74"
+    },
+    {
+      "path": "comparison_broad_065_P10R10/manifest.json",
+      "sha": "e6be04a32c024b6d6eb7266a231ab684ddf2ed16"
+    },
+    {
+      "path": "comparison_broad_065_P10R10/summary.csv",
+      "sha": "3d6c613e9b8aa92e5c20fc726acc3e3ac5db100e"
+    },
+    {
+      "path": "comparison_broad_065_P10R10/trajectories.tar.gz",
+      "sha": "5582af25b79e383e02ae41616171fefcd8ba5d3d"
+    },
+    {
+      "path": "comparison_broad_055_P10R10/manifest.json",
+      "sha": "1a10f48ed2b6e0421f608e3f462a857c80e3b2c7"
+    },
+    {
+      "path": "comparison_broad_055_P10R10/summary.csv",
+      "sha": "f89334ac407000bbc70e6ae1966aec29aa268686"
+    },
+    {
+      "path": "comparison_broad_055_P10R10/trajectories.tar.gz",
+      "sha": "5aacc368b0259285d90920c9b5fdb66aa61b08d4"
+    },
+    {
+      "path": "comparison_broad_065_L10/manifest.json",
+      "sha": "688346ad7a5c3855adabb1346ffe8616da80cf00"
+    },
+    {
+      "path": "comparison_broad_065_L10/summary.csv",
+      "sha": "38c87e93da6b57ff7bf6e52350c1e1bfeb5368e4"
+    },
+    {
+      "path": "comparison_broad_065_L10/trajectories.tar.gz",
+      "sha": "0a908df396b9af5d6a57df2dada54766caa1d594"
+    },
+    {
+      "path": "comparison_broad_055_P03R10/manifest.json",
+      "sha": "25a2e64a11f6abf860b71920a363134505628642"
+    },
+    {
+      "path": "comparison_broad_055_P03R10/summary.csv",
+      "sha": "0951522acc56cbdf1e9a4d75387eb5854bee737f"
+    },
+    {
+      "path": "comparison_broad_055_P03R10/trajectories.tar.gz",
+      "sha": "3bb97e8c5715a31093bf6a0281b02f2e136637da"
+    },
+    {
+      "path": "comparison_fine_065_P10R10/manifest.json",
+      "sha": "fc906dbeaf2a1ef5b2c0b2af41e782e87b64ab84"
+    },
+    {
+      "path": "comparison_fine_065_P10R10/summary.csv",
+      "sha": "bc6e138029c1f8d20d4a3eaeef3ea66e811865d0"
+    },
+    {
+      "path": "comparison_fine_065_P10R10/trajectories.tar.gz",
+      "sha": "e99d964ff31ee4f1742869c931ac48e6169f2472"
+    },
+    {
+      "path": "comparison_fine_055_P03R10/manifest.json",
+      "sha": "7527b90b0bd1236c99fafa0e5c15a26aa69f0934"
+    },
+    {
+      "path": "comparison_fine_055_P03R10/summary.csv",
+      "sha": "39b967cc134938cb4ade010716da6dea9da6d5b1"
+    },
+    {
+      "path": "comparison_fine_055_P03R10/trajectories.tar.gz",
+      "sha": "0c0ae7bb59d3609dc85419c21c8b825a87ae4498"
+    },
+    {
+      "path": "comparison_fine_065_L10/manifest.json",
+      "sha": "8591c07c2e2c06534efc93e49257dded122e9ab2"
+    },
+    {
+      "path": "comparison_fine_065_L10/summary.csv",
+      "sha": "66e4124af5b3d02053453a903a6b2f77b59d315f"
+    },
+    {
+      "path": "comparison_fine_065_L10/trajectories.tar.gz",
+      "sha": "0abe925ca1312108260acca4d5e2556efbff616c"
+    },
+    {
+      "path": "comparison_fine_065_P03R10/manifest.json",
+      "sha": "08341879f3cf7b935f5d8f1d379f06e4e1c0b1ee"
+    },
+    {
+      "path": "comparison_fine_065_P03R10/summary.csv",
+      "sha": "b3c60efc299b25540eb132b96725b6dfb588ddbe"
+    },
+    {
+      "path": "comparison_fine_065_P03R10/trajectories.tar.gz",
+      "sha": "88daaa84b0a73a5984a01af4a53022c5a41d200b"
+    },
+    {
+      "path": "comparison_fine_055_P10R10/manifest.json",
+      "sha": "c218f371ae390f990c0ee3bdc9c0ce9b81d5ea13"
+    },
+    {
+      "path": "comparison_fine_055_P10R10/summary.csv",
+      "sha": "27d23ffba00851c3a9e4f9aeffe9e12935acc9aa"
+    },
+    {
+      "path": "comparison_fine_055_P10R10/trajectories.tar.gz",
+      "sha": "0e6d74c725b403e97e4c561e2c631e83ea5181cb"
+    },
+    {
+      "path": "comparison_fine_055_L10/manifest.json",
+      "sha": "f257c643d83df3b745b32dcd00b68b8f285d0c88"
+    },
+    {
+      "path": "comparison_fine_055_L10/summary.csv",
+      "sha": "7f1aeeed5f221bab381bc66b3ff85daa0b95e314"
+    },
+    {
+      "path": "comparison_fine_055_L10/trajectories.tar.gz",
+      "sha": "8d8b56f4432c84eaba4a4a67a3fa2a0f3a4af29e"
+    }
+  ]
+}
