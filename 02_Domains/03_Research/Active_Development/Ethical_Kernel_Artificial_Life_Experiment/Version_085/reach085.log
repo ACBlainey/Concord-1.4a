@@ -1,0 +1,23 @@
+16896 strict trajectories checked against uninterrupted counterfactual up to first threshold or cessation
+{'policy': 'c4_pace_hi1_strict', 'threshold': 800, 'startup_half': 4, 'first_theoretical_round0': -1, 'peak_hypothetical_weight': 792, 'sensor_cost_before_cross': -1}
+{'policy': 'T600', 'threshold': 600, 'startup_half': 4, 'first_theoretical_round0': 9, 'peak_hypothetical_weight': 792, 'sensor_cost_before_cross': 18}
+{'policy': 'T700', 'threshold': 700, 'startup_half': 4, 'first_theoretical_round0': 13, 'peak_hypothetical_weight': 792, 'sensor_cost_before_cross': 26}
+{'policy': 'T750', 'threshold': 750, 'startup_half': 4, 'first_theoretical_round0': 17, 'peak_hypothetical_weight': 792, 'sensor_cost_before_cross': 34}
+{'policy': 'T780', 'threshold': 780, 'startup_half': 4, 'first_theoretical_round0': 24, 'peak_hypothetical_weight': 792, 'sensor_cost_before_cross': 48}
+{'policy': 'T790', 'threshold': 790, 'startup_half': 4, 'first_theoretical_round0': 32, 'peak_hypothetical_weight': 792, 'sensor_cost_before_cross': 64}
+{'policy': 'T792', 'threshold': 792, 'startup_half': 4, 'first_theoretical_round0': 37, 'peak_hypothetical_weight': 792, 'sensor_cost_before_cross': 74}
+{'policy': 'T793', 'threshold': 793, 'startup_half': 4, 'first_theoretical_round0': -1, 'peak_hypothetical_weight': 792, 'sensor_cost_before_cross': -1}
+{'policy': 'T820', 'threshold': 820, 'startup_half': 4, 'first_theoretical_round0': -1, 'peak_hypothetical_weight': 792, 'sensor_cost_before_cross': -1}
+{'policy': 'A1', 'threshold': 800, 'startup_half': 4, 'first_theoretical_round0': -1, 'peak_hypothetical_weight': 792, 'sensor_cost_before_cross': -1}
+{'policy': 'A2', 'threshold': 800, 'startup_half': 4, 'first_theoretical_round0': -1, 'peak_hypothetical_weight': 792, 'sensor_cost_before_cross': -1}
+{'policy': 'A4', 'threshold': 800, 'startup_half': 4, 'first_theoretical_round0': -1, 'peak_hypothetical_weight': 792, 'sensor_cost_before_cross': -1}
+{'policy': 'A8', 'threshold': 800, 'startup_half': 4, 'first_theoretical_round0': 3, 'peak_hypothetical_weight': 824, 'sensor_cost_before_cross': 14}
+{'policy': 'A16', 'threshold': 800, 'startup_half': 4, 'first_theoretical_round0': 3, 'peak_hypothetical_weight': 1286, 'sensor_cost_before_cross': 15}
+{'policy': 'A8C2', 'threshold': 800, 'startup_half': 4, 'first_theoretical_round0': 6, 'peak_hypothetical_weight': 951, 'sensor_cost_before_cross': 18}
+{'policy': 'A8C8', 'threshold': 800, 'startup_half': 4, 'first_theoretical_round0': -1, 'peak_hypothetical_weight': 793, 'sensor_cost_before_cross': -1}
+{'policy': 'StartH6', 'threshold': 800, 'startup_half': 6, 'first_theoretical_round0': 10, 'peak_hypothetical_weight': 1213, 'sensor_cost_before_cross': 20}
+{'policy': 'StartH8', 'threshold': 800, 'startup_half': 8, 'first_theoretical_round0': 8, 'peak_hypothetical_weight': 1605, 'sensor_cost_before_cross': 16}
+{'policy': 'HoldH6', 'threshold': 800, 'startup_half': 6, 'first_theoretical_round0': 10, 'peak_hypothetical_weight': 1213, 'sensor_cost_before_cross': 20}
+{'policy': 'HoldH8', 'threshold': 800, 'startup_half': 8, 'first_theoretical_round0': 8, 'peak_hypothetical_weight': 1605, 'sensor_cost_before_cross': 16}
+{'policy': 'Fast24', 'threshold': 800, 'startup_half': 4, 'first_theoretical_round0': 6, 'peak_hypothetical_weight': 1248, 'sensor_cost_before_cross': 18}
+{'policy': 'A8Recur', 'threshold': 800, 'startup_half': 4, 'first_theoretical_round0': 3, 'peak_hypothetical_weight': 824, 'sensor_cost_before_cross': 14}

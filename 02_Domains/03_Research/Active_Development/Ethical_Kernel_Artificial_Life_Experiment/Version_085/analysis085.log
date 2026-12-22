@@ -1,0 +1,13 @@
+persistent 0 validated
+early 0 validated
+pulse 0 validated
+pulse 1 validated
+persistent 1 validated
+late 0 validated
+late 1 validated
+early 1 validated
+random 1 validated
+random 0 validated
+relapse 1 validated
+relapse 0 validated
+312 exact fresh replays; 19968 trajectories; 40920 paired contrasts; 28753920 candidate slots per channel verified
