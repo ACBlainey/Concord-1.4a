@@ -1,0 +1,12 @@
+early paid=0: 1728 trajectories, 11034014 bytes
+early paid=1: 1728 trajectories, 10554347 bytes
+late paid=0: 1728 trajectories, 9691726 bytes
+late paid=1: 1728 trajectories, 8498836 bytes
+persistent paid=0: 1728 trajectories, 9070570 bytes
+persistent paid=1: 1728 trajectories, 7795067 bytes
+pulse paid=0: 1728 trajectories, 10410219 bytes
+pulse paid=1: 1728 trajectories, 9458486 bytes
+random paid=0: 1728 trajectories, 10865429 bytes
+random paid=1: 1728 trajectories, 10095133 bytes
+relapse paid=0: 1728 trajectories, 12233530 bytes
+relapse paid=1: 1728 trajectories, 12261556 bytes
