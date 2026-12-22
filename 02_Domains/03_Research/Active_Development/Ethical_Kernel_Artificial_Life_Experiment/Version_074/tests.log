@@ -1,0 +1,15 @@
+test_aid_accounting (test_model074.TestModel.test_aid_accounting) ... ok
+test_audit_funding (test_model074.TestModel.test_audit_funding) ... ok
+test_custody (test_model074.TestModel.test_custody) ... ok
+test_expensive_admin (test_model074.TestModel.test_expensive_admin) ... ok
+test_high_care (test_model074.TestModel.test_high_care) ... ok
+test_interception (test_model074.TestModel.test_interception) ... ok
+test_no_institution_cost_none (test_model074.TestModel.test_no_institution_cost_none) ... ok
+test_no_theft_truth (test_model074.TestModel.test_no_theft_truth) ... ok
+test_pool_floor (test_model074.TestModel.test_pool_floor) ... ok
+test_replay (test_model074.TestModel.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.115s
+
+OK

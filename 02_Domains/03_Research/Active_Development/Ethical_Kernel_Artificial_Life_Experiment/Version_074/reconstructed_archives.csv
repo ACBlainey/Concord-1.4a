@@ -1,0 +1,4 @@
+file,bytes,sha256,parts
+results_D16.npz,9165001,558a194ce3208ecf666ebae6bd87bef2566f7f04aee02bec5e1047a1c89a62a8,results_D16.npz.part-aa;results_D16.npz.part-ab;results_D16.npz.part-ac
+results_D2.npz,8765674,6ec5f9a599e571d8b2870362e3bf1b130f6c6ab564fbf7c75034d7f5e499a863,results_D2.npz.part-aa;results_D2.npz.part-ab;results_D2.npz.part-ac
+results_D8.npz,9292234,f1340568ed89835a3532a488ff33826d9f9af32ffd87d26fd471b62df4137982,results_D8.npz.part-aa;results_D8.npz.part-ab;results_D8.npz.part-ac
