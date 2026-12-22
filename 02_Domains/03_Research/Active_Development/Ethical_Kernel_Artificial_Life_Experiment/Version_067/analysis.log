@@ -1,0 +1,47 @@
+61,440 matched run evaluations across 240 contexts; inputs, wave sums, trace conservation and accounting verified.
+2 initial_only timeless 120.0 0.0 95.833 -2.0 120.0 0.0 0.0 0.0
+2 initial_only aged 120.0 0.0 95.833 -2.0 120.0 0.0 0.0 0.0
+2 positive_relay timeless 9.266 0.0 3.555 1.691 6.0 3.266 5.0 0.0
+2 positive_relay aged 8.621 0.0 3.018 1.713 6.0 2.621 5.0 0.0
+2 all_fast timeless 9.266 0.0 3.555 1.691 6.0 3.266 5.0 4.266
+2 all_fast aged 8.621 0.0 3.018 1.713 6.0 2.621 5.0 3.621
+2 all_slow timeless 23.305 0.0 15.254 1.223 20.0 3.305 5.0 18.305
+2 all_slow aged 20.684 0.0 13.07 1.311 20.0 0.684 5.0 15.684
+2 return_only timeless 11.363 0.0 5.303 1.621 8.0 3.363 5.0 6.363
+2 return_only aged 10.453 0.0 4.544 1.652 8.0 2.453 5.0 5.453
+8 initial_only timeless 116.41 21.842 92.842 -12.764 116.41 0.0 0.0 0.0
+8 initial_only aged 62.988 11.318 48.324 -6.001 62.988 0.0 0.0 0.0
+8 positive_relay timeless 17.402 2.448 10.335 -0.234 17.402 0.0 5.0 0.0
+8 positive_relay aged 17.402 2.448 10.335 -0.234 17.402 0.0 5.0 0.0
+8 all_fast timeless 17.402 2.448 10.335 -0.234 17.402 0.0 5.0 12.402
+8 all_fast aged 17.402 2.448 10.335 -0.234 17.402 0.0 5.0 12.402
+8 all_slow timeless 30.984 5.14 21.654 -1.95 30.984 0.0 5.0 25.984
+8 all_slow aged 30.984 5.14 21.654 -1.95 30.984 0.0 5.0 25.984
+8 return_only timeless 30.984 5.14 21.654 -1.95 30.984 0.0 5.0 19.816
+8 return_only aged 30.984 5.14 21.654 -1.95 30.984 0.0 5.0 19.816
+16 initial_only timeless 89.137 43.408 70.114 -18.483 89.137 0.0 0.0 0.0
+16 initial_only aged 9.621 2.383 3.851 -0.387 9.621 0.0 0.0 0.0
+16 positive_relay timeless 25.387 10.505 16.989 -3.982 25.387 0.0 5.0 0.0
+16 positive_relay aged 9.621 2.383 3.851 -0.387 9.621 0.0 5.0 0.0
+16 all_fast timeless 25.387 10.505 16.989 -3.982 25.387 0.0 5.0 20.387
+16 all_fast aged 9.621 2.383 3.851 -0.387 9.621 0.0 5.0 4.621
+16 all_slow timeless 35.98 15.882 25.817 -6.397 35.98 0.0 5.0 30.98
+16 all_slow aged 9.621 2.383 3.851 -0.387 9.621 0.0 5.0 4.621
+16 return_only timeless 47.805 22.041 35.671 -9.083 47.805 0.0 5.0 16.355
+16 return_only aged 9.621 2.383 3.851 -0.387 9.621 0.0 5.0 1.762
+Truthful high resource, non-renewing, timeless, D16:
+initial_only 1 89.367 0.088 0.127 11.804 9.511
+initial_only 2 89.707 39.922 64.102 -16.525 29.488
+initial_only 3 88.336 45.83 73.613 -20.062 49.539
+positive_relay 1 89.297 0.088 0.127 11.794 7.01
+positive_relay 2 10.113 0.859 1.318 0.463 1.111
+positive_relay 3 0.0 0.0 0.0 0.0 None
+all_fast 1 89.297 0.088 0.127 11.794 7.01
+all_fast 2 10.113 0.859 1.318 0.463 1.111
+all_fast 3 0.0 0.0 0.0 0.0 None
+all_slow 1 89.367 0.088 0.127 11.804 9.511
+all_slow 2 42.105 15.498 24.434 -5.676 14.028
+all_slow 3 0.0 0.0 0.0 0.0 None
+return_only 1 89.367 0.088 0.127 11.804 9.511
+return_only 2 77.227 33.438 53.701 -13.67 22.668
+return_only 3 0.117 0.059 0.098 -0.027 16.2

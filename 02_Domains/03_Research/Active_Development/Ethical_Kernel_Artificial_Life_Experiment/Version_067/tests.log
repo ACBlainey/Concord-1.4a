@@ -1,0 +1,16 @@
+test_aging (test_rush067.Tests.test_aging) ... ok
+test_cost_distance (test_rush067.Tests.test_cost_distance) ... ok
+test_empty_negative_only (test_rush067.Tests.test_empty_negative_only) ... ok
+test_false_negative (test_rush067.Tests.test_false_negative) ... ok
+test_near_no_death (test_rush067.Tests.test_near_no_death) ... ok
+test_random_input_pairing (test_rush067.Tests.test_random_input_pairing) ... ok
+test_rapid_feedback_latency (test_rush067.Tests.test_rapid_feedback_latency) ... ok
+test_renewal (test_rush067.Tests.test_renewal) ... ok
+test_return_reporting (test_rush067.Tests.test_return_reporting) ... ok
+test_true_large_feedback (test_rush067.Tests.test_true_large_feedback) ... ok
+test_truth_gate (test_rush067.Tests.test_truth_gate) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.015s
+
+OK

@@ -1,0 +1,16 @@
+30,720 supplemental paired runs across 120 contexts; exact match to main input signatures, wave and trace checks passed.
+2 initial_only 120.0 0.0 -4.0 0.0 0.0
+2 positive_relay 120.0 0.0 -4.0 0.0 0.0
+2 all_fast 6.0 0.0 -0.2 0.0 6.0
+2 all_slow 20.0 0.0 -0.667 0.0 20.0
+2 return_only 8.0 0.0 -0.267 0.0 8.0
+8 initial_only 116.41 22.728 -14.734 0.0 0.0
+8 positive_relay 116.41 22.728 -14.734 0.0 0.0
+8 all_fast 17.402 3.333 -2.204 0.0 17.402
+8 all_slow 30.984 6.025 -3.919 0.0 30.984
+8 return_only 31.125 6.064 -3.936 0.0 23.848
+16 initial_only 89.137 45.96 -20.293 0.0 0.0
+16 positive_relay 89.137 45.96 -20.293 0.0 0.0
+16 all_fast 25.387 13.057 -5.793 0.0 25.387
+16 all_slow 35.98 18.434 -8.207 0.0 35.98
+16 return_only 49.188 25.319 -11.208 0.0 18.805
