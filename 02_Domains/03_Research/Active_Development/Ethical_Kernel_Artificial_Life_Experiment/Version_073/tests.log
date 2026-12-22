@@ -1,0 +1,16 @@
+test_aid_no_harm_to_donor_floor (test_model073.Test.test_aid_no_harm_to_donor_floor) ... ok
+test_binding_donor_floor (test_model073.Test.test_binding_donor_floor) ... ok
+test_determinism (test_model073.Test.test_determinism) ... ok
+test_equivalence_nonbinding (test_model073.Test.test_equivalence_nonbinding) ... ok
+test_grant_not_theft (test_model073.Test.test_grant_not_theft) ... ok
+test_no_need (test_model073.Test.test_no_need) ... ok
+test_only_needy_steal (test_model073.Test.test_only_needy_steal) ... ok
+test_paired_opportunities (test_model073.Test.test_paired_opportunities) ... ok
+test_pool_below_floor (test_model073.Test.test_pool_below_floor) ... ok
+test_pool_cap (test_model073.Test.test_pool_cap) ... ok
+test_pool_floor_and_no_resurrection (test_model073.Test.test_pool_floor_and_no_resurrection) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.081s
+
+OK
