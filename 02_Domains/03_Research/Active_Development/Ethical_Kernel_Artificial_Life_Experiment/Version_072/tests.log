@@ -1,0 +1,17 @@
+test_determinism (test_model072.Test.test_determinism) ... ok
+test_estate_no_resurrection (test_model072.Test.test_estate_no_resurrection) ... ok
+test_lie_private_gain (test_model072.Test.test_lie_private_gain) ... ok
+test_no_theft_no_lie_control (test_model072.Test.test_no_theft_no_lie_control) ... ok
+test_outcome_false_flag (test_model072.Test.test_outcome_false_flag) ... ok
+test_precise_refund (test_model072.Test.test_precise_refund) ... ok
+test_suspension_bounded (test_model072.Test.test_suspension_bounded) ... ok
+test_theft_refund (test_model072.Test.test_theft_refund) ... ok
+test_theft_transfer (test_model072.Test.test_theft_transfer) ... ok
+test_truth_negative (test_model072.Test.test_truth_negative) ... ok
+test_truth_stale_not_lie (test_model072.Test.test_truth_stale_not_lie) ... ok
+test_unfunded_audit (test_model072.Test.test_unfunded_audit) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.039s
+
+OK
