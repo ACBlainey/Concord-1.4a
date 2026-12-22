@@ -1,0 +1,19 @@
+test_ban (test_model076.TestModel.test_ban) ... ok
+test_banned (test_model076.TestModel.test_banned) ... ok
+test_consent (test_model076.TestModel.test_consent) ... ok
+test_guarded (test_model076.TestModel.test_guarded) ... ok
+test_guarded_refusal (test_model076.TestModel.test_guarded_refusal) ... ok
+test_lapses (test_model076.TestModel.test_lapses) ... ok
+test_low (test_model076.TestModel.test_low) ... ok
+test_maintenance (test_model076.TestModel.test_maintenance) ... ok
+test_override (test_model076.TestModel.test_override) ... ok
+test_replay (test_model076.TestModel.test_replay) ... ok
+test_residual_risk_authored (test_model076.TestModel.test_residual_risk_authored) ... ok
+test_risk_off (test_model076.TestModel.test_risk_off) ... ok
+test_safeguards (test_model076.TestModel.test_safeguards) ... ok
+test_tolerances (test_model076.TestModel.test_tolerances) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.101s
+
+OK
