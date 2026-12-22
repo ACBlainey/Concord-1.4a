@@ -1,0 +1,9 @@
+file,bytes,sha256,ordered_parts
+raw_early_0.npz,4708898,2822b43bcb694d146042939816040d23eb61339e4f9bfa00bca41504a0cc82e8,raw_early_0.npz.part-00;raw_early_0.npz.part-01
+raw_early_1.npz,4371576,69efaf933e2a5aaf6782b6891d6f85488d2fd7138a389ce76017f2b68ab42710,raw_early_1.npz.part-00;raw_early_1.npz.part-01
+raw_late_0.npz,4378678,d6b3426ef8d7146ae3dbc4b5fbf322cafa698b57b98c75f3ea9f6e85657343c8,raw_late_0.npz.part-00;raw_late_0.npz.part-01
+raw_late_1.npz,4279286,3849c811d976509ee1374cd3baeb197c7fc77f1f8a08819692841aeaa5e6e3ca,raw_late_1.npz.part-00;raw_late_1.npz.part-01
+raw_persistent_0.npz,4375263,18491411c325e187f55535b28d71e877d37d192b76c81842d59891f6658c5648,raw_persistent_0.npz.part-00;raw_persistent_0.npz.part-01
+raw_persistent_1.npz,4285274,739ceb4dd5e2ab86bf90cb0df0ebe76e22c2383cdb33be046cc32cf4e18cf9f9,raw_persistent_1.npz.part-00;raw_persistent_1.npz.part-01
+raw_pulse_0.npz,4595137,262e4c7bd5472e38e0f80a33e801326e8e84d6dc52315f11b57e2ce97d5ef1f1,raw_pulse_0.npz.part-00;raw_pulse_0.npz.part-01
+raw_pulse_1.npz,4358352,99f539e013789439e64f0f87197895f23a448845d4c432721da6cdefb5118ceb,raw_pulse_1.npz.part-00;raw_pulse_1.npz.part-01

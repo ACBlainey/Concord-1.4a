@@ -1,0 +1,9 @@
+regime,paid,max_survival,max_wealth,max_net,pareto
+early,0,probe15,probe15,probe15,probe0;probe0.5;probe1;probe7.5;probe10;probe15;adaptive_1_15_1;adaptive_1_15_2;adaptive_1_30_1;adaptive_1_30_2;adaptive_3_15_1;adaptive_3_15_2;adaptive_3_30_1;adaptive_3_30_2
+early,1,adaptive_3_30_1,probe100,adaptive_1_30_1,probe0;probe0.5;probe1;probe2;probe3;probe5;probe7.5;probe10;adaptive_1_15_1;adaptive_1_30_1;adaptive_1_30_2;adaptive_3_15_1;adaptive_3_30_1;adaptive_3_30_2
+late,0,adaptive_3_30_1,probe30,adaptive_1_30_1,probe0;probe0.5;probe1;probe2;adaptive_1_15_1;adaptive_1_15_2;adaptive_1_30_1;adaptive_1_30_2;adaptive_3_30_1
+late,1,probe30,probe100,probe0,probe0;probe0.5;probe1;probe2;probe3;probe10;probe15;probe30;adaptive_1_15_1;adaptive_1_15_2;adaptive_1_30_1;adaptive_1_30_2;adaptive_3_30_1
+persistent,0,adaptive_1_30_1,probe15,probe0,probe0;probe0.5;probe1;probe2;adaptive_1_15_1;adaptive_1_15_2;adaptive_1_30_1;adaptive_1_30_2
+persistent,1,probe30,probe30,probe0,probe0;probe0.5;probe1;probe2;probe3;probe10;probe15;probe30;adaptive_1_15_1;adaptive_1_15_2;adaptive_1_30_1;adaptive_1_30_2;adaptive_3_30_1
+pulse,0,adaptive_3_30_1,probe15,adaptive_3_30_1,probe0;probe0.5;probe1;probe2;probe5;probe7.5;probe10;adaptive_1_15_1;adaptive_1_15_2;adaptive_1_30_1;adaptive_1_30_2;adaptive_3_15_1;adaptive_3_30_1
+pulse,1,probe15,probe100,adaptive_1_30_1,probe0;probe0.5;probe1;probe2;probe3;probe10;probe15;adaptive_1_15_1;adaptive_1_30_1;adaptive_1_30_2;adaptive_3_15_1;adaptive_3_30_1;adaptive_3_30_2

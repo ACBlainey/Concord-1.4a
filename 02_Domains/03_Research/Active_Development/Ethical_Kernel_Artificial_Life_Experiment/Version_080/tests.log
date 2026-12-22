@@ -1,0 +1,13 @@
+test_expiry (test_model080.Tests.test_expiry) ... ok
+test_future_independent (test_model080.Tests.test_future_independent) ... ok
+test_no_override (test_model080.Tests.test_no_override) ... ok
+test_parent (test_model080.Tests.test_parent) ... ok
+test_replay (test_model080.Tests.test_replay) ... ok
+test_same_round (test_model080.Tests.test_same_round) ... ok
+test_timing (test_model080.Tests.test_timing) ... ok
+test_two_hit_reset (test_model080.Tests.test_two_hit_reset) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.101s
+
+OK
