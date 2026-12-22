@@ -1,0 +1,14 @@
+test_contribution_positive (test_model069.TestModel.test_contribution_positive) ... ok
+test_deterministic (test_model069.TestModel.test_deterministic) ... ok
+test_empty_no_report (test_model069.TestModel.test_empty_no_report) ... ok
+test_fee_once (test_model069.TestModel.test_fee_once) ... ok
+test_matched_inputs (test_model069.TestModel.test_matched_inputs) ... ok
+test_no_credit (test_model069.TestModel.test_no_credit) ... ok
+test_scout_false_negative (test_model069.TestModel.test_scout_false_negative) ... ok
+test_verified_empty (test_model069.TestModel.test_verified_empty) ... ok
+test_wealth_and_death (test_model069.TestModel.test_wealth_and_death) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.053s
+
+OK
