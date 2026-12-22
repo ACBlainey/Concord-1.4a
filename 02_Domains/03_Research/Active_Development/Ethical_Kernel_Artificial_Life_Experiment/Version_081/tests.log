@@ -1,0 +1,13 @@
+test_bridge (test_model081.Tests.test_bridge) ... ok
+test_calibration (test_model081.Tests.test_calibration) ... ok
+test_fixed_sensor_sham_same_cost (test_model081.Tests.test_fixed_sensor_sham_same_cost) ... ok
+test_funding (test_model081.Tests.test_funding) ... ok
+test_no_alive (test_model081.Tests.test_no_alive) ... ok
+test_no_same_round_leak (test_model081.Tests.test_no_same_round_leak) ... ok
+test_reserve (test_model081.Tests.test_reserve) ... ok
+test_trigger_future_only (test_model081.Tests.test_trigger_future_only) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.158s
+
+OK
