@@ -1,0 +1,5 @@
+file,bytes,sha256,parts
+results_D16_stress.npz,11170886,03a0965fbf1ef0f5afadba3117cbf9462c4abc6bf3fc51b241a81604a36792f1,results_D16_stress.npz.part-aa;results_D16_stress.npz.part-ab;results_D16_stress.npz.part-ac;results_D16_stress.npz.part-ad
+results_D2_stress.npz,13434451,46c5fefde39d0723d60474f2998aedf3bc60ca88a51919067fcd2ed013de9afc,results_D2_stress.npz.part-aa;results_D2_stress.npz.part-ab;results_D2_stress.npz.part-ac;results_D2_stress.npz.part-ad
+results_D8_clear.npz,11999101,e74592f5a698d99b9dba0386616f7e4c35c0e4857531ea60d9dca00beb1625c9,results_D8_clear.npz.part-aa;results_D8_clear.npz.part-ab;results_D8_clear.npz.part-ac;results_D8_clear.npz.part-ad
+results_D8_stress.npz,13901101,5939b9c6414d25ed57047bde535795f060596e1c362f282054cf2996908b98b5,results_D8_stress.npz.part-aa;results_D8_stress.npz.part-ab;results_D8_stress.npz.part-ac;results_D8_stress.npz.part-ad;results_D8_stress.npz.part-ae

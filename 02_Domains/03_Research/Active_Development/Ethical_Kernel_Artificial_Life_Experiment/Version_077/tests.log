@@ -1,0 +1,18 @@
+test_abstract_override (test_model077.TestModel.test_abstract_override) ... ok
+test_actual_execution (test_model077.TestModel.test_actual_execution) ... ok
+test_augment (test_model077.TestModel.test_augment) ... ok
+test_breadth1 (test_model077.TestModel.test_breadth1) ... ok
+test_brute_force (test_model077.TestModel.test_brute_force) ... ok
+test_free (test_model077.TestModel.test_free) ... ok
+test_full_permutation (test_model077.TestModel.test_full_permutation) ... ok
+test_no_budget (test_model077.TestModel.test_no_budget) ... ok
+test_no_future_draws (test_model077.TestModel.test_no_future_draws) ... ok
+test_no_override (test_model077.TestModel.test_no_override) ... ok
+test_no_willing (test_model077.TestModel.test_no_willing) ... ok
+test_paid (test_model077.TestModel.test_paid) ... ok
+test_replay (test_model077.TestModel.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.213s
+
+OK
