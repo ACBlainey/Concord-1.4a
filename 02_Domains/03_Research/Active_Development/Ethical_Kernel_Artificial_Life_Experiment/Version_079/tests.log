@@ -1,0 +1,10 @@
+test_consent (test_model079.TestDial.test_consent) ... ok
+test_extremes (test_model079.TestDial.test_extremes) ... ok
+test_future_independence (test_model079.TestDial.test_future_independence) ... ok
+test_micro_dial (test_model079.TestDial.test_micro_dial) ... ok
+test_replay (test_model079.TestDial.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.151s
+
+OK

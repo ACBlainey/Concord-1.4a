@@ -1,0 +1,7 @@
+regime,paid,max_survival_rate,max_wealth_rate,first_supported_survival_gain,detection_min90,detection_min95,trigger_prior_min90,trigger_prior_min95,trigger_closed_min90,trigger_closed_min95
+early,0,10,20,0.1,2,3,,,,
+early,1,12.5,100,0.1,3,3,,,,
+late,0,7.5,20,0.1,,,,,,
+late,1,20,50,0.1,,,,,,
+persistent,0,7.5,12.5,0.1,,,,,,
+persistent,1,20,50,0.1,,,,,,

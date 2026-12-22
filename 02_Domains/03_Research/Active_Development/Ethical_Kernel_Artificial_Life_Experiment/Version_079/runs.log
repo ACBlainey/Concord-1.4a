@@ -1,0 +1,6 @@
+early paid=0: 1920 trajectories, 5103398 bytes
+early paid=1: 1920 trajectories, 4718875 bytes
+late paid=0: 1920 trajectories, 4810451 bytes
+late paid=1: 1920 trajectories, 4651689 bytes
+persistent paid=0: 1920 trajectories, 4805310 bytes
+persistent paid=1: 1920 trajectories, 4659239 bytes
