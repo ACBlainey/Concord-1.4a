@@ -1,0 +1,6 @@
+D2_stress: 2304 trajectories, 110592 rounds, 6317867 bytes
+D8_stress: 2304 trajectories, 110592 rounds, 6578566 bytes
+D16_stress: 2304 trajectories, 110592 rounds, 5146652 bytes
+D8_clear: 2304 trajectories, 110592 rounds, 5199678 bytes
+drift_shock: 2304 trajectories, 110592 rounds, 5911385 bytes
+distance_shock: 2304 trajectories, 110592 rounds, 6821024 bytes

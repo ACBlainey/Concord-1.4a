@@ -1,0 +1,19 @@
+test_cold_start (test_model075.TestModel.test_cold_start) ... ok
+test_confirmation_expires (test_model075.TestModel.test_confirmation_expires) ... ok
+test_floors (test_model075.TestModel.test_floors) ... ok
+test_high_risk (test_model075.TestModel.test_high_risk) ... ok
+test_insufficient_evidence (test_model075.TestModel.test_insufficient_evidence) ... ok
+test_low_risk (test_model075.TestModel.test_low_risk) ... ok
+test_no_future (test_model075.TestModel.test_no_future) ... ok
+test_production_window (test_model075.TestModel.test_production_window) ... ok
+test_recovery (test_model075.TestModel.test_recovery) ... ok
+test_replay (test_model075.TestModel.test_replay) ... ok
+test_schedule (test_model075.TestModel.test_schedule) ... ok
+test_shift (test_model075.TestModel.test_shift) ... ok
+test_shortfall (test_model075.TestModel.test_shortfall) ... ok
+test_two_confirmations (test_model075.TestModel.test_two_confirmations) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.087s
+
+OK
