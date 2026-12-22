@@ -1,0 +1,15 @@
+test_capacity_and_first_pass (test_model070.Test.test_capacity_and_first_pass) ... ok
+test_deterministic (test_model070.Test.test_deterministic) ... ok
+test_exact_birth (test_model070.Test.test_exact_birth) ... ok
+test_full_transfer (test_model070.Test.test_full_transfer) ... ok
+test_initial_prefix_independent_of_transmission (test_model070.Test.test_initial_prefix_independent_of_transmission) ... ok
+test_limited_transfer (test_model070.Test.test_limited_transfer) ... ok
+test_matched_opportunities (test_model070.Test.test_matched_opportunities) ... ok
+test_no_costless_birth (test_model070.Test.test_no_costless_birth) ... ok
+test_second_child (test_model070.Test.test_second_child) ... ok
+test_wealth_locked_without_children (test_model070.Test.test_wealth_locked_without_children) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.049s
+
+OK
