@@ -1,0 +1,6 @@
+file,bytes,sha256,parts
+results_D16_recovery.npz,9714366,240cd26efdb941e627690fa0d87ffae83cabc9ff9e5f1ec3572668ac339e48e1,results_D16_recovery.npz.part-aa;results_D16_recovery.npz.part-ab;results_D16_recovery.npz.part-ac
+results_D16_stress.npz,9463758,88fcc1739a38ffd135238b4c1c6e9dfcaa690fd7b7f28e6b46b57f3d5c1db7c8,results_D16_stress.npz.part-aa;results_D16_stress.npz.part-ab;results_D16_stress.npz.part-ac
+results_D8_clear.npz,10356041,5be9df0838539b36364bb6f470e7b3cdafec4da7a8541ef7b63f8fa16258cd5d,results_D8_clear.npz.part-aa;results_D8_clear.npz.part-ab;results_D8_clear.npz.part-ac;results_D8_clear.npz.part-ad
+results_D8_stress.npz,12211230,d6a9611d3d7b64aafdf9c42474f85805dfae7ec50c3a0128f1ebf2d6832c998b,results_D8_stress.npz.part-aa;results_D8_stress.npz.part-ab;results_D8_stress.npz.part-ac;results_D8_stress.npz.part-ad
+results_distance_shock.npz,12066732,f478c7d6e9687120a943c89fe9c1b424437e17e9506caff29c1101b10faa06c3,results_distance_shock.npz.part-aa;results_distance_shock.npz.part-ab;results_distance_shock.npz.part-ac;results_distance_shock.npz.part-ad

@@ -1,0 +1,17 @@
+test_allowance (test_model078.TestModel.test_allowance) ... ok
+test_aware_preference (test_model078.TestModel.test_aware_preference) ... ok
+test_blind_cost (test_model078.TestModel.test_blind_cost) ... ok
+test_blind_no_pref_leak (test_model078.TestModel.test_blind_no_pref_leak) ... ok
+test_blind_respect (test_model078.TestModel.test_blind_respect) ... ok
+test_cold_start (test_model078.TestModel.test_cold_start) ... ok
+test_future_independence (test_model078.TestModel.test_future_independence) ... ok
+test_gate_exec (test_model078.TestModel.test_gate_exec) ... ok
+test_hard_gate (test_model078.TestModel.test_hard_gate) ... ok
+test_positive (test_model078.TestModel.test_positive) ... ok
+test_replay (test_model078.TestModel.test_replay) ... ok
+test_sampling (test_model078.TestModel.test_sampling) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.131s
+
+OK
