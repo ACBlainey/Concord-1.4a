@@ -1,0 +1,11 @@
+early 0 validated
+early 1 validated
+late 0 validated
+late 1 validated
+persistent 0 validated
+persistent 1 validated
+pulse 0 validated
+pulse 1 validated
+random 0 validated
+random 1 validated
+210 exact fresh replays; 19353600 actual trip and 19353600 independent sensor candidate slots verified; 13440 trajectories; 14508 paired contrasts
