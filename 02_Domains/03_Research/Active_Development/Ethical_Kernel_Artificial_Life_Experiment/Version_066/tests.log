@@ -1,0 +1,14 @@
+test_age_separation (test_expedition066.Tests.test_age_separation) ... ok
+test_carry (test_expedition066.Tests.test_carry) ... ok
+test_cost_and_quantity (test_expedition066.Tests.test_cost_and_quantity) ... ok
+test_expiry_boundary (test_expedition066.Tests.test_expiry_boundary) ... ok
+test_forecast_direction (test_expedition066.Tests.test_forecast_direction) ... ok
+test_perfect_no_turnover (test_expedition066.Tests.test_perfect_no_turnover) ... ok
+test_prefix_conservation (test_expedition066.Tests.test_prefix_conservation) ... ok
+test_recovery_loss (test_expedition066.Tests.test_recovery_loss) ... ok
+test_roundtrip_constraint (test_expedition066.Tests.test_roundtrip_constraint) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.005s
+
+OK
