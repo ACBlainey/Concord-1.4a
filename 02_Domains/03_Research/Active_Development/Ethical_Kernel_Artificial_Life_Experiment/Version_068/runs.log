@@ -1,0 +1,6 @@
+results_C0_L0.npz: 12288 matched runs, 577238 bytes
+results_C0_L8.npz: 12288 matched runs, 577240 bytes
+results_C240_L0.npz: 12288 matched runs, 645160 bytes
+results_C240_L8.npz: 12288 matched runs, 725439 bytes
+results_C1600_L0.npz: 12288 matched runs, 1481767 bytes
+results_C1600_L8.npz: 12288 matched runs, 1805473 bytes

@@ -1,0 +1,15 @@
+test_baseline_reference (test_rush068.Tests.test_baseline_reference) ... ok
+test_claim_timing (test_rush068.Tests.test_claim_timing) ... ok
+test_claims_active (test_rush068.Tests.test_claims_active) ... ok
+test_delay_and_reports (test_rush068.Tests.test_delay_and_reports) ... ok
+test_empty_site_verified (test_rush068.Tests.test_empty_site_verified) ... ok
+test_external_conservation (test_rush068.Tests.test_external_conservation) ... ok
+test_false_negative (test_rush068.Tests.test_false_negative) ... ok
+test_no_claims (test_rush068.Tests.test_no_claims) ... ok
+test_scout_not_oracle (test_rush068.Tests.test_scout_not_oracle) ... ok
+test_seed_match (test_rush068.Tests.test_seed_match) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.019s
+
+OK
