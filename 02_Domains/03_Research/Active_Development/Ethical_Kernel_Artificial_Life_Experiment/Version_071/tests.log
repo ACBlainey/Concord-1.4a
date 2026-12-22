@@ -1,0 +1,16 @@
+test_below_floor (test_model071.Test.test_below_floor) ... ok
+test_deterministic (test_model071.Test.test_deterministic) ... ok
+test_first_generation_newborn_match (test_model071.Test.test_first_generation_newborn_match) ... ok
+test_floor (test_model071.Test.test_floor) ... ok
+test_full (test_model071.Test.test_full) ... ok
+test_matched_opportunity (test_model071.Test.test_matched_opportunity) ... ok
+test_no_fund (test_model071.Test.test_no_fund) ... ok
+test_passive_no_scout (test_model071.Test.test_passive_no_scout) ... ok
+test_water_fill_tie_order (test_model071.Test.test_water_fill_tie_order) ... ok
+test_water_fill_uneven (test_model071.Test.test_water_fill_uneven) ... ok
+test_zero_population (test_model071.Test.test_zero_population) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.069s
+
+OK
