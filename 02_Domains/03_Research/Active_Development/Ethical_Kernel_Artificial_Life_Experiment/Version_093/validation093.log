@@ -1,0 +1,9 @@
+raw_async_c1.npz passed
+raw_async_c2.npz passed
+raw_partial_c1.npz passed
+raw_partial_c2.npz passed
+raw_sync_c1.npz passed
+raw_sync_c2.npz passed
+raw_shared_fallback_c1.npz passed
+raw_shared_fallback_c2.npz passed
+9216 complete ledgers; independent scalar exact 256
