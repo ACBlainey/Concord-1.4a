@@ -1,0 +1,25 @@
+raw_m5_p0_d0.npz passed
+raw_m5_p0_d1.npz passed
+raw_m5_p0_d2.npz passed
+raw_m5_p0_d4.npz passed
+raw_m5_p1_d0.npz passed
+raw_m5_p1_d1.npz passed
+raw_m5_p1_d2.npz passed
+raw_m5_p1_d4.npz passed
+raw_m5_p2_d0.npz passed
+raw_m5_p2_d1.npz passed
+raw_m5_p2_d2.npz passed
+raw_m5_p2_d4.npz passed
+raw_m9_p0_d0.npz passed
+raw_m9_p0_d1.npz passed
+raw_m9_p0_d2.npz passed
+raw_m9_p0_d4.npz passed
+raw_m9_p1_d0.npz passed
+raw_m9_p1_d1.npz passed
+raw_m9_p1_d2.npz passed
+raw_m9_p1_d4.npz passed
+raw_m9_p2_d0.npz passed
+raw_m9_p2_d1.npz passed
+raw_m9_p2_d2.npz passed
+raw_m9_p2_d4.npz passed
+Audited 12096 trajectories; independent scalar matches 336 d0 exact pairs 432
