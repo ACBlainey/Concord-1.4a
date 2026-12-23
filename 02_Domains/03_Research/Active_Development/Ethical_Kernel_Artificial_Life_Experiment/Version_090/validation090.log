@@ -1,0 +1,20 @@
+15 parent tape bridges, six independent arrays each; reference exact.
+raw_i3_e0_c12.npz passed
+raw_i3_e0_c24.npz passed
+raw_i3_e0_c6.npz passed
+raw_i3_e1_c12.npz passed
+raw_i3_e1_c24.npz passed
+raw_i3_e1_c6.npz passed
+raw_i3_e2_c12.npz passed
+raw_i3_e2_c24.npz passed
+raw_i3_e2_c6.npz passed
+raw_i4_e0_c12.npz passed
+raw_i4_e0_c24.npz passed
+raw_i4_e0_c6.npz passed
+raw_i4_e1_c12.npz passed
+raw_i4_e1_c24.npz passed
+raw_i4_e1_c6.npz passed
+raw_i4_e2_c12.npz passed
+raw_i4_e2_c24.npz passed
+raw_i4_e2_c6.npz passed
+Full ledger checks 12960 independent scalar exact 360 e0 pairs 432
