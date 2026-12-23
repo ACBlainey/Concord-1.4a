@@ -1,0 +1,25 @@
+raw_fixed_stress_q0_L12.npz passed
+raw_fixed_stress_q0_L4.npz passed
+raw_fixed_stress_q1_L12.npz passed
+raw_fixed_stress_q1_L4.npz passed
+raw_fixed_stress_q2_L12.npz passed
+raw_fixed_stress_q2_L4.npz passed
+raw_fixed_stress_q3_L12.npz passed
+raw_fixed_stress_q3_L4.npz passed
+raw_rotating_buffered_q0_L12.npz passed
+raw_rotating_buffered_q0_L4.npz passed
+raw_rotating_buffered_q1_L12.npz passed
+raw_rotating_buffered_q1_L4.npz passed
+raw_rotating_buffered_q2_L12.npz passed
+raw_rotating_buffered_q2_L4.npz passed
+raw_rotating_buffered_q3_L12.npz passed
+raw_rotating_buffered_q3_L4.npz passed
+raw_rotating_stress_q0_L12.npz passed
+raw_rotating_stress_q0_L4.npz passed
+raw_rotating_stress_q1_L12.npz passed
+raw_rotating_stress_q1_L4.npz passed
+raw_rotating_stress_q2_L12.npz passed
+raw_rotating_stress_q2_L4.npz passed
+raw_rotating_stress_q3_L12.npz passed
+raw_rotating_stress_q3_L4.npz passed
+Complete ledgers 12096 independent scalar exact 336
