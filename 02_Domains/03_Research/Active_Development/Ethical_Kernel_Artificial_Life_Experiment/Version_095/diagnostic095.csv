@@ -1,0 +1,7 @@
+contrast,split,metric,delta,low95,high95,n
+async dedicated2_independent2 minus independent4,discovery,survival,-2.587890625,-4.541015625,-0.537109375,32
+async dedicated2_independent2 minus independent4,holdout,survival,-3.41796875,-5.56640625,-1.171875,16
+async dedicated2_independent2 minus independent4,discovery,min_region_survival,2.9296875,-1.953125,7.622070312499973,32
+async dedicated2_independent2 minus independent4,holdout,min_region_survival,0.390625,-6.640625,7.421875,16
+async dedicated2_independent2 minus independent4,discovery,wealth,-201.28125,-274.08671875,-125.99765625,32
+async dedicated2_independent2 minus independent4,holdout,wealth,-323.25,-418.75625,-222.8078125,16
