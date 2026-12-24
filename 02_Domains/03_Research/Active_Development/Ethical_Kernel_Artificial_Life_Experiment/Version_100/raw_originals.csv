@@ -1,0 +1,4 @@
+path,size,sha256,parts
+raw_d16_abundant.npz,22236192,dc32437ffca6742f9ba1b0d6a72a13a0cbb69fc8aa4c1753558d9ffeac7dd12e,13
+raw_d16_scarce.npz,21325155,a9c586f1e409ad27bd5b5bb985b8034ab5e35cf22fe73f78654f4fe3a947ee26,12
+raw_d4_scarce.npz,25340598,3409dc417e70e6e6b89fbee393a762dd8ad180e36efa00d0925bbbe34fce57e4,15
