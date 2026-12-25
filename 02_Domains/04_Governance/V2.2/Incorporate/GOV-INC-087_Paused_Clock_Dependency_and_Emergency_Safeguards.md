@@ -6,13 +6,13 @@
 
 **Destination:** `02_Domains/04_Governance/V2.2/Section_03_Chapters_021-030.md`. Extend **Architecture to be designed — host conformance**:
 
-For a queued ordinary action, require the competent prerequisite owner to attest the particular prerequisite subject, current state/version and applicable evidence validity window. Define authenticated transport, freshness/expiry and explicit invalidation of that queued evidence after a material owner-state change. Reuse the versioned attestation and revocation interface staged in GOV-INC-015/016; an obsolete favourable response cannot satisfy a later Clock dependency. An evidence window is not continuously held authority.
+For a queued ordinary action, require the competent prerequisite owner to attest the particular prerequisite subject, current state/version and applicable evidence validity window. Define authenticated transport, freshness/expiry and explicit invalidation of that queued evidence after a material owner-state change. Reuse the versioned attestation and revocation interface staged in GOV-INC-015/016; use the existing stale-feedback withholding and authority-window rules.
 
 ## Section 03, Chapter 28 §28.12 — Independent emergency time and state machines
 
 Extend **Architecture to be designed — emergency implementation**:
 
-Specify degraded operational time-source failure handling and least-privilege termination. Expiry must remain locally enforceable during communications isolation. Loss or nonreceipt of a renewal message is not renewal; continuing power requires independently legitimate, auditable fresh authorisation.
+Specify degraded operational time-source failure handling and least-privilege termination. For the existing locally enforced expiry rule during communications isolation, define how loss or nonreceipt of a renewal message is distinguished from receipt and verified activation of a fresh authorisation. Nonreceipt cannot extend expiry.
 
 ## Section 04, Chapter 35 §35.9 — Bounded Local Continuity During Communication Failure
 
