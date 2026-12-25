@@ -8,7 +8,7 @@
 
 The evidenced high-severity security threat warranting exceptional widening may concern the independence of the local candidate pool, identity screening, recusal adjudication or random-selection integrity. Protective measures may include independent security review and lawfully bounded isolation of affected participants or pools; a widening decision is a resilience response, not proof of individual corruption. Record the specific threat basis, responsible authorising authority, affected or bypassed rings, exclusion basis, security cause code, rationale, duration and review, with confidential evidence protected by the applicable access and provenance boundaries.
 
-**Architecture to be designed — exceptional widening:** Specify the severity and evidence thresholds, impartial adjudication of disputed exclusions, and whether an exceptional selection uses one wider ring or a combined pool. Integrate these with §132.0c's existing implementation requirements and §12.29.13 G-006. No new threshold, isolation power or selection formula is established here.
+**Architecture to be designed — exceptional widening:** Extend §132.0c's already-required exceptional-widening thresholds and contested-recusal review with an explicit evidence threshold for security compromise, impartial adjudication of disputed candidate exclusions beyond recusal, and a rule for whether an exceptional selection uses one wider ring or a combined pool. Cross-reference §12.29.13 G-006. No new threshold, isolation power or selection formula is established here.
 
 ## Placement boundaries
 
