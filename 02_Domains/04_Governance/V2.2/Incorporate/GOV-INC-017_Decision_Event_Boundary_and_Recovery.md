@@ -6,7 +6,7 @@
 
 **Destination:** `02_Domains/04_Governance/V2.2/Section_02_Chapters_011-020.md`. Extend the final decision-event record paragraph with the following additional fields:
 
-For authoritative decision-boundary proof, explicitly record the intended consequence and independently verified closure or commit state of relevant related events. Before giving an apparent new stage a separate uniqueness domain, establish the actual relationship and authority from these fields together with the existing question/version, mandate, jurisdiction, ancestry and identity evidence. Unknown related-event status must not be taken as proof of separateness.
+For authoritative decision-boundary proof, explicitly record the intended consequence and independently verified closure or commit state of relevant related events. Use these alongside the existing boundary evidence; unknown related-event status is not proof of separateness.
 
 ## Section 02, Chapter 12 §12.29.13 — deferred implementation interfaces, G-007
 
