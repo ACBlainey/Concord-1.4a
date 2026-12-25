@@ -1,23 +1,7 @@
 # Decision–ACKS Recovery: Owner Handoff and Failure Matrix 098
 
-Residual recovery interface for Governance V2.2 §§12.0h–12.0k, 54.26 and 54.38. Owner boundaries remain those of the existing CBPR, BTA, KCS, Historical and G05 architectures; this companion creates no authority.
+This source is retained as reference navigation for published Governance V2.2 §54.26, which cite ACKS 098.
 
-## Specific recovery requirements
-
-| Point of interruption | Known evidence | Safe continuation |
-|---|---|---|
-| Before durable ballot receipt | No owner commit established | Query decision owner by same event/position ID; only re-present the same vote with valid mandate |
-| Ballot committed, response lost | Decision-owner revision and position record | Return recorded outcome; no second ballot or new decision ID |
-
-At material commit, atomically claim the idempotency identity where the receiving host supports it. Failed attempts retain their history. KCS retains stale/disputed dependency states.
-
-Distinguish owner receipt, acceptance, commit, effect and projection agreement as five separate states. None silently implies another. An ACK can establish an execution receipt only when its authenticated type and evidence establish that specific fact.
-
-## Remaining implementation
-
-- Recover earlier ACKS-specific sources absent from V1.3, retaining version distinctions.
-- Derive actual CBPR action-grant and host status-query schemas and bind G05 event/revision/owner attestations.
-- Establish recovery contracts across separate durable processes for partition, replay, crash after external effect but before receipt, expired grant and owner disagreement. Local transactions do not establish external exactly-once effects.
-- Resolve BTA/KCS/Historical and domain-specific emergency interfaces.
-
-See ACKS 097, Governance V2.2 §54.26 custody reconciliation, and `03_Cross_Domain_Architecture/Execution Conformance — Evaluated Route, Actual Execution and Consequence Reconciliation — Source Resolution 001.md`. Ordinary ballot completion and separately authorised emergency action follow Chapter 12.
+- [Material staged for incorporation: GOV-INC-015 / 016 ACKS attestation and recovery contracts](../../V2.2/Incorporate/GOV-INC-015_ACKS_Attestation_and_Recovery_Contracts.md) — interrupted-ballot recovery and actual owner grant/status-query binding; exact placement §12.0h. Not yet incorporated.
+- [Complete original in Concord-1.3](https://github.com/ACBlainey/Concord-1.3/blob/main/02_Domains/04_Governance/V2.1/Completed/Decision_ACKS_Recovery_Owner_Handoff_098.md), blob `48467fada51abb22a62990f9b6324675cde3257c`. Earlier selectively pruned live blob `7357f1c12acfa9d1145b18567233765884e33218`.
+- Governing boundary: published [Ch12 §12.0h](../../V2.2/Section_02_Chapters_011-020.md) and [Ch54 §§54.26, 54.37–54.38](../../V2.2/Section_06_Chapters_051-060.md). Resolve the published source reference when the staged material is incorporated. This reference map does not establish a new authority or deployed interface.
