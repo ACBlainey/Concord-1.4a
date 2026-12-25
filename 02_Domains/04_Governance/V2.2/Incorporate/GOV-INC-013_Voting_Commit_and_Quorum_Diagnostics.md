@@ -9,8 +9,8 @@
 **Architecture to be designed — decision-status diagnostics.** Candidate 016 §13 proposes these implementation distinctions for evaluation, not an alternative voting rule:
 
 - Distinguish an unknown or unverifiable quorum basis/evidence (`QUORUM_UNKNOWN`) from a known quorum rule demonstrably not met (`QUORUM_FAILED`). Both withhold operative commitment, but the reason must remain separately auditable; missing proof is not evidence of a failed condition.
-- Where the otherwise available ballots can be arithmetically evaluated but the forum, mandate, identity, quorum or composition gate is invalid, label that arithmetic explicitly as non-operative diagnostic evidence (`NON_OPERATIVE_TALLY`). It is not an authoritative decision/resultant.
-- Distinguish the state in which all presently required commitment gates have passed and commitment is permitted but not yet proven (`COMMITTABLE`) from verified authoritative commitment (`COMMITTED`). An unknown prior commitment (`COMMIT_UNKNOWN`) is reconciled under the decision identity, consistent with §12.0e; it must not be treated as permission for blind replay.
+- For diagnostic arithmetic retained under §12.0i after a validity gate withholds effect, preserve an explicit non-operative record status (`NON_OPERATIVE_TALLY`), separate from an authoritative decision/resultant.
+- Distinguish the state in which all presently required commitment gates have passed and commitment is permitted but not yet proven (`COMMITTABLE`) from verified authoritative commitment (`COMMITTED`). Represent unresolved prior commitment as a separate status (`COMMIT_UNKNOWN`); use §12.0e's existing identity-based reconciliation/no-blind-replay rule.
 - Verify uniqueness of occupied position identifiers as well as distinct verified holder identities throughout the decision-event graph. A duplicate holder in distinct occupied positions invalidates the forum; lawful reconstitution requires its own valid process, not silently dropping one ballot to salvage the existing tally.
 
 ## Placement boundaries
