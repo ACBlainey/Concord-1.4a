@@ -20,7 +20,7 @@ Preparation and incorporation are separate stages. Later workers transfer the ma
 
 | Source | Intended destination | Remaining issue |
 |---|---|---|
-| [Recursive triadic composition](Expanded_Triadic_Governance_and_Continuity_Protocol_Reconstruction_001%20(1).md) | V2.2 Section 02, after §12.9.3a and before §12.9.4 | Published grouping/weighting and cross-resolution composition for larger regional sets; proposed safeguards remain to be designed. |
+| [Recursive triadic composition (staged)](V2.2/Incorporate/GOV-INC-005_Recursive_Triadic_Composition.md) | V2.2 Section 02, Chapter 12, new §12.9.3b | Recursive grouping/weighting and cross-resolution composition; verified residual staged for later operational incorporation. |
 | [Workload-driven GTP reassignment](GTP%20Spatial%20Triadic%20Governance%20%E2%80%94%20V1.2%20Architecture%20Recovery%20001.md) | V2.2 Section 14, §132.13 activation/continuity controls and design boundary | Reviewable automation, detailed workload candidates and transition choices. |
 | [Work-priority recovery residual](V1%20Governance%20Component%20Recovery%20Map%20001.md) | V2.2 Section 07 §67.16 and Section 08 §78.16 | Resolve original priority-class meanings and batch integrity against the owning Civilisation Clock source before incorporation. |
 
