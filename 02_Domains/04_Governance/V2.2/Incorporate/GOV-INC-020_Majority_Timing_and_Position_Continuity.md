@@ -12,13 +12,13 @@ Where a mandatory official ballot remains outstanding, preserve the contact atte
 
 **Destination:** `02_Domains/04_Governance/V2.2/Section_03_Chapters_021-030.md`. Extend the first paragraph's early-execution record requirements:
 
-Record the specific reason action was necessary before the outstanding third official ballot and/or applicable ordinary timing boundary, the lawful mandate permitting that earlier timing, and the particular consequences authorised. This timing justification is evidence for review, not authority in itself.
+Record the specific reason action was necessary before the outstanding third official ballot and/or applicable ordinary timing boundary, with the particular permitted consequences linked to the already required emergency mandate and host-action record. This timing justification is evidence for review, not authority in itself.
 
 ## 048 — Section 02, Chapter 12 §12.29.9 (Three-Position Constitution, Substitution and Protected Selection)
 
 **Destination:** `02_Domains/04_Governance/V2.2/Section_02_Chapters_011-020.md`. Insert after **Protection against arbitrary removal**, before **Remaining implementation boundaries**:
 
-Return after ordinary absence is not equivalent to return after material-conflict disqualification. A returning original holder must satisfy current eligibility and the lawful pre-commit handover conditions; mere return does not remove a continuing material conflict. At that handover, the temporary replacement's unconsumed position authority expires or is relinquished through the authorised transition. Pending provisional status does not maintain indefinite temporary authority.
+Return after ordinary absence is not equivalent to return after material-conflict disqualification. A returning original holder's continuing material conflict is not cured by their return; require a valid determination restoring eligibility before the existing pre-commit handover. At that handover, the temporary replacement's unconsumed position authority expires or is relinquished through the authorised transition. Pending provisional status does not maintain indefinite temporary authority.
 
 ## 048 — Section 02, Chapter 12 §12.9.8 (Bounded Position Continuity)
 
