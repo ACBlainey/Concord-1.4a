@@ -12,9 +12,9 @@ Distinguish settled architecture from interfaces still to be designed. Missing d
 
 - [Sections](Sections/): surviving V2.1 sectional sources. Their numbering follows the 215-chapter source; current operative chapters are in V2.2.
 - [Completed](Completed/): retained recovered sources; the folder name is historical workflow metadata, not proof of incorporation.
-- [G05 integration source](Completed/G05%20%E2%80%94%20Bounded%20Governance%2C%20Continuity%20and%20Recovery%20Integration%20001.md): stage/interface map and remaining implementation requirements.
+- [G05 integration source](Completed/G05%20%E2%80%94%20Bounded%20Governance%2C%20Continuity%20and%20Recovery%20Integration%20001.md): retained stage/interface map; remaining implementation requirements are [staged](../V2.2/Incorporate/GOV-INC-025_G05_Implementation_Requirements.md).
 - [Validation source index](Validation/README.md): retained fixtures and source dependencies; tests do not establish deployed owner-system integration.
-- [Historical issues register](Outstanding_Issues_Register.md): closed historical queue, not an instruction to reopen the completed campaign.
+- [Closed issues reference](Outstanding_Issues_Register.md): current issue-family navigation and archival links, with [staged residuals](../V2.2/Incorporate/GOV-INC-054_Custody_Owner_and_Appointment_Residuals.md); not an instruction to reopen the completed campaign.
 - [Archived V2 source](https://github.com/ACBlainey/Concord-1.3/blob/ba5742d71fa786b80ea5456acf9cd388603abab2/02_Domains/04_Governance/Governance%20V2%20Canonical.md): source comparison, not a competing operational master.
 
 Custody reconciliation is already in V2.2 Section 06 §54.26, **Custody Reconciliation — Independent Owner Projections**. Its unresolved owner, attestation and interface requirements remain design work; reconciliation does not grant authority. Use that operational location rather than the former short companion as the rule source.
