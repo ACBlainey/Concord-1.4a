@@ -8,7 +8,7 @@
 
 Insert after the opening paragraph, before the separate event-provenance paragraph:
 
-For exceptional preservation specifically, document why otherwise competent ordinary action cannot adequately prevent the serious imminent harm. Neither mere inconvenience nor disagreement satisfies the activation predicate. Identify the protected objective, independently lawful resource limit and applicable safeguards for affected nonparticipants in the particular measure.
+For exceptional preservation specifically, document why otherwise competent ordinary action cannot adequately prevent the serious imminent harm. Identify the protected objective, independently lawful resource limit and applicable safeguards for affected nonparticipants in the particular measure, alongside the existing scope/severity and rights limits.
 
 Extend the separate event-provenance paragraph:
 
