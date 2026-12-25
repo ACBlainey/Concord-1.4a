@@ -8,7 +8,7 @@
 
 After the existing default-isolation and contextual-conference paragraph:
 
-Failure to establish lawful conference authority is not itself a power to obstruct a separately legitimate decision through ordinary isolated voting. A permitted conference may be scoped to a single constituent triad; a cross-constituent or wider context must have independently justified participation and disclosure boundaries rather than inherit access from one constituent.
+Failure to establish lawful conference authority is not itself a power to obstruct a separately legitimate decision through ordinary isolated voting. A conference's authorisation may be scoped to one constituent triad; cross-constituent participants do not inherit access from an intra-constituent context.
 
 Extend the existing **Open implementation issues** paragraph:
 
