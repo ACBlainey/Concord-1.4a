@@ -1,0 +1,15 @@
+# GOV-INC-014 — Exceptional fractal widening safeguards
+
+**Source:** `02_Domains/04_Governance/V2.1/Completed/Context_Controlled_Fractal_Substitute_Expansion_Authorial_Resolution_031.md`, reduced live blob `3ad659a1c22f64440a641b6beefc64e802d7ab07`; full same-path [Concord-1.3 original](https://github.com/ACBlainey/Concord-1.3/blob/main/02_Domains/04_Governance/V2.1/Completed/Context_Controlled_Fractal_Substitute_Expansion_Authorial_Resolution_031.md) (blob `48b4e70f70931fa9b8d6056caffe63b2e963d019`), Authorial Resolution 031, **Context-sensitive exceptional expansion** and **Selection provenance**. Material awaiting operational incorporation.
+
+**Destination:** `02_Domains/04_Governance/V2.2/Section_02_Chapters_011-020.md`, Chapter 12 §12.9.0a (Cause-specific recusal and context-controlled node-ring substitution). Insert after the existing **Contextual exceptional widening** paragraph and before “Every substitute occupies”. Cross-reference Chapter 132 §§132.0c–d and §12.29.13 G-006 for implementation, rather than duplicating the rule.
+
+## Material for incorporation
+
+The evidenced high-severity security threat warranting exceptional widening may concern the independence of the local candidate pool, identity screening, recusal adjudication or random-selection integrity. Protective measures may include independent security review and lawfully bounded isolation of affected participants or pools; a widening decision is a resilience response, not proof of individual corruption. Record the specific threat basis, responsible authorising authority, affected or bypassed rings, exclusion basis, security cause code, rationale, duration and review, with confidential evidence protected by the applicable access and provenance boundaries.
+
+**Architecture to be designed — exceptional widening:** Specify the severity and evidence thresholds, impartial adjudication of disputed exclusions, and whether an exceptional selection uses one wider ring or a combined pool. Integrate these with §132.0c's existing implementation requirements and §12.29.13 G-006. No new threshold, isolation power or selection formula is established here.
+
+## Placement boundaries
+
+Ordinary first/second/further ring progression, screened distinct-holder selection, random draw integrity, frozen candidate sets, withholding when gates fail, event-specific authority, prohibition on vote-shopping and distinct emergency coordination already survive in §§12.9.0a, 132.0c–d and 132.0. Do not duplicate those provisions. The original conditional compromised-candidate probability illustration belongs to historical selection analysis, not an additional operational rule. The conceptual regression matrix 032 and conference interface 123 cite Resolution 031 as developmental provenance; use the exact archived source above for their original context.
