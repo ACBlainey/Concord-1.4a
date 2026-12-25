@@ -4,7 +4,7 @@
 
 **Destination:** `02_Domains/04_Governance/V2.2/Section_02_Chapters_011-020.md`, Chapter 12 §12.0i (Bounded voting context and conserved constituent authority). Insert after the paragraph describing the one-resultant-per-receiving-slot contract:
 
-**Architecture to be designed — authenticated nested-resultant proof:** Define a signed or equivalently auditable and authenticated output for each constituent's one resultant, bound to the original receiving position and the specific constituent's lawful scope and validity evidence. The receiving context must validate that evidence and current eligibility/timing before accepting the resultant; valid constituent outputs do not by themselves establish the authority for their composite consequence. The precise non-replayable vote identity/provenance mechanism remains an implementation choice: assess a unique technical replay guard versus equivalent protected state/commit evidence, without treating either as a stored authority grant.
+**Architecture to be designed — authenticated nested-resultant proof:** Define a signed or equivalently auditable and authenticated output for each constituent's one resultant, bound to the original receiving position and the specific constituent's lawful scope and validity evidence. The receiving context must validate that evidence and current eligibility/timing before accepting the resultant. The precise non-replayable vote identity/provenance mechanism remains an implementation choice: assess a unique technical replay guard versus equivalent protected state/commit evidence, without treating either as a stored authority grant.
 
 Extend the protected voting-context record paragraph:
 
