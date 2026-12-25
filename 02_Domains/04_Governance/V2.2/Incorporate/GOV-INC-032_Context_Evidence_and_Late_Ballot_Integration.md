@@ -1,0 +1,15 @@
+# GOV-INC-032 / 033 — Context evidence and late-ballot integration
+
+**Sources:** `02_Domains/04_Governance/V2.1/Completed/Glass_Hammer_Context_Evidence_Gate_111.md` (live `cc354c1d86831060b9f6f83b1c4f1ca96ba7c2f1`; full same-path Concord-1.3 `3f95ec4c6845a5f7d1da91af7a4429ff112675dd`); `02_Domains/04_Governance/V2.1/Completed/Glass_Hammer_Contextual_Early_Acceptance_110.md` (live `7225cfd5b32ad38cd0a3bd8f8ac08cabb185613a`; full same-path Concord-1.3 `42021a811e84a67b2f73f53db0141d8450d317f6`). Stages 111 and 110; historical broader early acceptance before the mandatory third ballot is superseded. Shared stage pending actual incorporation.
+
+**Destination:** `02_Domains/04_Governance/V2.2/Section_02_Chapters_011-020.md`, Chapter 12 §12.0g (Contextual acceptance and protected ballot projections). Extend the opening acceptance-transition paragraph with the following implementation requirements before the paragraph on isolated deliberation.
+
+## Material for incorporation
+
+**Architecture to be designed — contextual evidence acceptance:** An independently verified issuer is not by itself proof of an independent evaluator. Define evaluator separation, identify the accountable authorised evaluator, and bind the explicit owner-issued contextual justification and its timebounds/revocation state to the particular decision, current revision and acceptance event. Validate that evidence at the same atomic owning-domain transition that accepts it; a separate preliminary evidence check cannot prevent a subsequent state or context change. Durably associate the evidence with the accepted decision identity and linked later challenges/corrections.
+
+**Architecture to be designed — late-ballot implementation boundary:** A permitted independently timed emergency early-action transition must not close the remaining lawful official ballot submission state merely because the mathematical result has been determined or the emergency action accepted. Retain a separate single-use, context-guarded remaining-position transition subject to the source-owned eligibility and deadline. Reconcile the incompatible historical fixture behaviours (093 preserved late provenance, 108 closed acceptance, 110 separated the transitions) against current Chapter 12 ordinary completion and separately authorised emergency action, not against the earlier broader early-progression interpretation. No broader early-acceptance class is established.
+
+## Placement boundaries
+
+Existing §§12.0e–h, 12.0k and 12.29.12 already preserve owner validation, rights/necessity/proportionality, independent current authority, ordinary three-official-ballot completion, emergency timing and durable immutable ballot/receipt state. GOV-INC-015/016 adds general attestation fields and same-identity recovery; GOV-INC-020/021 adds position-state and return-timing requirements. Do not duplicate these or describe fixture inputs/CI or a literal case/hammer code as constitutional authority or live deployment. Preserve the 110 reference map while §54.38 still cites it.
