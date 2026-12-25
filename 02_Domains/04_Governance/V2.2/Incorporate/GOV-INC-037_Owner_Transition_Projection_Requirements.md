@@ -6,7 +6,7 @@
 
 ## Material for incorporation
 
-**Architecture to be designed — non-blocking projections:** Specify delivery of CRSTL and State Map updates asynchronously from authoritative owner transitions, preserving causal/dependency and uncertainty markers and reconciling delayed or unavailable projection updates without treating their arrival as the authoritative commitment. The projection update path must not become a synchronous prerequisite for an independently lawful emergency transition.
+**Architecture to be designed — non-blocking projections:** Specify delivery of CRSTL and State Map updates asynchronously from authoritative owner transitions, preserving causal/dependency and uncertainty markers and reconciling delayed or unavailable projection updates without treating their arrival as the authoritative commitment. Apply §12.0l's existing non-blocking emergency rule to that projection-delivery interface.
 
 **Unresolved source integration:** Before production integration, identify the applicable authoritative Governance context-state owner and emergency state-machine source contracts from the earlier V1.2/V1.2a and V1.3 lineage by exact path and reconcile any still-missing operational interface; do not infer owner semantics from the historical stage 112/113/114 fixtures.
 
