@@ -6,7 +6,7 @@
 
 ## Material for incorporation
 
-**Architecture to be designed — anti-manipulation validation:** Explicitly guard against manufactured quorum or voting eligibility through engineered absence, conflict, selective authentication failure or selective non-participation. Preserve attributable evidence of the procedural cause, genuine prior constitution versus initially invalid constitution, and the actual independent basis of any proposed remedy; selective exclusion must not be used to create a purportedly valid degraded forum. Assess these failure paths in actual constitution and participation validation rather than assume authentication service behaviour alone guarantees independence.
+**Architecture to be designed — anti-manipulation validation:** Explicitly guard against manufactured quorum or voting eligibility through engineered absence, conflict, selective authentication failure or selective non-participation. Test whether the procedural cause was engineered or selectively applied; require competent review rather than treating the resulting exclusion as evidence of a valid degraded forum. Assess these failure paths in actual constitution and participation validation rather than assume authentication service behaviour alone guarantees independence.
 
 ## Placement boundaries
 
