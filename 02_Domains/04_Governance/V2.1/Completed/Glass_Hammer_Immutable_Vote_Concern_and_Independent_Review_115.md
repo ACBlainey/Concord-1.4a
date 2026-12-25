@@ -1,16 +1,7 @@
 # Glass Hammer — Immutable Vote, Subsequent Concern and Independent Review 115
 
-Residual architecture for Governance V2.2 §§12.0h–12.0k. This note creates no new authority.
+Retained reference map for published [§54.38](../../V2.2/Section_06_Chapters_051-060.md), citing Integration 115.
 
-## Concern and independent review safeguards
-
-- A subsequent concern records its author, time, explanation and supporting evidence. Withdrawal or correction of the concern is a further linked record, never erasure.
-- Reports of peer pressure retain protected provenance and route to independent review without exposing sealed ballots.
-- For a lawfully authorised replacement decision, independently select eligible Stewards. Exclude the original Steward whose vote is under review where the independence safeguard applies, including protection against identity aliases defeating exclusion. Do not disclose ballots to replacement decision-makers before their own commitments.
-- Review initiation is not review authority. No unilateral veto or blanket replacement rule is implied.
-
-## Remaining integration
-
-Resolve the precise replacement-panel eligibility and exclusion scope, protected handling of concern evidence, threshold for initiating review, and interaction with completed implementation alongside Governance, Judiciary, Contextual Wrapper and Historical architecture.
-
-Stage 113–114 revocation targets live unexercised or downstream execution grants, not committed ballots; apply §§12.0h and 12.0k. Ordinary decisions require all three ballots; only independently authorised emergency action may proceed early.
+- [Staged material GOV-INC-035](../../V2.2/Incorporate/GOV-INC-035_Concern_Record_and_Panel_Independence.md) — exact placement §12.0h. Not yet incorporated.
+- [Complete original in Concord-1.3](https://github.com/ACBlainey/Concord-1.3/blob/main/02_Domains/04_Governance/V2.1/Completed/Glass_Hammer_Immutable_Vote_Concern_and_Independent_Review_115.md), blob `dd00db06dc8cc9267a54ec82950fdddf57c6e66d`.
+- Current rules: [Chapter 12](../../V2.2/Section_02_Chapters_011-020.md). Resolve published citation at incorporation before retiring this map.
