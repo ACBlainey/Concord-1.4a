@@ -1,16 +1,7 @@
 # G-04 — Shared Competence Lifecycle and Consent Boundaries 052
 
-Development refinement of 051. Incorporated lifecycle and mandate rules are in Governance V2.2 §§132.0b, 132.5 and Chapter 12; the following detail is retained for integration, not a new constitutional grant.
+Retained reference map for published [§149.17](../../V2.2/Section_15_Chapters_141-150.md), which cites Integrations 051–052.
 
-## Lifecycle detail
-
-- Identify the shared question by mapping common assets, **service dependencies**, affected rights and participants at appropriate GTP scales.
-- Each contribution remains accountable to its lawful holder. Record execution responsibility, consequences, periodic review and contestation.
-
-## Nonparticipant service and duties
-
-A nonparticipant may receive downstream service without joining a funding agreement. The agreement alone cannot impose new charges on that nonparticipant or seize its resources. Independently applicable pollution, safety or access duties must arise from a separately valid rights/legal instrument; opting out of a voluntary undertaking neither extinguishes those duties nor permits harm to others.
-
-## Remaining design boundaries
-
-No voting weight by population is specified. Precise consent/delegation instruments, third-party rights boundaries, termination liabilities and continuity across Civilisational Clock cycles remain to be designed.
+- [Staged shared competence residual GOV-INC-023/024](../../V2.2/Incorporate/GOV-INC-023_Shared_Competence_Record_and_Service_Boundaries.md): exact placement in §§132.0b and 132.5. Not yet incorporated.
+- [Complete original in Concord-1.3](https://github.com/ACBlainey/Concord-1.3/blob/main/02_Domains/04_Governance/V2.1/Completed/G04_Shared_Competence_Lifecycle_and_Consent_Boundaries_052.md), blob `b7f19c583e29cfe50ef016ae884b3bfb0845ce42`.
+- Existing operational record and mandate rules: [Chapter 132](../../V2.2/Section_14_Chapters_131-140.md). Resolve published source citation at incorporation before retiring this map.
