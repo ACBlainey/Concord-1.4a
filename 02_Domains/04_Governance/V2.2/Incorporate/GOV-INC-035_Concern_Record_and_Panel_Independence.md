@@ -6,7 +6,7 @@
 
 ## Material for incorporation
 
-Record the subsequent concern's author, time, explanation and supporting evidence; a withdrawal of the concern itself is a new linked record, not removal of the original concern. Preserve evidence of reported peer pressure through the applicable protected review context without exposing sealed ballots beyond independently lawful access.
+Record the subsequent concern's author, time, explanation and supporting evidence; a withdrawal of the concern itself is a new linked record, not removal of the original concern.
 
 **Architecture to be designed — replacement-panel safeguards:** Where competent review establishes the existing proposed independence/exclusion safeguard, ensure identity aliases cannot defeat the exclusion and independently verify selection and eligibility. Replacement decision-makers must not receive the earlier sealed ballots before committing their own ballots; distinguish their independently authorised decision context from a validity-review forum whose necessary evidence access is separately authorised. Specify the threshold for routing or initiating independent review and its interaction with already completed implementation; neither a concern nor its withdrawal is a veto or a reversal of consequences.
 
