@@ -6,7 +6,7 @@
 
 **Destination:** `02_Domains/04_Governance/V2.2/Section_14_Chapters_131-140.md`. Insert after the first paragraph's fair-selection and neutral failure-route rules:
 
-**Architecture to be designed — auditable selection implementation:** Canonicalise and commit a hash of the order-independent eligible-holder set and its applicable eligibility evidence for this draw before observing its outcome. Define an independently verifiable randomness source/procedure that cannot be biased by a requester, recusing holder or convening authority. Evaluate candidate approaches such as a publicly verifiable randomness beacon or multiparty commit/reveal without assuming one is already chosen. When at least two eligible holders remain, use an unbiased index over the distinct eligible people (e.g. rejection sampling rather than biased modulo reduction). Record draw identity, seed/randomness evidence, eligible-set commitment, selection result and protected reason-coded exclusions; publish only the authorised privacy-preserving audit projection. Preserve the same event identity and immutable attempt history through any predefined neutral retry. Specify the treatment of a selected holder who declines, separately from a post-selection eligibility failure.
+**Architecture to be designed — auditable selection implementation:** Canonicalise and commit a hash of the order-independent eligible-holder set, binding the applicable eligibility evidence to this draw before observing its outcome. Define an independently verifiable randomness source/procedure that cannot be biased by a requester, recusing holder or convening authority. Evaluate candidate approaches such as a publicly verifiable randomness beacon or multiparty commit/reveal without assuming one is already chosen. When at least two eligible holders remain, use an unbiased index over the distinct eligible people (e.g. rejection sampling rather than biased modulo reduction). Record draw identity, seed/randomness evidence, eligible-set commitment, selection result and protected reason-coded exclusions; publish only the authorised privacy-preserving audit projection. Preserve the same event identity and immutable attempt history through any predefined neutral retry. Specify the treatment of a selected holder who declines, separately from a post-selection eligibility failure.
 
 ## Section 02, Chapter 12 §12.9.0a — Cause-specific recusal and context-controlled node-ring substitution
 
@@ -16,7 +16,7 @@ At the lawful replacement transition, ensure that the original holder's unconsum
 
 Extend the concluding implementation-specification paragraph:
 
-Preserve distinct diagnostics for an incomplete/unverifiable candidate pool versus a verified exhausted pool, invalid or biased draw evidence, and selected holder subsequently becoming ineligible or declining; distinguish these from a missing lawful vacancy, ineligibility and expired commitment authority. Use existing valid-event, quorum, identity and non-operative tally diagnostics rather than duplicating them.
+Preserve distinct diagnostics for an incomplete/unverifiable candidate pool versus a verified exhausted pool, invalid or biased draw evidence, and selected holder subsequently becoming ineligible or declining; retain the existing independent validity-gate causes. Use existing valid-event, quorum, identity and non-operative tally diagnostics rather than duplicating them.
 
 ## Placement boundaries
 
