@@ -1,13 +1,7 @@
 # Glass Hammer — Contextual Early Acceptance 110
 
-Residual implementation interface for Governance V2.2 §§12.0g–12.0l.
+Retained reference map for published [§54.38](../../V2.2/Section_06_Chapters_051-060.md), citing Integration 110.
 
-## Acceptance and late-ballot reconciliation
-
-Stage 093 retained late-third-ballot provenance, whereas Stage 108 closed ballot acceptance immediately. Stage 110 separated arithmetic determination from acceptance and retained a separately context-guarded, single-use third-ballot submission route. Its adapter was kept separate from Stage 108. Production reconciliation of those incompatible behaviours and source-owned timing/eligibility policies remains unresolved.
-
-Under the current Chapter 12 rule, all three official ballots are mandatory for ordinary progression and effect. Only separately authorised emergency action may proceed after two matching official ballots; the third ballot remains mandatory and cannot reverse the determined mathematical result. Preserve the distinction between determination, acceptance and independent execution authority.
-
-Require documented contextual justification, an identifiable authorised evaluator and a review/challenge route. Bind evidence through the owner verification requirements in Integration 111. A supplied `basis` string or `early_context_justified` boolean is not authority evidence.
-
-Stage 110's broader early-acceptance fixture does not validate the current ordinary voting rule. The explanatory analogy imposes neither a literal hammer nor a six-digit state-code implementation requirement.
+- [Staged material GOV-INC-032/033](../../V2.2/Incorporate/GOV-INC-032_Context_Evidence_and_Late_Ballot_Integration.md) — exact placement §12.0g. Not yet incorporated.
+- [Complete original in Concord-1.3](https://github.com/ACBlainey/Concord-1.3/blob/main/02_Domains/04_Governance/V2.1/Completed/Glass_Hammer_Contextual_Early_Acceptance_110.md), blob `42021a811e84a67b2f73f53db0141d8450d317f6`.
+- Current rules: [Chapter 12](../../V2.2/Section_02_Chapters_011-020.md). Resolve published citation at incorporation before retiring this map.
