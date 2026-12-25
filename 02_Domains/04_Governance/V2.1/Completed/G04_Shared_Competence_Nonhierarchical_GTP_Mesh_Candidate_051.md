@@ -1,22 +1,7 @@
 # G-04 — Shared Competence in a Non-Hierarchical GTP Mesh 051
 
-Retained interface detail for Governance V2.2 §§132.0b, 132.5 and 149.17. This design does not establish a new constitutional jurisdiction.
+Retained reference map for published [§149.17](../../V2.2/Section_15_Chapters_141-150.md), which cites Integrations 051–052.
 
-## SharedCompetenceRecord — residual specification
-
-In addition to the shared-competence record requirements in §132.0b:
-
-- Record evidence of common effect, affected safety and obligations, and the interests of dissenters as well as nonparticipants.
-- Specify which decisions bind which parties, the resources that may be committed and rights that cannot be overridden.
-- Record distinct participant-position provenance, start time, applicable Civilisational Clock effective cycle, review intervals, expiry, withdrawal and continuity obligations.
-- Record conflicts, retention requirements, challenges, remedy and responsibility for consequences.
-
-This interface does not establish a particular consent threshold or institution.
-
-## Nonparticipant boundary
-
-A shared agreement cannot bind a nonparticipant's independent budget, compel its Steward positions or regulate its unrelated resources merely because a majority of neighbouring areas agrees. Cross-boundary harm requires an independently valid legal basis or separately authorised emergency preservation, not an invented additional vote. Conversely, a participant cannot veto an action already within a lawful shared mandate merely by invoking geometric locality.
-
-## Remaining design
-
-Determine which affected rights require affirmative consent, which may lawfully be constrained under general law, and how nonparticipants are protected. Specify how withdrawal, Clock timing, shared obligations and infrastructure continuity interact.
+- [Staged shared competence residual GOV-INC-023/024](../../V2.2/Incorporate/GOV-INC-023_Shared_Competence_Record_and_Service_Boundaries.md): exact placement in §§132.0b and 132.5. Not yet incorporated.
+- [Complete original in Concord-1.3](https://github.com/ACBlainey/Concord-1.3/blob/main/02_Domains/04_Governance/V2.1/Completed/G04_Shared_Competence_Nonhierarchical_GTP_Mesh_Candidate_051.md), blob `1afbf1ee29952e88f249a7e060bfbdb6f78dffd2`.
+- Existing operational record and mandate rules: [Chapter 132](../../V2.2/Section_14_Chapters_131-140.md). Resolve published source citation at incorporation before retiring this map.
