@@ -18,7 +18,7 @@ This ordering is a starting rule, not an inflexible mathematical ranking. Classi
 
 ## Material for §78.16 — decision batch integrity
 
-At the start of an ordinary governance cycle, establish a defined batch of matters for the triad. Once established, newly arriving matters normally enter the next cycle instead of repeatedly displacing work already in the current batch. Maintain batch integrity so successive new higher-priority proposals do not indefinitely prevent consideration of existing lower-priority matters. The independently authorised emergency exception remains available within its own scope; after the threat is controlled ordinary queue discipline resumes. The Clock may inform age and review; exact batch size, cycle boundary, transfer/reconciliation and exceptions remain to be designed without equating governance batch completion with a mandatory or fixed-duration Clock tick.
+At the start of an ordinary governance cycle, establish a defined batch of matters for the triad. Once established, newly arriving matters normally enter the next cycle instead of repeatedly displacing work already in the current batch. Maintain batch integrity so successive new higher-priority proposals do not indefinitely prevent consideration of existing lower-priority matters. Batch discipline admits the existing separately authorised emergency exception; return to ordinary batch discipline after the immediate threat is controlled. Exact batch size, cycle boundary, transfer/reconciliation and exceptions remain to be designed without equating batch completion with a mandatory or fixed-duration Clock tick.
 
 ## Placement boundaries
 
