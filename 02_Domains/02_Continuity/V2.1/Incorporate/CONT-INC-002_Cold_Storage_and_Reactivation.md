@@ -16,7 +16,7 @@ The active/dormant lifecycle may proceed through declining current relevance, ar
 
 Discoverability is not access. A system may identify a relevant cold record without obtaining its protected contents. Require a current legitimate retrieval basis, bounded access and revalidation before current use. Review applicable law/rights, purpose, dependencies, technical compatibility, security, participants, environment, superseding knowledge and current authority where relevant. Previously valid material is not necessarily currently valid.
 
-A dormant capability (fallback software, infrastructure, manufacturing, emergency or rare-response procedures) may be preserved without being ready or authorised to operate. Reactivation must re-evaluate the recovery basis, including skills, tooling, formats, materials, suppliers, infrastructure and tacit knowledge; retrievability is not recoverability. Reactivating function must not silently reinstate every former permission, configuration, relationship or authority; establish which attributes are independently legitimate, transformed, terminated or require review. A historical authority record does not preserve exercisable authority.
+A dormant capability (fallback software, infrastructure, manufacturing, emergency or rare-response procedures) may be preserved without being ready or authorised to operate. Reactivation must re-evaluate the recovery basis, including skills, tooling, formats, materials, suppliers, infrastructure and tacit knowledge; retrievability is not recoverability. Reactivating function must not silently reinstate every former permission, configuration, relationship or authority; establish which attributes are independently legitimate, transformed, terminated or require review. Apply Chapter 10's existing historical-authority boundary to each re-established dimension.
 
 Historical records prior validity, demotion/transition history, dependencies, recovery tests and provenance under its own custody/access rules, not the current reactivation decision. KCS may signal recurrence, relevance, changed dependencies or supersession; its signal routes review rather than granting action. Use existing bounded transition/owner interfaces to preserve separate state dimensions without propagating old authority.
 
@@ -28,7 +28,7 @@ Participant, associated stored context and the record about that participant are
 
 After the existing authenticated trigger/current consent boundary, add:
 
-Verify the wake trigger, establish the legitimate retrieval basis for associated context, revalidate the applicable current state and independently assess identity/continuity where required before lawful reactivation. A wake condition is a conditional continuity request, not a permanent authority or an automatic activation command. An old permission cannot satisfy a current permission or authority check.
+Within the existing authenticated-trigger and consent checks, establish the legitimate retrieval basis for associated context, revalidate the retrieved material and independently assess identity/continuity where required. Trigger detection is a candidate for this process, not completion of it.
 
 ## Section 02, Chapter 16 — Honest Failure
 
