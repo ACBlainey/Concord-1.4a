@@ -31,7 +31,7 @@ Identify material dependencies, their availability and evidence status (verified
 
 ### 41.4 Restoration, succession and verification
 
-For the declared object and target record the continuity route: trigger → responsible actor/system → recovery source → required dependencies → restoration sequence → expected output → verification → failure route. Completion of restoration is not verification. For high-consequence claims, perform practical recovery exercises where justified rather than rely on documentation alone. Check current validity; a technically actionable artefact can be obsolete, unauthorised or superseded. Never restore old authority or configuration merely because it was preserved.
+For the declared object and target record the continuity route: trigger → responsible actor/system → recovery source → required dependencies → restoration sequence → expected output → verification → failure route. Completion of restoration is not verification. For high-consequence claims, perform practical recovery exercises where justified rather than rely on documentation alone. Check current validity under the cold-material revalidation boundary in CONT-INC-002; technical actionability is not evidence of an acceptable current recovery route.
 
 Where the route uses succession, record the function/responsibility, predecessor state, successor, knowledge and capability handoff, independent authority/permission, activation, verification and unresolved liabilities/dependencies. A legitimate appointment does not establish successful handoff. Chapter 62 governs succession/authority; this is the operational verification interface, not a grant of appointment or execution authority.
 
