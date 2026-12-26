@@ -13,9 +13,9 @@ Keep the event-to-finding sequence individually legible: reality/event → obser
 
 For protected cross-system evidence, record the legitimate question, purpose, authority/permission, evidence scope, minimum necessary extraction and any transformation, bounded output and access provenance. A bounded query that leaves source material protected is not a replication event. Where consequential copies or derivatives are created, preserve enough lineage and correction state to identify them if the source changes; correcting the original does not automatically correct each derivative. Apply Chapter 826's correction propagation and KCS; Historical/CIBB executes authorised retrieval without inheriting the authority that justified it. Custody is not research permission.
 
-## Section 09, Chapter 223 — append only the investigative-state clarification
+## Section 14, Chapter 823 — append after existing text: Investigative-state and current legal status
 
-Suspicion is a changeable procedural state, not a persistent participant identity: not subject → investigated → suspected → cleared, charged or otherwise resolved. Clearance ends operational force of suspicion without erasing accountability-critical history. False suspicion may then constitute evidence about the investigative system, not evidence against the cleared participant. A later resolution must not rewrite earlier uncertainty or erase alternative hypotheses and material disconfirming evidence. Preserve allegation, charge, acquittal, conviction, reversal, expiry and restored current standing as distinct states.
+Suspicion is a changeable procedural state, not a persistent participant identity: not subject → investigated → suspected → cleared, charged or otherwise resolved. Clearance ends operational force of suspicion without erasing accountability-critical history. False suspicion may then constitute evidence about the investigative system, not evidence against the cleared participant. A later resolution must not rewrite earlier uncertainty or erase material disconfirming evidence concerning investigation. Preserve allegation, charge, acquittal, conviction, reversal, expiry and restored current standing as distinct states.
 
 ## Section 14, Chapter 821 — append after existing text: Discoverability and restored standing
 
