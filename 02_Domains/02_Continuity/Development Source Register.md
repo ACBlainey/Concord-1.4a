@@ -54,3 +54,15 @@ Potentially relevant additional Research:
 - `02_Domains/03_Research/Active_Development/Knowledge_Sprawl_and_Development_Health/DN Knowledge Sprawl Control, Temporal Review & Development Health.md`
 
 Before developing a new forgetting mechanism, these sources and any later KCS/temporal-review architecture should be source-resolved to determine whether the E3 gap has subsequently narrowed.
+
+
+## Continuity V2.1 root incorporation register — 26 December 2026
+
+Author-directed review of the four substantive root source documents against the eight published V2.1 sections. Retain only genuinely missing architecture in `V2.1/Incorporate/`, with exact placement; verify source and stage before retiring the original. This is preparation, not amendment of the published sections. This register and the domain README remain navigation/control references.
+
+| ID | Original source | Source blob | Disposition | Evidence / placement |
+| --- | --- | --- | --- | --- |
+| CONT-INC-001 | `02_Domains/02_Continuity/Burden-Bearing Authority — Part IV — Generative Ethical Kernel and Civilisational Regeneration (Sections 353–419).md` | `51c49645b77369b43a786465be0a5c93a4a1962d` | IN_REVIEW | Dot-Continuity-Incorporation-20261226; CONT-INC-001-20261226; 2026-12-26T14:05:15.039Z |
+| CONT-INC-002 | `02_Domains/02_Continuity/Cold Storage, Dormancy and Reactivation — V1.2 Source Recovery 001.md` | `5f31211b4b50d1c4528a90b3299b5195988e061a` | IN_REVIEW | Dot-Continuity-Incorporation-20261226; CONT-INC-002-20261226; 2026-12-26T14:05:15.039Z |
+| CONT-INC-003 | `02_Domains/02_Continuity/Continuity Protocol Companion Upgrade 001 — Operational Recovery and Verification Architecture.md` | `e84cdc6a89a55d15ea58ad0a6fdeec60e760b960` | IN_REVIEW | Dot-Continuity-Incorporation-20261226; CONT-INC-003-20261226; 2026-12-26T14:05:15.039Z |
+| CONT-INC-004 | `02_Domains/02_Continuity/V1.2 Continuity Protocol Graduation and Recoverability — Source Recovery 001.md` | `5f1fe41c1a129b044c7a118cc3b18cf3388d23b0` | IN_REVIEW | Dot-Continuity-Incorporation-20261226; CONT-INC-004-20261226; 2026-12-26T14:05:15.039Z |
