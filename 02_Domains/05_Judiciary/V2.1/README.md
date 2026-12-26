@@ -22,14 +22,14 @@ These 22 files together represent the complete source-text sequence. No chapters
 - Preserve architecture and substantive detail; do not compress, silently omit, or substitute summaries for original rules.
 - Keep operational rules in their relevant chapters; place editorial/source comparison commentary in separate working notes.
 - Treat unresolved architectural questions explicitly at the relevant location. Do not allow historic status labels or conflicting old passages to silently override current clarified architecture.
-- Reconcile with the already updated Judicial Process Architecture, Education, Research, Continuity and Official Concord Communications System.
+- Reconcile with the [remaining Judicial Process Architecture material](Incorporate/JUD-INC-008_Case_Lifecycle_and_Procedural_State_Gates.md), Education, Research, Continuity and Official Concord Communications System.
 - Cross-reference shared architecture rather than copy entire domains into Judiciary; Portable Modules are subordinate independent outputs, not operational source authority.
 - At the end of each pass, synchronise changed sections to GitHub and preserve commit provenance.
 
 ## Next integration targets
 
 1. Verify sectional source preservation and inspect inherited inconsistencies.
-2. Integrate the Judicial Process Section 73A recovery state machine into V2.1's Chapter 1434, without duplicating Continuity.
+2. Chapter 1434.1 now contains the Judicial Process Section 73A recovery architecture; do not duplicate it. Continue with the remaining case-lifecycle material staged in Incorporate.
 3. Reconcile Judiciary V2.1's judicial discipline/removal, three-month appeal and proof-standard interfaces against recent updates to V2 and companion documents.
 4. Address independent disciplinary adjudicator selection, exhausted replacement pools, bounded recursive oversight and ordinary appellate routing.
 
@@ -49,3 +49,7 @@ V2.1 is the **current operational Judiciary sectional edition**. Remaining archi
 - Section 04 Chapter 79.4 connects ordinary appeals and the three-month scheduling rule to finality and extraordinary review.
 - Section 05 Chapter 99.2 connects suspension/removal and affected-case review without treating discipline as an automatic appeal.
 - Unresolved implementation: ordinary appellate levels, independent extraordinary-review selector, materiality/admissibility criteria, enforcement effects, and rare terminal-body failure.
+
+## Root-source incorporation preparation — 26 December 2026
+
+[Incorporate/](Incorporate/) contains six protected files prepared from nine supporting Judiciary root sources. Each contains only material requiring incorporation or reconciliation and its intended section/chapter placements. The [Development Source Register](../Development%20Source%20Register.md) maps the retired or staged sources to their replacements and exact V1.3 archive. These files have not yet been integrated into the published 22-file edition. The monolithic V2 source remains unchanged as historical provenance under the express authorial designation above.
