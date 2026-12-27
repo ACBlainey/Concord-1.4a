@@ -2,7 +2,7 @@
 
 ## Purpose
 
-**Status: CURRENT OPERATIONAL JUDICIARY DOCUMENT (28 October 2026).** Judiciary V2.1 supersedes the monolithic Judiciary V2 by express authorial designation. V2.1 is the editable, section-based operational successor to the large Judiciary V2 book. It follows the sectional working approach used for Governance. **The original `../Judiciary V2 Canonical.md` remains unchanged and preserved as source.** The original split was copy-only; subsequent edits are recorded in the sections. Supersession does not imply that all unresolved architecture is completed or validated.
+**Status: CURRENT OPERATIONAL JUDICIARY DOCUMENT (28 October 2026).** Judiciary V2.1 supersedes the monolithic Judiciary V2 by express authorial designation. V2.1 is the editable, section-based operational successor to the large Judiciary V2 book. It follows the sectional working approach used for Governance. **The original monolithic V2 was retired from V1.4a by the author on 27 December 2026 and remains archived in [Concord-1.3](https://github.com/ACBlainey/Concord-1.3/blob/main/02_Domains/05_Judiciary/Judiciary%20V2%20Canonical.md).** The original split was copy-only; subsequent edits are recorded in the sections. Supersession does not imply that all unresolved architecture is completed or validated.
 
 ## Sections and reading order
 
@@ -18,7 +18,7 @@ These 22 files together represent the complete source-text sequence. No chapters
 
 ## Working rules
 
-- Edit **V2.1 sections**, not the preserved V2 book, for new Judiciary consolidation and correction.
+- Edit **V2.1 sections**, not the archived V2 book, for new Judiciary consolidation and correction.
 - Preserve architecture and substantive detail; do not compress, silently omit, or substitute summaries for original rules.
 - Keep operational rules in their relevant chapters; place editorial/source comparison commentary in separate working notes.
 - Treat unresolved architectural questions explicitly at the relevant location. Do not allow historic status labels or conflicting old passages to silently override current clarified architecture.
@@ -52,4 +52,4 @@ V2.1 is the **current operational Judiciary sectional edition**. Remaining archi
 
 ## Root-source incorporation preparation — 26 December 2026
 
-[Incorporate/](Incorporate/) contains six protected files prepared from nine supporting Judiciary root sources. Each contains only material requiring incorporation or reconciliation and its intended section/chapter placements. The [Development Source Register](../Development%20Source%20Register.md) maps the retired or staged sources to their replacements and exact V1.3 archive. These files have not yet been integrated into the published 22-file edition. The monolithic V2 source remains unchanged as historical provenance under the express authorial designation above.
+[Incorporate/](Incorporate/) contains six protected files prepared from nine supporting Judiciary root sources. Each contains only material requiring incorporation or reconciliation and its intended section/chapter placements. The [Development Source Register](../Development%20Source%20Register.md) maps the retired or staged sources to their replacements and exact V1.3 archive. These files have not yet been integrated into the published 22-file edition. The monolithic V2 source is now retained in the Concord-1.3 archive rather than duplicated in V1.4a.
