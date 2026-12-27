@@ -1,0 +1,27 @@
+packed expired_A
+packed expired_B
+packed used_A
+packed used_B
+packed used_specialist
+packed delivered
+packed host_service
+packed import_A
+packed import_B
+packed import_specialist
+packed remote_origin
+packed remote_host
+packed transport
+restored expired_A
+restored expired_B
+restored used_A
+restored used_B
+restored used_specialist
+restored delivered
+restored host_service
+restored import_A
+restored import_B
+restored import_specialist
+restored remote_origin
+restored remote_host
+restored transport
+PASS exact raw/world input/bound restoration SHA256 7fe71350c3d6fc62e0740a479f73d5e1d4af3dbcbbabc4664c3aedd0d3e2af97
