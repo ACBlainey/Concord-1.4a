@@ -4,7 +4,7 @@
 
 ## Current architecture
 
-Current operational source: [Judiciary V2.1](V2.1/README.md), including its 22 published sectional/appendix files. The monolithic [Judiciary V2 Canonical.md](Judiciary%20V2%20Canonical.md) is preserved unchanged as the expressly designated historical predecessor; it is not concurrent operational authority.
+Current operational source: [Judiciary V2.1](V2.1/README.md), including its 22 published sectional/appendix files. The superseded monolithic Judiciary V2 was deleted from V1.4a by the author on 27 December 2026 (commit `910e58e40345a85ecd41a8b4b62f44cede8fd4f7`). Its exact predecessor remains preserved in [Concord-1.3](https://github.com/ACBlainey/Concord-1.3/blob/main/02_Domains/05_Judiciary/Judiciary%20V2%20Canonical.md); it is not concurrent operational authority.
 
 ## Identified open development areas from the canonical source
 
@@ -26,7 +26,7 @@ The civil-evidence work is especially relevant to evidence provenance, contestab
 
 ## V2.1 root-source incorporation preparation — 26 December 2026
 
-Author-directed staging, not publication. All nine substantive supporting root documents compared against the 22 V2.1 files; 6 incorporation files contain unique mechanisms, concrete interfaces and correction of stale open-state wording. Historical arguments/scenario verdicts remain in Concord-1.3. The two scenario sources previously reduced in 1.4a have exact historical originals in 1.3 and their last reduced bytes in the recorded edit commits. The historical monolithic V2 is explicitly retained by the V2.1 README; this register and README remain navigation. No operational chapter altered.
+Author-directed staging, not publication. All nine substantive supporting root documents compared against the 22 V2.1 files; 6 incorporation files contain unique mechanisms, concrete interfaces and correction of stale open-state wording. Historical arguments/scenario verdicts remain in Concord-1.3. The two scenario sources previously reduced in 1.4a have exact historical originals in 1.3 and their last reduced bytes in the recorded edit commits. The historical monolithic V2 was retained at the time of this preparation; the author subsequently retired it on 27 December 2026. This register and README remain navigation. No operational chapter altered.
 
 | ID | Source (exact archived path under this folder) | Disposition | Placement and protected incorporation file |
 |---|---|---|---|
