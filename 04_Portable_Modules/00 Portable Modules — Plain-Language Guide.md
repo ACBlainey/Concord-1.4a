@@ -1026,3 +1026,35 @@ Use PLE when an actor needs a bounded answer from sensitive information but does
 PLE does not decide whether the substantive question is correct, create authority to act on the answer, provide population aggregation, replace appeal/due-process mechanisms, or guarantee anonymity or cryptographic security.
 
 **Formal module:** *Private Local Evaluation — Portable Module v1.0*
+
+---
+
+# Structural Informatics (SI)
+
+## Plain-English name
+
+**Understand how information and the relationships between parts make a system more capable — or prevent it from functioning.**
+
+## What does it do?
+
+SI traces observations, derived requirements and the actual rules that turn them into coordinated action. It distinguishes missing resources from unused capability, nominal communication from timely usable information, and apparent success from legitimate realized service. It compares structural alternatives with the same underlying resources, permissions and time where possible, retaining costs, unserved cases and adverse outcomes across preparation, stress and recovery.
+
+## Simple example
+
+Two facilities have enough material and trained staff between them, but one facility will only accept jobs if material is already reserved, while the other only sends material after receiving an accepted job. Neither rule is irrational in isolation, yet the joint function is blocked. A scoped demand/acknowledgment interface may resolve the deadlock without adding material. SI checks whether it actually works, who is allowed to act, and whether a necessary component can arrive in time. If the component does not exist or cannot legitimately be supplied, information alone will not solve that shortage.
+
+## Where could it be applied?
+
+Production, supply chains, archives, research, civil communications, distributed computation, disaster planning, and infrastructure continuity are possible contexts, not claims of empirical validation.
+
+## Use it when
+
+A function fails despite apparently sufficient constituent capability, or a proposed information or coordination change is claimed to improve outcomes. Ask what relationships actually turn information into action and whether a matched comparison supports the claim.
+
+## What it does not do
+
+SI does not create resources or authority, allocate them, mandate participation, prove a universal civilisational development sequence, equate collective functional intelligence with consciousness, or automatically select the best architecture. ESCP asks what relevant dimensions may be absent from evaluation; SI asks how operative relationships affect a declared function. Structural Amplitude Evaluation asks how outcomes change as the intensity of a factor varies; SI diagnoses the structure and candidate causal relationship to evaluate. Neither is a prerequisite for the other.
+
+**Formal module:** *[Structural Informatics — Portable Module v1.0](Structural%20Informatics%20%E2%80%94%20Portable%20Module%20v1.0.md)*
+
+**Status:** Graduated; bounded functional specification-level transfer supported in three reported clean fictional cases. Real-world implementation/empirical validation outstanding.

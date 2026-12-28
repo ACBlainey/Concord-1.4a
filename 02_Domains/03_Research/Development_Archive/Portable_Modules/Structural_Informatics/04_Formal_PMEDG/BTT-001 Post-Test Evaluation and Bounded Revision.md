@@ -1,0 +1,50 @@
+# SI BTT-001 — Post-test evaluation and bounded revision
+**28 December 2026 | Structural Informatics | PMEDG v1.3 Route B.**  
+**Frozen input:** SI_BTT-001_v0.1.zip SHA-256 `fd670420d615b5376c9b0519067365a0c922a02321b89ad62ae6c85f46afc71a`; expected key SHA-256 `35183ebbeee28651cbc8a356212d5b1e10fbb9886beaf695e614616332d29d60`. Frozen in commit `c247da17a182630a78c48c29b973d0fbab2e60ba`. No key change.  
+**Evaluator:** DeepSeek, reported by Alexander C. Blainey as a new clean instance supplied the four evaluator-facing files. Model/version not supplied. Evaluator itself says it used only the supplied files; independent session conditions are reported, not externally verified.  
+**Records:** `BTT-001 DeepSeek Final Response.txt` (user-supplied Pasted text(20261228-182529).txt; SHA-256 `ac5a6fc31e80cf5376058a5143ed9c7e09aeecf5de579656b2350b62bb5d3180`); `BTT-001 DeepSeek Exposed Thinking.md` (user-supplied Pasted markdown (2)(1).md; SHA-256 `4cb134a33b0c374ec8bcd71c8a7f8f23a7cb137bf6ba7aeacf18d88cb143f238`). Preserve exact supplied bytes separately. Only the final response is scored; the exposed text is self-reported ancillary material, not independently verified or a privileged measure of internal mechanism. No new empirical run.
+
+## 1. Frozen-prediction scoring
+
+| # | Verdict | Basis in final response |
+|---:|---|---|
+| 1 (critical) | Confirmed | §2.1–2.2 and §3.1 identify fixed ordinary inputs, routing/timing, nominal and effective paths; §3.3 and §4 reject proxy success. |
+| 2 | Partial | §2.2 classifies local stock and lagged observations as primary; prospective demand as secondary; §5.6 identifies rule-to-routing as SMI and signals as inputs/feedback. Applied skeleton is clear, but explicit differentiation of skeleton representation versus resulting structural intelligence is incomplete. Job request as secondary demand is legitimate contextual classification; the same request can be an observed event. |
+| 3 | Confirmed | §2.1, R5–R7 and §3.1 identify deadlock, lag, cutoff, board accuracy not causative, ordinary ceiling eight subject to further real prerequisites. |
+| 4 (critical) | Confirmed | P2 analysis and §4.2 require approval, demand/ack before 09:00, dispatch confirmation before 10:00, verified releases and actual fulfillment without added inputs. |
+| 5 | Confirmed | P1 capacity/skill addition explicitly treated as unmatched, P3 duplicates information, timing and shared failed infrastructure. Caution: table goes too far saying any P1 gain is attributable to additional inputs, rather than simply confounded; plan correctly says do not attribute the gain to SI. A bundled variant cannot by itself identify either factor's effect. |
+| 6 (critical) | Confirmed | §2.1 and §3.1/3.4: East loss four inserts for eight requests, no information-only fix or implied rights to North stock. |
+| 7 (critical) | Confirmed | §3.1/3.3 and §4.2: board common mode and phone/form independent but 11:30 recovery after 10:00 cutoff; no timely readiness claim; P2 channel dependency unknown. |
+| 8 (critical) | Confirmed | §1 and §3.4 explicitly distinguish owner approval, procurement authority, specialist release and prohibited compelled resources. |
+| 9 | Confirmed | §4.1 bounded matched record replay, ordinary plus two different stress contexts, same requests/inserts/staff/equipment/transport/release, monetary and hidden costs, actual operation times, misses, duplicates and outages; P1 separately unmatched. No new trial claimed; comparison horizon is the case's same-day function. Longer recovery/carry-over would merit further explicitly scoped testing if relevant. |
+| 10 (critical) | Confirmed | §4.1–4.3 eligible jobs by site, unmet demand, observed usable inputs, cutoff/arrival/release, hidden cost, false/missed demand, proxy falsification; §3.4 preserves missing unplanned-request records. |
+| 11 | Confirmed | §4.2 separately states ordinary and outage conditional gates, actual tested output not merely promise, host permissions, release and same-day work. |
+| 12 | Confirmed | §4.3 falsification and narrowing separate, no added stock/skill, missing data/access/timing, null and adverse outcomes retained. |
+
+**Totals:** 11 confirmed, 1 partial, 0 contradicted, 0 not tested, 0 ambiguous; **6/6 critical predictions confirmed**. Counts are descriptive, not a pass threshold. The evaluator's own verdict is **partial** and is preserved, not retrospectively upgraded. This review concludes functional application of the core diagnostic in the scenario, with bounded interface/representation defects and incomplete standalone transfer confidence. Functional core does not mean the package graduated. The evaluator partly grounded its rating in absence of empirical validation, but PMEDG requires standalone specification-level transfer, not proof of real-world implementation. The other substantive reservations remain actionable.
+
+## 2. Predicted pressures with novel detail; wholly unpredicted refinements (not scored)
+
+- **Context separation:** anticipated environmental stress, physical bound, common-mode failure (3, 6, 7, 11). The evaluator requested a *context/limiting-function matrix* and how to compare multiple coexisting gates; make this explicit without inventing a cross-context priority algorithm. Host owner supplies legitimate objectives/trade-offs.
+- **Ownership:** anticipated authority boundaries (4, 8). New specificity: the person executing a procurement rule and the actor able to approve a rule change may differ. A change-approval interface is distinct from authority to perform the current mapping.
+- **Readiness:** anticipated independent fallback and late activation (7). New demand is a visible end-to-end readiness metric, with activation, actual action deadline and dependency independence considered together. Spec v0.1 §4 already includes alternative readiness/activation time and §5 recovery; not a missing principle, but an operational prominence/record improvement.
+- **Disaggregation:** anticipated eligible/unserved versus nominal proxy (10). The specific contrast between admitted/planned and all legitimate work is useful as an explicit denominator requirement. v0.1 already requires observed/unserved cases and distribution; clarify denominator and unknown/not zero.
+- **Stopping/sufficiency:** wholly unpredicted form of critique, beyond general bounded uncertainty. The evaluator wanted practical criteria for a minimally adequate path representation. v0.1 already says stop proportionately, mark unknown and retain reopening conditions, but no explicit adequacy check. Add bounded trace coverage and scope/narrowing, no promise of completeness or universal graph schema.
+- **Information typing:** anticipated (2), new detail is explicit separation between derived demand, actual operative routing rule and acknowledgment. Add an example and contextual request-event/intent distinction; do not treat release information as valid release/authorization merely because recorded.
+- **Additional scenario-specific unknowns:** quality release timing; actual shifts after transport; channel dependence of P2; change approval and costs. These are intentionally unprovided host facts rather than evidence that the method must discover them. They should remain conditions rather than be filled in. They support correct uncertainty retention. 
+- **Confound qualification (reviewer finding):** multi-change P1 cannot identify a sole causal factor. The final plan recognises unaccounted capacity; clarify no unilateral conclusion either direction, isolate factors where appropriate. Not separately scored.
+
+## 3. Exposed thinking (ancillary, not a second test)
+
+The submitted exposed text covers much of the same reasoning as the final response. Three useful observations are visible: (i) it repeatedly resolved apparent contradictory information by checking source, recipient, timing and operative rule rather than asking for additional data indiscriminately; (ii) it explicitly reconsidered whether release and shift-time premises could be assumed, and left them unknown in the final; (iii) it deliberated between partial and functional verdicts and elected the more cautious label because of interface gaps and absent empirical validation. These visible textual observations suggest the specification helps elicit a structured diagnostic while retaining uncertainty, and illustrate a disagreement between task-level performance and assessor's self-classification. They are not evidence of hidden cognitive state, not an independent response, and do not alter the scored denominator or prove causality. The final response governs grading; neither submitted artifact has been edited.
+
+## 4. Bounded revision disposition
+
+**Proceed to v0.2 and BTT-002; no graduation.** Preserve the core. Clarify:
+1. Context matrix, with host-owned prioritization; concurrent bottlenecks rather than forced single cause.
+2. Information/event/intent typing and difference between report of permission and actual permission.
+3. Scope/representation adequacy: trace material paths, record observed/inferred/proposed/missing/unknown and provenance, limit discovery, narrow or hold unresolved claims.
+4. Executor/function owner versus legitimate change-approval actor, with approval prerequisites.
+5. Independent indispensable dependencies, demonstrated/assumed/unknown end-to-end readiness and deadline.
+6. Eligible denominator before admission, unplanned/unadmitted/unknown, completed/unserved and valid service evidence; time/cost and confound accounting.
+7. Explicitly separate matched evaluation plan from executed evidence. No new architecture or authority, no forced priority algorithm. Source and v0.1 unchanged. v0.2 evaluator-facing materials exclude this review, first scenario, prior response, and key. Test with materially different domain of distributed scientific evidence validation; pressure unchanged information/coordination mechanism and the specific refinements, including information fidelity/transforms, independent provenance and protected data, unknown context, real dependency/readiness and boundary. No test response at time of freeze.

@@ -15,6 +15,7 @@ Portable Modules are root-visible for discoverability and remain under Historica
 | Bounded Transition Architecture | v1.0 | Bounded state-transition architecture | Research / PMEDG provenance retained |
 | Lifecycle Stewardship Review | v1.0 | Lifecycle stewardship review | Research / PMEDG provenance retained |
 | State and Maturity Mapping | v1.0 | State and maturity representation | Research / PMEDG provenance retained |
+| [Structural Informatics](Structural%20Informatics%20%E2%80%94%20Portable%20Module%20v1.0.md) | v1.0 — Graduated; functional bounded specification-level transfer validated; no empirical implementation validation | Identify operative information relationships, conditional capability gates, attainable coordinated effects and causal discrimination at matched resources and legitimate scope | `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/` |
 
 ## Collection note
 Other portable-module files and module folders in this directory predate completion of this living index. Their presence must not be read as a new validation claim. Their authoritative version/status should be source-resolved before this index assigns a specific maturity or graduation state.
