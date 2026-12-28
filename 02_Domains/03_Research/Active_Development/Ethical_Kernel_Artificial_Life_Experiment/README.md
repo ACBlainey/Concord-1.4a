@@ -4,6 +4,16 @@
 **Originator:** Alexander C. Blainey  
 **Established:** 16 December 2026
 
+## Model repository migration — 28 December 2026
+
+The full lifeform model directories (Versions 001–100 and Recursion 001) have been copied to the dedicated companion repository, [1.4a-Concord-Lifeform-Models](https://github.com/ACBlainey/1.4a-Concord-Lifeform-Models). Future model development and generated outputs belong in that repository. This directory retains the research overview, cross-domain research note and three developmental reviews; the Structural Informatics domain material and portable modules remain in Concord 1.4a.
+
+- [Verified destination snapshot](https://github.com/ACBlainey/1.4a-Concord-Lifeform-Models/tree/786d51d4e28680077811301f46872bddd01e7f06) — 101 top-level model directories, 10,407 files, 2,362,296,700 uncompressed bytes.
+- [Migration manifest and per-directory Git tree hashes](https://github.com/ACBlainey/1.4a-Concord-Lifeform-Models/blob/786d51d4e28680077811301f46872bddd01e7f06/LIFEFORM_MIGRATION_MANIFEST.json).
+- [Original 1.4a source snapshot](https://github.com/ACBlainey/Concord-1.4a/tree/991369f911ce3bf27480e0b6e2e077b5477a9129/02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment) — preserved in Git history.
+
+All 101 destination directory tree hashes, file counts and sizes were independently checked against the source before source folders were retired. For historical or relative references to a model version in this directory, use the identically named directory at the companion repository root. The original project-establishment wording below remains unchanged as a historical record; its statement about the project home reflects the original arrangement, superseded by this migration notice.
+
 ## Purpose
 
 Develop a small, inspectable artificial-life model in which simple simulated organisms interact, consume resources, reproduce and die under differing behavioural rules. Investigate whether ethical interoperability and cooperation lead to emergent collective capability, increased evaluation-space coverage, adaptive resilience and longer group and constituent survival.

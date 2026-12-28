@@ -1,7 +1,0 @@
-Traceback (most recent call last):
-  File "/workspace/scratch/3252b3cf390b/V012/analyse_r012.py", line 116, in <module>
-    run(sys.argv[1] if len(sys.argv)>1 else ROOT/'raw011.bin')
-  File "/workspace/scratch/3252b3cf390b/V012/analyse_r012.py", line 59, in run
-    assert np.array_equal(raw[:,:,:,e,p,:,:,:49],old[:,:,:,e,op]);count+=48*2*3*120*4*49
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError

@@ -1,4 +1,0 @@
-PASS exact V010 mobile and reserve-only matched controls: 60825600 uint8 fields
-PASS matched pre-event prefixes and zero-overhead split service equivalence quiet/common-mode
-PASS independent gross production, losses, maintenance, net input, reserve and movement checks
-PASS all paired summaries, recovery censoring, aggregate bounds and two-case arithmetic
