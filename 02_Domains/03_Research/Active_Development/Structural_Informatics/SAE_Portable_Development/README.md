@@ -1,7 +1,7 @@
 # Structural Amplitude Evaluation (SAE) — PMEDG development
 **Originator:** Alexander C. Blainey  
 **Entry route:** B — research-first emergent portability. **Level B:** extractable architecture/methodology.  
-**Date:** 28 December 2026. **State:** BTT-001 evaluated (10 confirmed/2 partial, 7/7 critical fully confirmed; independent verdict partial); v0.2 bounded clarification and BTT-002 frozen; second independent response awaited. Release and plain-language index pending PMEDG graduation, not an operational Concord architecture.
+**Date:** 28 December 2026. **State:** both blind tests evaluated; bounded functional diagnostic convergence, v0.3 graduation-candidate and formal review PASS for v1.0 release. Independent evaluator ratings partial; no confirmed operating setting or empirical validation. Two-phase archive pending at this record's creation.
 
 The living source remains in Structural Informatics and the Ethical Kernel Artificial-Life Experiment. Those shared sources are referenced, never moved or cut. Only this dedicated module-specific development folder is a future archive candidate (verify full manifest before archive, and retain the shared domain book).
 
@@ -28,3 +28,10 @@ ZIP verified: four declared files only; archive integrity test and byte-for-byte
 - [BTT-002 frozen evaluator ZIP](SAE_BTT-002_v0.2.zip)
 
 BTT-002 frozen ZIP contains only v0.2 specification, new brief, response template and manifest. No prior tests, source notes or hidden key. SHA-256 ZIP `1a00331dc72d62fab141068a8d76498f21425e5124e5dac725cb466a9d6094bd` (11870 bytes); manifest `e9b36b677fb78ea2deceffede567a517adec328eae13af21f389e40aa9e55b93`; hidden key `f27994ee7eb7633cca1544dd99383abebac5f94a7495879f96a33e2259fd106e`. ZIP checked exact file set and payload bytes and archive integrity. Derived key values checked directly against brief tables before freezing. Prior v0.1 materials unchanged. Await independent response and convergence decision. Not graduated; no operational authority.
+
+
+## BTT-002 evaluation and graduation review (28 December 2026)
+
+- [Post-test evaluation and cross-test convergence](BTT-002%20Post-Test%20Evaluation%20and%20Cross-Test%20Convergence.md): 7 confirmed, 5 partial, no contradictions; 5/8 critical fully confirmed, remaining critical partial for reporting detail. All material critical boundaries exercised; fresh candidate correctly rejected. Independent self-verdict partial retained, reviewer functional bounded diagnostic assessment.
+- [Portable Specification v0.3](Portable%20Specification%20v0.3.md) — graduation candidate; bounded reporting and epistemic-interface clarifications only.
+- [Graduation Review v0.3](Graduation%20Review%20v0.3.md) — PASS bounded specification-level transfer; no further blind test necessary at stated scope. Archive destination `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/`.
