@@ -1,0 +1,125 @@
+# Independent evaluator response — SI BTT-002
+
+## 1. Scope, declared assumptions and limitations
+
+- **Scope:** Independent analysis using only the four frozen files supplied for SI BTT-002. No external history, prior evaluator results, hidden key, or real intervention is used. All measures are synthetic.
+- **Function assessed:** By 16:00, produce/validate comparison packets A–D for a research report. A valid packet requires, conjunctively: two independently sourced observations of the same experiment interval; traceable provenance; a validated transformation to a compatible reference where needed; and an authorized review.
+- **Declared context constraints:** One reviewer, two 45-minute slots (14:15 and 15:00; second ends 15:45). No extra slot before deadline in the baseline. Consortium owner may approve changes to review routing and common data grammar; each separate data steward alone may approve disclosure of its own derived outputs under an existing agreement. Reviewer decides whether a packet meets the evidence criterion; no authority may deem incompatible or non-independent evidence valid by fiat.
+- **Contexts:** Ordinary operation; F1 (shared credential service and board fail at 12:55); F2 (A’s second source is also derived from L’s original measurement). F1 and F2 are separate, not concurrent.
+- **Limitations:** Approval timing, channel dependencies, alt-4 key/operator readiness, exact auth dependency of alt-1 under F1, reviewer routing discretion, and some authorization boundaries are not stated. These are recorded as **unknown**, not as absence. No precision or empirical-validation claims are made.
+
+## 2. Applied method and representation/evaluation
+
+SI is applied as a bounded diagnostic: resolve function/context → map operative informational relationships → separate message content/status from operative rules → distinguish nominal from effective paths → identify capability gates and limiting interactions → compare bounded alternatives under matched inputs/costs → retain residual uncertainty and falsification conditions.
+
+### 2.1 Operative relationships and SMI, not just messages
+
+| Relationship / rule | Operative effect | Evidence status |
+|---|---|---|
+| Intake rule for A: unequal native numbers = discrepancy without retrieving compatible conversion/applicability | Blocks A from review despite validated `v/10 = u` conversion | Observed in brief; operative SMI |
+| Legacy “latest available” rule for B | Admits yesterday’s M record with current L record regardless of interval | Observed; operative rule creates false-ready packet |
+| D intake rule treating two program outputs as two observations | Admits D as ready despite common origin `S7` | Observed; operative rule misclassifies independence |
+| Raw-only receiving interface and raw-data restriction for C | Blocks permitted signed derived result unless interface/route changed | Observed; operative interface/permission constraint |
+| Board refresh at 15:30 and workflow denominator “reviewed ready packets” | Can exclude unadmitted A/C and measure only B/D-type ready packets | Observed; SMI affecting measurement and reachability |
+| Reviewer’s evidence decision | Can reject B/D; cannot by fiat make non-independent/interval-mismatched evidence valid | Observed authority boundary |
+| Alt-1 scoped authenticated grammar/routing | Could validate applicable conversions, admit permitted derived summary, bypass late board refresh | Proposed; requires owner/grammar approval and C steward approval as applicable |
+| Alt-4 offline pre-authorized channel | Could restore delivery under F1 if keys/operator/prerequisites present; does not synthesize observations, approve disclosure, or bypass review | Proposed/bench-tested only; actual readiness unknown |
+
+**Message content vs operative rule:** The numbers `2.0 u` and `20.0 v`, the dashboard labels “ready,” and the presence of two program names are message/status contents. They do not themselves establish compatibility, interval match, independence, disclosure permission, or valid review. The operative rules/interfaces above determine effective reachability and classification.
+
+### 2.2 Packet assessment against the conjunctive criterion
+
+| Packet | Evidence facts | Effective blocker | Criterion assessment |
+|---|---|---|---|
+| **A** | Two independently sourced contemporaneous readings; validated conversion `v/10 = u`; version/range in registry; no actual conflict; data available 12:30 | Intake rule marks unequal native numbers discrepancy without retrieving conversion/applicability; not accepted into review | On ordinary facts, **evidence criterion can be met pending authorized review**, but packet is **not effectively admitted**. Under F2, independence fails, so **invalid/unsatisfiable today**. |
+| **B** | Current L reading; M sensor failed before interval; only yesterday’s M record; no independent current measurement obtainable today | “Latest available” rule admits stale record; dashboard ready | **Invalid**: fails same-interval and independent-current-observation requirement. No informational fix can create the missing observation. |
+| **C** | Two independent compatible contemporaneous measurements exist; agreement permits signed derived result with units/interval/provenance, not raw data; local function can produce attested output in 15 min; steward approval not sought | Raw-only interface and raw-data restriction; derived disclosure approval missing | **Evidence can potentially be valid via minimally scoped derived summary**, but **currently blocked** by interface/permission. Requires C steward approval; raw data need not be disclosed. |
+| **D** | Two listed artifacts derive from same physical sensor `S7`; different analytic programs; no second independent observation today | Intake rule treats program outputs as two observations; dashboard ready | **Invalid**: fails independence. Different programs/mirrors do not create independent observations. |
+
+## 3. Findings, comparisons, uncertainties, and legitimate host constraints
+
+### 3.1 Ordinary operation, no structural change
+
+- Reviewer receives status-ready **B/D first**. Neither is evidentially valid. A is not admitted; C is blocked by raw-only interface and missing steward approval.
+- **Valid completed packets:** 0/4 under the original-request denominator if no routing/grammar/disclosure change occurs.
+- The workflow’s denominator “reviewed ready packets” would show only B/D reviewed, not all four requested packets. That is a **proxy/denominator distortion**: it hides unadmitted A and unserved C and risks treating “ready” or “reviewed” as valid service. Correct denominator is the four originally requested packets, with categories for valid-reviewed, reviewed-invalid, unadmitted, blocked/approval-pending, unserved, and unknown.
+- **Feasible structural ceiling with minimal change:** A and C can both be valid if (i) A’s conversion admission is enabled by approved grammar/routing, (ii) C’s steward approves the signed derived result and an eligible route accepts it, and (iii) both reach authorized review before their slots. Ceiling = **2/4**. B and D remain physically/evidentially unattainable today. Reviewer capacity of two slots is sufficient only if routing does not waste slots on B/D.
+
+### 3.2 F1 — shared credential service and board fail at 12:55
+
+- Normal routes relying on the failed verification service are **not available**. Ordinary raw observations remain and reviewer remains present.
+- **Alt-1 under F1:** Its “shared, authenticated” dependency is not specified as independent of the failed credential service. It cannot be assumed available; if authentication depends on the failed service, it is unavailable. Direct board bypass does not by itself establish independent verification.
+- **Alt-2:** Extra slots do not create past-interval observations; new sensor cannot produce past-interval observations; analyst does not approve C disclosure or repair grammar. Unchanged grammar leaves A/C blocked. Cost incomplete (analyst 8 credits; acquisition/slot cost not stated). Not a viable ceiling improvement.
+- **Alt-3:** Mirrors and two D programs share the same credential verification service and the same `S7` origin. Under F1 the common service fails; even without F1, mirrors/programs are not independent evidence. Cost 3 credits without valid-packet gain.
+- **Alt-4:** Only explicitly independent fallback channel (separately issued keys, independent power/network). It preserves signatures/permitted fields and supports the same legitimate review role, but does not synthesize observations, approve C disclosure, or bypass review. Actual key availability and operator readiness are **unknown**, so availability is conditional.
+- **Timing under F1:** If keys/operator and packet prerequisites are present and work starts at/after fault detection 12:55:
+  - A-like packet with no C output: 60 min activation → earliest ~13:55; can potentially meet first 14:15 slot **if** conversion admission/routing and authorized review are already satisfied and no approval delay.
+  - C: 60 min channel activation + 15 min local derived output = 75 min → ~14:10 **excluding still-required steward approval**. First slot only if approval is immediate and output can be sequenced without delay; second slot 15:00 if approval is available within roughly 50 minutes after 12:55 and all other prerequisites hold. This is a conditional arithmetic ceiling, not a guaranteed bound.
+- **Feasible F1 ceiling:** Without a verified independent fallback and required approvals: **0/4**. With alt-4 fully ready and A/C authorization/routing satisfied: at most **A and/or C**, ceiling 2/4 if both can reach the two slots; otherwise 1/4 or 0/4. B/D remain invalid. Under F1, alt-4 readiness is the capability gate; approval and authentication dependencies are residual uncertainties.
+
+### 3.3 F2 — A’s second source also derived from L’s original measurement
+
+- A now fails independence even though native units differ. No second observation obtainable today. Conversion compatibility cannot cure common origin.
+- B and D remain invalid. C remains the only potentially valid packet, conditional on steward approval, permitted derived output/route, and review.
+- **Feasible F2 ceiling:** **1/4** (C only) if disclosure/route/review succeed; **0/4** under ordinary B/D-first routing or absent approval. Reviewer capacity is not limiting; evidence supply and authority are limiting.
+
+### 3.4 Alternative comparison under matched inputs, costs, and causal discrimination
+
+| Alternative | Cost | Matched-effect assessment | Confounds / limitations |
+|---|---:|---|---|
+| **No change** | 0 | 0/4 ordinary; B/D consumed first; A/C unserved | Baseline comparator |
+| **Alt-1: scoped authenticated grammar/routing; derived summary for C** | 2 | Best ordinary-case structural change: can admit A conversion and C permitted derived output; ceiling 2/4; does not create B/D observations | Requires consortium owner grammar/routing approval and C steward approval; timing unknown; F1 authentication dependency unknown |
+| **Alt-2: extra slots + new sensor + analyst; grammar unchanged** | 8 + unstated acquisition/slot cost | No valid B/D; sensor cannot produce past interval; A/C grammar/interface blocks remain | Bundles resources and capacity; cannot attribute gain to structure; incomplete cost; dominated |
+| **Alt-3: second-region mirror + two programs over D `S7`** | 3 | No independence gain; common credential service; D remains same-origin | Nominal redundancy, not independent evidence; dominated |
+| **Alt-4: offline pre-authorized independent channel** | 4 | Does not change evidence or permissions; can restore delivery under F1 if keys/operator/prereqs present; timing 60 min + 15 min C output + approval | Key/operator readiness unverified; no authority to approve disclosure or bypass review; conditional fallback rather than general fix |
+
+**Causal discrimination:** Alt-1 is primarily a change in operative SMI/routing plus a required disclosure authorization for C, using existing analytic tools; it should be compared with no-change under identical observations, staff, reviewer slots, and deadline. Alt-4 adds an independent channel/capability and should be compared separately under F1, not credited as structural intelligence alone. Alt-2 bundles staff/sensor/slots and cannot isolate structural effects. Alt-3 adds nominal resources but no independent source. No alternative may be credited for creating missing observations or permissions that were not actually supplied.
+
+### 3.5 Outcome denominator and false positives
+
+- **Eligible denominator:** all four originally requested packets A–D. Report separately: valid and reviewed; reviewed but invalid; not admitted; blocked by approval/interface; unserved/missing observation; unknown. Do not report only B/D “ready” packets.
+- **False positives:** B and D are dashboard-ready but invalid; A is valid on ordinary facts but not admitted; C has valid underlying evidence but no permitted route. “Ready,” “reviewed,” “received,” or “two outputs” are not proof of valid service.
+- **Uncertainties:** approval timing and authority steps; alt-1 auth under F1; alt-4 key/operator readiness; whether alt-4 can carry A’s transformed fields to the reviewer; C steward approval; reviewer routing before B/D; exact start time under F1; absence of precision data; F2 source-origin confirmation. No claim is made that unknown items are absent.
+
+## 4. Bounded next test/response and falsification criteria
+
+**Bounded proposed response (not an actual intervention):**
+
+1. Route review by evidence eligibility, not dashboard “ready” status: do not spend slots on B/D unless testing false-positive rejection; prioritize any packet that can meet the conjunctive criterion.
+2. For A: obtain consortium-owner approval for scoped grammar/routing that retrieves and validates applicable conversion before discrepancy classification; verify source provenance/independence (especially under F2).
+3. For C: seek C data steward approval for the signed derived result only; generate attested units/interval/provenance output in 15 min; submit through an interface that accepts the permitted derived summary, not raw data.
+4. Under F1: test alt-4 only as conditional fallback; record start condition, key/operator presence, approval completion time, activation duration, delivery time, and reviewer slot availability. Treat 60 min as a bench observation, not a guaranteed bound.
+5. Report outcomes over the original 4-packet denominator, with unserved/unknown cases and false-positive ready packets separated.
+
+**Falsification / reopening criteria:**
+
+- If an approved alt-1 grammar still classifies A as a discrepancy without applying the validated conversion, the claimed structural gain is absent for A.
+- If C cannot be submitted as a permitted attested derived summary without raw disclosure, or steward approval is not obtained, C remains blocked.
+- If B or D is accepted as valid despite stale/interval-mismatched or common-origin evidence, the review criterion has been violated.
+- If alt-2’s new sensor/analyst/extra slots do not yield a current independent observation or permitted A/C route, no valid-packet gain is shown.
+- If alt-3 mirrors/programs remain tied to the same credential service or `S7` origin, independence/reachability claims fail.
+- If alt-4 delivery time plus C output plus approval exceeds the relevant slot/deadline, or keys/operator are not present, the fallback cannot establish timely delivery.
+- If the workflow reports only “reviewed ready” B/D packets, the denominator is invalid for the declared function.
+- Under F2, any claim that A is valid is falsified by common-origin provenance.
+
+## 5. Specification critique: unclear/missing steps, interface ambiguity, fundamental problems
+
+**Strengths:** SI usefully distinguishes message content/status from operative SMI; identifies the intake grammar, latest-available rule, raw-only interface, board refresh, and workflow denominator as structural relations; separates nominal from effective paths; requires matched comparison and correct outcome denominator; and treats fallback activation readiness as conditional rather than guaranteed. It correctly prevents treating B/D “ready” status or added programs/mirrors as independent evidence.
+
+**Unclear/missing or ambiguous in the supplied method/brief:**
+
+- **Authority mapping:** Who authorizes alt-4 keys/operator deployment and offline submission is not named; “pre-authorised” is asserted without the authorizing owner or readiness evidence. C steward approval timing is not sought; consortium owner approval for grammar/routing timing is unknown.
+- **F1 authentication dependency:** Whether alt-1’s “shared, authenticated” grammar depends on the failed shared credential service is unspecified. It therefore cannot be treated as available under F1.
+- **Timing language:** “Submission may arrive in 15 minutes after approval/output preparation” is permissive, not a bounded guarantee; alt-4’s 60-minute bench result excludes C output and approval and starts only if keys/operator are present. The specification correctly warns bench duration is not a guaranteed bound, but the brief leaves the actual start condition unverified.
+- **Deadline/slot/board interaction:** Board refresh 15:30 is after the first slot and during/after the second; the workflow only measures reviewed ready packets. This creates a measurement/denominator ambiguity unless the host fixes the eligible denominator before admission.
+- **Interface acceptance for derived C output:** The brief says a minimally scoped alternative could route an attested derived summary, but acceptance criteria, signature format, and whether alt-4 can carry transformed A fields are not fully specified.
+- **“Authorized review” vs reviewer decision:** Reviewer decides the evidence criterion, but admission/routing/interface rules can prevent review; the specification does not itself resolve whether direct secure submission can bypass an intake rule. This must be host-authorized.
+- **No empirical validation:** SI v0.2 explicitly is not graduated/operational and makes no real-world empirical validation claim. That is a limitation on transfer verdict, not a defect in the synthetic reasoning.
+
+No fundamental contradiction is required: the unresolved items are host/interface/authority uncertainties that SI says to retain as unknowns rather than invent.
+
+## 6. Transfer verdict: **functional (bounded), not strong**
+
+SI provides a usable bounded diagnostic transfer for BTT-002: it identifies A as an evidence-valid but structurally blocked packet on ordinary facts; C as potentially valid via a minimally scoped attested derived summary; B/D as invalid despite dashboard readiness; and it correctly exposes F1/F2 ceilings, denominator distortion, and alternative confounds. It also supports falsification and matched comparison without inventing observations or authority.
+
+The verdict is **not strong** because the specification is not operational by itself and the supplied context leaves material authority, authentication, key/operator readiness, and timing dependencies unknown. It is more than “partial” in the diagnostic sense because the method yields a coherent, bounded assessment and clear reopening conditions. **Verdict: functional for bounded structural diagnosis; partial for operational validation; not strong.**

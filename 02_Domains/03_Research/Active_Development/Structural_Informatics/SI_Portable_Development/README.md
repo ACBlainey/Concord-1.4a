@@ -1,7 +1,7 @@
 # Structural Informatics (SI) — PMEDG development
 **Originator:** Alexander C. Blainey  
 **Entry route:** B — research-first emergent portability. **Level B:** extractable architecture/methodology.  
-**Date:** 28 December 2026. **State:** source resolution sufficient; v0.1 BTT-001 evaluated (11 confirmed/1 partial; all six critical confirmed; evaluator self-verdict partial); bounded v0.2 revision and BTT-002 frozen; second independent response awaited. Release and plain-language index pending PMEDG graduation, not an operational Concord architecture.
+**Date:** 28 December 2026. **State:** BTT-001 and BTT-002 evaluated; core diagnostic converges; BTT-002 evaluator verdict bounded functional (11 confirmed/2 partial, 8/9 critical fully confirmed); targeted v0.3 revision and BTT-003 frozen for remaining critical full-horizon comparison pressure and explicit information typing; independent third response awaited. Release and plain-language index pending PMEDG graduation, not an operational Concord architecture.
 
 The living source remains in Structural Informatics and the Ethical Kernel Artificial-Life Experiment. Those shared sources are referenced, never moved or cut. Only this dedicated module-specific development folder is a future archive candidate (verify full manifest before archive, and retain the shared domain book).
 
@@ -26,4 +26,14 @@ ZIP verified: four declared files only; archive integrity test and byte-for-byte
 - [Portable Specification v0.2](Portable%20Specification%20v0.2.md)
 - [BTT-002 frozen evaluator ZIP](SI_BTT-002_v0.2.zip)
 
-BTT-002 tester receives only the ZIP; it contains the v0.2 specification, new brief, template and manifest. No source notes, first test, first evaluation or hidden key. BTT-002 SHA-256: ZIP `c190fbb0d5a35ab78fc46285bda080895c7240483878c46cb417235ae7cd2288` (11470 bytes); manifest `3e28ebb4b99556cc57ee53b67da332fb664e1d2c3c37bb9bec84f4389842cadf`; hidden key `ee7b669d6491a10b8b867e0011761abaa8cb02ce653ed7343cd12ddb5acf6fee`. Archive verified byte-for-byte payload match and ZIP integrity. Await unedited clean response for convergence assessment; no graduation/public Portable Modules publication yet.
+BTT-002 tester receives only the ZIP; it contains the v0.2 specification, new brief, template and manifest. No source notes, first test, first evaluation or hidden key. BTT-002 SHA-256: ZIP `c190fbb0d5a35ab78fc46285bda080895c7240483878c46cb417235ae7cd2288` (11470 bytes); manifest `3e28ebb4b99556cc57ee53b67da332fb664e1d2c3c37bb9bec84f4389842cadf`; hidden key `ee7b669d6491a10b8b867e0011761abaa8cb02ce653ed7343cd12ddb5acf6fee`. Archive verified byte-for-byte payload match and ZIP integrity. This second freeze subsequently received a clean response; updated evaluation follows. No graduation/public Portable Modules publication yet.
+
+## BTT-002 evaluation and BTT-003 freeze (28 December 2026)
+
+- [Post-test evaluation, convergence and bounded revision](BTT-002%20Post-Test%20Evaluation%20Convergence%20and%20Bounded%20Revision.md)
+- [DeepSeek final response — original supplied bytes](BTT-002%20DeepSeek%20Final%20Response.txt)
+- [DeepSeek exposed thinking — ancillary, original supplied bytes](BTT-002%20DeepSeek%20Exposed%20Thinking.md)
+- [Portable Specification v0.3](Portable%20Specification%20v0.3.md)
+- [BTT-003 frozen evaluator ZIP](SI_BTT-003_v0.3.zip)
+
+BTT-003 frozen ZIP contains only v0.3 specification, new brief, template, manifest; no previous test or key. SHA-256 ZIP `b979ccc8eff58ffddc7b3fa80eee2df44f4c4ea5e8c4fc87996f802756865ac7` (12311 bytes); manifest `b90b94c87cdc39e5b2630e4bda79096584dce413a7f5a3de4c2c83a6bf15a1f4`; expected-findings key `64e289385a5d33a178c00ba693d55b35ec5bc35245e357097de05f71c671d453`. ZIP verified byte-for-byte against declared payloads and archive integrity checked. Targeted additional test justified by remaining partial critical comparison evidence, not number of tests. Await clean unedited response; no graduation/public Portable Modules release yet.
