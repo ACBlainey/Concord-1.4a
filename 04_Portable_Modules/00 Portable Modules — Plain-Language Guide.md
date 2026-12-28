@@ -1058,3 +1058,35 @@ SI does not create resources or authority, allocate them, mandate participation,
 **Formal module:** *[Structural Informatics — Portable Module v1.0](Structural%20Informatics%20%E2%80%94%20Portable%20Module%20v1.0.md)*
 
 **Status:** Graduated; bounded functional specification-level transfer supported in three reported clean fictional cases. Real-world implementation/empirical validation outstanding.
+
+---
+
+# Structural Amplitude Evaluation (SAE)
+
+## Plain-English name
+
+**Turn the volume dial on a mechanism and its environment to find where it helps, stops helping, becomes harmful, or cannot solve the problem.**
+
+## What does it do?
+
+SAE evaluates how outcomes change when the intensity of a mechanism and the conditions in which it operates vary. It distinguishes nominal settings from actual use, compares like-for-like controls, retains local and full-horizon outcomes, costs and underserved groups, and checks whether an apparent operating range survives fair and genuinely fresh tests. It may expose faulty rules that abundant capacity hides. It distinguishes a physically impossible requirement from one that might be met by better organisation, and distinguishes failure of a candidate setting from successful diagnosis of that failure.
+
+## Simple example
+
+A distributed storage service exercises its fallback occasionally, frequently or not at all. More exercises may improve recovery in a disruption, but consume staff and computing resources and displace ordinary service. Compare the settings under matched normal and stressed *simulated* conditions. If all settings succeed during abundance, the result does not prove all are equally effective under stress; if the underlying data are absent everywhere, no amount of exercise can recover them. If an apparently good average conceals individual cases that breach an agreed requirement, do not call it confirmed. Select and test only within legitimate host constraints.
+
+## Where could it be applied?
+
+Disaster preparation, reserve and maintenance planning, information dissemination, production, distributed computation, infrastructure, and research/simulation are possible contexts; not claims of field validation.
+
+## Use it when
+
+A system appears adequate or a proposed increase/decrease in a factor seems beneficial, but the useful range, bottleneck, hidden costs, context sensitivity, or adverse outliers are unknown. Ask whether the observed gain persists in a matched whole-horizon comparison and independently selected tests.
+
+## What it does not do
+
+SAE does not dictate a universal optimal level, make a physical impossibility feasible, define the value of a participant, reduce ethics to an adjustable quantity, manufacture authority or justify harmful live stress or changing protected criteria. A correctly established failure is a useful result. [Structural Informatics](Structural%20Informatics%20%E2%80%94%20Portable%20Module%20v1.0.md) asks how operative information relationships affect a function; SAE asks how function and burdens respond to changed intensity and context. ESCP asks what necessary dimensions may not be represented. The methods remain independently usable.
+
+**Formal module:** *[Structural Amplitude Evaluation — Portable Module v1.0](Structural%20Amplitude%20Evaluation%20%E2%80%94%20Portable%20Module%20v1.0.md)*
+
+**Status:** Graduated; bounded diagnostic specification-level transfer supported by two reported clean fictional applications; both external self-ratings partial, operating-setting confirmation and real-world validation not established.
