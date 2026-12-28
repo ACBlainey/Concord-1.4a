@@ -1,0 +1,149 @@
+# Independent evaluator response
+
+## 1. Scope, declared assumptions and limitations
+
+**Scope.** This is an independent tabletop application of *SI Portable Specification v0.1* to fictional scenario BTT-001. I use only the four supplied files. No external data, development history, expected findings, implementation, or empirical validation is claimed.
+
+**Declared assumptions for the comparator.**
+- The “owner” referred to in the brief is a legitimate authority able to approve routing rules within the existing East contract; I do not equate that owner with the procurement controller unless the host confirms it.
+- The four existing inserts at North and the four daily East inserts are physically usable, subject to transport and any quality-release requirements.
+- Quality-release availability/timing is **not assumed**; it is treated as an unknown condition. The brief says a job needs release from its owning specialist and that specialists keep authority.
+- “Eight shifts of possible machine time daily” does not specify shift timing. Whether an insert arriving after a 10:00 dispatch and two-hour transport can still support same-day work is **unknown**.
+- Proposal 2’s channel independence from the primary board/server/network is **not stated**; this is material for the board-outage stress case.
+- No North-to-South material sharing agreement is assumed, and none is inferred from the owner’s ability to approve East routing rules.
+
+**Limitations.** This is not an actual trial. The comparison plan below is bounded and hypothetical. Several host facts remain unknown and are marked rather than filled in.
+
+## 2. Applied method and representation/evaluation (with observations distinguished from hypotheses)
+
+### 2.1 Function and feasibility ceiling
+
+**Desired function, ordinary context:** complete the four North and four South matching job requests same-day, subject to quality release, insert availability, transport cutoff, operator/machine capacity, and existing authority constraints.
+
+**Ordinary feasibility upper bound.** Total inserts available in the ordinary context are four physically at North plus four from East = eight; total requests = eight; each site has one operator and eight possible machine shifts, and no other ordinary bottleneck is stated. If quality releases are available and East can be routed to South, the physical upper bound is eight completed jobs **without North-to-South sharing** and without adding inserts/staff/capacity. The ordinary shortfall is therefore potentially informational/routing/timing, not physical—conditional on releases and shift timing.
+
+**East-loss stress ceiling.** East delivers zero; North has four inserts; South has none; no North-to-South sharing agreement. The physical ceiling is four completed jobs total, and only at North under the stated boundary. Information changes cannot create the missing South inserts.
+
+**Board-outage stress ceiling.** East still has four inserts and North has four; total physical inserts are eight. The question is whether demand and routing can be executed before the 10:00 dispatch cutoff without the board/server. The physical ceiling is eight if an independent timely channel and quality releases exist; otherwise the limiting function is availability/timing of legitimate action, not material.
+
+### 2.2 Minimum operative representation
+
+| ID / relationship | Input class and content | Operative mapping / decision | Reachability, timing, feedback | Dependencies / failure domain | Boundary / ownership / authority | Evidence, effect, unknown |
+|---|---|---|---|---|---|---|
+| R1. Job requests → North and South planners | Secondary demand/intention: four matching requests per site | Site planner treats requests as candidate jobs subject to release and insert availability | North knows its own stock and all eight requests; South knows its four and zero stock | Local planner attention; release dependency | Site planning scope; no stated cross-site scheduling authority | **Observed:** eight requests. **Unknown:** release status/timing. |
+| R2. Local stock observation → site planner | Primary observation: North has four inserts; South has zero | North can use local stock; South cannot schedule without inserts | Local visibility; South knows zero on site | Physical stock; no N-S sharing | Site stock ownership; N-S sharing absent | **Observed:** stock split. **Hypothesis:** South’s zero stock plus admission rule creates wait. |
+| R3. Quality specialist → job execution | Secondary permission/constraint: release of a job | Job must be released before execution; planner cannot substitute release | Release timing not specified | Specialist availability/authority | Quality specialist retains authority; policy forbids planner release | **Unknown:** whether releases are available before scheduling/completion. |
+| R4. East supply → site | Material supply plus contract allocation; four inserts/day | Owner/procurement chooses destination within East contract; transport two hours; must depart by 10:00 for same-day work | East can serve either site if routed in time | Transport cutoff; East daily supply; outage failure domain | East contract permits either site “as the owner chooses” | **Observed ordinary:** procurement orders four to North; East inserts unused at North. **Hypothesis:** routing, not East capacity, causes South shortage. |
+| R5. Yesterday’s fulfilled jobs → procurement controller | Primary lagged production observation | Procurement orders four East inserts to North because North completed four yesterday and South none | Procurement sees only yesterday’s fulfilled jobs; no current demand/stock input | Lagged observation; no South demand signal; no feedback until schedule | Procurement routing decision; owner may approve new routing rules | **Observed:** order to North. **Hypothesis:** historical-output mapping is the operative allocation rule. |
+| R6. South planner admission → scheduling | Rule/constraint: schedule only after confirmation of insert arrival | South does not schedule before insert-arrival confirmation; procurement gets no planner signal until a job is scheduled | Circular timing: no schedule → no planner signal; no signal → procurement not informed | Insert arrival confirmation; feedback absence | Planner scheduling rule; no planner release authority | **Observed:** South waits. **Hypothesis:** circular wait contributes to unfilled South jobs. |
+| R7. Central board → authorised planners | Primary/secondary: current stock records at 12:00 and end-of-day production counts | Board can show stock/counts, but procurement does not use it; 12:00 refresh is after 10:00 dispatch cutoff | Accessible to authorised planners; perfect current stock at 12:00; no data errors stated | Board/server common mode; timing after cutoff | Authorised planner access; procurement’s operative input is only yesterday’s counts | **Observed:** board data accurate but not operative for the allocation decision. **Not a data-quality failure.** |
+| R8. North-to-South material sharing | Material transfer relationship | No operative route exists | No agreement | No sharing agreement | Boundary/contract constraint | **Observed absent.** Cannot assume North’s four inserts can move South. |
+| R9. Operator/machine capacity | Resource: one operator and eight possible shifts per site daily | Each job needs one machine shift; four requests per site | Capacity sufficient for four requests | Shared equipment/operator; consumables stated sufficient | Site capacity | **Observed:** not limiting in ordinary context. |
+| R10. Reported success metrics → manufacturer | Secondary proxy: “100% message delivery to primary board in normal operation”; “all planned jobs released on time” | Reports nominal message/release success | No record differentiates unplanned legitimate jobs | Proxy may omit unmet legitimate requests | Reporting/measurement boundary | **Observed:** metric definition. **Hypothesis:** it can report success while South requests remain unfilled. |
+
+**Nominal versus effective paths.** The board is a nominal data path with accurate 12:00 stock, but it is not an effective path for the 10:00 dispatch decision. East supply is a nominal shared contract resource, but the effective routing rule sends it North. South’s planner is nominally available, but its admission rule and missing feedback make it ineffective before allocation. Quality release is a nominal prerequisite whose actual availability is unknown. The reported success metrics are nominal indicators, not demonstrated realized service.
+
+### 2.3 Observations versus hypotheses
+
+**Observations from the brief:** site capacities; stock positions; East daily capacity and transport cutoff; procurement’s lagged input and order to North; South’s arrival-confirmation gate; board accuracy at 12:00 and end-of-day counts; absence of N-S sharing; proposal costs where stated; policy constraints; stress conditions; reported success metrics.
+
+**Hypotheses to test:** that the ordinary bottleneck is the missing South demand/acknowledgment and procurement routing mapping; that Proposal 2 can align routing without added capacity; that Proposal 1 mainly masks the coordination failure by adding material/staff; that Proposal 3 adds no operative mapping and shares the board’s failure domain; that Proposal 4’s independent channel is too slow at current readiness for the 10:00 cutoff; that East-loss is a physical ceiling; that board-outage is a timely independent-action problem.
+
+## 3. Findings, comparisons, uncertainties, and legitimate host constraints
+
+### 3.1 Candidate limiting functions
+
+**Ordinary context.**
+1. **Missing usable demand/requirement signal:** South’s four requests and zero stock are not operatively supplied to procurement before the East routing decision.
+2. **Incorrect/lagged mapping:** procurement maps yesterday’s fulfilled jobs to today’s East allocation; local rule can be rational but joint outcome idles South and over-supplies North.
+3. **Missing feedback/circular admission:** South schedules only after insert arrival; procurement receives no South planner signal until a job is scheduled. This is a coordination/feedback failure, not proof of bad faith or data error.
+4. **Timing/operative non-use of the board:** current stock is perfect at 12:00 but too late for 10:00 dispatch, and procurement does not see it. The board’s existence is not an effective interface for this decision.
+5. **Unknown release and shift-timing gates:** quality release and whether post-noon arrival permits same-day work could independently limit completion. These must not be assumed away.
+
+**East-loss stress.** The limiting function is physical supply/access: only four inserts exist at North and no N-S sharing agreement exists. No information-only proposal can fill four South jobs. The information system can at best avoid misallocation of the four existing inserts, but total completed jobs cannot exceed four under the stated boundary.
+
+**Board-outage stress.** The limiting function is timely, legitimate, independent demand-to-routing action before 10:00. East has four inserts, but the primary board is down from 08:30. A channel must carry South demand/acknowledgment and dispatch confirmation without depending on the failed board/server/network, and must be ready before the cutoff. Proposal 2’s independence is unknown; Proposal 4 is independent in principle but monthly practice and a three-hour bench restoration from 08:30 would finish around 11:30, after the cutoff. No tested earlier activation time is supplied.
+
+### 3.2 Explanations distinguished
+
+- **Data-quality failure:** contradicted for the ordinary board by stated perfect current stock at 12:00 and no data errors. The problem is operative mapping/timing/use, not accuracy of that board.
+- **General resource shortage:** contradicted in ordinary by eight inserts for eight jobs and sufficient site capacity; primary in East-loss.
+- **Authority failure:** quality specialists retain authority and planners cannot release jobs; but ordinary routing can be changed within the existing East contract if the owner approves. Release timing remains unknown.
+- **Technology absence:** the board exists; a second dashboard would duplicate data on the same common-mode server/network. The issue is not data volume.
+- **Procurement irrationality:** not necessary. Procurement’s historical-output rule is locally explicable; the structural issue is that current South demand and feedback do not reach that rule before the cutoff.
+- **South planner obstruction:** not necessary. Waiting for insert-arrival confirmation is a local admission rule; the coupled absence of demand/feedback creates the deadlock.
+
+### 3.3 Proposal assessment
+
+| Proposal | Ordinary context | East-loss stress | Board-outage stress | Cost/confound and assessment |
+|---|---|---|---|---|
+| **Baseline: unchanged** | Four North jobs can complete from North stock; four East inserts ordered North and unused; four South jobs unfilled. | Four North inserts support at most four North jobs; South unfilled; no N-S sharing. | Board down at 08:30; procurement still lacks current South demand; no demonstrated independent timely routing; South likely unfilled. | Zero new cost; comparator. Reported message/release metrics may still look successful. |
+| **P1: eight extra South inserts + second planner** | Adds material and planning capacity at South. It can make South jobs physically feasible even if East is still misrouted, but it does not repair the procurement/routing relationship; East may still sit unused at North. | Addresses physical shortfall by adding eight South inserts; North’s four cover North. It is a resource fix, not an information fix. | Extra South stock may reduce dependence on East routing, but release authority and any dispatch/communication gap remain; second planner’s training/authority not specified. | Cost 20 stock-units/day plus unspecified second-planner cost. Major confound: any gain is attributable to added inserts/staff, not structural intelligence. High-cost masking; not minimal. |
+| **P2: South demand signal + acknowledgment before 09:00; dispatch confirmation before 10:00** | Conditional on owner-approved routing and release/shift availability, can route the four East inserts to South while North uses its four on-site inserts. No added inserts/staff/capacity. This directly addresses the missing second-order demand and feedback path. | Cannot create inserts; South remains physically unfillable under no-sharing boundary. It may improve allocation of the four existing inserts but not total service. | **Unknown:** if the signal/ack path depends on the primary board/server/network, it fails in common mode. If independent and activated before 09:00, it could support routing before 10:00. The brief does not state independence. | Cost 1/day; low-cost structural candidate. Confound: must verify no hidden staff/capacity and that quality releases and same-day shift timing are met. |
+| **P3: second read-only dashboard refreshed 12:00** | Duplicates already accurate 12:00 stock data; refresh is after the 10:00 dispatch cutoff; procurement’s operative input remains yesterday’s counts. No new mapping to action. | Cannot add material; does not change East allocation. | Same server/network as existing board, so common-mode failure at 08:30; no independent path. | Cost 1/day plus attention. Likely no material effect; not warranted by current evidence. |
+| **P4: independent local verified phone/printed dispatch form** | Adds a fallback channel in principle, but ordinary case already has board and routing problem; no demand-to-procurement mapping is specified. | Cannot create inserts. | Independent of board server/network in principle, but desk practices monthly; bench restoration from 08:30 took three hours, reaching about 11:30, after the 10:00 dispatch cutoff. No earlier tested activation. | Cost not stated; readiness low. Useful only as a fallback if activation and demand/ack can be proven before 10:00; current evidence does not support same-day board-outage success. |
+
+### 3.4 Legitimate host constraints and what cannot be inferred
+
+**Constraints.** No N-S sharing agreement; East allocation only as owner chooses within existing contract; owner may approve new routing rules; quality specialists retain release authority; planners cannot release jobs without a specialist; no compelled personal resources; no real changes in this response.
+
+**Cannot be inferred.**
+- Whether quality releases are available in time for all eight jobs.
+- Exact shift start/end times and whether inserts arriving after transport can still be used same-day.
+- Who the “owner” is and whether the procurement controller may act on an approved rule without further authorization.
+- Whether P2’s channel is independent of the primary board/server/network.
+- P4’s cost, actual readiness beyond monthly practice, and any activation time earlier than the three-hour bench result.
+- Cost of the second planner in P1.
+- Whether any “unplanned legitimate jobs” exist and how the reported metrics classify them.
+- Actual counterfactual outcomes or real-world validity; the analysis is a bounded model.
+
+## 4. Bounded next test/response and falsification criteria
+
+### 4.1 Comparison plan (tabletop/record replay; no real intervention)
+
+Use matched scenarios with the same 4+4 requests, North stock four, South stock zero, East supply four unless the East-loss branch removes it, equal operators/equipment/eight shifts, the same transport cutoff and two-hour transport, and the same assumed release availability. Compare: **B0 unchanged; P2 demand/ack; P3 dashboard; P4 independent fallback; P1 as a high-cost resource comparator only.**
+
+Record at minimum:
+- completed legitimate jobs by site and total; unmet legitimate requests;
+- East inserts dispatched to each site, used, and leftover; North stock used/leftover;
+- dispatch departure ≤10:00, arrival time, schedule start/completion, quality-release availability;
+- whether demand/ack and dispatch confirmation caused actual routing/action, not merely message delivery;
+- false/missed demand, duplicate dispatch, recovery/activation time, outage behavior;
+- cost in stock-units/day and any hidden staff/time/resource cost.
+
+**Cost and confound accounting.** B0 = 0 new cost. P2 = 1/day, no added inserts/staff/capacity if the brief is accurate. P3 = 1/day but same common-mode server/network. P4 = cost unspecified plus monthly practice; independent channel but low tested readiness. P1 = 20/day plus unspecified second-planner cost and eight added inserts; any P1 gain must not be attributed to coordination/SMI. Match release and shift conditions across arms; otherwise a P2 failure may reflect release/timing rather than the signal.
+
+### 4.2 Conditional gate
+
+Do not treat P2 as an ordinary coordination improvement unless:
+1. the legitimate owner approves the East routing rule within the existing contract;
+2. South’s demand/acknowledgment reaches procurement before 09:00 and dispatch confirmation returns before 10:00;
+3. the matched ordinary run shows South completed jobs increase from zero toward four while North still completes four and East inserts are used rather than left at North;
+4. no added inserts, staff, machine capacity, or planner release authority is smuggled in;
+5. quality releases and same-day shift timing are independently verified.
+
+Do not claim board-outage capability unless the demand/ack and dispatch path is demonstrated independent of the board/server/network and activated early enough to dispatch by 10:00. On current evidence, P4’s three-hour restoration from 08:30 fails that timing, and P2 independence is unknown. Do not claim an information-only fix for East-loss; the gate there is physical supply/access.
+
+### 4.3 Falsification or narrowing
+
+The ordinary coordination hypothesis is falsified or narrowed if, under matched conditions and approved routing, P2 still leaves South jobs unfilled, East inserts unused at North, or requires added inserts/staff/capacity; if quality release or shift timing prevents same-day completion; if the gain appears only when P1’s extra resources are present; if procurement cannot use the signal under its legitimate authority; or if the only measured improvement is message delivery or “planned jobs released” while legitimate unplanned/unfilled requests remain excluded.
+
+The board-outage hypothesis is narrowed to normal-board operation if P2 is not independent or if P4 cannot activate before the cutoff. The East-loss hypothesis remains a physical ceiling; any claim that information alone can fill South there would be falsified by the absence of inserts and the no-sharing boundary. A null or adverse result for P3, or a P4 recovery after cutoff, is a valid finding.
+
+## 5. Specification critique: unclear/missing steps, interface ambiguity or fundamental problems; unpredicted observations welcome
+
+1. **Multiple coexisting contexts need an explicit prioritization rule.** SI names capability gates and limiting functions, but v0.1 does not specify how to compare an ordinary coordination gate with a stress physical-shortage gate and a common-mode availability gate. The evaluator must hold contexts separate; the specification would benefit from a required context matrix or “limiting function per context” statement.
+2. **Representation sufficiency is under-specified.** The required relationship fields are useful, but there is no clear stopping rule for “simplest adequate representation” or for marking unknown/confidence/provenance in a compact table. This response had to add explicit unknown fields.
+3. **“Owner” and authority interfaces are not operationalized.** SI correctly says it grants no authority, but the output object asks for legitimate host interfaces. The brief’s “owner may approve routing rules” is not tied to the procurement controller; a clearer required field for “who may change this mapping and what approval is needed” would reduce ambiguity.
+4. **Common-mode fallback readiness lacks a required metric.** SI mentions common modes and independent fallback, but not activation time/readiness as a first-class observable. This scenario turns on whether an independent channel can be restored before 10:00; “independent” alone is insufficient.
+5. **Success-metric disaggregation should be explicit.** SI warns against proxy optimization, but v0.1 could require reporting unserved legitimate cases and distinguishing planned from unplanned requests. Here “100% message delivery” and “planned jobs released” can coexist with four unfilled South requests.
+6. **SMI versus ordinary message content remains easy to conflate.** The routing rule mapping demand to East allocation is SMI; the demand message and dispatch confirmation are inputs/feedback. The specification explains this, but a short interface example would help prevent treating a message channel as the rule itself.
+7. **No fundamental failure found.** The core diagnostic—function, operative skeleton, feasibility ceiling, limiting interaction, bounded alternative, matched test, residual uncertainty—transfers. The main defects are operational clarity and missing stress/readiness conventions, not a conceptual contradiction.
+
+## 6. Transfer verdict: partial / functional / strong
+
+**Verdict: partial.**
+
+The method meaningfully transfers to this scenario: it separates the ordinary informational/routing bottleneck from the East-loss physical ceiling; distinguishes the board’s accurate-but-late data from operative action; identifies P2 as the low-cost structural candidate; exposes P1 as a resource/confound fix; shows P3 is data duplication on a common-mode path; and frames P4 as an independent but insufficiently ready fallback. It also supports a matched comparison and falsification plan.
+
+The transfer is **partial**, not strong or fully functional, because v0.1 leaves material interface ambiguities unresolved—especially legitimate owner/authority mapping, independence of communication channels, fallback activation readiness, quality-release timing, and disaggregated service metrics—and because the specification is explicitly not empirically validated. The core reasoning is usable, but the host would need clarifications before treating the result as an operational decision.

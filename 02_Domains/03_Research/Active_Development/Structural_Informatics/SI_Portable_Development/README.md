@@ -1,7 +1,7 @@
 # Structural Informatics (SI) — PMEDG development
 **Originator:** Alexander C. Blainey  
 **Entry route:** B — research-first emergent portability. **Level B:** extractable architecture/methodology.  
-**Date:** 28 December 2026. **State:** source resolution sufficient for bounded extraction; v0.1 specified; BTT-001 frozen; independent response awaited. Release and plain-language index pending PMEDG graduation, not an operational Concord architecture.
+**Date:** 28 December 2026. **State:** source resolution sufficient; v0.1 BTT-001 evaluated (11 confirmed/1 partial; all six critical confirmed; evaluator self-verdict partial); bounded v0.2 revision and BTT-002 frozen; second independent response awaited. Release and plain-language index pending PMEDG graduation, not an operational Concord architecture.
 
 The living source remains in Structural Informatics and the Ethical Kernel Artificial-Life Experiment. Those shared sources are referenced, never moved or cut. Only this dedicated module-specific development folder is a future archive candidate (verify full manifest before archive, and retain the shared domain book).
 
@@ -16,4 +16,14 @@ The living source remains in Structural Informatics and the Ethical Kernel Artif
 - manifest: `7a321d5d42b7c24c814eb87008f2766796998bb4ba0efaafe57380131933898a`
 - hidden key: `35183ebbeee28651cbc8a356212d5b1e10fbb9886beaf695e614616332d29d60`
 
-ZIP verified: four declared files only; archive integrity test and byte-for-byte equality to payloads passed. BTT-001 asks a materially non-Concord scenario. Independent evaluator receives only the ZIP, no development context or expected-findings record. Preserve the unmodified response, score against the frozen predictions and separately record unpredicted findings; only bounded evidence-based revisions. Use a materially different domain for BTT-002, then convergence/graduation review. External use release at the current root `04_Portable_Modules/` only after passing release review. No test response or graduated release has yet been produced.
+ZIP verified: four declared files only; archive integrity test and byte-for-byte equality to payloads passed. BTT-001 asks a materially non-Concord scenario. Independent evaluator receives only the ZIP, no development context or expected-findings record. Preserve the unmodified response, score against the frozen predictions and separately record unpredicted findings; only bounded evidence-based revisions. Use a materially different domain for BTT-002, then convergence/graduation review. External use release at the current root `04_Portable_Modules/` only after passing release review. At initial BTT-001 freeze no test response or graduated release had yet been produced. The initial freeze is preserved above; updated progress follows.
+
+## BTT-001 evaluation and BTT-002 freeze (28 December 2026)
+
+- [Post-test evaluation and bounded revision](BTT-001%20Post-Test%20Evaluation%20and%20Bounded%20Revision.md)
+- [DeepSeek final response — original supplied bytes](BTT-001%20DeepSeek%20Final%20Response.txt)
+- [DeepSeek exposed thinking — ancillary, original supplied bytes](BTT-001%20DeepSeek%20Exposed%20Thinking.md)
+- [Portable Specification v0.2](Portable%20Specification%20v0.2.md)
+- [BTT-002 frozen evaluator ZIP](SI_BTT-002_v0.2.zip)
+
+BTT-002 tester receives only the ZIP; it contains the v0.2 specification, new brief, template and manifest. No source notes, first test, first evaluation or hidden key. BTT-002 SHA-256: ZIP `c190fbb0d5a35ab78fc46285bda080895c7240483878c46cb417235ae7cd2288` (11470 bytes); manifest `3e28ebb4b99556cc57ee53b67da332fb664e1d2c3c37bb9bec84f4389842cadf`; hidden key `ee7b669d6491a10b8b867e0011761abaa8cb02ce653ed7343cd12ddb5acf6fee`. Archive verified byte-for-byte payload match and ZIP integrity. Await unedited clean response for convergence assessment; no graduation/public Portable Modules publication yet.
