@@ -1,0 +1,4 @@
+PASS V011 exact fixed controls 67737600 uint8 comparisons
+PASS all matched prefixes before event
+PASS independent state/deadline, all production ledger, costs, reserve and movement checks
+PASS complete paired metrics, bounds and censoring
