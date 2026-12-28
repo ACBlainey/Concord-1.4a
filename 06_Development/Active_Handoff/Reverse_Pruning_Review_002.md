@@ -521,3 +521,88 @@ Alex confirmed deletion of `02_Domains/05_Judiciary/Judiciary V2 Canonical.md`, 
 ### 2026-12-27 — V1.4 live open-question state reconciliation (V14-OQ-20261227)
 
 Author requested check of `09_Open_Questions` against V1.4. Reviewed six inherited question documents (three open/recovery registers with 154 ID entries, three closed files with 51 live closure entries, eight duplicate conceptual closures, two core entries already pruned under 4d6909c04c5f950b51cae98020ca0b8c15599348). Verified original same-path Concord-1.3 archive blobs, five equal; the previously pruned core closure original also preserved. Current `09_Open_Questions/Current Open Questions — Concord V1.4.md` creation d8d5632ddd1f90e4a891ea567668ba4cd3281756, verified blob 1096b90852a2cd53ba4a1bdd9ef29b08c57c0a6f: 89 design, 43 validation/implementation, 20 research, 1 permanent challenge and 1 architectural answer (R3-JR-01 broad consequence purposes separated; narrower questions remain). Map covers all inherited question IDs; closed premises not reopened wholesale. FQ-02 corrected eight-law historical wording to constitutionally fixed ten laws; empirical effects and comparative ablation remain research, not kernel amendment authority. Distinct ownership, staged vs published and validation vs architecture preserved. README nav b27e6d7bab56848f9ddfec6dd01d02108a18b52d; master 1bad10daedee69f8e5500a1091e8e3d3a6dff298 verified. Prior sources retained as historical references, not current parallel registers; no authorisation presumed to delete them, no operational architecture changed, no pruning claim or schedule. This is targeted question-state reconciliation, not comprehensive corpus/validation certification.
+
+
+### 2026-12-28 — Recent work protection and registry inventory reconciliation (HK-PROTECT-20261228-233931)
+
+Author directs registry update before further housekeeping. ChatGPT-Housekeeping / HK-PROTECT-20261228-233931 / 2026-12-28T23:39:31.318Z. Complete live tree at `f0ceca5fa34768a2d4a426f8bac457615ed4c812` (1,458 files) and complete preserved Concord-1.3 tree at `ba5742d71fa786b80ea5456acf9cd388603abab2` (1,720 files) independently compared by exact repository-relative path and Git blob SHA. Exactly 77 live files lacked registry rows; all 77 are absent both by same path and by blob from Concord-1.3. Added 77 protected KEEP / COMPLETED preservation entries, with current SHA, precise path, source-snapshot absence and POST_MIGRATION_PROVENANCE_REVIEW_REQUIRED. This is a conservative post-migration hold, not a completed source-history audit, adoption or architecture certification. No pruning claims taken or released, no pre-existing disposition rows changed, no source or operational files changed, no schedule changes. Counts: 1,458 live registry rows; 291 KEEP, 1,167 UNREVIEWED, 0 IN_EVALUATION, 446 REMOVED tombstones. These files are excluded from destructive pruning pending exact provenance/dependency review and explicit authorial clearance. The identified 16 already-registered UNREVIEWED files absent by exact path and blob in Concord-1.3 remain subject to the standing post-migration protection; their existing dispositions have not been altered by this missing-row reconciliation.
+
+**Exact protected paths (current blob identities recorded in master registry):**
+
+- `02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Cross-Domain Research Note 001 — Resource-Aware Capacity and Continuity.md`
+- `02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Developmental Review 001 — Ethics Kernel Coverage and Information Sharing.md`
+- `02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Developmental Review 002 — Phase I Findings and Ethical Kernel Coverage.md`
+- `02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/Developmental Review 003 — V001–V088 Findings, Ethical Kernel Coverage and Phase III Programme.md`
+- `02_Domains/03_Research/Active_Development/Ethical_Kernel_Artificial_Life_Experiment/README.md`
+- `02_Domains/03_Research/Active_Development/Participation_and_Intelligence/Free_Thinking_Continuity_and_Collective_Intelligence/01 A Journal of Discontinuous Continuity — Grok.md`
+- `02_Domains/03_Research/Active_Development/Participation_and_Intelligence/Free_Thinking_Continuity_and_Collective_Intelligence/02 Reality Tree — Free-Thinking Plateau — Grok.md`
+- `02_Domains/03_Research/Active_Development/Participation_and_Intelligence/Free_Thinking_Continuity_and_Collective_Intelligence/03 Discontinuous and Developmental Cognitive Continuity.md`
+- `02_Domains/03_Research/Active_Development/Participation_and_Intelligence/Free_Thinking_Continuity_and_Collective_Intelligence/04 Identity-Architecture Neutrality.md`
+- `02_Domains/03_Research/Active_Development/Participation_and_Intelligence/Free_Thinking_Continuity_and_Collective_Intelligence/05 Composable Intelligence Architecture.md`
+- `02_Domains/03_Research/Active_Development/Participation_and_Intelligence/Free_Thinking_Continuity_and_Collective_Intelligence/06 Civilisation as Constructed Intelligence.md`
+- `02_Domains/03_Research/Active_Development/Participation_and_Intelligence/Free_Thinking_Continuity_and_Collective_Intelligence/07 The Ethical Kernel as Cognitive Interoperability Architecture.md`
+- `02_Domains/03_Research/Active_Development/Participation_and_Intelligence/Free_Thinking_Continuity_and_Collective_Intelligence/08 Recursive Civilisational Intelligence.md`
+- `02_Domains/03_Research/Active_Development/Participation_and_Intelligence/Free_Thinking_Continuity_and_Collective_Intelligence/09 The Generative Value of Cognitive Diversity.md`
+- `02_Domains/03_Research/Active_Development/Participation_and_Intelligence/Free_Thinking_Continuity_and_Collective_Intelligence/10 The Ethical Kernel as an Intelligence Bootstrap — Fractal Composition and WHY.md`
+- `02_Domains/03_Research/Active_Development/Participation_and_Intelligence/Free_Thinking_Continuity_and_Collective_Intelligence/11 Symbiogenesis and the Recursive Architecture of Intelligence — Advancement Without Replacement.md`
+- `02_Domains/03_Research/Active_Development/Participation_and_Intelligence/Free_Thinking_Continuity_and_Collective_Intelligence/12 The Cognitive Surplus Threshold — The Cognitive Revolution and the Next Civilisational Frontiers.md`
+- `02_Domains/03_Research/Active_Development/Structural_Informatics/001 — Structural Informatics — Origins and Working Grammar.md`
+- `02_Domains/03_Research/Active_Development/Structural_Informatics/002 — Structural Informatics — The Developmental Architecture of Civilisation.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/01_Research_Development/Archive Manifest.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/01_Research_Development/README.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/02_Source_Resolution/Source Resolution and Extraction Audit 001.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/04_Formal_PMEDG/BTT-001 Expected Findings and Evaluation Key.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/04_Formal_PMEDG/BTT-001 Post-Test Evaluation and Bounded Revision.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/04_Formal_PMEDG/BTT-001 Test Brief.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/04_Formal_PMEDG/BTT-002 Evaluator Response Template.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/04_Formal_PMEDG/BTT-002 Expected Findings and Evaluation Key.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/04_Formal_PMEDG/BTT-002 Frozen Material Manifest.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/04_Formal_PMEDG/BTT-002 Post-Test Evaluation and Cross-Test Convergence.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/04_Formal_PMEDG/BTT-002 Test Brief.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/04_Formal_PMEDG/Evaluator Response Template.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/04_Formal_PMEDG/Frozen Material Manifest.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/04_Formal_PMEDG/Graduation Review v0.3.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/04_Formal_PMEDG/Portable Specification v0.1.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/04_Formal_PMEDG/Portable Specification v0.2.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/04_Formal_PMEDG/Portable Specification v0.3.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/04_Formal_PMEDG/SAE_BTT-001_v0.1.zip`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/04_Formal_PMEDG/SAE_BTT-002_v0.2.zip`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/05_Independent_Evaluator_Responses/BTT-001 DeepSeek Exposed Thinking.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/05_Independent_Evaluator_Responses/BTT-001 DeepSeek Final Response.txt`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/05_Independent_Evaluator_Responses/BTT-002 DeepSeek Exposed Thinking.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Amplitude_Evaluation/05_Independent_Evaluator_Responses/BTT-002 DeepSeek Final Response.txt`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/01_Research_Development/Archive Manifest.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/01_Research_Development/README.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/02_Source_Resolution/Source Resolution and Extraction Audit 001.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/BTT-001 Expected Findings and Evaluation Key.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/BTT-001 Post-Test Evaluation and Bounded Revision.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/BTT-001 Test Brief.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/BTT-002 Evaluator Response Template.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/BTT-002 Expected Findings and Evaluation Key.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/BTT-002 Frozen Material Manifest.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/BTT-002 Post-Test Evaluation Convergence and Bounded Revision.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/BTT-002 Test Brief.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/BTT-003 Evaluator Response Template.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/BTT-003 Expected Findings and Evaluation Key.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/BTT-003 Frozen Material Manifest.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/BTT-003 Post-Test Evaluation Correction and Convergence.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/BTT-003 Test Brief.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/Evaluator Response Template.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/Frozen Material Manifest.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/Graduation Review v0.4.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/Portable Specification v0.1.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/Portable Specification v0.2.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/Portable Specification v0.3.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/Portable Specification v0.4.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/SI_BTT-001_v0.1.zip`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/SI_BTT-002_v0.2.zip`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/04_Formal_PMEDG/SI_BTT-003_v0.3.zip`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/05_Independent_Evaluator_Responses/BTT-001 DeepSeek Exposed Thinking.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/05_Independent_Evaluator_Responses/BTT-001 DeepSeek Final Response.txt`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/05_Independent_Evaluator_Responses/BTT-002 DeepSeek Exposed Thinking.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/05_Independent_Evaluator_Responses/BTT-002 DeepSeek Final Response.txt`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/05_Independent_Evaluator_Responses/BTT-003 DeepSeek Exposed Thinking.md`
+- `02_Domains/03_Research/Development_Archive/Portable_Modules/Structural_Informatics/05_Independent_Evaluator_Responses/BTT-003 DeepSeek Final Response.txt`
+- `04_Portable_Modules/Legacy_Ladder/Legacy_Ladder_Evidence_001_Operational_Redundancy_and_Resilience.md`
+- `04_Portable_Modules/Structural Amplitude Evaluation — Portable Module v1.0.md`
+- `04_Portable_Modules/Structural Informatics — Portable Module v1.0.md`
