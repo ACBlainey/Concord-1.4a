@@ -58,7 +58,7 @@ The Concord therefore occupies an intermediate but important state:
 - `05_Applications_and_Implementations` — bounded applications and implementation work
 - `06_Development` — current development, handoffs, review records and historical-retrieval exchange
 - `09_Open_Questions` — discoverable unresolved issues
-- `00_Repository_Admin` and `99_Repository_Administration` — current file registry and inherited repository administration
+- `00_Repository_Admin` — current file registry and retained architectural survival register; completed V1.2-to-V1.3 migration records are preserved in the [Concord-1.3 repository administration archive](https://github.com/ACBlainey/Concord-1.3/tree/ba5742d71fa786b80ea5456acf9cd388603abab2/99_Repository_Administration) (legacy 1.4a directory retired 2026-12-29).
 
 > **Folder Existence ≠ System Completion.**
 
