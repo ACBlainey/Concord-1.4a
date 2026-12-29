@@ -16,7 +16,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 
 **Backfill evidence standard:** Exact or uniquely resolved handoff filename references with explicit RETAIN/preservation or completed source review are marked KEEP. Other live entries remain UNREVIEWED, even if mentioned without a completed decision. Historical source-absent paths are marked REMOVED. The author-approved working count is **121 presumed/recorded pruning removals**, comprising 114 previously reported plus seven presumed earlier removals; individual commit/rationale verification is incomplete and not required to resume normal pruning. All historical tombstones remain available for the final architectural survival audit. Future removals require a full path, successful claim, verified deletion commit and registry update.
 
-**Current counts (row-derived 2026-12-29 CDT integration package housekeeping):** 1437 live registry rows; 328 KEEP, 1109 UNREVIEWED, 0 IN_EVALUATION; 467 REMOVED tombstones. Superseded Candidate Integration Package 002 retired after substantive successor comparison; other evidence and all living architecture unchanged. Counts are a snapshot; later rows/tree govern.
+**Current counts (row-derived 2026-12-29 CDT coverage audit review):** 1437 live registry rows; 328 KEEP, 1107 UNREVIEWED, 2 IN_EVALUATION; 467 REMOVED tombstones. Own claims HK-CDT-COVERAGE-20261229T021527; current rows/tree govern.
 
 **Concurrent-write rule:** This registry is shared by multiple domain agents. Every claim, completion and count refresh must use a freshly fetched blob SHA; on HTTP 409/SHA conflict, re-fetch, verify the exact full-path row and its owner, and reapply only the intended row change. Never replay a stale full-file snapshot or overwrite another claim. Re-read successful writes. Summary counts are derived from live rows, including active `IN_EVALUATION` claims, and must be recalculated after concurrent changes. For full steps, see `06_Development/Active_Handoff/Reverse_Pruning_Review_002.md` → **Shared writes and permissions**.
 
@@ -1058,8 +1058,8 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `Topological Level-2 Coverage Test 001 — Combined Concord Coverage Mapping.md` | UNREVIEWED | PENDING | — | Live Git blob a3aa072db75a; no final review disposition matched |
 | `Topological Level-3 Coverage Test 001 — Meta-Coherence Coverage and Resolution-Limit Test.md` | UNREVIEWED | PENDING | — | Live Git blob 6a9dd1e4e474; no final review disposition matched |
 | `Topological Level-4 Node Derivation 001 — Abstraction-Ceiling Test.md` | UNREVIEWED | PENDING | — | Live Git blob 701fb5cf6a6b; no final review disposition matched |
-| `V1.2 Coverage Audit 001 — Civilisational Topology Precursors and the Integration Gap.md` | UNREVIEWED | PENDING | — | Live Git blob d74a0e7a9b47; no final review disposition matched |
-| `V1.2 Coverage Audit 002 — Civilisational Topology Capability Matrix.md` | UNREVIEWED | PENDING | — | Live Git blob 7757d02cbcac; no final review disposition matched |
+| `V1.2 Coverage Audit 001 — Civilisational Topology Precursors and the Integration Gap.md` | IN_EVALUATION | IN_PROGRESS | HK-CDT-COVERAGE-20261229T021527-1 | 2026-12-29T02:15:43.616Z; CDT coverage audit comparison: remove; blob d74a0e7a9b47352a632de313ae92762d1ff84107; prior UNREVIEWED/PENDING |
+| `V1.2 Coverage Audit 002 — Civilisational Topology Capability Matrix.md` | IN_EVALUATION | IN_PROGRESS | HK-CDT-COVERAGE-20261229T021527-2 | 2026-12-29T02:15:43.616Z; CDT coverage audit comparison: keep; blob 7757d02cbcac9159b373e83b96c4d8cae6177efe; prior UNREVIEWED/PENDING |
 
 ### `02_Domains/03_Research/Evidence/Civilisational_Topology/Invention_Frontier`
 | `HIF-001B — Internal Source Test for Non-Sovereign Shared Civil Reference.md` | UNREVIEWED | PENDING | — | Live Git blob f183977a7c47; no final review disposition matched |
