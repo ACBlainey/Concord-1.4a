@@ -23,6 +23,14 @@ A migration-era duplicate root remains at `02_Domains/01_Historical/`. Source re
 
 New Historical development and cross-domain references should use this location.
 
+## Duplicate Historical root consolidation — 2026-12-29
+
+The earlier statement about the migration-era duplicate root records the prior state. The legacy `02_Domains/01_Historical/` root has now been retired following the author's instruction to consolidate Historical architecture in this directory. The 6 October 2026 source-resolution finding that this directory is the living Historical domain remains unchanged.
+
+Four files were verified byte-for-byte against their surviving copies here: the Humanity Machine note, Formal Domain Specification v0.3, Formal Schema Set 002 and Participant Civil Record and Lifecycle Archival Architecture — Development Note 001. All 25 substantive sections of the old “Historical Domain README — V1.2 Graduated” are reproduced verbatim in this README. The remaining legacy README recorded migration navigation and provenance only. All six exact originals remain available at the [preserved Concord-1.3 legacy Historical root](https://github.com/ACBlainey/Concord-1.3/tree/ba5742d71fa786b80ea5456acf9cd388603abab2/02_Domains/01_Historical).
+
+This is a duplicate-location consolidation, not an architecture retirement or declaration that a completed Historical domain book exists. The entire existing Historical architecture, schemas, V0.4 sections, development notes, validation material and open work in this directory remain available for continued operational development and eventual book consolidation. No unique architecture was removed or changed.
+
 ---
 
 ## 1. What Historical Is
