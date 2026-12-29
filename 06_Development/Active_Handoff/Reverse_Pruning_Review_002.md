@@ -606,3 +606,12 @@ Author directs registry update before further housekeeping. ChatGPT-Housekeeping
 - `04_Portable_Modules/Legacy_Ladder/Legacy_Ladder_Evidence_001_Operational_Redundancy_and_Resilience.md`
 - `04_Portable_Modules/Structural Amplitude Evaluation — Portable Module v1.0.md`
 - `04_Portable_Modules/Structural Informatics — Portable Module v1.0.md`
+
+
+### 2026-12-29 — Legacy Economy migration root housekeeping (HK-ECON-20261229T000129)
+
+Author-directed low-risk structural cleanup. COMPLETED: retired precisely two navigation-only README files from `02_Domains/04_Economy_and_Resource_Coordination/` after full exact-path source and dependency reconciliation. Same-path originals in preserved Concord-1.3 ba5742d71fa786b80ea5456acf9cd388603abab2 are byte-identical; V1.4a history for both contains only initial import 04cad9db3e478106906175204afc8f46d19b5785. Exact dispositions:
+- `02_Domains/04_Economy_and_Resource_Coordination/README.md` — `bd1b345b490fa642dfac0bddbfb07a5802f06ca0`; HK-ECON-20261229T000129-1; REMOVED / COMPLETED.
+- `02_Domains/04_Economy_and_Resource_Coordination/Ratchet_V4/README.md` — `baf55886c81334ee37057bf79eed830f91f769f1`; HK-ECON-20261229T000129-2; REMOVED / COMPLETED.
+
+Retain general coordination in `03_Cross_Domain_Architecture/Ratchet_General_Coordination/Ratchet V4.2 — Canonical Integrated Architecture.md`; retain the living Economy/Commerce domain in `02_Domains/06_Economy_and_Value_Coordination/`. Read all 47 Economy/Ratchet text files for old folder references; only historical V1.3/V1.2 mentions and surviving Economy README migration-state line found. Indexed whole-repository search was incomplete; no claim of exhaustive corpus link coverage. Appended a dated provenance and current-location notice to the existing `02_Domains/06_Economy_and_Value_Coordination/README.md`, preserving its original text and linking the exact archived source. No architecture, domain name, or authority changed. Acknowledgement 445270fa6aeebfad4ef3bc5e5a1fad497de26c51; exclusive claim c73dffc25af2102e178c403f00739f153e101ba1; retirement 2a8d9a688ff842a698222f890a97fbb9d2ed205b (live absent 404, tree checked and README read-back); registry release 0dfff2249d9ea396adddedcb2efcaf288e646892 independently verified. 1456 live rows, 291 KEEP, 1165 UNREVIEWED, 0 claims, 448 REMOVED tombstones; recent protections unchanged. No new audit document, schedule or email. Agent HK-ECON-20261229T000129, 2026-12-29T00:04:05.096Z.
