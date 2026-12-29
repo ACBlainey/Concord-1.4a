@@ -16,7 +16,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 
 **Backfill evidence standard:** Exact or uniquely resolved handoff filename references with explicit RETAIN/preservation or completed source review are marked KEEP. Other live entries remain UNREVIEWED, even if mentioned without a completed decision. Historical source-absent paths are marked REMOVED. The author-approved working count is **121 presumed/recorded pruning removals**, comprising 114 previously reported plus seven presumed earlier removals; individual commit/rationale verification is incomplete and not required to resume normal pruning. All historical tombstones remain available for the final architectural survival audit. Future removals require a full path, successful claim, verified deletion commit and registry update.
 
-**Current counts (row-derived 2026-12-29 Unified Paths duplicate housekeeping):** 1439 live registry rows; 327 KEEP, 1112 UNREVIEWED, 0 IN_EVALUATION; 465 REMOVED tombstones. Three identical Foundation_Source copies retired; full Constitutional Core originals preserved and marked KEEP, distinct research unchanged. Counts are a snapshot; later rows/tree govern.
+**Current counts (row-derived 2026-12-29 Civilisational Topology evidence review):** 1439 live registry rows; 327 KEEP, 1110 UNREVIEWED, 2 IN_EVALUATION; 465 REMOVED tombstones. Two own claims under HK-CDT-20261229T015823; current rows/tree govern.
 
 **Concurrent-write rule:** This registry is shared by multiple domain agents. Every claim, completion and count refresh must use a freshly fetched blob SHA; on HTTP 409/SHA conflict, re-fetch, verify the exact full-path row and its owner, and reapply only the intended row change. Never replay a stale full-file snapshot or overwrite another claim. Re-read successful writes. Summary counts are derived from live rows, including active `IN_EVALUATION` claims, and must be recalculated after concurrent changes. For full steps, see `06_Development/Active_Handoff/Reverse_Pruning_Review_002.md` → **Shared writes and permissions**.
 
@@ -1005,9 +1005,9 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 
 ### `02_Domains/03_Research/Evidence/Civilisational_Topology`
 | `Candidate Integration Package 002 — Civilisational Developmental Topology and Levelling Architecture.md` | UNREVIEWED | PENDING | — | Live Git blob 1e55d268458e; no final review disposition matched |
-| `Canonical Migration Plan 001 — Civilisational Developmental Topology and Levelling Architecture.md` | UNREVIEWED | PENDING | — | Live Git blob 522bb154eaa6; no final review disposition matched |
+| `Canonical Migration Plan 001 — Civilisational Developmental Topology and Levelling Architecture.md` | IN_EVALUATION | IN_PROGRESS | HK-CDT-20261229T015823-1 | 2026-12-29T01:58:39.914Z; Civilisational Topology evidence review: remove; blob 522bb154eaa6c07d62ed6babf367fc67fec9c17c; prior UNREVIEWED/PENDING |
 | `Civilisation Clock Dependency Test 001 — Upstream Bottleneck and Development-Order Evidence.md` | UNREVIEWED | PENDING | — | Live Git blob eceb6cb5673f; no final review disposition matched |
-| `Civilisational Developmental Topology — Founding Validation Synthesis and Closure.md` | UNREVIEWED | PENDING | — | Live Git blob 124fcbb8158b; no final review disposition matched |
+| `Civilisational Developmental Topology — Founding Validation Synthesis and Closure.md` | IN_EVALUATION | IN_PROGRESS | HK-CDT-20261229T015823-2 | 2026-12-29T01:58:39.914Z; Civilisational Topology evidence review: keep; blob 124fcbb8158b9f9bae3a2f20d087a85593f61b18; prior UNREVIEWED/PENDING |
 | `CRADP Blind Cross-Instance Test 001 — Audit Result A.md` | UNREVIEWED | PENDING | — | Live Git blob 6455fecb9e80; no final review disposition matched |
 | `CRADP Blind Cross-Instance Test 001 — Independent Audit Result B.md` | UNREVIEWED | PENDING | — | Live Git blob 3f6ba4196461; no final review disposition matched |
 | `CRADP Blind Cross-Instance Test 001 — Test Brief.md` | UNREVIEWED | PENDING | — | Live Git blob 81337ba15c2b; no final review disposition matched |
