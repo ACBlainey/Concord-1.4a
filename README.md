@@ -6,6 +6,8 @@
 
 Concord is an evolving, multi-substrate civilisational architecture. It distinguishes operational civil functions, bounded authority, research, cross-domain mechanisms, portable methods, applications and Historical custody. The existence of a domain or document does not establish that its implementation is complete or externally validated.
 
+**29 December 2026 — Research scale:** Based on the publicly documented comparisons identified to date, we believe Concord may be the largest unified, publicly accessible research project ever developed through sustained collaboration between a single human researcher and AI, measured by the word count of its non-duplicated research corpus. This assessment remains subject to independent verification, and evidence of comparable or larger projects is welcomed.
+
 > **Research Develops; Domains Operate; Historical Remembers.**
 
 > **Migrate the Living Result; Archive the Developmental Path.**
