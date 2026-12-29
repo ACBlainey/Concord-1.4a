@@ -16,7 +16,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 
 **Backfill evidence standard:** Exact or uniquely resolved handoff filename references with explicit RETAIN/preservation or completed source review are marked KEEP. Other live entries remain UNREVIEWED, even if mentioned without a completed decision. Historical source-absent paths are marked REMOVED. The author-approved working count is **121 presumed/recorded pruning removals**, comprising 114 previously reported plus seven presumed earlier removals; individual commit/rationale verification is incomplete and not required to resume normal pruning. All historical tombstones remain available for the final architectural survival audit. Future removals require a full path, successful claim, verified deletion commit and registry update.
 
-**Current counts (row-derived 2026-12-29 Lobby prototype preservation):** 1442 live registry rows; 324 KEEP, 1118 UNREVIEWED, 0 IN_EVALUATION; 462 REMOVED tombstones. Both complete frozen Lobby prototype interfaces (29 files) verified and marked KEEP; five byte-identical pairs intentionally preserved. Counts are a snapshot; later rows/tree govern.
+**Current counts (row-derived 2026-12-29 Unified Paths duplicate review):** 1442 live registry rows; 324 KEEP, 1112 UNREVIEWED, 6 IN_EVALUATION; 462 REMOVED tombstones. Six own claims under HK-UPOL-20261229T015347; current rows/tree govern.
 
 **Concurrent-write rule:** This registry is shared by multiple domain agents. Every claim, completion and count refresh must use a freshly fetched blob SHA; on HTTP 409/SHA conflict, re-fetch, verify the exact full-path row and its owner, and reapply only the intended row change. Never replay a stale full-file snapshot or overwrite another claim. Re-read successful writes. Summary counts are derived from live rows, including active `IN_EVALUATION` claims, and must be recalculated after concurrent changes. For full steps, see `06_Development/Active_Handoff/Reverse_Pruning_Review_002.md` → **Shared writes and permissions**.
 
@@ -178,12 +178,12 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 
 ### `01_Constitutional_Core/Unified_Paths_of_Light/Comparisons/Ten_Commandments`
 | `P4 Three-Way Command Crosswalk.md` | UNREVIEWED | PENDING | — | Live Git blob 413f1aa0f611; no final review disposition matched |
-| `P6 Ethical Resolution Ladder.md` | UNREVIEWED | PENDING | — | Live Git blob 274370ab110f; no final review disposition matched |
-| `P9 Ethical Topology and Civilisational Architecture Hypothesis.md` | UNREVIEWED | PENDING | — | Live Git blob 0d7c6afcc2ea; no final review disposition matched |
+| `P6 Ethical Resolution Ladder.md` | IN_EVALUATION | IN_PROGRESS | HK-UPOL-20261229T015347-2 | 2026-12-29T01:54:01.895Z; UPoL exact source duplicate review: keep; blob 274370ab110f49d9c7bd4b10291f5b524defb29f; prior UNREVIEWED/PENDING |
+| `P9 Ethical Topology and Civilisational Architecture Hypothesis.md` | IN_EVALUATION | IN_PROGRESS | HK-UPOL-20261229T015347-4 | 2026-12-29T01:54:01.895Z; UPoL exact source duplicate review: keep; blob 0d7c6afcc2ea676df3087c23c70a3a9bdf979dbe; prior UNREVIEWED/PENDING |
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob b41bfbe26824; no final review disposition matched |
 
 ### `01_Constitutional_Core/Unified_Paths_of_Light/Ethical_Topology_of_Civilisation`
-| `ETC01 Transgression Justice and Rehabilitation.md` | UNREVIEWED | PENDING | — | Live Git blob 8f1cd232bd62; no final review disposition matched |
+| `ETC01 Transgression Justice and Rehabilitation.md` | IN_EVALUATION | IN_PROGRESS | HK-UPOL-20261229T015347-6 | 2026-12-29T01:54:01.895Z; UPoL exact source duplicate review: keep; blob 8f1cd232bd62f5b3987fae71e11ba0862e416aa6; prior UNREVIEWED/PENDING |
 | `ETC02 Institutional Response Metrics and Drift Control.md` | UNREVIEWED | PENDING | — | Live Git blob 1a73405cd940; no final review disposition matched |
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob 838eba0b95f4; no final review disposition matched |
 
@@ -1187,11 +1187,11 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `Unified Paths E10-E12 Comparative Extensions — Development Note 001.md` | UNREVIEWED | PENDING | — | Live Git blob 7d2c6e37dac0; no final review disposition matched |
 
 ### `02_Domains/03_Research/Unified_Paths_of_Light/Foundation_Source/Comparisons/Ten_Commandments`
-| `P6 Ethical Resolution Ladder.md` | UNREVIEWED | PENDING | — | Live Git blob 274370ab110f; no final review disposition matched |
-| `P9 Ethical Topology and Civilisational Architecture Hypothesis.md` | UNREVIEWED | PENDING | — | Live Git blob 0d7c6afcc2ea; no final review disposition matched |
+| `P6 Ethical Resolution Ladder.md` | IN_EVALUATION | IN_PROGRESS | HK-UPOL-20261229T015347-1 | 2026-12-29T01:54:01.895Z; UPoL exact source duplicate review: remove; blob 274370ab110f49d9c7bd4b10291f5b524defb29f; prior UNREVIEWED/PENDING |
+| `P9 Ethical Topology and Civilisational Architecture Hypothesis.md` | IN_EVALUATION | IN_PROGRESS | HK-UPOL-20261229T015347-3 | 2026-12-29T01:54:01.895Z; UPoL exact source duplicate review: remove; blob 0d7c6afcc2ea676df3087c23c70a3a9bdf979dbe; prior UNREVIEWED/PENDING |
 
 ### `02_Domains/03_Research/Unified_Paths_of_Light/Foundation_Source/Ethical_Topology_of_Civilisation`
-| `ETC01 Transgression Justice and Rehabilitation.md` | UNREVIEWED | PENDING | — | Live Git blob 8f1cd232bd62; no final review disposition matched |
+| `ETC01 Transgression Justice and Rehabilitation.md` | IN_EVALUATION | IN_PROGRESS | HK-UPOL-20261229T015347-5 | 2026-12-29T01:54:01.895Z; UPoL exact source duplicate review: remove; blob 8f1cd232bd62f5b3987fae71e11ba0862e416aa6; prior UNREVIEWED/PENDING |
 
 ### `02_Domains/04_Economy_and_Resource_Coordination`
 | `README.md` | REMOVED | COMPLETED | HK-ECON-20261229T000129-1 / ChatGPT-Housekeeping / 2026-12-29T00:04:05.096Z | Exact path `02_Domains/04_Economy_and_Resource_Coordination/README.md`; verified same-path Concord-1.3 original at ba5742d71fa786b80ea5456acf9cd388603abab2, blob bd1b345b490fa642dfac0bddbfb07a5802f06ca0; V1.4a history initial import only (04cad9db3e478106906175204afc8f46d19b5785). Navigation/provenance only; general coordination retained in `03_Cross_Domain_Architecture/Ratchet_General_Coordination/Ratchet V4.2 — Canonical Integrated Architecture.md`, Economy/Commerce retained at `02_Domains/06_Economy_and_Value_Coordination/`. All 47 Economy/Ratchet text files checked for old-path references; retained historical mentions and appended dated correction/link in current Economy README. Whole-repo indexed search incomplete; no operational dependency found in checked scope. Claim c73dffc25af2102e178c403f00739f153e101ba1; retirement 2a8d9a688ff842a698222f890a97fbb9d2ed205b; live legacy directory absent (404), surviving tree and README verified. Archived exact original remains; no unique architecture or live operational rule discarded. |
