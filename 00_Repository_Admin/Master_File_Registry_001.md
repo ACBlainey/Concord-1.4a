@@ -16,7 +16,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 
 **Backfill evidence standard:** Exact or uniquely resolved handoff filename references with explicit RETAIN/preservation or completed source review are marked KEEP. Other live entries remain UNREVIEWED, even if mentioned without a completed decision. Historical source-absent paths are marked REMOVED. The author-approved working count is **121 presumed/recorded pruning removals**, comprising 114 previously reported plus seven presumed earlier removals; individual commit/rationale verification is incomplete and not required to resume normal pruning. All historical tombstones remain available for the final architectural survival audit. Future removals require a full path, successful claim, verified deletion commit and registry update.
 
-**Current counts (row-derived 2026-12-29 Epistemic Network housekeeping):** 1444 live registry rows; 291 KEEP, 1153 UNREVIEWED, 0 IN_EVALUATION; 460 REMOVED tombstones. Two exact inherited research duplicates retired; dedicated research copies, unique competence note and Front Door WHY unchanged. Counts are a snapshot; later rows/tree govern.
+**Current counts (row-derived 2026-12-29 knowledge architecture duplicate evaluation):** 1444 live registry rows; 291 KEEP, 1151 UNREVIEWED, 2 IN_EVALUATION; 460 REMOVED tombstones. Two own claims under HK-KNOWLEDGE-20261229T011013: duplicate and living survivor. Current rows/tree govern.
 
 **Concurrent-write rule:** This registry is shared by multiple domain agents. Every claim, completion and count refresh must use a freshly fetched blob SHA; on HTTP 409/SHA conflict, re-fetch, verify the exact full-path row and its owner, and reapply only the intended row change. Never replay a stale full-file snapshot or overwrite another claim. Re-read successful writes. Summary counts are derived from live rows, including active `IN_EVALUATION` claims, and must be recalculated after concurrent changes. For full steps, see `06_Development/Active_Handoff/Reverse_Pruning_Review_002.md` → **Shared writes and permissions**.
 
@@ -414,10 +414,10 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob 8eb3d53e0c24; no final review disposition matched |
 
 ### `02_Domains/03_Research/Active_Development/Knowledge_Architecture`
-| `DN Knowledge Sprawl Control, Temporal Review & Development Health.md` | UNREVIEWED | PENDING | — | Live Git blob a405dfe50c3f; no final review disposition matched |
+| `DN Knowledge Sprawl Control, Temporal Review & Development Health.md` | IN_EVALUATION | IN_PROGRESS | HK-KNOWLEDGE-20261229T011013-2 | 2026-12-29T01:10:27.708Z; Research; author-directed exact duplicate survivor preservation; live blob a405dfe50c3f6bf30a15265d07de51434c076b48; prior UNREVIEWED/PENDING |
 
 ### `02_Domains/03_Research/Active_Development/Knowledge_Sprawl_and_Development_Health`
-| `DN Knowledge Sprawl Control, Temporal Review & Development Health.md` | UNREVIEWED | PENDING | — | Live Git blob a405dfe50c3f; no final review disposition matched |
+| `DN Knowledge Sprawl Control, Temporal Review & Development Health.md` | IN_EVALUATION | IN_PROGRESS | HK-KNOWLEDGE-20261229T011013-1 | 2026-12-29T01:10:27.708Z; Research; author-directed exact duplicate retirement; live blob a405dfe50c3f6bf30a15265d07de51434c076b48; prior UNREVIEWED/PENDING |
 
 ### `02_Domains/03_Research/Active_Development/Layer_Zero_and_Minus_Zero`
 | `2. Layer −0 Counterfactual Modelling Environment.md` | UNREVIEWED | PENDING | — | Live Git blob f67aac28ec1b; no final review disposition matched |
