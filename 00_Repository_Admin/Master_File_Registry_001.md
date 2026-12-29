@@ -16,7 +16,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 
 **Backfill evidence standard:** Exact or uniquely resolved handoff filename references with explicit RETAIN/preservation or completed source review are marked KEEP. Other live entries remain UNREVIEWED, even if mentioned without a completed decision. Historical source-absent paths are marked REMOVED. The author-approved working count is **121 presumed/recorded pruning removals**, comprising 114 previously reported plus seven presumed earlier removals; individual commit/rationale verification is incomplete and not required to resume normal pruning. All historical tombstones remain available for the final architectural survival audit. Future removals require a full path, successful claim, verified deletion commit and registry update.
 
-**Current counts (row-derived 2026-12-28 post-migration protection reconciliation):** 1458 live registry rows; 291 KEEP, 1167 UNREVIEWED, 0 IN_EVALUATION; 446 REMOVED tombstones. Registered 77 recent files absent by path and blob from the complete Concord-1.3 tree; all 77 are protected KEEP / COMPLETED preservation dispositions only. Counts are a snapshot; later rows/tree govern.
+**Current counts (row-derived 2026-12-29 legacy Economy housekeeping claims):** 1458 live registry rows; 291 KEEP, 1165 UNREVIEWED, 2 IN_EVALUATION; 446 REMOVED tombstones. Two exact legacy Economy README paths claimed; all 77 recent protected entries preserved. Counts are a snapshot; later rows/tree govern.
 
 **Concurrent-write rule:** This registry is shared by multiple domain agents. Every claim, completion and count refresh must use a freshly fetched blob SHA; on HTTP 409/SHA conflict, re-fetch, verify the exact full-path row and its owner, and reapply only the intended row change. Never replay a stale full-file snapshot or overwrite another claim. Re-read successful writes. Summary counts are derived from live rows, including active `IN_EVALUATION` claims, and must be recalculated after concurrent changes. For full steps, see `06_Development/Active_Handoff/Reverse_Pruning_Review_002.md` → **Shared writes and permissions**.
 
@@ -1194,10 +1194,10 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `ETC01 Transgression Justice and Rehabilitation.md` | UNREVIEWED | PENDING | — | Live Git blob 8f1cd232bd62; no final review disposition matched |
 
 ### `02_Domains/04_Economy_and_Resource_Coordination`
-| `README.md` | UNREVIEWED | PENDING | — | Live Git blob bd1b345b490f; no final review disposition matched |
+| `README.md` | IN_EVALUATION | IN_PROGRESS | HK-ECON-20261229T000129-1 / ChatGPT-Housekeeping / 2026-12-29T00:01:29.420Z | Exact path `02_Domains/04_Economy_and_Resource_Coordination/README.md`; author-directed legacy Economy root review. Live blob bd1b345b490fa642dfac0bddbfb07a5802f06ca0; verify preserved source, surviving architecture, navigation and dependencies before disposition. |
 
 ### `02_Domains/04_Economy_and_Resource_Coordination/Ratchet_V4`
-| `README.md` | UNREVIEWED | PENDING | — | Live Git blob baf55886c813; no final review disposition matched |
+| `README.md` | IN_EVALUATION | IN_PROGRESS | HK-ECON-20261229T000129-2 / ChatGPT-Housekeeping / 2026-12-29T00:01:29.420Z | Exact path `02_Domains/04_Economy_and_Resource_Coordination/Ratchet_V4/README.md`; author-directed legacy Economy root review. Live blob baf55886c81334ee37057bf79eed830f91f769f1; verify preserved source, surviving architecture, navigation and dependencies before disposition. |
 
 ### `02_Domains/04_Governance`
 | `Governance_Incorporation_Register_001.md` | KEEP | COMPLETED | ChatGPT-Governance-Incorporation-20261209 | Protected V1.4a-native author-requested Governance incorporation coordination; no inherited V1.3 substitute. Exact path `02_Domains/04_Governance/Governance_Incorporation_Register_001.md`. Creation commit 6d58ca34633b387915bbd9f0c3aea933edd71b83; full read-back blob ed3fa9432f5ffe27491f4e10ee7928ba03d47bdd. Inventories 202 baseline retained files: 178 pending source comparisons and 24 operational/infrastructure references. This KEEP/COMPLETED records infrastructure preservation only, not completed source comparison or incorporation. Procedure and compact checkpoint are in the same document; manual pilot before other domains. Exempt from inherited-material pruning. |
