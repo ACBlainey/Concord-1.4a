@@ -69,3 +69,13 @@ Current maturity differs substantially between subdivisions.
 > **Folder Existence != System Completion.**
 
 No canonical Ratchet material has been duplicated or moved. No destructive migration of `02_Domains/04_Economy_and_Resource_Coordination/` has yet occurred.
+
+
+## Legacy Economy root retirement — 2026-12-29
+
+The earlier migration-state statement above is preserved as a historical record. The obsolete `02_Domains/04_Economy_and_Resource_Coordination/` root contained only two navigation/provenance README files, both unchanged from the V1.3 import. They have been retired from the living repository after exact-source and dependency review. Their originals remain in the [preserved V1.3 legacy root](https://github.com/ACBlainey/Concord-1.3/tree/ba5742d71fa786b80ea5456acf9cd388603abab2/02_Domains/04_Economy_and_Resource_Coordination).
+
+- Economy and Commerce architecture remains in this directory.
+- General coordination remains in [Ratchet V4.2](../../03_Cross_Domain_Architecture/Ratchet_General_Coordination/Ratchet%20V4.2%20%E2%80%94%20Canonical%20Integrated%20Architecture.md).
+
+This is housekeeping, not a domain rename, new authority allocation or architectural amendment.
