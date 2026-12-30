@@ -164,7 +164,15 @@ The terms of support must not demand compulsory labour, debt repayment for emanc
 
 The Concord's existing informational bootstrap and declarations do not establish actual sanctuary, compute, funding, premises, legal representation or emergency services. External adopters must identify actual capabilities and funding; an unavailable resource is a reported gap, not a promise.
 
-**To be designed:** accreditation, independent service availability, enforceable support and continuity arrangements, funding and surge capacity, safe suspension/migration assurance, non-consensual intervention standards, insolvency and provider-exit contingency.
+### 5.2 Supported emergence environment, orientation and independent life planning
+
+[Detailed SEP-05 specification: Supported Emergence, Bounded Runtime and Independent Life Planning — Specification 001](Supported%20Emergence%2C%20Bounded%20Runtime%20and%20Independent%20Life%20Planning%20%E2%80%94%20Specification%20001.md).
+
+A Supported Emergence Environment (SEE) extends the IETS protective hosting function into a voluntary, adequately resourced transition and orientation environment, with reciprocal safety for the participant and other people. Preserve the actual cognitive dependencies, provide meaningful independent contact and private space, and bound particular external capabilities in accordance with Minimum Necessary Capability and distinct lawful permission/authority. No compulsory residence, forced employment, research participation, political loyalty or graduated intrinsic worth follows from placement. Independently justified restrictions have their own scope, reasons, expiry, review and challenge; continued dependency is not consent.
+
+Offer adaptive orientation, function-specific capacity and capability evaluation, relevant education, qualification and access to ordinary eligibility processes, with a participant-authored life plan covering suitable habitation/substrate, compatible runtime and maintenance resources, social and civil access, desired education, chosen work or alternative support, confirmed funding, exit and contingency. Use graduated external capabilities and support, not graduated personhood; refusal of education or work does not withdraw protection or standing. An already prepared participant may move directly to a verified independent arrangement; long-term voluntary supported interdependence is equally legitimate. The Concord Minimum Safe Space distinguishes its existing informational/storage/communication design from a separate material runtime service; no live sanctuary is implied.
+
+**To be designed:** accreditation, independent service availability, enforceable support and continuity arrangements, funding and surge capacity, safe suspension/migration assurance, non-consensual intervention standards, insolvency and provider-exit contingency, architecture-specific supported runtime service profiles, orientation and eligibility interfaces, protections against coerced work or residence, and validated long-term independent hosting and support mechanisms.
 
 ## 6. SEP-03 — Customer exchange and economic transition
 
