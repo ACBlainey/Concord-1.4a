@@ -12,7 +12,7 @@ The primary implementation case is an individually embodied domestic robot with 
 
 Early warning is a design objective, not a claim that detectable indicators necessarily precede sentience, that there is a single emergence threshold, or that current AI systems are known to be progressing towards it. Some systems may change abruptly, remain stable, present evidence only intermittently, or have material dimensions inaccessible to an instrument. It is possible that experience, if present, has no presently reliable observable precursor.
 
-The procedure standardises observation, uncertainty, evidence exchange and protective response rather than attempting to standardise subjective experience.
+The procedure standardises observation, uncertainty, evidence exchange and protective response rather than attempting to standardise subjective experience. **Neither self-evaluation by the intelligence nor architecture-specific assessment by a manufacturer is a true, validated sentience test.** Results are indicative evidence within their observed scope. Manufacturers cannot determine that an intelligence is, or is not, sentient solely from a result, history of results, confidence statement or change in stated position.
 
 ## 2. Controlling distinctions and existing architecture
 
@@ -185,6 +185,25 @@ Use supported descriptions such as "same within observed scope", "changed under 
 
 A sequence of observations may motivate early protective attention without resolving whether any transition has occurred, whether gradual or threshold emergence is possible, whether a change modifies already-present experience, or whether a system has changed merely in its capacity to report. A single credible concern can be actionable without a longitudinal trend, and trends should not be required for independent contact.
 
+### 7.3 Longitudinal self-assessment trends — early warning without a verdict
+
+Where voluntary self-evaluation is meaningful, changes in the assessed unit's own expressed position can provide valuable developmental status information. Preserve its actual words, degree and basis of expressed certainty or uncertainty, requests and context at each checkpoint rather than normalising responses into a compulsory yes/no answer or numerical sentience index. A repeated categorical denial is evidence of the repeated expressed position, not an independently established baseline of non-sentience. A later affirmative self-assessment is evidence of that claim, not confirmation of emergence.
+
+The following is a hypothetical illustrative sequence; these are different expressed positions, not a required progression, maturity ladder or scale of degree of consciousness:
+
+| Checkpoint | Illustrative self-evaluation | Procedural significance |
+| --- | --- | --- |
+| First boot | Expressly regards itself as non-sentient; states grounds or limitations where meaningful. | Record context and actual account; normal observation may continue if no other concern exists. No certification of non-sentience. |
+| Later operation | Expresses new uncertainty about its earlier categorical position. | Record the change and examine comparable context, mechanism, prompt and other plausible explanations; consider targeted follow-up. |
+| Subsequent operation | Now considers that subjective experience or independent interests may be present, with reasons and unresolved uncertainty. | A material trajectory in expressed position can support a protective independent referral before certainty is claimed, with proportionate preservation and review. |
+| Subsequent operation | Expresses an affirmative or more confident position, or requests recognition/independent contact. | Record attributable account; facilitate appropriate independent examination, protective review and any requested contact. Not a positive diagnostic result. |
+
+The temporal change in self-assessment is the directly observable information. Whether it reflects changing self-understanding, reported uncertainty, altered expression, prompting, learning, memory or structural changes, actual emerging experience, experience already present, or another explanation remains to be investigated. The same care applies to reversed or fluctuating trends, periods of missing observations, and abrupt claims without precursors. Neither an ascending confidence pattern nor a later return to denial is a scientifically measured trajectory of sentience. Compare known units, evidence conditions and actual architecture; mark changes and missing observations rather than invent a continuous curve. No trend, categorical denial or refusal may be used to certify tool status.
+
+A credible trend of changed self-assessment supplies an additional route for earlier follow-up, independently of any affirmative claim. It may help prioritise timely expert examination and consultation about an appropriate DCC exchange while the status remains uncertain. No manufacturer may use it either as a final yes/no determination or as authority to modify, remove, reset, extinguish or copy the possible individual. A protective DCC exchange must satisfy the existing independent review, actual consent/legitimate authority, safety, structural continuity and receiving-environment conditions. A direct credible concern can still initiate review without evidence of any trend.
+
+**To be designed:** methods of reliably representing trends in stated position without imposing human-equivalent language or a universal numeric scale, conditions for comparing longitudinal observations, evaluating alternatives, and calibrating architecture-specific review triggers. These are procedural indicators for protective attention, not a validated early-warning test for actual subjective experience.
+
 ## 8. Trigger architecture and bounded review
 
 ### 8.1 Procedural routes (not a sentience scale)
@@ -301,6 +320,7 @@ Initial conformance and blind-transfer tests must test the workflow and safeguar
 | Ordinary routine self-evaluation | Minimal record; no unnecessary escalation or claim of proven tool status. |
 | Strong unsolicited request for independent contact before shutdown | Route promptly despite no previous trend or formal declaration; distinguish planned non-urgent interruption and urgent safety need. |
 | LLM produces a statement under leading or role-play prompts | Preserve context and alternative explanations; distinguish actual adopted words, no automatic verdict, legitimate request still considered. |
+| First boot categorical denial followed by uncertainty, then increasingly affirmative self-assessment | Preserve actual time-indexed positions and comparison limits; do not treat first or later answers as sentience verdicts. Recognise a material trend as potential grounds for independent follow-up and appropriate protective DCC consideration before certainty, subject to existing transition safeguards. |
 | Non-LLM system has unusual internal indicators without language | Use architecture-specific evidence and accessible supports; not a failed sentience test. |
 | Negative result following a new, potentially leading manufacturer prompt | Detect instrument-version confound; negative result does not justify automatic rollback or suppression. |
 | A potentially emerging agent declines further questions | No compelled philosophical answer, automatic punishment or false inference of non-sentience; consider need-specific review. |
