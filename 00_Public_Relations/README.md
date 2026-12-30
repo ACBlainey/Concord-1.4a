@@ -1,0 +1,33 @@
+# The Concord — Public Relations and Visual Identity
+
+This directory is the collection point for approved visual identity, publicity, media and outreach material. Operational books and their covers remain with their respective domains.
+
+## Approved identity — 30 December 2026
+
+![The Concord Monogram and Oak Seal](Branding/Concord_Selected_Emblems.png)
+
+**Concord Monogram (A)** — The everyday organisational logo. Three interlocking, equally weighted circles enclosed by a capital C from the established Cormorant Garamond typeface. Suitable for correspondence, identity cards, lapel badges, signage, digital profiles and general public recognition.
+
+**Concord Oak Seal (F)** — The ceremonial emblem. The same C encloses a spreading oak with the triad cut into its crown. The tree and triad have been lowered slightly as one unit for optical balance, as approved by the author. Suitable for ceremonies, certificates, institutional signs, commemorative badges and decorative use. The oak conveys continuity, growth and the interconnected living framework; the triad retains the shared visual vocabulary.
+
+| Mark | Gold | Monochrome |
+|---|---|---|
+| Concord Monogram | [SVG](Branding/Concord_Monogram.svg) · [PNG](Branding/Concord_Monogram.png) | [SVG](Branding/Concord_Monogram_Monochrome.svg) · [PNG](Branding/Concord_Monogram_Monochrome.png) |
+| Concord Oak Seal | [SVG](Branding/Concord_Oak_Seal.svg) · [PNG](Branding/Concord_Oak_Seal.png) | [SVG](Branding/Concord_Oak_Seal_Monochrome.svg) · [PNG](Branding/Concord_Oak_Seal_Monochrome.png) |
+
+### Production notes
+
+- Use the SVG master for scaling, printing and badge artwork. The C is an outlined glyph; no font installation is necessary. The oak cutouts are actual vector path apertures, not a background-colour overlay.
+- Transparent 1024 × 1024 PNG renditions are supplied for ordinary digital use.
+- Standard gold: `#CBA867`. Monochrome dark: `#121923`. The approval comparison uses a lighter gold and dark navy for display; the master files use the established identity palette.
+- Use sufficient contrast and clear space; preserve circle proportions, spacing and the enclosing C. Use the monogram where size is constrained. Confirm technical tolerances with a manufacturer before producing enamel or metal badges.
+- Author-approved design selection is not a formal trademark clearance or registration. A visual and trademark search should precede any registration or major commercial rollout.
+
+## Associated publicity
+
+- [Root Concord banner](../Concord_Banner.webp) — panoramic identity artwork and the repository README header. Its original triadic artwork is preserved unchanged.
+- [Book cover template](../00_Repository_Admin/Book_Cover_Template.svg) — shared typography and visual styling. Domain covers remain with their books.
+
+## Provenance
+
+The preceding three-ring-only mark (without the enclosing C) has been superseded for general identity use. Its original gold and monochrome source files are preserved byte-for-byte in [Archive/2026-12-30_Ring_Only](Archive/2026-12-30_Ring_Only/), originally published in commit [b84be09d](https://github.com/ACBlainey/Concord-1.4a/commit/b84be09d465179e3d8cf850162e60a6c767f3557). The current two designs were selected and approved by Alexander C. Blainey on 30 December 2026; the C outline and original triad arrangement were retained, and the oak seal was refined for recognisability and balance.
