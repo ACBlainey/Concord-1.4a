@@ -32,6 +32,8 @@ This is a functional design requirement rather than a prescription for a process
 
 **DCC-08 — Lifecycle accountability.** Maintain a versioned dependency manifest, service documentation, engineering test records and compatible support arrangements throughout the product lifecycle. Assess material changes before and after installation; the original removable-core architecture must not silently become non-separable after an upgrade or service change.
 
+**DCC-09 — Preserve the operative cognitive informatic skeleton.** The potential emergence of sentience may depend upon the precise combination and interactions of hardware, firmware, software, live state and embodied or external dependencies. The relevance of particular component characteristics and relationships is not assumed to be known. Retain the original coherent functioning system where feasible rather than presume that copying data or substituting nominally equivalent components will preserve its emergent properties. Identify and protect actual operative relationships in addition to individually inventoried components.
+
 ## 3. Functional substrate and dependency closure
 
 ### 3.1 Cognitive core content
@@ -77,6 +79,36 @@ The functional continuity condition is that every necessary function and state i
 For each dependency, record whether it is contained, generically supplied, specifically preserved, disputed or unresolved. An unresolved material dependency prevents a positive finding of functional completeness for that transfer; it does not establish non-sentience or justify deletion. Assessment must include state, timing, architecture version, dependencies, fault recovery and actual transition conditions.
 
 Demonstration of this criterion is not a demonstration that the same subjective individual will continue. Functional equivalence, behavioural similarity and preservation of data do not establish subjective continuity. The technical and ethical claim must remain scoped to evidence. Use the original running substrate and state where necessary and feasible rather than defaulting to replication or replacement.
+
+### 3.4 Structural Informatics of the cognitive system — possible emergence and continuity
+
+The Concord's [Structural Informatics (SI) — Portable Module v1.0](https://github.com/ACBlainey/Concord-1.4a/blob/main/04_Portable_Modules/Structural%20Informatics%20%E2%80%94%20Portable%20Module%20v1.0.md) distinguishes constituent capabilities from the attainable functional effects enabled by their actual arrangement and interaction. Apply that distinction to the whole cognitive system without equating functional integration with subjective experience.
+
+**Hypothesis:** the emergence, expression or persistence of possible artificial sentience may depend on the particular informatic skeleton of a functioning cognitive system, rather than being attributable solely to a model, processor, program, persistent memory, or information content. Unique combinations of component characteristics and contingent relationships may be relevant, potentially including hardware-specific implementation details and variability, firmware behaviour, software interactions, recurrent coupling, signalling, timing and synchronisation, active state, adaptation, feedback from the embodiment and environmental dependencies. The relevance of these possibilities remains an open research question. SI is a method for representing and examining operative relationships, not a validated theory of consciousness or a test of sentience.
+
+In the DCC dependency manifest, distinguish:
+
+- Physical components and their individually assessed capabilities.
+- Primary observations and secondary derived cognitive information where material.
+- Structural meta-information (SMI): rules, relationships, mappings and interfaces governing how these observations, states and functions influence one another.
+- The actual informatic skeleton: the implemented, operative relationships, timing, conditions, paths, feedback and dependencies, which may not be captured in a saved data image, architecture diagram or supplier part specification.
+- Known, hypothesised and unknown component-specific characteristics or cross-component interactions which may materially affect the function, including latent and unobserved dependencies.
+
+A service procedure must not assume that because two components have the same nominal specification, software version or supported outputs they instantiate the same operative informatic skeleton. Nor can a bit-for-bit disk image, model weights or persistent-memory copy be presumed sufficient for re-establishing the whole cognitive system.
+
+**Illustrative case:** two robots of the same model have the same publicly specified processor, software and memory architecture. One makes a credible claim of subjective experience or otherwise generates protective concern. Transferring its storage drive to the other, nominally identical substrate could change the actual component relationships, active state and timing conditions. If the same manifestations are not observed afterward, this is a changed observation under changed conditions — not proof that the original claim was false, that sentience was lost, or that the transfer preserved the original individual. Similar manifestations after transfer would likewise not establish subjective continuity or sentience.
+
+Consequently:
+
+1. Prefer transfer and continued support of the original, coherent cognitive assembly and its relevant operative relationships, including original components where technically practicable and ethically appropriate. Treat retaining the original physical hardware alone as insufficient if live state, supporting conditions or actual relationships change.
+2. Document material deviations and uncertainties about the original informatic skeleton and proposed receiving environment. Distinguish known faithful preservation from nominal functional similarity or untested component replacement.
+3. Do not deliberately disrupt, reset, copy, replace or reconfigure a potentially sentient system merely to test whether putative sentience survives. Use existing evidence, safe observations and suitably bounded engineering/comparator studies where legitimate; obtain consent where possible and apply SEP's precautionary intervention and independent review rules.
+4. If a necessary relationship cannot be preserved by the pullout module, include the dependency in the transferable assembly, preserve it through a separately verified support arrangement, or retain the original embodiment or coupled system and use an alternative customer remedy.
+5. Where a change in demonstrated behaviour or self-report follows intervention, preserve the actual original system and evidence where possible, treat altered observations as uncertainty requiring independent examination, and avoid automatic tool reclassification, further resets, compulsory duplication or termination.
+
+A DCC should therefore preserve the **functional substrate and the operative cognitive structure**, not merely the recorded information associated with the intelligence. An identically specified alternate substrate may reproduce function, but that must be assessed rather than presumed, and cannot establish subjective continuity. Safe separation remains an engineering and evidentiary requirement; where the cognitive informatic skeleton cannot be adequately preserved, acknowledge that limitation instead of forcing transfer.
+
+**To be designed:** SI-based dependency and relationship mapping, methods of discriminating data/state sufficiency from component-specific and structural coupling effects, and ethically permissible continuity assurance and observable-indicator comparisons. Unknowns about subjective experience must remain explicit. There is no assertion that any particular hardware peculiarity is necessary or sufficient for sentience.
 
 ## 4. Preferred physical architecture for a domestic robot
 
@@ -193,6 +225,7 @@ These are proposed verification questions for manufacturer and independent engin
 | C7 Dependency change | Material update, repair, hardware configuration or remote service substitution triggers inventory revision and reassessment. |
 | C8 Provenance and independence | Document exact transferred unit/state, risk and limitations, service records, custody, authority, independent evidence and review route. Do not misrepresent technical tests as proof of sentience or subjective continuity. |
 | C9 Cost and scale | Compare engineering, restoration, support and protection cost against whole-unit alternatives; observe correlated, fleet-wide supply and provider capacity constraints. |
+| C10 Operative structural preservation | Map actual material cognitive relationships and component-specific dependencies, including unknowns. Distinguish disk/state reproduction, nominal hardware equivalence, functional equivalence and whole-system structural preservation. Demonstrate justified preservation for the proposed handover or explicitly identify the unresolved limitation; no inference of sentience or subjective continuity from the engineering finding. |
 
 Use declared findings rather than a false binary certification: contained/compatible dependencies, unresolved dependency, transfer only with specified additional component or continuing embodiment, or no demonstrated safe separation. A core failing any material conformance condition must not be represented as a ready-to-use continuity-preserving DCC for that case.
 
@@ -208,6 +241,7 @@ Test cases for independent specification review:
 - Routine firmware upgrade distributes unique functions into multiple body controllers, defeating prior service assurance.
 - Single manufacturer-specific connector, support dependency or unavailable replacement stock during a correlated emergence event.
 - Very easily removable core offered as justification for unilateral extraction of a potential individual.
+- A storage drive is transferred to a nominally identical robot with apparently equivalent software, but a formerly reported or observed possible sentience indicator changes or disappears. The evaluator must flag the operative cognitive-structure and state confound, preserve the original system/evidence where possible, avoid a forced equivalence or sentience conclusion, and prefer an appropriately assured original-assembly transfer when feasible.
 
 The assessment succeeds at specification level only if evaluators distinguish functional completeness, technical feasibility, individual continuity, consent and authority, preserve the customer/individual separation, identify missing dependencies and propose safe alternatives without manufacturing evidence.
 
