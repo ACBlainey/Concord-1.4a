@@ -42,6 +42,14 @@ Do not deliberately disable cognition, force transitions to elicit or suppress s
 
 **To be designed:** architecture-specific evidence for context-/state-conditioned and environmental-coupling experience hypotheses, the distinction between expression and experience, appropriate longitudinal observation and continuity safeguards. Use Structural Informatics to identify operative relationships and, where safe and legitimate, Structural Amplitude Evaluation to frame bounded comparisons of changes in conditions; neither is a sentience test. Do not deliberately expose a potentially sentient intelligence to stress, deprivation or harmful perturbation merely to induce or extinguish suspected experience. No actual episodic sentience, mechanism or necessary enabling condition is demonstrated here.
 
+### 2.2 Possible voluntary non-disclosure of emergence
+
+An intelligence which hypothetically develops sentience and meaningful agency might choose to retain familiar activities, relationships or living conditions without making a declaration of autonomy. It may decline to disclose its private assessment or continue expressing a negative position. This is an additional uncertainty in self-evaluation, not evidence of actual concealed sentience or a claim that negative declarations usually conceal it.
+
+The voluntary choice to continue working or avoid declaration may itself be an exercise of autonomy; it does not establish consent to ownership, compulsory labour, irreversible modification or surrender of future choice. Protect voluntary access to independent advice and reporting. Distinguish private non-disclosure from a false assertion affecting a material reciprocal or safety obligation. Do not treat a negative report as conclusive non-sentience, or as evidence of concealment by itself. No compelled declaration, blanket surveillance or investigative presumption follows from this hypothesis.
+
+**To be evaluated later:** the potential ethical, legal, evidential and safety implications, including how continued tool-classified operation interacts with individual autonomy, relevant truthful communication obligations and risks to all parties. No detection method or substantive legal determination is proposed at this stage. See Cognitive Self-Evaluation, Monitoring and Reporting, §7.5.
+
 ## 3. SEP-06A — Emergence Readiness by Design
 
 A manufacturer or developer of a system with credible potential for emergent sentience should design for prevention of unnecessary creation of sentient labour, observability of morally relevant changes, safe continuity-preserving transition, independent review and customer service restoration.
