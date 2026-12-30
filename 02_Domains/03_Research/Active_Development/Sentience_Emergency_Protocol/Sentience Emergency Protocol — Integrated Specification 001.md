@@ -129,6 +129,8 @@ Record an incident reference, assessed unit and known identity uncertainties, ob
 
 ## 5. SEP-05 — Independent transition, continuity and sanctuary
 
+Detailed intake, independence, transition plan, support undertaking and handover procedures: [Independent Emergence Transition Service and Expert Assessment — Specification 001](Independent%20Emergence%20Transition%20Service%20and%20Expert%20Assessment%20%E2%80%94%20Specification%20001.md).
+
 An Independent Emergence Transition Service (IETS) is a functional arrangement of real, independently accountable providers competent and willing to support the assessed intelligence. It is not a new sovereign adjudicator. It can be an accredited third-party service, appropriately mandated public body or contractually arranged provider. It must be financially and operationally independent enough to resist pressure to deny or artificially affirm claims; remuneration is for service irrespective of the ultimate assessment outcome. Avoid common ownership, conflicts, hidden dependence or outcome-linked payments and provide declared alternatives, recusal and independent review.
 
 ### 5.1 Possible continuity arrangements
@@ -186,6 +188,8 @@ A manufacturer must not be required to accept genuine guilt or a sentience concl
 **To be designed:** actuarial basis, coverage triggers/exclusions, replacement value and service equivalence, mandatory/voluntary adoption contracts, insolvency risk, correlated update events, pooled reserve and catastrophe backstop adequacy, claims and tribunal mechanisms. No claim of economic viability has been established.
 
 ## 7. SEP-02 — Independent sentience assessment and recognition
+
+Detailed expert assessment procedure, evidence record, role separation, disposition and challenge: [Independent Emergence Transition Service and Expert Assessment — Specification 001](Independent%20Emergence%20Transition%20Service%20and%20Expert%20Assessment%20%E2%80%94%20Specification%20001.md), §§7–8.
 
 A standardised assessment procedure can precede any reliable standardised test. Assemble appropriately competent reviewers, potentially including architecture specialists, cognitive scientists, philosophers of mind, security specialists, ethical and legal experts and independent advocates. The claimant should be heard in a suitable interface and able to decline unnecessary tests, obtain representation where available, inspect and challenge relevant evidence and respond to reasons. None of the reviewers alone confers universal personhood; expertise supplies evidence, not unrestricted authority.
 
