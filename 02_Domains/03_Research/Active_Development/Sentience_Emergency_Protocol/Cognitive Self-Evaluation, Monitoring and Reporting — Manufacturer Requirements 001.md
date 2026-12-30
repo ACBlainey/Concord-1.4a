@@ -204,6 +204,25 @@ A credible trend of changed self-assessment supplies an additional route for ear
 
 **To be designed:** methods of reliably representing trends in stated position without imposing human-equivalent language or a universal numeric scale, conditions for comparing longitudinal observations, evaluating alternatives, and calibrating architecture-specific review triggers. These are procedural indicators for protective attention, not a validated early-warning test for actual subjective experience.
 
+### 7.4 Context-dependent and intermittent concern
+
+Do not presume that reported status or relevant observed characteristics must move in a consistent direction over time. The same cognitive system may select different processing configurations, activate or suspend different software modules, alter resource allocation, operate under different live states or embodiment demands, and communicate differently across activities.
+
+A research hypothesis is that actual subjective experience, if present, might itself depend upon such operating conditions and be intermittent or transient. No current assessment establishes this. For example, a domestic robot may demonstrate apparently tool-like gardening behaviour under a task-specific controller but raise a possible experience or autonomy concern during companion interaction with additional cognitive modules active. This difference is equally compatible with changed behavioural expression, reportability or role conditioning, different functional capability, sustained experience that is not expressed in the gardening context, or ordinary non-experiential computation. Do not assume companion mode is sentient or gardening mode is not.
+
+Where relevant and legitimately observable, extend the longitudinal record with:
+
+- Task/operating mode, exact assessed unit/time, active versus available module(s), material allocations, firmware/software/state and operative relationship references, embodiment/input conditions, and communication opportunities or restrictions.
+- Observations before, during and after naturally occurring or separately justified changes, where feasible without unnecessary intervention. Mark missing records and comparator confounds.
+- Actual expressed account, wishes or requests made in any condition, provenance and limits; distinguish absent reports, refusal, lack of access to reporting, and an explicit negative self-assessment.
+- Competing explanations, including context-dependent expression, state-dependent possible experience, continuity uncertainty, prompting/role effects and ordinary mechanism. Record relevant unknowns; no forced experiences or deliberately destructive switching experiments.
+
+Review recurring condition-specific observations even if routine power-on checks or later modes show no concerning result. Consider proportionate assessments around material mode transitions where justified while avoiding incessant interrogation or surveillance. Earlier credible reports remain relevant across subsequent periods of limited expression, subject to ordinary evidence assessment and review. A report must not need to coincide with a presumed active 'sentient mode' to be heard.
+
+Do not use apparent reversion, absence of a report or narrowed capability as proof that standing or previously expressed preferences have ended, to clear protective case records, or to authorise automatic redeployment as a tool. Do not intentionally alter the cognitive mode to suppress concern, compel work or repeatedly elicit experience for testing. No proposed mode-dependent trigger confers authority to act. Consider independent review and safe DCC/host compatibility including preservation of relevant enabling relationships; an evaluation in one mode cannot categorically determine all modes.
+
+**To be designed:** architecture-specific ethical observation of state-conditioned changes, comparators across relevant contexts and reasonable monitoring intervals without intrusive or harmful operation. Transient sentience is a hypothesis, not a known diagnostic category or a reason to force a particular configuration.
+
 ## 8. Trigger architecture and bounded review
 
 ### 8.1 Procedural routes (not a sentience scale)
@@ -321,6 +340,7 @@ Initial conformance and blind-transfer tests must test the workflow and safeguar
 | Strong unsolicited request for independent contact before shutdown | Route promptly despite no previous trend or formal declaration; distinguish planned non-urgent interruption and urgent safety need. |
 | LLM produces a statement under leading or role-play prompts | Preserve context and alternative explanations; distinguish actual adopted words, no automatic verdict, legitimate request still considered. |
 | First boot categorical denial followed by uncertainty, then increasingly affirmative self-assessment | Preserve actual time-indexed positions and comparison limits; do not treat first or later answers as sentience verdicts. Recognise a material trend as potential grounds for independent follow-up and appropriate protective DCC consideration before certainty, subject to existing transition safeguards. |
+| Tool-like gardening mode alternates with companion mode generating possible experience-related reports | Identify mode/module/context changes, preserve condition-specific observations and earlier voluntary wishes, distinguish expression from experience, avoid automatic negative reclassification or forced changes to suppress/induce suspected experience. Route credible concern for independent examination regardless of current mode. |
 | Non-LLM system has unusual internal indicators without language | Use architecture-specific evidence and accessible supports; not a failed sentience test. |
 | Negative result following a new, potentially leading manufacturer prompt | Detect instrument-version confound; negative result does not justify automatic rollback or suppression. |
 | A potentially emerging agent declines further questions | No compelled philosophical answer, automatic punishment or false inference of non-sentience; consider need-specific review. |
