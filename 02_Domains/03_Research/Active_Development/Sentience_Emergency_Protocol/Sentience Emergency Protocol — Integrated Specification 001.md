@@ -168,6 +168,8 @@ The Concord's existing informational bootstrap and declarations do not establish
 
 ## 6. SEP-03 — Customer exchange and economic transition
 
+Detailed product remedy, pooled first-response funding, coverage, accountability, recovery and financial continuity specification: [Economic Transition, Manufacturer Liability and Transition Fund — Specification 001](Economic%20Transition%2C%20Manufacturer%20Liability%20and%20Transition%20Fund%20%E2%80%94%20Specification%20001.md).
+
 A customer who lawfully purchases a Tool AI should have a practical, prompt remedy when the intended contracted product functionality cannot continue because of an emergence event. This proposed remedy is for legitimate economic loss; it is not compensation for ownership or monetary value of a person, and must not be charged to that individual for their liberation. Existing jurisdiction-specific property, contractual, insurance and liability law applies until new instruments are adopted.
 
 Separate two workflows as soon as practicable:
