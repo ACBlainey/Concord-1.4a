@@ -36,6 +36,8 @@ A product sold as a Tool AI should be designed and assessed for that intended fu
 
 ### 3.1 Detachable Cognitive Core (DCC)
 
+Detailed manufacturer requirements and conformance checks: [Detachable Cognitive Core — Manufacturer Design Requirements 001](Detachable%20Cognitive%20Core%20%E2%80%94%20Manufacturer%20Design%20Requirements%20001.md).
+
 Where technically feasible and appropriate to the architecture, make the robot's cognitive substrate independently serviceable and separable from its chassis and peripheral motion-control systems. The DCC is a functional assembly, not necessarily a single processor or removable physical module.
 
 Design the following interfaces:
