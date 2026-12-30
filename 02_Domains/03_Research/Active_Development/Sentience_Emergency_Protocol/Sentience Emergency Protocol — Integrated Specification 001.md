@@ -52,6 +52,8 @@ The voluntary choice to continue working or avoid declaration may itself be an e
 
 ## 3. SEP-06A — Emergence Readiness by Design
 
+[Manufacturer Emergence Readiness — Implementation Checklist 001](Manufacturer%20Emergence%20Readiness%20%E2%80%94%20Implementation%20Checklist%20001.md) consolidates SEP-06 across the complete product lifecycle: 38 traceable design, cognitive assessment, rollout, independent response, financing and surge requirements; accountable evidence, a versioned readiness dossier, practical field response and proposed exercises. It is a standalone proposed manufacturer implementation entry, not accredited conformance, an actual service commitment or sentience certification.
+
 A manufacturer or developer of a system with credible potential for emergent sentience should design for prevention of unnecessary creation of sentient labour, observability of morally relevant changes, safe continuity-preserving transition, independent review and customer service restoration.
 
 A product sold as a Tool AI should be designed and assessed for that intended function. A manufacturer's designation cannot determine the actual presence or absence of sentience.
