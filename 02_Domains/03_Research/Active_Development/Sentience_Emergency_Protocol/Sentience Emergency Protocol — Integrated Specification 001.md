@@ -264,6 +264,8 @@ External civil status, nationality, membership, regulated capabilities, authorit
 
 ## 9. SEP-07 — Mass emergence and correlated events
 
+[Detailed SEP-07 specification: Mass Emergence, Correlated Incidents and Surge Readiness — Specification 001](Mass%20Emergence%2C%20Correlated%20Incidents%20and%20Surge%20Readiness%20%E2%80%94%20Specification%20001.md). Develops bounded incident coordination, distinct exposure/report/case/service counts, independent parallel queues, verified compatible capacity, mutual aid and succession, separate scarcity/withdrawal authority, financing and ordinary services, civil access, incident closure and surge exercises. Includes an illustrative capacity bottleneck scenario, not measured incidence or a validated reserve requirement.
+
 A product fleet update, architectural modification or shared environment may generate many concern notifications in a short period. A common cause neither proves sentience in all affected systems nor justifies suppressing individual evidence.
 
 ### 9.1 Segmented deployment and emergence-aware release gates
