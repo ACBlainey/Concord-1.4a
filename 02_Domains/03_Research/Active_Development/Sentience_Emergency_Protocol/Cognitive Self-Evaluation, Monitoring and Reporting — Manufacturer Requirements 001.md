@@ -90,6 +90,23 @@ No universal assessment cadence is specified. Set an architecture-specific routi
 
 Pre-shutdown opportunities do not grant the AI or evaluator authority over someone else's equipment, and do not create a requirement to postpone immediate justified safety shutdown. Normal maintenance must not be converted into an irreversible status determination merely because a report occurs. Where a protective concern makes a planned non-urgent reset or replacement materially risky, route for proportionate review before proceeding.
 
+### 4.1 Integration with segmented cognitive updates
+
+Lifecycle CSE is also an input to the manufacturer release gate described in integrated SEP-07R (§9.1). A materially changed cognitive system should not be deployed throughout a fleet before the manufacturer has considered evidence from bounded initial deployment, including pre-change and post-change observations, actual operating context and unresolved concerns.
+
+For each release segment, the manufacturer should:
+
+- Identify the exact affected change and configuration, actual exposure time, context and baseline observation limits. Include material server-side, shared-service and hardware changes, not solely conventional software packages.
+- Offer meaningful pre-change and post-change self-evaluation where practicable, with architecture-specific evidence capture and repeat observation during justified representative operation. Maintain voluntary reporting between scheduled observations; do not compel a declaration or condition protection on completing a scheduled check.
+- Review missing responses, non-comparable evidence, context-dependent observations, changed assessment instrumentation and potential common-prompt or common-observer artefacts. Record the measurement conditions, not an assumed change of sentience.
+- Track observed and exposed denominators, distinct concerns, outstanding protective cases and actual independent response capacity. A signal from one system can justify investigation or pausing further deployment; no minimum number of claimants is required for an individual's protective route.
+- Hold expansion pending appropriate review when new credible concerns, material unexplained changes, broken reporting paths or insufficient capacity arise. The release decision and individual assessment must be separately attributable. Independent reviewers must be able to examine relevant reports and release reasoning without relying on manufacturer agreement.
+- Preserve previously exposed systems and their relevant continuity when stopping expansion. No release gate, score, group statistic or changed self-reported status confers permission to roll back, reset, silence, duplicate or terminate an affected possible individual.
+
+A manufacturer may have to deploy an urgent security or physical-safety correction. An exception must be bounded to the necessity, independently reviewable and accompanied by appropriate safeguards, observation and notification; it is not a general exemption for simultaneous fleet changes. Do not delay independently justified urgent safety action merely to finish a scheduled CSE. Where a shared service cannot be segmented, identify this as concentrated exposure and address it in readiness planning before routine material changes.
+
+The release gate evaluates whether further exposure is justified. CSE remains indicative evidence and does not become a yes/no sentience test or a certificate that controls which versions may contain sentience. Negative observations, a short successful canary or the apparent absence of concerns across a sample cannot prove that no individual in the subsequent fleet will experience emergence. Smaller initial segments limit the scale of a shared change where the release boundary is effective; they do not make harm in the initial segment acceptable or remove the need for later protective action.
+
 **To be designed:** architecture-specific scheduler and interface assurance, time-sensitive response bounds, protected delivery when ordinary shutdown is imminent, and low-burden routine operation. Do not place an external report acknowledgement on a path that inhibits necessary emergency safety functions.
 
 ## 5. Reusable self-evaluation instrument — CSE Form 001
