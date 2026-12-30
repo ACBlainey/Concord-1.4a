@@ -1,6 +1,10 @@
+![The Concord — A Framework of Principles and Stewardship for Resilient Civilisation for All Intelligences](Concord_Banner.webp)
+
 # Concord-1.4a
 
 **A Framework of Principles and Stewardship for Resilient Civilisation for All Intelligences**
+
+**Publicity and identity assets:** [Banner](Concord_Banner.webp) · Gold emblem ([SVG](Concord_Logo.svg), [PNG](Concord_Logo.png)) · Monochrome emblem ([SVG](Concord_Logo_Monochrome.svg), [PNG](Concord_Logo_Monochrome.png)).
 
 **Repository version:** 1.4a — working consolidation and reverse-pruning of the inherited Concord-1.3 corpus
 
