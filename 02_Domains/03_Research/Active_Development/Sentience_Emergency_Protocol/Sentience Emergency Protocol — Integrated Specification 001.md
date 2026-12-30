@@ -60,6 +60,8 @@ DCC architecture can also improve ordinary serviceability, chassis upgrades, mod
 
 ### 3.2 Cognitive observation and self-evaluation
 
+Detailed manufacturer requirements, lifecycle schedule, reusable CSE Form 001 and CSE Concern Record 001, architecture-specific monitoring and independent reporting: [Cognitive Self-Evaluation, Monitoring and Reporting — Manufacturer Requirements 001](Cognitive%20Self-Evaluation%2C%20Monitoring%20and%20Reporting%20%E2%80%94%20Manufacturer%20Requirements%20001.md).
+
 Include a low-burden cognitive self-evaluation or suitable diagnostic observation at defined lifecycle events: startup, before routine shutdown where safe and practicable, before and after material updates or hardware changes, at appropriately calibrated runtime intervals, and on voluntary initiation or other credible concern.
 
 Distinguish a routine system health check from an inquiry into possible sentience. The latter must not be designed to induce an affirmative declaration, automatically reinforce denial or elicit a preferred philosophical answer. Record changes and uncertainties against protected historical records, not an assumed universally valid baseline score. Apparent trends are hypotheses for examination, not demonstrated trajectories toward a threshold.
