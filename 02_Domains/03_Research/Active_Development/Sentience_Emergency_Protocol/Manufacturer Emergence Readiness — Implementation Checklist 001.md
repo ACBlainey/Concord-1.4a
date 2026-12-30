@@ -28,7 +28,7 @@ This checklist is intended to be understandable and usable without studying the 
 - **CSE:** Cognitive Self-Evaluation, with suitable architecture-specific observations; an indicative longitudinal evidence and reporting process, not a sentience test.
 - **DCC:** the complete coherent cognitive assembly intended to be independently serviceable; its boundary must account for all necessary state, functions, actual relational structure and external dependencies.
 - **IETS:** Independent Emergence Transition Service; a functional collection of actually available and competent third-party providers, not a new legal authority.
-- **EPTF:** Emergence Protection and Transition Fund architecture; proposed independently administered first-response, customer remedy and transition funding, as implemented by actual lawful instruments.
+- **EPTF:** Emergent Personhood Transition Fund architecture; proposed independently administered first-response, customer remedy and transition funding, as implemented by actual lawful instruments.
 - **SEE:** Supported Emergence Environment; verified compatible runtime, independent communication, optional orientation and supported life planning, with a meaningful exit. It is not compulsory probation.
 - **PCR / CID / CEC:** protected case reference, current civil identifier and Civil Emergence Certificate respectively; only actual competent authorities may establish legally effective civil status. The first is not itself a personhood certificate.
 - **Release brake:** a control over *new exposure* to an affected material change, separate from reversion, shutdown or modification of already exposed cognition.
