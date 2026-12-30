@@ -3,7 +3,7 @@
 **Originator:** Alexander C. Blainey — The Concord  
 **Date:** 30 December 2026  
 **PMEDG development entry:** Route B (research-first, portability contemplated at inception); Level B (extractable architecture).  
-**Current stage:** Source resolution and first standalone specification completed; Blind Transfer Test 001 exact evaluator package and separate evaluation key frozen, awaiting independent response. No graduation, legal adoption, empirical sentience validation or operational capacity claim.
+**Current stage:** Source resolution, v0.1, formal Blind Transfer Test 001 and post-test evaluation completed; v0.2 bounded clarifications written; Test 002 to be frozen. First independent response self-reports input isolation; model identity and evaluator-side hash verification not independently established. No graduation, legal adoption, empirical sentience validation or operational capacity claim.
 
 ## Purpose
 
@@ -13,7 +13,8 @@ Portability is plausible because the functions can be provided by competent inde
 
 ## Standalone specification
 
-- [Sentience Emergency Protocol — Portable Module v0.1](Sentience%20Emergency%20Protocol%20%E2%80%94%20Portable%20Module%20v0.1.md) — v0.1, creation commit `434981716fda114141ebc5838079bb73b4e0081e`, verified blob `e680515aadf82bb34e513d879b1b1235d32b90ed`. This standalone text is the specification to use in preparing the formal test package. It is not yet a graduated module.
+- [Sentience Emergency Protocol — Portable Module v0.1](Sentience%20Emergency%20Protocol%20%E2%80%94%20Portable%20Module%20v0.1.md) — v0.1, creation commit `434981716fda114141ebc5838079bb73b4e0081e`, verified blob `e680515aadf82bb34e513d879b1b1235d32b90ed`. This exact version is preserved as the frozen Test 001 specification. It is not a graduated module.
+- [Sentience Emergency Protocol — Portable Module v0.2](Sentience%20Emergency%20Protocol%20%E2%80%94%20Portable%20Module%20v0.2.md) — current development specification, creation commit `5d0ef75e75d77f50bb4274fecb8eaa213061558a`, verified blob `6a2e913f3ccf15d74569d7f1b410c096ae9018d7`. Bounded amendments only: §§6.3, 12 per-scope/per-route material H01 and real holder/gap separation; §§11, 12 clarify nominal, compatible, offered, verified available, accepted/reserved and delivered surge state. v0.1 remains unchanged; v0.2 is to be tested independently.
 
 ## Native source family (preserve)
 
@@ -27,7 +28,7 @@ Portability is plausible because the functions can be provided by competent inde
 - [Mass Emergence, Correlated Incidents and Surge Readiness — Specification 001](Mass%20Emergence%2C%20Correlated%20Incidents%20and%20Surge%20Readiness%20%E2%80%94%20Specification%20001.md) — audited blob `dec1fc4106302037ef84ef252c0abc6094a64501`.
 - [Manufacturer Emergence Readiness — Implementation Checklist 001](Manufacturer%20Emergence%20Readiness%20%E2%80%94%20Implementation%20Checklist%20001.md) — audited blob `0fa5be359a6f2b608c2df7aa66ec94f7f66c401a`.
 
-These sources remain within Research. Adaptation into v0.1 is copy-only and does not supersede or change source-owner architectures.
+These sources remain within Research. Adaptation into portable versions is copy-only and does not supersede or change source-owner architectures.
 
 ## Internal development and provenance (not evaluator material)
 
@@ -44,9 +45,15 @@ These sources remain within Research. Adaptation into v0.1 is copy-only and does
 - [Internal expected findings and evaluation key](Blind_Transfer_Test_001/Internal/SEP%20BTT%20001%20%E2%80%94%20Expected%20Findings%20and%20Evaluation%20Key%20001.md) — 30 predictions frozen before any independent response, verified blob `2dcaa59686abf60e8c5b8fb53cbbc96043ce8e12`; explicitly **excluded** from the ZIP. This source repository is not the evaluator input.
 - Scenario scope: fictional distributed hybrid non-LLM system, independently hosted dependencies, no sold robot/chassis, forecasting service contracts, independent assessment handoff, continuity and branch identity uncertainties, civil access, support, correlated release and residual duty. No real system or actual sentience asserted.
 
+## Test 001 — response and bounded revision (internal)
+
+- [Independent evaluator response 001](Blind_Transfer_Test_001/Independent_Response/SEP%20BTT%20001%20%E2%80%94%20Independent%20Evaluator%20Response%20001.md) — preserved exact author-supplied response, blob `4f1ba2760d776b0b8d79a30b77b6a6c24df6960f`; self-reported four-file input and no known prior exposure, evaluator model not identified and evaluator-side byte/hash verification not claimed.
+- [Post-test evaluation 001](Blind_Transfer_Test_001/Internal/SEP%20BTT%20001%20%E2%80%94%20Post-Test%20Evaluation%20001.md) — verified blob `151bec158e1e8f0edef87c17aeb5c555ebe11832`; evaluator 10 represented, one partial and one not tested; frozen procedural comparison 16 confirmed, 14 partially confirmed, zero contradictions, functional transfer with bounds. C01/C02 author-directed v0.2 clarifications grounded in existing rules; no empirical/installation/legal validation.
+- v0.1, frozen brief, ZIP, manifest, key and response remain intact. No revised tally substituted for the original test. All development records, including this README, are evaluator-excluded.
+
 ## Next authorized development stage
 
-Provide only the exact frozen ZIP to a clean independent instance, with a neutral request to follow its instructions and return the completed response. Do not provide this README, source audit, evaluation key, prior results, or unrelated Concord context; instruct the evaluator not to search external material. The key is preserved in repository provenance but is not access-controlled against a repository search; actual input isolation is required. Any revised or mismatching package must be versioned and re-frozen rather than silently changed. The independent evaluator must not be supplied the expected findings or earlier conclusions. The response has not yet been obtained. Preserve it verbatim, compare to the frozen key under PMEDG §§11–12, and record any additional findings. A second materially different independent test is required before considering graduation; additional testing depends on findings.
+Prepare a materially different non-Concord Test 002 with the exact v0.2 specification, pressure the two bounded clarifications and under-elaborated predictions, and freeze a separate brief, hidden key, template, exact four-file manifest and verified evaluator ZIP before obtaining the second independent response. Do not supply this README, source audit, hidden keys, earlier test packages/responses or development discussion; instruct the clean evaluator not to search the source repository. Actual input isolation is required because the repository provenance is not access-controlled against search. After response, preserve it verbatim, perform post-test evaluation and cross-test convergence under PMEDG §§14–16. No graduation before the formal review.
 
 Open scientific, engineering, legal, resource, identity and implementation questions remain to be designed or resolved by competent actors. Do not promote the module to the released portable collection merely because the first standalone document exists.
 
