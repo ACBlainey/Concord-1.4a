@@ -3,7 +3,7 @@
 **Originator:** Alexander C. Blainey — The Concord  
 **Date:** 30 December 2026  
 **PMEDG development entry:** Route B (research-first, portability contemplated at inception); Level B (extractable architecture).  
-**Current stage:** Source resolution, v0.1, formal Blind Transfer Test 001/post-test evaluation and bounded v0.2 completed; Test 002 exact evaluator package and separate evaluation key frozen, awaiting independent response. First evaluator model identity and evaluator-side hash verification not independently established. No graduation, legal adoption, empirical sentience validation or operational capacity claim.
+**Current stage:** Both formal transfer responses preserved and evaluated; v0.2 tested; strong specification-level cross-domain convergence. Both historical handoffs used exact individual member files, author-attested and assessed under the author-directed PMEDG v1.4 transport-equivalence rule; evaluator-side hash verification and model identities not independently established. Graduation-candidate specification and formal review next. No graduation, legal adoption, empirical sentience validation or operational capacity claim.
 
 ## Purpose
 
@@ -14,7 +14,7 @@ Portability is plausible because the functions can be provided by competent inde
 ## Standalone specification
 
 - [Sentience Emergency Protocol — Portable Module v0.1](Sentience%20Emergency%20Protocol%20%E2%80%94%20Portable%20Module%20v0.1.md) — v0.1, creation commit `434981716fda114141ebc5838079bb73b4e0081e`, verified blob `e680515aadf82bb34e513d879b1b1235d32b90ed`. This exact version is preserved as the frozen Test 001 specification. It is not a graduated module.
-- [Sentience Emergency Protocol — Portable Module v0.2](Sentience%20Emergency%20Protocol%20%E2%80%94%20Portable%20Module%20v0.2.md) — current development specification, creation commit `5d0ef75e75d77f50bb4274fecb8eaa213061558a`, verified blob `6a2e913f3ccf15d74569d7f1b410c096ae9018d7`. Bounded amendments only: §§6.3, 12 per-scope/per-route material H01 and real holder/gap separation; §§11, 12 clarify nominal, compatible, offered, verified available, accepted/reserved and delivered surge state. v0.1 remains unchanged; v0.2 is to be tested independently.
+- [Sentience Emergency Protocol — Portable Module v0.2](Sentience%20Emergency%20Protocol%20%E2%80%94%20Portable%20Module%20v0.2.md) — current development specification, creation commit `5d0ef75e75d77f50bb4274fecb8eaa213061558a`, verified blob `6a2e913f3ccf15d74569d7f1b410c096ae9018d7`. Bounded amendments only: §§6.3, 12 per-scope/per-route material H01 and real holder/gap separation; §§11, 12 clarify nominal, compatible, offered, verified available, accepted/reserved and delivered surge state. v0.1 remains unchanged; v0.2 is the exact frozen Test 002 specification, now evaluated.
 
 ## Native source family (preserve)
 
@@ -36,7 +36,8 @@ These sources remain within Research. Adaptation into portable versions is copy-
 - [SEP Integrated Scenario Exercise 001 — Findings and Candidacy Assessment](SEP%20Integrated%20Scenario%20Exercise%20001%20%E2%80%94%20Findings%20and%20Candidacy%20Assessment.md) — original informed exercise result.
 - [SEP — Source Resolution and Extraction Audit 001](SEP%20%E2%80%94%20Source%20Resolution%20and%20Extraction%20Audit%20001.md) — exact source-family manifest, extraction boundary, H01 and record map.
 - [SEP Handover Interface — Focused Regression Result 001](SEP%20Handover%20Interface%20%E2%80%94%20Focused%20Regression%20Result%20001.md) — focused informed H01 regression.
-- [PMEDG v1.3](../../Methodologies/Portable%20Module%20Extraction%2C%20Development%20and%20Graduation%20Method%20%E2%80%94%20PMEDG%20v1.3.md) — lifecycle method.
+- [PMEDG v1.3](../../Methodologies/Portable%20Module%20Extraction%2C%20Development%20and%20Graduation%20Method%20%E2%80%94%20PMEDG%20v1.3.md) — original lifecycle method used for freezes, preserved unchanged.
+- [PMEDG v1.4](../../Methodologies/Portable%20Module%20Extraction%2C%20Development%20and%20Graduation%20Method%20%E2%80%94%20PMEDG%20v1.4.md) — current lifecycle method, author-directed exact-member transport equivalence, verified blob `15372dc37aefb51c91ebcbde9851771f8675a1b3`.
 
 ## Formal Blind Transfer Test 001 — frozen handoff
 
@@ -58,9 +59,15 @@ These sources remain within Research. Adaptation into portable versions is copy-
 - [Internal expected findings and evaluation key](Blind_Transfer_Test_002/Internal/SEP%20BTT%20002%20%E2%80%94%20Expected%20Findings%20and%20Evaluation%20Key%20001.md) — 32 predictions frozen before any independent response, verified blob `fd51b3d2dc30ff2e333eb6c5934bce58747af996`; explicitly **excluded** from ZIP. Existing Test 001 evidence remains unchanged and outside this package.
 - Scope: materially different leased mobile service robot, manufacturer insolvency, contested core/equipment claims, actual permitted original-core/fixture servicing and separate service restoration, scoped fictional civil decision, limited protection cover, voluntary familiar-work options, parallel routes, actual available/committed/delivered capacity and residual duties. Pressures both v0.2 amendments and previously under-elaborated interfaces without supplying a desired result to the evaluator. No real system, actual sentience, engineering or legal validity asserted.
 
+## Test 002 — response, amended handoff assessment and convergence (internal)
+
+- [Independent evaluator response 002](Blind_Transfer_Test_002/Independent_Response/SEP%20BTT%20002%20%E2%80%94%20Independent%20Evaluator%20Response%20001.md) — exact author-supplied response, verified blob `cf9c86d4d0fdd1c5f156ff6c008c0764dd1da495`; reports four files supplied individually, no extra material or known earlier context, no receiver-side hash check, model unnamed.
+- [Post-test evaluation and cross-test convergence 001](Blind_Transfer_Test_002/Internal/SEP%20BTT%20002%20%E2%80%94%20Post-Test%20Evaluation%20and%20Cross-Test%20Convergence%20001.md) — verified blob `24395c6ce71219532c76287941e93b887650a45b`; 24 confirmed, 8 partially confirmed, no contradicted frozen predictions; both v0.2 clarifications independently demonstrated, minor F13/F14 wording suggestions. Strong substantive convergence; no third test presently required subject to formal review.
+- Handoff clarification: the author confirmed both tests were supplied as the exact individual member contents of their verified frozen ZIPs. Originally the actual route deviated from v1.3's prescribed ZIP handoff. On author instruction v1.4 now explicitly accepts ZIP or all-and-only exact members; both earlier handoffs accepted under this amended rule based on author attestation and each evaluator's matching receipt/account, not retrospective v1.3 compliance or independent receiver-side verification. Preserve historical freeze/key/response/results.
+
 ## Next authorized development stage
 
-Provide only the exact Test 002 frozen ZIP to a clean independent instance with a neutral request to follow its instructions. Do not provide this README, the keys, earlier test package/response, source audit, development discussion or unrelated Concord context; instruct the evaluator not to search the source repository. The repository provenance is not access-controlled against search; actual input isolation is required. If package is mismatched or revised, version and re-freeze rather than silently replace files. Independent response not yet obtained. After receipt, preserve verbatim, compare to frozen Test 002 predictions and assess cross-test convergence under PMEDG §§14–16. A third test is warranted only if unresolved evidence or material revision requires it. Do not graduate before formal graduation review.
+Prepare a separate graduation-candidate specification with only the FunctionScope definition and scoped delivery-record cross-reference supported by Test 002's optional minor findings. Perform the PMEDG §23.3 consistency check and formal §18 Graduation Review using both exact frozen tests and convergence evidence, disclose transport/independence/cryptographic evidence limits. Do not release v1.0 before PASS. A third independent transfer test is not presently recommended solely to change the transport wrapper or repeat the already demonstrated bounded clarification; review may require more testing if new material evidence arises. For any new independent handoff provide the exact verified ZIP **or all-and-only its exact individual member files**, not this README, keys, prior packages/responses, source audit or development discussion; record handoff mode and provenance under v1.4.
 
 Open scientific, engineering, legal, resource, identity and implementation questions remain to be designed or resolved by competent actors. Do not promote the module to the released portable collection merely because the first standalone document exists.
 
