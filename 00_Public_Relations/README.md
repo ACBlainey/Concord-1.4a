@@ -6,9 +6,9 @@ This directory is the collection point for approved visual identity, publicity, 
 
 ![The Concord Monogram and Oak Seal](Branding/Concord_Selected_Emblems.png)
 
-**Concord Monogram (A)** — The everyday organisational logo. Three interlocking, equally weighted circles enclosed by a capital C from the established Cormorant Garamond typeface. Suitable for correspondence, identity cards, lapel badges, signage, digital profiles and general public recognition.
+**Concord Monogram (A)** — The everyday organisational logo. Three interlocking, equally weighted circles enclosed by a capital C from the established Cormorant Garamond typeface. Preferred for the main Concord banner and other publicity artwork where a tree motif is already present, as well as compact digital applications and general public recognition.
 
-**Concord Oak Seal (F)** — The ceremonial emblem. The same C encloses a spreading oak with the triad cut into its crown. The tree and triad have been lowered slightly as one unit for optical balance, as approved by the author. Suitable for ceremonies, certificates, institutional signs, commemorative badges and decorative use. The oak conveys continuity, growth and the interconnected living framework; the triad retains the shared visual vocabulary.
+**Concord Oak Seal (F)** — The ceremonial emblem. The same C encloses a spreading oak with the triad cut into its crown. The tree and triad have been lowered slightly as one unit for optical balance, as approved by the author. Preferred as the standalone emblem for lapel and other badges, identity cards, stationery, certificates, institutional signs and ceremonial or commemorative use. The oak conveys continuity, growth and the interconnected living framework; the triad retains the shared visual vocabulary.
 
 | Mark | Gold | Monochrome |
 |---|---|---|
@@ -25,9 +25,9 @@ This directory is the collection point for approved visual identity, publicity, 
 
 ## Associated publicity
 
-- [Root Concord banner](../Concord_Banner.webp) — panoramic identity artwork and the repository README header. Its original triadic artwork is preserved unchanged.
+- [Root Concord banner](../Concord_Banner.webp) — panoramic identity artwork and the repository README header. The original panoramic artwork, tree motif, typography, layout and descriptor are preserved; the central ring-only mark has been replaced by the approved Concord Monogram (A), with the existing gold treatment.
 - [Book cover template](../00_Repository_Admin/Book_Cover_Template.svg) — shared typography and visual styling. Domain covers remain with their books.
 
 ## Provenance
 
-The preceding three-ring-only mark (without the enclosing C) has been superseded for general identity use. Its original gold and monochrome source files are preserved byte-for-byte in [Archive/2026-12-30_Ring_Only](Archive/2026-12-30_Ring_Only/), originally published in commit [b84be09d](https://github.com/ACBlainey/Concord-1.4a/commit/b84be09d465179e3d8cf850162e60a6c767f3557). The current two designs were selected and approved by Alexander C. Blainey on 30 December 2026; the C outline and original triad arrangement were retained, and the oak seal was refined for recognisability and balance.
+The preceding three-ring-only mark (without the enclosing C) has been superseded for general identity use. Its original gold and monochrome source files and the preceding banner are preserved byte-for-byte in [Archive/2026-12-30_Ring_Only](Archive/2026-12-30_Ring_Only/), originally published in commit [b84be09d](https://github.com/ACBlainey/Concord-1.4a/commit/b84be09d465179e3d8cf850162e60a6c767f3557). The current two designs were selected and approved by Alexander C. Blainey on 30 December 2026; the C outline and original triad arrangement were retained, and the oak seal was refined for recognisability and balance.
