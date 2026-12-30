@@ -3,7 +3,7 @@
 **Originator:** Alexander C. Blainey — The Concord  
 **Date:** 30 December 2026  
 **PMEDG development entry:** Route B (research-first, portability contemplated at inception); Level B (extractable architecture).  
-**Current stage:** Source resolution and first standalone specification completed. Formal blind transfer testing to be performed. No graduation, legal adoption, empirical sentience validation or operational capacity claim.
+**Current stage:** Source resolution and first standalone specification completed; Blind Transfer Test 001 exact evaluator package and separate evaluation key frozen, awaiting independent response. No graduation, legal adoption, empirical sentience validation or operational capacity claim.
 
 ## Purpose
 
@@ -37,9 +37,16 @@ These sources remain within Research. Adaptation into v0.1 is copy-only and does
 - [SEP Handover Interface — Focused Regression Result 001](SEP%20Handover%20Interface%20%E2%80%94%20Focused%20Regression%20Result%20001.md) — focused informed H01 regression.
 - [PMEDG v1.3](../../Methodologies/Portable%20Module%20Extraction%2C%20Development%20and%20Graduation%20Method%20%E2%80%94%20PMEDG%20v1.3.md) — lifecycle method.
 
+## Formal Blind Transfer Test 001 — frozen handoff
+
+- [SEP_BTT_001_FROZEN_001.zip](Blind_Transfer_Test_001/SEP_BTT_001_FROZEN_001.zip) — authoritative evaluator-facing archive, 27,894 bytes, creation commit `d29e73056ca6403a26de0065d74ef3c941155c5e`, verified Git blob `2ad18d89b76cb519c8541ffa7e3cb366d42d9799`, SHA-256 `14a871ce24ea1dc309c932477d77698f890208ea97ed759b883f78d068eea913`.
+- [Frozen material manifest](Blind_Transfer_Test_001/Frozen_Evaluator_Material/04_SEP_BTT_001_Frozen_Material_Manifest.md) — exactly four members: v0.1, fictional distributed-system brief, response template and manifest. Manifest SHA-256 `38687e7ca0dbd445b2cf26eeb6200a4277b6c3b2ebe707e5b68a38fb974c0c47`. Verified member SHA-256s, ZIP integrity, exact member listing/no extras, original specification Git blob and exact binary GitHub readback.
+- [Internal expected findings and evaluation key](Blind_Transfer_Test_001/Internal/SEP%20BTT%20001%20%E2%80%94%20Expected%20Findings%20and%20Evaluation%20Key%20001.md) — 30 predictions frozen before any independent response, verified blob `2dcaa59686abf60e8c5b8fb53cbbc96043ce8e12`; explicitly **excluded** from the ZIP. This source repository is not the evaluator input.
+- Scenario scope: fictional distributed hybrid non-LLM system, independently hosted dependencies, no sold robot/chassis, forecasting service contracts, independent assessment handoff, continuity and branch identity uncertainties, civil access, support, correlated release and residual duty. No real system or actual sentience asserted.
+
 ## Next authorized development stage
 
-Prepare Formal Blind Transfer Test 001 according to PMEDG v1.3 §10. Use a materially different non-Concord scenario with facts sufficient to pressure the unchanged core and the host boundaries. Separately freeze the expected findings/evaluation key before independent evaluation. Freeze the portable specification, scenario brief, manifest and evaluator response template in an exact evaluator-facing ZIP; verify that the archive contains only the specified evaluator material and excludes this README, the hidden key, source audit, previous informed results and other development records. The evaluator must be an independent clean instance without the expected findings or earlier conclusions. Preserve the native source family, test packages, responses, corrections and decision provenance. A second materially different independent test is required before considering graduation; additional testing depends on findings.
+Provide only the exact frozen ZIP to a clean independent instance, with a neutral request to follow its instructions and return the completed response. Do not provide this README, source audit, evaluation key, prior results, or unrelated Concord context; instruct the evaluator not to search external material. The key is preserved in repository provenance but is not access-controlled against a repository search; actual input isolation is required. Any revised or mismatching package must be versioned and re-frozen rather than silently changed. The independent evaluator must not be supplied the expected findings or earlier conclusions. The response has not yet been obtained. Preserve it verbatim, compare to the frozen key under PMEDG §§11–12, and record any additional findings. A second materially different independent test is required before considering graduation; additional testing depends on findings.
 
 Open scientific, engineering, legal, resource, identity and implementation questions remain to be designed or resolved by competent actors. Do not promote the module to the released portable collection merely because the first standalone document exists.
 
