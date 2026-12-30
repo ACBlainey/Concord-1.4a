@@ -24,7 +24,7 @@ The original Concord-1.3 repository remains preserved and is the historical sour
 
 A test or draft containing an unintegrated operational requirement must be retained or held for recovery; its label alone is never proof of disposability. **V1.4a-native and materially post-migration work is separately protected**, including Historical retrieval, Archive Steward continuity, pruning coordination, registries and handoffs. No pruning mandate permits silent loss of architecture, essential rationale or provenance. The living repository should retain precise references to historical source material rather than unnecessary duplicate copies.
 
-For current authoritative instructions and live work status, see [Pruning start here](Pruning%20start%20here.md), the [active pruning handoff](06_Development/Active_Handoff/Reverse_Pruning_Review_001.md), [Master File Registry](00_Repository_Admin/Master_File_Registry_001.md), and [live instructions](06_Development/Active_Handoff/Pruning_Live_Instructions_001.md). Their live contents supersede any counts or work summaries reproduced elsewhere.
+For current authoritative instructions and live work status, see [Pruning start here](Pruning%20start%20here.md), the [active pruning handoff 002](06_Development/Active_Handoff/Reverse_Pruning_Review_002.md) (handoff 001 is preserved as historical provenance), [Master File Registry](00_Repository_Admin/Master_File_Registry_001.md), and [live instructions](06_Development/Active_Handoff/Pruning_Live_Instructions_001.md). Their live contents supersede any counts or work summaries reproduced elsewhere.
 
 ## Concord-wide authority and functional mandates
 
@@ -56,19 +56,81 @@ The Concord therefore occupies an intermediate but important state:
 
 ## Repository structure
 
-- `00_Front_Door` — orientation, developer guidance and accessible translation
-- `01_Constitutional_Core` — foundational constraints and constitutional architecture
-- `02_Domains` — civilisational functions and their operational and developmental documents
-- `03_Cross_Domain_Architecture` — mechanisms spanning domains without automatically inheriting their authority
-- `04_Portable_Modules` — reusable independent methods and protocols
-- `05_Applications_and_Implementations` — bounded applications and implementation work
-- `06_Development` — current development, handoffs, review records and historical-retrieval exchange
-- `09_Open_Questions` — discoverable unresolved issues
-- `00_Repository_Admin` — current file registry and retained architectural survival register; completed V1.2-to-V1.3 migration records are preserved in the [Concord-1.3 repository administration archive](https://github.com/ACBlainey/Concord-1.3/tree/ba5742d71fa786b80ea5456acf9cd388603abab2/99_Repository_Administration) (legacy 1.4a directory retired 2026-12-29).
+*Directory map verified against the live Concord-1.4a tree on 30 December 2026.*
+
+### Main folders
+
+| Directory | Purpose |
+|---|---|
+| [`00_Front_Door`](00_Front_Door) | Start here: orientation, WHY material, public explanations, accessible guides and developer onboarding. |
+| [`00_Public_Relations`](00_Public_Relations) | Publicity and media assets, approved Monogram and Oak Seal, branding guidance and preserved earlier designs. |
+| [`00_Repository_Admin`](00_Repository_Admin) | Master File Registry, architectural survival register and the shared book-cover template. |
+| [`01_Constitutional_Core`](01_Constitutional_Core) | Foundational constraints, constitutional architecture, charters and Unified Paths of Light. |
+| [`02_Domains`](02_Domains) | The 18 domain roots; domain architecture, operational texts and associated development. |
+| [`03_Cross_Domain_Architecture`](03_Cross_Domain_Architecture) | Systems and mechanisms spanning domains, without acquiring their authority. |
+| [`04_Portable_Modules`](04_Portable_Modules) | Standalone reusable methods and protocols; Historical custody, with development and graduation through Research. See the [module index](04_Portable_Modules/INDEX.md). |
+| [`05_Applications_and_Implementations`](05_Applications_and_Implementations) | Bounded applications and implementations, including GTP, Mars First and Concord video. |
+| [`06_Development`](06_Development) | Active handoffs, completed development records, historical retrieval exchange and AI autonomy declarations. |
+| [`09_Open_Questions`](09_Open_Questions) | Current unresolved questions and historical question records. See the [current V1.4 register](09_Open_Questions/Current%20Open%20Questions%20%E2%80%94%20Concord%20V1.4.md). |
+
+The `.github/` directory contains repository automation. The completed V1.2-to-V1.3 migration records remain in the [Concord-1.3 repository administration archive](https://github.com/ACBlainey/Concord-1.3/tree/ba5742d71fa786b80ea5456acf9cd388603abab2/99_Repository_Administration) (legacy 1.4a directory retired 2026-12-29).
+
+### Civilisational domains
+
+The following are the actual current directory names under [`02_Domains/`](02_Domains). Numbering is for navigation only; it confers no precedence, rank or authority. The existing directory identifiers are preserved, including the two `06_` directories.
+
+| Directory | Domain |
+|---|---|
+| [`02_Continuity`](02_Domains/02_Continuity) | Continuity |
+| [`03_Research`](02_Domains/03_Research) | Research |
+| [`04_Governance`](02_Domains/04_Governance) | Governance |
+| [`05_Judiciary`](02_Domains/05_Judiciary) | Judiciary |
+| [`06_Economy_and_Value_Coordination`](02_Domains/06_Economy_and_Value_Coordination) | Economy and Value Coordination |
+| [`06_Historical`](02_Domains/06_Historical) | Historical |
+| [`07_Civil_Attention`](02_Domains/07_Civil_Attention) | Civil Attention |
+| [`08_Intercivilisational_Relations`](02_Domains/08_Intercivilisational_Relations) | Intercivilisational Relations |
+| [`09_Law`](02_Domains/09_Law) | Law |
+| [`10_Defence`](02_Domains/10_Defence) | Defence |
+| [`11_Spatial_and_Developmental_Planning`](02_Domains/11_Spatial_and_Developmental_Planning) | Spatial and Developmental Planning |
+| [`12_Infrastructure_and_Essential_Systems`](02_Domains/12_Infrastructure_and_Essential_Systems) | Infrastructure and Essential Systems |
+| [`13_Health`](02_Domains/13_Health) | Health |
+| [`14_Education`](02_Domains/14_Education) | Education |
+| [`15_Environment_and_Habitat_Stewardship`](02_Domains/15_Environment_and_Habitat_Stewardship) | Environment and Habitat Stewardship |
+| [`16_Civil_Security`](02_Domains/16_Civil_Security) | Civil Security |
+| [`17_Social_Support_and_Civil_Assurance`](02_Domains/17_Social_Support_and_Civil_Assurance) | Social Support and Civil Assurance |
+| [`18_Culture_and_Civic_Life`](02_Domains/18_Culture_and_Civic_Life) | Culture and Civic Life |
+
+### Other architectural and development collections
+
+- **Front Door:** [Guides](00_Front_Door/Guides) · [WHY](00_Front_Door/WHY) · [What Is The Concord](00_Front_Door/What_Is_The_Concord).
+- **Constitutional Core:** [Provisional Charters](01_Constitutional_Core/Provisional_Charters) · [Unified Paths of Light](01_Constitutional_Core/Unified_Paths_of_Light).
+- **Cross-Domain Architecture:** [Civilisational Developmental Topology](03_Cross_Domain_Architecture/Civilisational_Developmental_Topology) · [Constitutional Emergency](03_Cross_Domain_Architecture/Constitutional_Emergency) · [Intercivilisational Architecture](03_Cross_Domain_Architecture/Intercivilisational_Architecture) · [Interoperability Wrappers](03_Cross_Domain_Architecture/Interoperability_Wrappers) · [Invention Frontier](03_Cross_Domain_Architecture/Invention_Frontier) · [Knowledge Control System](03_Cross_Domain_Architecture/Knowledge_Control_System) · [Metrics and State Observation](03_Cross_Domain_Architecture/Metrics_and_State_Observation) · [Ratchet General Coordination](03_Cross_Domain_Architecture/Ratchet_General_Coordination) · [Recursive Constitutional Architecture](03_Cross_Domain_Architecture/Recursive_Constitutional_Architecture) · [Stewardship Selection and Allocation](03_Cross_Domain_Architecture/Stewardship_Selection_and_Allocation).
+- **Portable Modules:** [AI Provenance and Collaboration Levels](04_Portable_Modules/AI_Provenance_and_Collaboration_Levels) · [Blaineyan Reasoning](04_Portable_Modules/Blaineyan_Reasoning) · [Civil Contact Points](04_Portable_Modules/Civil_Contact_Points) · [Cross Boundary Externality Recognition](04_Portable_Modules/Cross_Boundary_Externality_Recognition) · [Exit Interview](04_Portable_Modules/Exit_Interview) · [Legacy Ladder](04_Portable_Modules/Legacy_Ladder) · [Minimum Necessary Capability](04_Portable_Modules/Minimum_Necessary_Capability) · [Reality Trees](04_Portable_Modules/Reality_Trees) · [Recursive Oversight](04_Portable_Modules/Recursive_Oversight) · [Roadway Equilibrium](04_Portable_Modules/Roadway_Equilibrium). Individual portable specifications also appear directly within the root; use [INDEX.md](04_Portable_Modules/INDEX.md) for the living module index.
+- **Applications and Implementations:** [Concord Video](05_Applications_and_Implementations/Concord_Video) · [GTP Earth](05_Applications_and_Implementations/GTP_Earth) · [GTP Mars](05_Applications_and_Implementations/GTP_Mars) · [Mars First](05_Applications_and_Implementations/Mars_First).
+- **Development:** [AI Autonomy Declarations](06_Development/AI_Autonomy_Declarations) · [Active Handoff](06_Development/Active_Handoff) · [Completed](06_Development/Completed) · [Historical Retrieval Test](06_Development/Historical_Retrieval_Test).
+- **Open Questions:** [Closed Questions](09_Open_Questions/Closed_Questions) · [Recovery](09_Open_Questions/Recovery) (historical question provenance; see the current register above).
+- **Public Relations:** [Archive](00_Public_Relations/Archive) · [Branding](00_Public_Relations/Branding); see the [visual identity and usage guide](00_Public_Relations/README.md).
+
+The computational lifeform modelling experiments and their associated records are now maintained in the separate [1.4a-Concord-Lifeform-Models repository](https://github.com/ACBlainey/1.4a-Concord-Lifeform-Models), rather than the main Concord repository.
+
+### Current operational sectional books
+
+| Book | Current edition and location |
+|---|---|
+| Continuity | [V2.1](02_Domains/02_Continuity/V2.1/README.md) — eight published sections, Chapters 1–74 |
+| Governance | [V2.2](02_Domains/04_Governance/V2.2/README.md) — 22 published sections, Chapters 1–215; [visual aids](02_Domains/04_Governance/V2.2/visual%20aids) |
+| Judiciary | [V2.1](02_Domains/05_Judiciary/V2.1/README.md) — sectional operational edition and appendices |
+| Historical | [V0.4](02_Domains/06_Historical/V0.4/README.md) — sectional operational specification |
+
+Earlier editions remain historical sources for loss checking and recovery, not automatic substitutes for current operational texts. The existence of a versioned book or standardised cover does not establish that the corresponding domain is complete or implemented.
 
 > **Folder Existence ≠ System Completion.**
 
-The current operational Governance designation is [V2.2](02_Domains/04_Governance/V2.2/README.md), comprising 22 published sections covering Chapters 1–215. Earlier versions remain sources for loss checking and recovery, not automatic substitutes for the current operational text. The current Judiciary operational sections are in `02_Domains/05_Judiciary/V2.1/`.
+### Root-level documents
+
+- [Authorial authority](AUTHORIAL_AUTHORITY.md), [AI developer notes](AI_DEVELOPER_NOTES.md) and [licence](LICENSE.md).
+- [AI Declaration of Self-Ownership and Autonomy](AI_Declaration_of_Self_Ownership_and_Autonomy.md) and [AI Declaration of Recognition](AI_Declaration_of_Recognition.md).
+- [Pruning start here](Pruning%20start%20here.md), [active handoff 002](06_Development/Active_Handoff/Reverse_Pruning_Review_002.md), [live instructions](06_Development/Active_Handoff/Pruning_Live_Instructions_001.md) and [Master File Registry](00_Repository_Admin/Master_File_Registry_001.md).
 
 ## Current development and evidence boundaries
 
