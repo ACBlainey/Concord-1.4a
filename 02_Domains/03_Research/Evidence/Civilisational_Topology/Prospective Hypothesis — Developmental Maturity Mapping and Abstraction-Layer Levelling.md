@@ -5,100 +5,11 @@
 **Canonical effect:** NONE  
 **Related frozen hypotheses:** Temporal Propagation Gaps and Periodic Recursive Integration; Solution Abstraction and Cross-Domain Reuse
 
-# 1. Hypothesis
+# Living architecture and preserved source
 
-The Concord's systems may occupy different apparent developmental positions because they were created and recursively revisited at different stages of the civilisation's development.
+The original §§1–5 and 11–12 are preserved in the [exact V1.3 source](https://github.com/ACBlainey/Concord-1.3/blob/ba5742d71fa786b80ea5456acf9cd388603abab2/02_Domains/03_Research/Evidence/Civilisational_Topology/Prospective%20Hypothesis%20%E2%80%94%20Developmental%20Maturity%20Mapping%20and%20Abstraction-Layer%20Levelling.md) (blob `4d00b81d895fae67858dac19ea8578d96cad44fb`). The maturity vector, source/context verification, distinction between age/version, maturity, and abstraction level, state mapping, periodic propagation, and diagnostic non-sovereignty now have developed successors in Developmental Maturity Map 002 §§2,7–12, Abstraction-Level Completeness Model 001A §§2–20, CDT Foundations §§4–10,14–21, the Civil State Map and State and Maturity Mapping v1.0, CRADP and KCS Change Propagation.
 
-A machine-readable relational topology may make this unevenness visible by testing which currently expected architectural relations are demonstrated, absent, distributed elsewhere, inapplicable, or unresolved in each system.
-
-The purpose is not to rank documents by subjective quality.
-
-The purpose is to identify each system's **development vector** relative to the current tested architectural grammar.
-
-# 2. Developmental Position Is Not Age
-
-System age alone is insufficient.
-
-A more appropriate conceptual model is:
-
-DevelopmentalMaturity(S)
-= f(
-  architectural relations demonstrated,
-  recursive passes,
-  later learning applied,
-  adversarial testing,
-  integration depth,
-  unresolved applicable relations
-).
-
-An older system may be highly developed if repeatedly revisited.
-
-A newer system may remain comparatively immature if it has undergone little recursive development.
-
-# 3. Development Vector
-
-Let the current tested relational set be:
-
-R = {R1, R2, ..., Rn}.
-
-For each system S, classify each relation as:
-
-- EXPLICITLY PRESENT
-- DISTRIBUTED / INTERFACED
-- PARTIAL
-- NOT ESTABLISHED
-- NOT APPLICABLE
-- REPRESENTATION UNCERTAIN
-
-Then:
-
-DevelopmentVector(S)
-= set of applicable relations requiring further verification or development.
-
-Example:
-
-S_A = {R1,R2,R3,R4,R5,R6}
-
-Current applicable baseline = {R1,...,R10}
-
-CandidateDevelopmentVector(S_A)
-= {R7,R8,R9,R10}
-
-only after applicability and source verification.
-
-# 4. Standardisation Does Not Mean Uniformity
-
-The objective is not:
-
-All systems -> identical architecture.
-
-It is:
-
-All systems -> all currently expected **applicable** relations tested.
-
-Different domains may legitimately implement the same abstract relation differently.
-
-Shared Grammar
-+ Domain Constraints
--> Domain-Specific Architecture.
-
-# 5. Developmental Maturity Map
-
-A future map should record at minimum:
-
-- system;
-- approximate developmental period;
-- known recursive redevelopment where recoverable;
-- relevant relational grammar;
-- relation status;
-- source evidence;
-- candidate gap class;
-- later architecture containing an analogous solution;
-- applicability status;
-- unresolved development vector;
-- confidence / ESCP status.
-
-This creates an externalised development memory rather than relying on the author's mental backlog.
+The retained prospective method below is not itself an operational requirement or a declaration of completed levelling. The audit marker L_n* means disposition to a frozen scoped evidence standard, not verified contiguous AL completeness or context-relative sufficiency. Preserve the controlled levelling-before-outward-abstraction experiment, recurrence-reduction and incremental discovery questions with positive and negative controls. The original predictions and weakening criteria remain unchanged; later Map 002 and the AL ladder refine the chronology hypothesis toward unapplied later learning, not age alone. Section 13 records the original test proposal, not an instruction to rerun completed experiments. See the exact archived source for the original experimental record.
 
 # 6. Levelling Cycle
 
@@ -179,38 +90,6 @@ A proposed next layer should earn its place by producing at least one of:
 - clearer identification of missing interfaces or functions.
 
 If further abstraction merely renames or compresses existing relations without increasing explanatory or predictive capability, the abstraction step should stop.
-
-# 11. Relationship to Periodic Recursive Integration
-
-The Developmental Maturity Map supplies the state representation.
-
-Periodic Recursive Integration supplies the maintenance process.
-
-Solution Abstraction and Cross-Domain Reuse supplies the propagation mechanism.
-
-Together:
-
-Topology Map
--> Detect Uneven Development
--> Identify General Lesson
--> Test Trigger Conditions Across Systems
--> Generate Development Queue
--> Active Development
--> Retest
--> Level
--> Abstract Again.
-
-# 12. Governance Boundary
-
-The maturity map is diagnostic.
-
-It must not become a sovereign scoring system for participants, institutions or ideas.
-
-Its objects are architectural systems and demonstrated relations.
-
-A model flag is a question requiring source verification, not a verdict.
-
-Visibility ≠ Sovereignty.
 
 # 13. Immediate Experimental Consequence
 
