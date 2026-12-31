@@ -77,51 +77,27 @@ Promotion of the broader epistemic problem does not promote those historical cla
 
 ## Civilisational Developmental Topology
 
-CDT establishes a directly relevant warning:
-
-> **Local completeness can be mistaken for global completeness.**
-
-A participant or system may appear mature inside a bounded representation while critical dependencies or missing functions remain outside that representation.
-
-This Development Note applies the same concern at the level of knowledge and competence.
+Local completeness can be mistaken for global completeness: apparent maturity within a bounded representation does not establish that critical dependencies or functions are represented.
 
 ## Evaluation-Space Completeness Problem
 
-ESCP provides a stronger formal boundary:
-
-> **Correct evaluation within an incomplete evaluation space does not establish completeness relative to reality.**
-
-This means a participant may correctly answer every question represented in its current model while still missing an important dimension.
-
-Therefore:
-
 > **Performance Within Known Evaluation Space ≠ Complete Competence**
 
-ESCP remains a frozen research hypothesis / non-canonical portable model. It informs this Development Note but is not silently promoted by being referenced here.
+Correct evaluation of every represented question does not establish completeness relative to reality. ESCP remains a frozen research hypothesis / non-canonical portable model; this reference does not promote or validate it.
 
 ## Functional Priority and Protective Authority
 
-That architecture distinguishes:
-
 > **Reporting Authority ≠ Decision Competence**
 
-and proposes that consequential authority should not substantially outrun relevant competence or reliable access to competent supporting functions.
-
-The present Development Note therefore owns the epistemic question of competence assessment; it does not itself assign authority.
+Consequential authority should not substantially outrun relevant competence or reliable access to competent supporting functions. This note owns the epistemic assessment question, not authority allocation.
 
 ## Human–AI Epistemic Sensor Fusion
 
-The newly promoted sensor-fusion Development Note establishes that competence may sometimes be composite.
-
-Thus:
-
 > **Individual Competence ≠ Composite Competence**
-
-and:
 
 > **Composite Success ≠ Independent Competence of Each Component**
 
-This complicates any simple certification model.
+These distinctions constrain certification; see §§8–9.
 
 ---
 
@@ -148,29 +124,25 @@ Two boundaries follow:
 
 # 5. Capability-State Model
 
-At minimum distinguish:
-
 ## Information Access
 
-Can relevant information be retrieved?
+Retrieve relevant information.
 
 ## Understanding
 
-Can the actor explain relationships, assumptions, uncertainty and meaning?
+Explain relationships, assumptions, uncertainty and meaning.
 
 ## Functional Competence
 
-Can the actor apply the understanding successfully to relevant tasks, including unfamiliar or imperfect cases?
+Apply understanding successfully to relevant tasks, including unfamiliar or imperfect cases.
 
 ## Resilient Functional Capability
 
-Can the required function continue when ordinary tools, collaborators, sources or assumptions fail?
-
-Thus:
+Continue the required function when ordinary tools, collaborators, sources or assumptions fail.
 
 > **Information Access ≠ Understanding ≠ Competence ≠ Resilient Functional Capability**
 
-An actor may possess one without the next.
+One does not establish the next.
 
 ---
 
@@ -261,55 +233,21 @@ These cases require different authority, supervision, resilience and fallback an
 
 # 9. Tool-Assisted Competence
 
-Dependence on tools does not automatically negate competence.
-
-Modern competence may legitimately depend on:
-- calculators;
-- databases;
-- diagnostic equipment;
-- reference systems;
-- AI;
-- teams;
-- institutional memory.
-
-The correct question is not:
-
-> Can the actor perform every component unaided?
-
-It is:
+Tool or collaborator dependence (e.g. calculators, databases, diagnostic equipment, references, AI, teams or institutional memory) does not negate competence.
 
 > **Does the relevant functional system possess sufficient understanding, verification, dependency awareness and fallback capability for the consequence level involved?**
 
-This allows competence to be represented at the appropriate architectural unit.
+Assess the appropriate architectural unit rather than demand unaided performance of every component.
 
 ---
 
 # 10. Competence Is Function-Specific
 
-Competence should not be treated as a global personal property.
-
-A participant may be competent in:
-- coordination;
-- diagnosis;
-- research;
-- machine operation;
-- ethics;
-- law;
-- emergency response;
-
-while being incompetent in another function.
-
-Therefore:
-
 > **Competence in Domain A ≠ Competence in Domain B**
-
-and:
 
 > **Status, Credential or Rank ≠ Universal Competence**
 
-Credentials can be evidence.
-
-They are not identical to present functional competence.
+Credentials can be evidence, not proof of present functional competence.
 
 ---
 
@@ -498,26 +436,13 @@ The Development Note does not assume the original generational thesis is correct
 
 # 18. Civilisational Application
 
-The same problem can occur at civilisational scale.
-
-A civilisation may possess:
-- enormous archives;
-- advanced AI;
-- many specialists;
-- extensive models;
-- sophisticated metrics;
-
-and still misunderstand a critical function because the relevant dimension is absent from its representation.
-
-Therefore:
+The same representational deficit applies at civilisational scale, despite abundant archives, AI, specialists, models or metrics.
 
 > **Civilisational Information Abundance ≠ Civilisational Understanding**
 
-and:
-
 > **Civilisational Understanding in Represented Domains ≠ Complete Evaluation Space**
 
-This is why epistemic humility must be architectural rather than rhetorical.
+Epistemic humility requires architectural safeguards, not merely rhetoric.
 
 ---
 
