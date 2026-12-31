@@ -5,60 +5,11 @@
 **Canonical effect:** NONE  
 **Origin:** Recurrence of the CH001/CH002 assessment-to-consequence pattern
 
-# 1. Hypothesis
+# 1–3. Abstraction principle
 
-Different Concord domains may instantiate the same higher-order structural problem.
+N domain problems → shared structural pattern → general solution → N contextual implementations, conditional on demonstrated structural equivalence. CH001 (KCS reliability-to-access) and CH002 (induction reliability-to-participation) require inspectability, context, contestability, review, correction propagation and provenance. See KCS Error Correction Candidate 001 §§3–11, CH002 Source Test §§10–13, Operational Audit Source Register L1-04.
 
-Where that occurs, the civilisation may need to solve the abstract problem once and then translate the solution into each applicable domain rather than independently reinventing the solution in every subsystem.
-
-Formally:
-
-Domain Problems {P1,P2,...,Pn}
-→ Shared Structural Pattern P*
-→ General Solution S*
-→ Domain-Constrained Implementations {S1,S2,...,Sn}.
-
-# 2. Initial Candidate Pattern
-
-CH001:
-
-KCS Reliability Assessment
-→ Knowledge / Resource Access Consequence.
-
-CH002:
-
-Induction Reliability Assessment
-→ Participation / Access Consequence.
-
-Both activate:
-
-Assessment(P)
-+ Material Consequence(P)
-→ Inspectability
-+ Context
-+ Contestability
-+ Review
-+ Correction Propagation
-+ Provenance.
-
-The candidate reusable object is therefore not “the KCS fix” or “the Induction fix.”
-
-It may be a general:
-
-# **Consequential Classification Contestability Interface**
-
-# 3. Abstraction Principle
-
-The proposed development transformation is:
-
-N Domain Problems
-→ 1 Shared Structural Problem
-→ 1 General Solution
-→ N Contextual Implementations.
-
-This is an efficiency and consistency hypothesis.
-
-It is not yet established that every apparently similar problem admits one shared solution.
+Original §§1–3,11 archived at the same path in Concord-1.3 @ `ba5742d71fa786b80ea5456acf9cd388603abab2`, blob `e38ac31cd78cda1b2560aea6c31f2968518fd968`. §§4–10 unchanged.
 
 # 4. Domain Translation
 
@@ -180,15 +131,6 @@ should increase as analysis moves to higher abstraction, until additional abstra
 
 The useful abstraction level is therefore empirical rather than assumed.
 
-# 11. Potential Development Consequence
+# 11. Operational successor and open research
 
-If supported, Concord development could progressively move from document-by-document repair toward:
-
-Problem Detection
-→ Structural Classification
-→ Existing Pattern Lookup
-→ Domain Translation
-→ Test
-→ Integration.
-
-This would make the topology model not merely descriptive but a candidate architecture for efficient recursive civilisational development.
+CDT Foundations, CRADP §§11–19, HIF-004E §§6–8 and PMEDG v1.4 §§7–18 develop the reuse loop. Second-Order Invention Frontier 001 §4 gives one descriptive compression example (11/4); it does not validate §10's across-layer prediction. Retain the empirical ratio and weakening conditions for subsequent scoped comparative testing. No new authority or deployment claim.
