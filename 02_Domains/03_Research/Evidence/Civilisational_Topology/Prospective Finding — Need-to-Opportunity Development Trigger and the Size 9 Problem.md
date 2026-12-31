@@ -9,22 +9,9 @@
 
 # 1. Provenance
 
-This finding arose after completion of the frozen EKC-06 U1–U8 derivation and its V1.2 comparison, and before beginning EKC-07.
+Origin: post-EKC-06, pre-EKC-07, 21 September 2026. The preceding experiment identified that ethical recognition does not itself supply the capability needed to exercise agency. The original frozen derivations are unchanged.
 
-It developed from the EKC-06 result that ethical recognition of a participant's agency does not itself create the technology, interface, institution or other capability required to make that agency practically exercisable.
-
-The subsequent discussion connected this participant-level Need–Invention Gap to:
-
-- petitions and participant suggestions;
-- minority needs;
-- autonomous invention;
-- new work and market opportunities;
-- the Size 9 Shoe Problem;
-- developmental arrest;
-- Ratchet-like contribution/economic systems;
-- recursive civilisational development.
-
-Because this finding arose before EKC-07, it is recorded prospectively and must not be retroactively inserted into earlier frozen derivations.
+V1.4a housekeeping: historical developmental commentary and experiment-era navigation are preserved in the [exact V1.3 original](https://github.com/ACBlainey/Concord-1.3/blob/ba5742d71fa786b80ea5456acf9cd388603abab2/02_Domains/03_Research/Evidence/Civilisational_Topology/Prospective%20Finding%20%E2%80%94%20Need-to-Opportunity%20Development%20Trigger%20and%20the%20Size%209%20Problem.md) (blob `e1fb5b370de80ffda604033eaabdfdc8f2b096b5`). The prospective architecture and failure modes below are retained without alteration; this is not a constitutional adoption or implementation claim.
 
 ---
 
@@ -500,47 +487,6 @@ The Concord therefore need not possess a single source of development.
 
 ---
 
-# 19. Experimental Significance
+# 19. Integration boundary
 
-This finding modifies the emerging interpretation of Concord development.
-
-The civilisation may function not only as:
-
-- an ethical constraint system;
-- a governance architecture;
-- a resilience system;
-- a coordination system;
-
-but also as a **distributed problem-discovery and opportunity-generation system**.
-
-The important distinction is that civilisational architecture can help determine:
-
-**what problems deserve visibility**
-
-without centrally determining:
-
-**what all their solutions must be.**
-
-That may provide a scalable response to the Size 9 Shoe Problem while preserving participant autonomy and heterogeneous invention.
-
----
-
-# 20. Experimental Boundary
-
-This finding remains inside V1.2a.
-
-It must not be integrated into canonical V1.2 during the counterfactual experiment.
-
-After experiment closure it should be compared against:
-
-- the Size 9 Shoe Problem material;
-- petition/suggestion architecture;
-- participation mechanisms;
-- Ratchet and economic coordination;
-- active-development procedures;
-- minority protection;
-- accessibility architecture;
-- the Epistemic Network;
-- relevant market and contribution mechanisms.
-
-Only then should any candidate integration into V1.2 be considered.
+The Open Development Opportunity handoff and three response levels remain to be designed/finalised in conjunction with Civil Attention intake and review, Participation and accessibility architecture, CDT/CRADP source resolution and development queue, Economy and Commerce (including Ratchet and contribution interfaces), and the Epistemic Network. Preserve the distinction between problem recognition, legitimate authority, voluntary development, and proportionate protection of foundational rights; the retained design does not automatically mandate provision or guarantee successful invention. The full original experimental significance and V1.2 reintegration instructions remain in the exact V1.3 source referenced above.
