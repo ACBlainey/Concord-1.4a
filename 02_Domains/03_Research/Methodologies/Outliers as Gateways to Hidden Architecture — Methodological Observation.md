@@ -11,22 +11,7 @@
 
 ## 1. Observation
 
-A recurring pattern has appeared in Concord development.
-
-An inquiry begins with an explicit outlier problem.
-
-The analysis initially appears to concern a narrow exceptional case.
-
-However, once the case is examined seriously, the investigation often moves away from the outlier itself and exposes a much broader architectural problem.
-
-Two important examples are:
-
-- the homelessness discussion;
-- the recent Peaceful Heterogeneity / Safe Places / zoning discussion.
-
-In both cases, the outlier served less as the final subject of analysis than as an **entry point into hidden system structure**.
-
-This suggests a methodological observation:
+The homelessness and Peaceful Heterogeneity / Safe Places / zoning discussions began with narrow outliers but exposed broader hidden system structures.
 
 > **An outlier may be most valuable not because it requires a special rule, but because it reveals assumptions embedded in the ordinary rule.**
 
@@ -34,163 +19,47 @@ This suggests a methodological observation:
 
 ## 2. The Initial Mistake
 
-A conventional response to an outlier often takes the form:
+**Normal Case + Exception Rule** can be appropriate, but first ask why ordinary architecture classifies the participant as an exception.
 
-\[
-NormalCase + ExceptionRule
-\]
-
-For example:
-
-> "Most people fit the system; this unusual case needs an exemption."
-
-That may sometimes be correct.
-
-But it can also miss the deeper question:
-
-> **Why did the ordinary architecture classify this participant as an exception in the first place?**
-
-The better inquiry may therefore be:
-
-\[
-Outlier
-\rightarrow
-HiddenAssumption
-\rightarrow
-UnderlyingArchitecture
-\]
-
-rather than:
-
-\[
-Outlier
-\rightarrow
-SpecialAccommodation
-\]
+**Outlier → Hidden Assumption → Underlying Architecture**, rather than automatically **Outlier → Special Accommodation**.
 
 ---
 
 ## 3. Homelessness as an Example
 
-The homelessness discussion began from an apparently specific civil outlier.
-
-A person without a conventional home appears, at first, to create a narrow administrative problem.
-
-But analysis exposes assumptions such as:
-
-- civil identity assumes a fixed address;
-- service eligibility assumes residence;
-- communications assume stable location;
-- participation assumes access to infrastructure;
-- property and privacy are often architecturally linked to a dwelling;
-- social systems treat an address as a proxy for stability and legitimacy.
-
-The question therefore ceases to be merely:
-
-> "What special rule should apply to homeless citizens?"
-
-and becomes:
+The homelessness case exposed residence/address assumptions in civil identity, service eligibility, stable communications, infrastructure access, dwelling-linked property/privacy and proxies of stability or legitimacy.
 
 > **Which civil functions have been unnecessarily tied to possession of a conventional home?**
 
-The outlier reveals the architecture.
+See the Layer-Zero homelessness synthesis and *Concordian Method in Practice — From Homelessness to General Civilisational Principles*.
 
 ---
 
 ## 4. Safe Places and Zoning as a Second Example
 
-The current investigation began with explicit edge cases involving:
+Edge cases concerning adult entertainment near schools, gambling, combat sports, pools/artificial bodies and sensory environments exposed contextual compatibility, respectful distance, environmental hazard descriptions, substrate-neutral warnings, voluntary exposure, Self-Stewardship and proportional externality management from courtesy to law. See PH-03 and PH-04 for the developed designs.
 
-- adult entertainment near schools;
-- gambling;
-- boxing and combat sports;
-- swimming pools and artificial bodies;
-- unusual sensory environments.
-
-It could have ended as a list of zoning exceptions.
-
-Instead it exposed broader concepts:
-
-- Contextual Compatibility Planning;
-- Respectful Distance;
-- environmental hazard description;
-- substrate-neutral warnings;
-- voluntary exposure;
-- Self-Stewardship;
-- externality management;
-- proportional escalation from courtesy to law.
-
-The original outlier issue became only one instance of a wider structure.
-
-Again:
-
-\[
-EdgeCase
-\rightarrow
-HiddenAssumption
-\rightarrow
-GeneralArchitecture
-\]
+**Edge Case → Hidden Assumption → General Architecture**
 
 ---
 
 ## 5. Outliers as Architectural Probes
 
-This suggests that outliers can function as **architectural probes**.
-
-An architectural probe is a case that places unusual pressure on a system and reveals assumptions that remain invisible during ordinary operation.
-
-The system appears coherent while everyone fits the default model.
-
-The outlier asks:
+An architectural probe places unusual pressure on a system, revealing unstated assumptions about participants that ordinary operation may conceal.
 
 > **What did the system assume about a participant without ever stating it?**
 
-Examples may include assumptions that citizens:
-
-- have homes;
-- have human bodies;
-- can see visual signs;
-- tolerate ordinary temperatures;
-- use names as identity;
-- experience harm in similar ways;
-- communicate through conventional networks;
-- possess stable memory;
-- exist as one continuous body;
-- have conventional families;
-- can physically attend institutions.
-
-The outlier makes the invisible assumption visible.
+Examples include conventional homes, bodies, visual access, temperature tolerance, names, common harm experience, networks, stable memory, bodily continuity, families and physical attendance.
 
 ---
 
 ## 6. The Majority of the Result May Not Be About the Outlier
 
-A significant methodological point follows.
+Expansion beyond the initial case can indicate correct-layer discovery rather than topic drift.
 
-If analysis is successful, the majority of the resulting work may no longer concern the original outlier.
+**Explicit Outlier → Local Problem → Repeated Exception → Hidden Variable → General Principle → Architecture**
 
-That is not necessarily topic drift.
-
-It may indicate that the investigation has found the **correct layer**.
-
-The research progression may look like:
-
-\[
-ExplicitOutlier
-\rightarrow
-LocalProblem
-\rightarrow
-RepeatedException
-\rightarrow
-HiddenVariable
-\rightarrow
-GeneralPrinciple
-\rightarrow
-Architecture
-\]
-
-By the end, the original case becomes one test of the architecture rather than the architecture's sole purpose.
+The original case becomes a test of the architecture, not its sole purpose.
 
 ---
 
@@ -262,37 +131,11 @@ This decomposition can eliminate the apparent exception.
 
 ## 9. The Size 9 Shoe Connection
 
-The Size 9 Shoe Problem already warns against designing systems around averages.
-
-The present observation extends that idea.
-
-The problem is not merely that the average fails some participants.
-
-It is that:
+Averages erase variance; outliers may reveal which variables were erased (foot size, residence, substrate-specific tolerances).
 
 > **The outlier can reveal which hidden variables the average erased.**
 
-A shoe-size average hides foot variance.
-
-A housing-based civil system may hide differences in residence.
-
-A human-centred building code may hide substrate-specific environmental tolerances.
-
-Thus:
-
-\[
-Outlier
-\rightarrow
-MissingDimension
-\]
-
-is often more useful than:
-
-\[
-Outlier
-\rightarrow
-Error
-\]
+**Outlier → Missing Dimension**, not automatically **Outlier → Error**.
 
 ---
 
@@ -422,21 +265,9 @@ This integrates naturally with Blaineyan Reasoning and Finding the Question at t
 
 ## 15. Why This Matters for Concord Development
 
-The Concord is attempting to design for forms of intelligence and social organisation that cannot presently be fully predicted.
-
-That makes outlier sensitivity especially important.
-
-Future human, artificial and hybrid participants may expose assumptions that today's designers cannot foresee.
-
-A rigid system would treat these participants as errors.
-
-A learning system should instead ask:
+Future human, artificial and hybrid participants may expose previously unforeseen assumptions. Investigate unexpected cases before rejecting them, without automatically accepting their claims.
 
 > **What does this failure teach us about the model?**
-
-This does not mean accepting every claim.
-
-It means refusing to discard unexpected cases before understanding what they reveal.
 
 ---
 
@@ -488,15 +319,7 @@ These may be separate expressions of one deeper methodological family.
 
 ## 18. Current Assessment
 
-The homelessness discussion and the present Safe Places / zoning work show the same pattern strongly enough that it should be recorded explicitly.
-
-The most important finding is:
-
-> **The fact that an outlier inquiry ends mostly discussing general architecture is not necessarily a failure to answer the original question. It may be evidence that the outlier successfully exposed the architecture that created the problem.**
-
-That provides a useful diagnostic for future Concord research.
-
-If a supposedly narrow exception repeatedly generates broader principles, the correct response may be to ask whether the exception is actually revealing the system's hidden default assumptions.
+Homelessness and Safe Places / zoning suggest a diagnostic: when a narrow case repeatedly generates broader principles, test whether it has exposed hidden default assumptions rather than strayed from the question. This is a methodological observation, not validation.
 
 ---
 
