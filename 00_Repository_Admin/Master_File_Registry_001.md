@@ -1169,7 +1169,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 
 ### `02_Domains/03_Research/Evidence/Literature_Engagement`
 | `LITERATURE ENGAGEMENT VOL I.md` | UNREVIEWED | PENDING | — | Live Git blob 8e78cb27b278; no final review disposition matched |
-| `LITERATURE ENGAGEMENT VOL II COMPANION PAPERS.md` | UNREVIEWED | PENDING | — | Live Git blob f0c54502901d; no final review disposition matched |
+| `LITERATURE ENGAGEMENT VOL II COMPANION PAPERS.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-LIT-COMPANION-20261231T224527325Z / 2026-12-31T22:45:27.325Z | Live Git blob f0c54502901d; no final review disposition matched; exact path: 02_Domains/03_Research/Evidence/Literature_Engagement/LITERATURE ENGAGEMENT VOL II COMPANION PAPERS.md |
 | `LITERATURE ENGAGEMENT VOL II.md` | UNREVIEWED | PENDING | — | Live Git blob ea8dfc83dc9b; no final review disposition matched |
 
 ### `02_Domains/03_Research/Evidence/Methodological_Development_Case_Studies`
