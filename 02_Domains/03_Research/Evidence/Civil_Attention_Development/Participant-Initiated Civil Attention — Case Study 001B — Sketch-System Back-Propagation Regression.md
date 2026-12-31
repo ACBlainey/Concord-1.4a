@@ -9,9 +9,7 @@
 
 ## 1. Purpose
 
-Case Study 001A proposed a bounded improvement to the Sketch Development System. Subsequent Civil Attention development added system classification responsibility, information-sufficiency assessment, evidence aggregation, Issue Objects, later-submission information-delta review and dynamic case state.
-
-This regression tests whether the proposed Sketch-System changes remain useful and proportionate after those refinements.
+Regression of the bounded Sketch-System package from Case Study 001A against later Civil Attention refinements: system classification, information sufficiency, aggregation, Issue Objects, information deltas and dynamic state.
 
 ## 2. Regression Criteria
 
@@ -19,21 +17,13 @@ For each historical case ask whether the rules improve provenance or routing, ch
 
 ## 3. Case A — Empirical Testing of Portable Modules
 
-Original preservation, provisional classification, source resolution and a disposition record all preserve the successful historical path. None need be imposed before capture.
-
-**Result: PASS.**
-
-The newer Issue Object concept is unnecessary here. This is useful negative evidence:
+**PASS:** retain capture-first, original provenance, provisional classification, source resolution and disposition. Formal Issue Objects unnecessary.
 
 > **Issue Objects Should Be Created When Needed, Not for Every Submission.**
 
 ## 4. Case B — Consolidated Civilisational Boundary Sketch
 
-The source contained many partially related matters. Provisional classification, source-owner resolution, parent/child provenance and explicit disposition would make its later decomposition easier to reconstruct without changing the correct result.
-
-**Result: STRONG PASS.**
-
-This case resembles one submission containing several issues. The correct operation is split, not aggregation.
+**STRONG PASS:** provisional classification, source ownership, parent/child provenance and disposition support splitting one submission containing multiple issues, not aggregation.
 
 > **Many Claims in One Submission ≠ One Issue**
 
@@ -41,41 +31,27 @@ This case resembles one submission containing several issues. The correct operat
 
 ## 5. Case C — Galaxy Quest Dilemma
 
-Provisional classification and source-owner resolution reduce the risk of prematurely creating new architecture. They preserve the correct final route into an adversarial test case plus isolated speculative branches.
-
-**Result: STRONG PASS.**
-
-The newer classification rule strengthens this result:
+**STRONG PASS:** provisional classification and source resolution preserve routing to the existing adversarial test and separate speculative branches.
 
 > **Author-Proposed Route ≠ Development-System Route**
 
-For Concord sketches this should remain lightweight. Later development review may reclassify or reroute regardless of the original author's suggested destination.
+Later lightweight review may reclassify or reroute.
 
 ## 6. Case D — Unified Paths Book / Transmission Hypothesis
 
-The rules improve evidentiary separation because one source contained components requiring different processing and evidence standards.
-
-**Result: STRONG PASS.**
-
-This supports:
+**STRONG PASS:** distinct components need separate processing and evidence standards.
 
 > **Common Topic ≠ Common Issue**
 
-Shared provenance does not require a shared evidentiary state or development route.
+Shared provenance ≠ shared evidentiary state or route.
 
 ## 7. Case E — Back-Propagation Sketch
 
-The rules preserve the successful path from observation to development programme and operational method. Explicit disposition improves lineage without changing the substantive result.
-
-**Result: PASS.**
-
-This case demonstrates dynamic status, but the Sketch System already supports later status change. A detailed formal reopening mechanism remains disproportionate.
+**PASS:** disposition preserves the path from observation to programme to method. Dynamic status is already supported; formal reopening is not yet proportionate.
 
 ## 8. Cross-Case Result
 
-All five historical cases pass.
-
-No case shows blocked initial capture, forced premature classification, incorrect changed disposition, or material loss of flexibility.
+Five historical cases passed: no blocked capture, forced premature classification, incorrect changed disposition or material loss of flexibility. Full retrospective evidence remains in Case Study 001A and the V1.3 original.
 
 ## 9. Effect of the New Civil-Attention Refinements
 
