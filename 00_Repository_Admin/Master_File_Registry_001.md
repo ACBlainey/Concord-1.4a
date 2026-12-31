@@ -322,7 +322,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 
 ### `02_Domains/03_Research/Active_Development/Civilisational_Topology`
 | `Generative Closure — Why Another Intelligence May Invent the Question I Never Ask.md` | UNREVIEWED | PENDING | — | Live Git blob 5ebcf78039ea; no final review disposition matched |
-| `Prospective Finding — Developmental Dependency Topology and Upstream Bottleneck Resolution.md` | UNREVIEWED | PENDING | — | Live Git blob 07d7a36cdef6; no final review disposition matched |
+| `Prospective Finding — Developmental Dependency Topology and Upstream Bottleneck Resolution.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-CDT-DEP-20261231T171703789Z / 2026-12-31T17:17:03.789Z | Live Git blob 07d7a36cdef6; no final review disposition matched |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation`
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob 742be756ccc3; no final review disposition matched |
