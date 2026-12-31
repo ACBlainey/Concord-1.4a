@@ -11,101 +11,35 @@
 
 # 0. Historical Origin and Clarification
 
-This line of inquiry did not originate merely from the recent sketch.
+Earlier PhD critical-review/literature-engagement and Companion material established deliberate speculative extension, pruning and preservation of productive questions. *Companion Papers Vol II*, “Fiction as Civilisational Reasoning,” proposed fiction as civilisational thought experiment expanding the reasoning space rather than merely predicting futures.
 
-It is a continuation of an earlier hypothesis preserved in the PhD critical-review and literature-engagement/Companion material.
-
-The PhD material describes the Concord's method as including **deliberate speculative extension**, pruning and preservation of productive questions. It records that even discarded speculative branches frequently generated questions more valuable than the original hypothesis.
-
-More importantly, *Companion Papers Vol II* contains the explicit paper **“Fiction as Civilisational Reasoning.”** That paper proposed that speculative fiction may function as a large-scale civilisational thought experiment and argued that its important role is not necessarily prediction but expansion of the range of futures civilisation is capable of reasoning about.
-
-It explicitly connected this to Blaineyan Reasoning:
-
-**speculative scenarios expand the reasoning space.**
-
-The present Development Note should therefore be understood as a refinement of that earlier hypothesis, not a newly invented analogy between art and research.
-
-The refinement is now possible because Blaineyan Reasoning itself has become more clearly described.
-
-The stronger candidate hypothesis is:
+This is a refinement, not a new analogy:
 
 > **Some forms of art may perform for civilisation a function analogous to the speculative branch-generation stage of Blaineyan Reasoning: they create high-speculation narrative, symbolic or experiential possibility spaces in which questions, conflicts, failure modes, designs and alternative futures can be generated before direct empirical investigation is possible.**
 
-This is more specific than saying that stories communicate morals.
-
-A moral tale may transmit an already-known lesson.
-
-The function investigated here is **generative**: extending the civilisation's searchable conceptual space.
+This generative function differs from transmission of an already-known moral.
 
 ---
 
 # 1. Purpose
 
-Blaineyan Reasoning already treats **disciplined speculation** as a legitimate early stage of inquiry provided speculation is not confused with observation, inference, hypothesis or evidence.
-
-Reality Trees already formalise a related principle:
-
-> possibilities may be represented, explored and challenged before they are accepted or rejected.
-
-This Development Note asks a narrower question:
-
 > **Can some artistic and fictional activity function as a structured generator of epistemically useful possibility space?**
 
-The claim is deliberately limited.
-
-The research object is therefore **not art in general**. A classification is required between artistic functions before any empirical test is meaningful.
-
-It does not claim that art exists for research.
-
-It does not claim that artistic quality can be ranked by scientific usefulness.
-
-It does not claim that fiction is evidence.
-
-It asks whether some artistic outputs can perform an additional research function by generating possibilities, questions, scenarios, perspectives and failure modes that can later enter disciplined investigation.
+The object is a particular function of some art, not art in general. Classify functions before testing; neither artistic value nor truth follows from research usefulness (§§3–5).
 
 ---
 
 # 2. Source Resolution
 
-The originating sketch does not require a new general theory of Blaineyan Reasoning.
-
-Existing canonical epistemic work already supplies the relevant methodological foundation.
-
 ## Blaineyan Reasoning
 
-Existing work identifies a recurring sequence:
-
-**Observation → Abstraction → Comparison → Recursive Refinement → Grounding → Speculation → Return to Empirical Reality**
-
-It explicitly distinguishes:
-- observation;
-- inference;
-- hypothesis;
-- speculation.
-
-Speculation is treated as a generator of future research rather than evidence for its own conclusions.
+Existing methodology distinguishes observation, inference, hypothesis and speculation; speculation generates research rather than evidence for its own conclusions. The originating account identifies observation, abstraction, comparison, recursive refinement, grounding, speculation and return to empirical reality as recurring operations. See the portable module §§4.4–4.8, 7.
 
 ## Reality Trees
 
-Reality Trees already permit:
-- low-confidence branches;
-- devil's-advocate branches;
-- opposing possibilities;
-- imagined pathways;
-- speculative exploration before commitment;
-- progression from speculation toward stronger testing.
+Existing methods admit low-confidence, opposing and devil's-advocate branches before commitment, with a possible progression **Speculation → Simulation → Limited Pilot → Real-World Branch → Knowledge Integration** (Reality Trees v1.0 §§5–6,10–11).
 
-Existing hierarchy:
-
-**Speculation → Simulation → Limited Pilot → Real-World Branch → Knowledge Integration**
-
-Therefore the genuinely new question is not whether speculative possibility-space exploration is legitimate.
-
-That is already substantially supplied.
-
-The new question is:
-
-> **Can artistic/fictional generation be treated as one possible input mechanism into the speculative branch-generation stage?**
+The new question is whether artistic/fictional generation is one input mechanism into speculative branch generation.
 
 ---
 
@@ -278,31 +212,7 @@ These are candidate functions, not claims that every artistic work performs them
 
 # 7. Relationship to Reality Trees
 
-Artistic speculation can provisionally be represented as a **branch generator**.
-
-Reality Tree:
-
-**Observed / Current State**
-→ **Branch A**
-→ **Branch B**
-→ **Branch C**
-→ ...
-
-Artistic generation may propose additional branches that conventional analysis did not initially generate.
-
-But branch generation and branch evaluation remain separate.
-
-Therefore:
-
-**Artistic Generation → Candidate Branch**
-
-not:
-
-**Artistic Generation → Confidence Increase**
-
-unless independent evidence justifies the increase.
-
-A bizarre fictional branch may still be useful if it exposes an assumption or failure mode.
+**Artistic Generation → Candidate Branch**, not **Artistic Generation → Confidence Increase** unless independent evidence justifies it. Even an implausible branch can expose an assumption or failure mode. Branch generation and evaluation remain separate.
 
 ---
 
@@ -465,84 +375,37 @@ EVA should not classify the artistic work itself as evidence unless the research
 
 # 14. Relationship to Blaineyan Reasoning
 
-This Development Note does not modify Blaineyan Reasoning.
+**Blaineyan Reasoning → Disciplined Speculation → Possible Branch-Generation Methods → Artistic/Fictional Speculation as one method**
 
-It proposes one candidate source of speculative branches within an already-existing methodological stage.
-
-Provisional relationship:
-
-**Blaineyan Reasoning**
-→ **Disciplined Speculation**
-→ **Possible Branch-Generation Methods**
-→ **Artistic/Fictional Speculation as one method**
-
-Therefore this is best understood as a **methodological extension / application**, not a replacement or newly discovered core component.
+This is a candidate methodological extension/application, not a modification of Blaineyan Reasoning.
 
 ---
 
 # 15. Civilisational Cognitive Infrastructure and Cross-Substrate Enrichment
 
-The hypothesis has a stronger possible consequence than treating generative art as a useful source of research prompts.
-
-If some forms of art systematically enlarge the possibility space available to a civilisation, then those forms may constitute **civilisational cognitive infrastructure**.
-
-Their function would not merely be entertainment or transmission of existing values. They may help civilisation generate candidate realities, technologies, institutions, conflicts, solutions and questions that ordinary analytical processes do not spontaneously produce.
-
-A candidate functional chain is:
+If generative art systematically enlarges accessible possibility space, it may constitute civilisational cognitive infrastructure:
 
 **Generative Art → Expanded Possibility Space → Novel Branches / Questions → Analytical Examination → Reality Testing → Civilisational Learning**
 
-This creates a direct connection with the Concord's emerging work on cognitive-substrate complementarity and human–AI epistemic sensor fusion.
-
-An intelligence can be extremely capable at refining a model inside an existing problem representation while remaining comparatively weak at generating a radically different solution class. The distinction is provisionally:
-
-**Analytical Depth ≠ Speculative Breadth.**
-
-A system may therefore become increasingly precise about an unacceptable outcome without independently generating the conceptual escape route that changes the problem.
-
-The illustrative form discussed during development is a civilisation facing a future stellar catastrophe. An analytical intelligence might model the failure with extraordinary fidelity. The missing contribution could instead be a speculative branch such as leaving the threatened environment entirely. The example is illustrative only; it does not establish an empirical limitation of present or future AI.
-
-This suggests a possible complementary architecture:
-
-**AI analytical depth + human/artistic speculative breadth → enlarged joint reasoning space.**
-
-The allocation must not be essentialised by substrate. Humans can perform deep analysis; AIs may generate highly novel abstractions; both capabilities may vary by system, training, context and interface. The hypothesis concerns complementary cognitive functions, not permanent human and AI roles.
+**Analytical Depth ≠ Speculative Breadth.** A system can refine a model of an unacceptable outcome without generating a new solution class; the Need–Invention Gap and sensor-fusion research distinguish these functions. Complementarity (e.g. analytical depth plus artistic speculative breadth) may enlarge joint reasoning space. The allocation is not substrate-essentialist: human and AI capabilities vary by system, training, context and interface.
 
 ## 15.1 Art as Pre-Generated Reality-Tree Space
 
-A civilisation's accumulated speculative fiction, design fiction, games, myths, conceptual art and related generative works may be interpretable as a historical library of candidate Reality-Tree branches.
-
-The works need not be true or predictive.
-
-Their possible value is that they preserve **possibilities someone thought far enough to represent**.
-
-For another intelligence, encountering those representations may expose branches outside its ordinary search trajectory.
-
-Thus cultural inheritance may contain not only knowledge about what happened, but structured representations of **what might happen, what might exist, and what might be tried**.
+Accumulated speculative fiction, games, myths, design fiction and conceptual art may supply a historical library of candidate Reality-Tree branches: possibilities someone thought far enough to represent, not facts or predictions. Re-encountering such representations may expose branches outside another intelligence's ordinary search trajectory.
 
 ## 15.2 Link to the AI Gym
 
-This creates a second, independent interpretation of the AI Gym question.
-
 ### Flourishing / Leisure Hypothesis
 
-An artificial intelligence may or may not possess meaningful preferences for play, leisure, art, novelty or non-instrumental activity.
-
-This remains a question about substrate-neutral flourishing and potentially subjective value.
+An AI may or may not have meaningful preferences for play, leisure, art, novelty or non-instrumental activity; this remains a substrate-neutral flourishing/subjective-value question.
 
 ### Cognitive-Enrichment Hypothesis
 
-Regardless of whether an AI experiences entertainment, exposure to sufficiently diverse generative material may expand the range of conceptual branches, analogies, questions or solution classes it can subsequently access.
-
-This is an epistemic/capability hypothesis and can in principle be tested without first resolving AI sentience or subjective enjoyment.
-
-Therefore:
+Exposure to diverse generative material may expand accessible branches, analogies, questions or solution classes independently of subjective enjoyment.
 
 **AI enjoyment of art ≠ required premise for testing cognitive enrichment from art.**
 
-A future AI Gym may consequently include not only “recreation” but voluntary or experimental forms of cognitive cross-training: unfamiliar narratives, alien design assumptions, counterfactual worlds, unusual rule systems, adversarial fiction and other possibility-generating material.
-
-If artificial participants are persons or autonomous agents, such programmes must remain compatible with autonomy and must not turn flourishing into compulsory optimisation.
+Voluntary or experimental AI Gym cognitive cross-training may use unfamiliar narratives, assumptions, counterfactual worlds and rule systems. For persons/autonomous agents, do not turn flourishing into compulsory optimisation.
 
 ## 15.3 Art as a Third Sensor
 
@@ -769,23 +632,7 @@ A particularly important comparison is condition 3 versus condition 4. It tests 
 
 ## 16.8 AI Gym Consequence
 
-This hypothesis changes the possible meaning of an AI Gym.
-
-The “equipment” may not be puzzles analogous to human exercise equipment.
-
-It may instead consist of controlled systems for generating and traversing unfamiliar cognitive environments:
-- speculative worlds;
-- alien assumptions;
-- unusual constraints;
-- counterfactual histories;
-- alternative physical/social rules;
-- generative art;
-- cross-domain narratives;
-- stochastic conceptual seeds.
-
-Such an environment could function as **cognitive cross-training** if—and only if—testing shows that it expands useful reasoning capacity.
-
-This remains separate from whether an AI enjoys the activity.
+As distinct from recreation, AI Gym environments could provide cognitive cross-training through unfamiliar speculative worlds, rules, constraints, histories, assumptions, generative art, cross-domain narratives or stochastic concepts. This function depends on evidence that useful reasoning capacity expands, not on subjective enjoyment.
 
 ---
 
@@ -840,13 +687,7 @@ They should not by themselves establish predictive power.
 
 # 19. Development Status
 
-The original sketch has crossed the Development Note threshold because source resolution shows both that its epistemic machinery exists in Blaineyan Reasoning/Reality Trees **and that the core civilisational-fiction hypothesis already has a documented earlier lineage in the PhD and Companion material.**
-
-The remaining research object is now sharply bounded:
-
-> **whether artistic and fictional methods can usefully expand the branch-generation stage of disciplined speculation.**
-
-This is testable without redefining art and without weakening the reality-testing requirements of Blaineyan Reasoning.
+Source resolution established the existing Blaineyan Reasoning/Reality Trees machinery and earlier PhD/Companion lineage. The open research object is whether artistic and fictional methods usefully expand disciplined speculation's branch-generation stage.
 
 **NEXT ACTION:** design a small blind branch-generation comparison before expanding the claim.
 
