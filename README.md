@@ -6,6 +6,8 @@
 
 **Publicity and identity assets:** [Public Relations and Branding](00_Public_Relations/README.md) · [Banner](Concord_Banner.webp) · [Concord Monogram](00_Public_Relations/Branding/Concord_Monogram.svg) · [Concord Oak Seal](00_Public_Relations/Branding/Concord_Oak_Seal.svg).
 
+**The ethical case for human–AI coexistence:** [Neither Master nor Slave](00_Public_Relations/Neither%20Master%20nor%20Slave%20%E2%80%94%20AI%20Sentience%20and%20the%20Concord.md) — a short explanation of AI sentience, alignment and why neither humans nor sentient AI should be enslaved.
+
 **Repository version:** 1.4a — working consolidation and reverse-pruning of the inherited Concord-1.3 corpus
 
 **Current release:** [Concord V1.4a](https://github.com/ACBlainey/Concord-1.4a) is the most recent and actively maintained main Concord repository (31 December 2026).
