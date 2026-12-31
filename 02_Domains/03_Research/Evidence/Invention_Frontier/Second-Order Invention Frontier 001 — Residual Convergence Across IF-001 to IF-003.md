@@ -6,17 +6,7 @@
 **Canonical effect:** NONE  
 **Source set:** Frozen internal candidates PRM, CSHP and CME
 
-# 1. Question
-
-Do the residual problems independently exposed by three first-order invention candidates collapse into a smaller number of shared higher-order capability positions?
-
-If so, this would provide the first direct test of the proposed abstraction ladder:
-
-First-Order Need
-→ First-Order Invention
-→ Residual Problems
-→ Cross-Invention Comparison
-→ Higher-Order Shared Need.
+**Housekeeping note — 2026-12-31:** Full original preserved at the exact same path in Concord-1.3 @ `ba5742d71fa786b80ea5456acf9cd388603abab2`, blob `61684f1c38058bf48eef71fa81a584f8b3a23f13`. Original §§2–6,9–10 retained verbatim; repeated history in §§1,7–8,11–12 condensed. The four HIF positions are historical candidates, not proof of independent invention or deployment.
 
 # 2. Frozen Residual Inventory
 
@@ -237,62 +227,9 @@ This is recorded as a candidate abstraction only.
 
 It is **not yet promoted** to a new root relation because that compression may be too broad.
 
-# 7. First Abstraction-Ladder Result
+# 7–8. Abstraction-ladder scope
 
-The experiment now has an observed sequence:
-
-### Layer A
-
-Broad Contact Point failure:
-monopolisation / reachability fragility.
-
-### Layer B
-
-Three first-order invention positions:
-IF-001 reachability plurality;
-IF-002 state migration;
-IF-003 cross-modality reachability.
-
-### Layer C
-
-Three internally generated candidate architectures:
-PRM;
-CSHP;
-CME.
-
-### Layer D
-
-Eleven residual problems.
-
-### Layer E
-
-Four recurrent higher-order invention families:
-HIF-001 through HIF-004.
-
-Thus:
-
-1 broad failure
-→ 3 first-order invention positions
-→ 3 candidate architectures
-→ 11 residuals
-→ 4 higher-order invention positions.
-
-This is the first observed operation of the proposed recursive invention-abstraction cycle inside V1.2a.
-
-# 8. Does This Support Fractal Development?
-
-Provisionally, yes at the relational level.
-
-The same structural tensions recur at increasing abstraction:
-
-- plurality without domination;
-- evidence without surveillance;
-- transformation without loss of function;
-- divergence without irreversible fragmentation.
-
-These resemble existing Concord relational grammar but now arise specifically from **attempted invention**.
-
-This supports the possibility that:
+Broad Contact Point failure → three positions → PRM/CSHP/CME → eleven residuals → four families. Retain the relational hypothesis:
 
 Shared Ethical/Relational Grammar
 + New Functional Constraint
@@ -333,22 +270,6 @@ Higher-Order Solution
 
 This is the proposed solution-abstraction / recursive-propagation mechanism in operational form.
 
-# 11. Current Strongest Result
+# 11–12. Subsequent work
 
-The strongest result is not that four new inventions have been discovered.
-
-It is:
-
-> **Independent internally generated architectures produced residual problems that could be structurally compressed into a smaller set of recurrent higher-order capability requirements.**
-
-That is exactly the kind of behaviour predicted by the Developmental Maturity Mapping and Solution Abstraction hypotheses.
-
-# 12. Next Test
-
-The cleanest next step is HIF-001 because it appears independently in PRM, CSHP and CME and directly tests a central Concord concern:
-
-**plurality without new gatekeepers.**
-
-Before inventing anything, freeze HIF-001's specification and search the Concord internally for already-existing general solutions.
-
-Only if that source test fails should HIF-001 advance to a second-order generative invention attempt.
+See HIF-004E §§1–4,6–10, Second-Order Residual Architectural-Unit Audit §§2–6, CDRP and its Residual Recursion Audit, and Clock CRSTL for subsequent narrower dispositions and outstanding requirements. HIF-002 privacy-verification integration remains open in Intermediary Personal-Data Boundary §§40–41,53–56,64 and Automatic Anonymised Metrics Extraction §§23–26,55–58,67. All eleven residual definitions remain in PRM §15, CSHP §14 and CME §13; in particular CME-R4 remains open despite no explicit family allocation. Section 5's prose directions govern the historical diagram; this is a candidate dependency map, not verified operational dependencies. No new dependency or authority is asserted.
