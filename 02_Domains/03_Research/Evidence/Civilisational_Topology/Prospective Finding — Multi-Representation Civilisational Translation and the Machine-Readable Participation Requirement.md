@@ -7,37 +7,11 @@
 
 ---
 
-# 1. Observation
+# 1. Scope and provenance
 
-The Concord is presently expressed predominantly through a very large natural-language corpus.
+Natural-language accessibility is not civilisational accessibility. Participants and cooperating systems include humans, LLMs, conventional software agents, theorem provers, planners, databases, simulators, digital twins, narrow artificial intelligences, robots, monitoring systems, and future artificial or hybrid intelligences with unfamiliar cognitive architectures.
 
-Natural language is highly useful for:
-
-- explanation;
-- argument;
-- nuance;
-- provenance;
-- examples;
-- interpretation;
-- human deliberation;
-- LLM-mediated reasoning.
-
-But a multisubstrate civilisation cannot assume that every legitimate participant or cooperating system will possess human-like or LLM-like natural-language comprehension.
-
-Potential participants and civil systems may include:
-
-- conventional software agents;
-- theorem provers;
-- planners;
-- databases;
-- simulators;
-- digital twins;
-- narrow artificial intelligences;
-- robots;
-- monitoring systems;
-- future artificial or hybrid intelligences with unfamiliar cognitive architectures.
-
-Therefore natural-language accessibility and civilisational accessibility are not identical.
+V1.4a housekeeping: the original §§1, 15–16 (developmental commentary and historical experiment routing) remain in the same-path Concord-1.3 archive at commit `ba5742d71fa786b80ea5456acf9cd388603abab2`, blob `491db21c0f9b372f659493a43faf8cd124e7e5af`. §§2–14 remain unchanged. The historical frozen status does not direct a rerun or assert an observed result.
 
 ---
 
@@ -405,29 +379,6 @@ Multiple representations may help expose each other's blind spots, but none shou
 
 ---
 
-# 15. Experimental Significance
+# 15. Integration boundary
 
-If the topology work succeeds, the result may be more than a machine-readable index of the Concord.
-
-It may provide a common intermediate representation through which:
-
-- humans;
-- LLMs;
-- conventional software;
-- formal verification systems;
-- simulations;
-- future unfamiliar intelligences
-
-can inspect different views of the same civilisational architecture.
-
-This would convert machine readability from a documentation problem into a **substrate-neutral participation problem**.
-
----
-
-# 16. Prospective Status
-
-This finding is frozen before the previously specified out-of-sample recursive relational grammar test.
-
-It must not be retroactively treated as an observed result of that test.
-
-The next experimental operation remains the frozen out-of-sample test against canonical V1.2 systems.
+Civil Meaning Envelope §§3–13, Mathematical Civilisational Topology §§2, 7, 18, 25–27, Contextual Wrapper Architecture §§19–19.1 and Translation Topology §§10–16 develop bounded translation interfaces. Retain the MPR requirements, candidate schema and separate CT-A/CT-B obligations pending integration. HIF-003-R1 (Second-Order Residual Architectural-Unit Audit §3) requires extraction and cross-representation testing of the bounded E9 equivalence method across civil, legal, machine and wrapper representations before further invention. Universal semantic equivalence, deployment and completed portable-method transfer are not established.
