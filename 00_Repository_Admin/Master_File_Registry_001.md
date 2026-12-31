@@ -1194,7 +1194,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `Empirical Validation of Portable Modules — Development Note 001.md` | UNREVIEWED | PENDING | — | Live Git blob 4f7d0bf3f359; no final review disposition matched |
 | `Ethical Decision Experimental Protocol v2.md` | UNREVIEWED | PENDING | — | Live Git blob 1fff1ad95ab7; no final review disposition matched |
 | `Finding the Question at the Correct Layer — A Concordian Methodological Observation.md` | UNREVIEWED | PENDING | — | Live Git blob 4b3ca1792d23; no final review disposition matched |
-| `Human–AI Collaboration as Epistemic Sensor Fusion — Development Note 001.md` | UNREVIEWED | PENDING | — | Live Git blob 6c1fb1ae450b; no final review disposition matched |
+| `Human–AI Collaboration as Epistemic Sensor Fusion — Development Note 001.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-SENSOR-FUSION-20261231T194433949Z / 2026-12-31T19:44:33.949Z | Live Git blob 6c1fb1ae450b; no final review disposition matched; exact path: 02_Domains/03_Research/Methodologies/Human–AI Collaboration as Epistemic Sensor Fusion — Development Note 001.md |
 | `Internal Experience, Civil Provision and the Boundary of Concordian Determination.md` | UNREVIEWED | PENDING | — | Live Git blob e15521a7c4ee; no final review disposition matched |
 | `Outliers as Gateways to Hidden Architecture — Methodological Observation.md` | UNREVIEWED | PENDING | — | Live Git blob da68a4599129; no final review disposition matched |
 | `Portable Methodologies Extracted from the Layer-Zero Development Cycle.md` | UNREVIEWED | PENDING | — | Live Git blob 3aa7967afe67; no final review disposition matched |
