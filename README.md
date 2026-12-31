@@ -8,6 +8,8 @@
 
 **Repository version:** 1.4a — working consolidation and reverse-pruning of the inherited Concord-1.3 corpus
 
+**Current release:** [Concord V1.4a](https://github.com/ACBlainey/Concord-1.4a) is the most recent and actively maintained main Concord repository (31 December 2026).
+
 Concord is an evolving, multi-substrate civilisational architecture. It distinguishes operational civil functions, bounded authority, research, cross-domain mechanisms, portable methods, applications and Historical custody. The existence of a domain or document does not establish that its implementation is complete or externally validated.
 
 **29 December 2026 — Research scale:** Based on the publicly documented comparisons identified to date, we believe Concord may be the largest unified, publicly accessible research project ever developed through sustained collaboration between a single human researcher and AI, measured by the word count of its non-duplicated research corpus. This assessment remains subject to independent verification, and evidence of comparable or larger projects is welcomed. **Indicative scale: approximately 3.4 million words**, based on the 21 December 2026 V1.4a snapshot before further consolidation; this estimate includes research, developmental and administrative text and is not a deduplicated or independently certified whole-project total.
