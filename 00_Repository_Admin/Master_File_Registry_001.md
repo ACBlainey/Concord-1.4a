@@ -1139,7 +1139,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `DB-RA-01H — Human MODEL D.docx` | UNREVIEWED | PENDING | — | Live Git blob e6562738bbab; no final review disposition matched |
 
 ### `02_Domains/03_Research/Evidence/External_Evaluations`
-| `Claude Evaluation Word Count.md` | UNREVIEWED | PENDING | — | Live Git blob e82f2a602fe1; no final review disposition matched |
+| `Claude Evaluation Word Count.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-CLAUDE-COUNT-20261231T221405932Z / 2026-12-31T22:14:05.932Z | Live Git blob e82f2a602fe1; no final review disposition matched; exact path: 02_Domains/03_Research/Evidence/External_Evaluations/Claude Evaluation Word Count.md |
 | `PhD CRITICAL REVIEW of the concord.md` | UNREVIEWED | PENDING | — | Live Git blob 2089ce2fe322; no final review disposition matched |
 
 ### `02_Domains/03_Research/Evidence/Governance_Adversarial_Audits`
