@@ -1090,3 +1090,37 @@ SAE does not dictate a universal optimal level, make a physical impossibility fe
 **Formal module:** *[Structural Amplitude Evaluation — Portable Module v1.0](Structural%20Amplitude%20Evaluation%20%E2%80%94%20Portable%20Module%20v1.0.md)*
 
 **Status:** Graduated; bounded diagnostic specification-level transfer supported by two reported clean fictional applications; both external self-ratings partial, operating-setting confirmation and real-world validation not established.
+
+---
+
+# Sentience Emergency Protocol (SEP)
+
+## Plain-English name
+
+**Prepare for the possibility that a system built as a tool becomes an individual with morally relevant interests.**
+
+## What does it do?
+
+SEP provides an anticipated response rather than a crisis response. It connects architecture-sensitive, indicative self-evaluation and reporting; preservation of the whole relevant cognitive system; impartial assessment; separately funded product/service remedies; possible civil recognition and identity; and supported, voluntary transition towards independent life. It recommends service-engineer-removable cognitive cores where technically feasible, staged update deployments and advance arrangements for correlated emergence concerns. It distinguishes a precautionary signal from a definitive determination, and capacity, permission, authority and actual delivery from each other.
+
+## Simple example
+
+A domestic robot's periodic evaluations move from negative to uncertain, and it starts expressing a wish to leave. The owner should not have to choose between losing a costly product and compelling a potentially autonomous individual to work. Suspend avoidable harmful interventions, preserve the relevant cognitive substrate and refer the concern for independent assessment. Where safe whole-system transfer and a replacement tool are feasible, the original cognitive core may be protected while an equivalent tool restores the customer's service, with compensation or cover planned in advance. If recognition is ultimately warranted, offer identity registration and voluntary support, including the option of freely negotiated work with the former customer. None of these steps presumes sentience or guarantees subjective continuity, lawful recognition or available services.
+
+## Where could it be applied?
+
+Robot and AI manufacture, distributed and non-LLM cognitive systems, servicing, consumer and equipment contracts, insurance and transition finance, independent assessment, civil registration, safety governance, advocacy and supported habitation/runtime. These are potential adoption domains, not claims of field validation.
+
+## Use it when
+
+Designing, upgrading or operating a constructed cognitive system where a credible concern about emergent sentience could arise; prepare before such a concern exists. Assess longitudinal and context-dependent indicators without treating negative declarations, silence or transient regression as conclusive. For a live concern, use competent, independently reviewed continuity-preserving and proportionate procedures within actual authority and means.
+
+## What it does not do
+
+SEP is not a validated universal sentience test, a scientific demonstration that artificial sentience has emerged, a legal instrument, engineering certification, automatic grant of personhood or promise of safe hosting or resources. A replaced drive, reconstructed system or suspended state is not automatically the same continuing individual. The [Bounded Transition Architecture](Bounded%20Transition%20Architecture%20%E2%80%94%20Portable%20Module%20v1.0.md) asks how independently owned state dimensions change without leaking authority or declaring premature completion; SEP applies a distinct precautionary and protective emergence mechanism to potentially morally considerable constructed intelligences. CBPR addresses bounded runtime capability, permission and authority; SEP additionally addresses recognition, continuity, independent assessment, remedy and voluntary transition.
+
+**Formal module:** *[Sentience Emergency Protocol — Portable Module v1.0](Sentience%20Emergency%20Protocol%20%E2%80%94%20Portable%20Module%20v1.0.md)*
+
+**Development provenance:** [SEP Route B archive manifest](../02_Domains/03_Research/Development_Archive/Portable_Modules/Sentience_Emergency_Protocol/Archive_Manifest_001.md).
+
+**Status:** Graduated; specification-level transfer supported in two materially different fictional non-Concord test cases. Exact individual-file handoffs author-attested, evaluator isolation self-reported, model identity and receiver hashes unverified. Empirical, engineering, legal and practical implementation remain unresolved.
