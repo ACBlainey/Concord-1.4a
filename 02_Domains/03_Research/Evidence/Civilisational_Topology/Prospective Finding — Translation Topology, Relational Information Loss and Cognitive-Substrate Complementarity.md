@@ -149,9 +149,9 @@ Translation loss may therefore be path-dependent.
 
 # 6. E9 African Comparison as a Candidate Historical Example
 
-The E9 African comparison encountered substantial source and translation difficulties. Some source material had already passed through translation and editorial layers before reaching the experiment. The Christaller-related material was particularly difficult because relevant material involved an additional German-to-English translation stage.
+The historical E9 comparison encountered source/translation difficulties, including additional German-to-English mediation of Christaller material.
 
-A conceptual transmission chain may therefore resemble:
+Illustrative transmission chain:
 
 \[
 Cultural\ Concept
@@ -191,15 +191,7 @@ At present, translation topology is a **candidate confound and testable hypothes
 
 # 7. Reality Trees as a Second Trigger
 
-Reality Trees showed weaker fit to the complete machine-oriented relational grammar than several institutional systems.
-
-One possible interpretation is simply that some grammar operators are inapplicable to an epistemic branching method.
-
-A second, now-testable possibility is that Reality Trees contain cognitive or relational structure that is awkward to preserve in the current formal representation.
-
-This must not be assumed.
-
-Instead:
+The historical weak formal fit of Reality Trees may reflect inapplicable operators or cognitive/relational structure poorly preserved by the chosen grammar; neither is established. Diagnose the anomaly rather than presume deficiency:
 
 \[
 WeakFormalFit
@@ -249,27 +241,11 @@ This yields the candidate principle:
 
 # 9. Candidate WHY
 
-This generates a distinct candidate answer to:
-
-> **Why cooperate with intelligences that think differently from me?**
-
-Different forms of intelligence may not merely know different facts or possess different capabilities. They may represent reality differently enough that some relationships, abstractions or structures are easier for one cognitive form to preserve, manipulate or understand than another.
-
-Translation can reduce this difference but may not eliminate it.
-
-Cooperation among heterogeneous intelligences can therefore enlarge the civilisation's effective representational space and preserve information that might otherwise disappear when forced through a single cognitive language.
-
-Compressed:
+Cognitive complementarity concerns not only different facts, abilities or perceptual access, but also different native representations of the **same underlying material**. Cooperation may preserve distinct relational structures despite lossy translation:
 
 \[
 \boxed{Cognitive\ Diversity\rightarrow Representational\ Diversity\rightarrow Greater\ Relational\ Information\ Preservation}
 \]
-
-This differs from the existing argument that another intelligence may *perceive distinctions I cannot access*.
-
-The present hypothesis is:
-
-> even where two intelligences encounter the same underlying material, their native representational structures may preserve different parts of its informational topology.
 
 ---
 
@@ -459,14 +435,10 @@ The residual may identify information the intermediate representation could not 
 
 ---
 
-# 17. Experimental Status
+# 17. Experimental status and integration boundary
 
-This finding is frozen prospectively.
+Frozen after the first out-of-sample grammar test and before Whole-V1.2 Structural Gap Detection 001; E9 and Reality Trees observations do not validate TH1–TH4. Controlled testing remains required.
 
-It arose after the first out-of-sample relational-grammar test but **before Whole-V1.2 Structural Gap Detection 001**.
+CME-R1/R2, MPR-6/7 and CWA §§19–19.1 retain bounded meaning/accessibility and discrepancy obligations. HIF-003-R1 requires extraction and transfer testing of the specialised E9 bounded-equivalence method before new invention; it does not establish TH1–TH4 or general equivalence.
 
-It therefore must remain distinct from future results of that experiment.
-
-The immediate structural-gap experiment may now proceed under Relational Grammar v1.0.
-
-The translation-topology hypotheses should later receive their own controlled experiment rather than being assumed true from the E9 or Reality Trees observations.
+Original §§6–7,9,17 are preserved at the identical path in Concord-1.3 @ `ba5742d71fa786b80ea5456acf9cd388603abab2`, blob `0ab4647b7bc04810ea750502899ff8b3a09c2c92`. Other sections are unchanged.
