@@ -13,21 +13,9 @@
 
 # 1. Purpose
 
-The portable-module programme has now produced a substantial set of modules that have passed source resolution, extraction, blind transfer testing, bounded revision and PMEDG graduation.
-
-A separate BPM programme has then asked whether independently developed portable refinements should be returned to their originating Concord systems.
-
-Neither process establishes empirical effectiveness.
-
-This Development Note therefore asks:
-
 > **How should graduated Concord portable modules be empirically examined without confusing portability, specification-level transfer, successful Concord use or back-propagation integration with empirical validation?**
 
-This is a scoped child programme of the wider **Empirical Validation Architecture (EVA)**.
-
-EVA defines the general relationship among claim class, test class, evidence, falsification, replication and validation boundary.
-
-This note applies that discipline specifically to portable modules.
+This scoped child programme applies the wider Empirical Validation Architecture (EVA) claim/test classes, evidence, falsification, replication and validation boundaries to portable modules after PMEDG and any BPM work.
 
 ---
 
@@ -63,57 +51,19 @@ The evidence state must describe what is actually known.
 
 # 3. Existing Evidence Base
 
-The repository already contains several evidence classes relevant to this programme.
-
 ## 3.1 PMEDG Evidence
 
-PMEDG can establish, depending on the module:
-- source grounding;
-- extraction completeness;
-- portable specification quality;
-- cross-domain blind transfer;
-- resistance to predicted failure modes;
-- cross-test convergence;
-- package-level graduation readiness.
-
-This is real evidence about portability and specification behaviour.
-
-It must not be relabelled as evidence of live effectiveness.
+PMEDG provides evidence of source grounding, extraction completeness, specification quality, blind cross-domain transfer, predicted failure handling, cross-test convergence and package graduation readiness, not live effectiveness (PMEDG v1.4 §§3.1,12–18).
 
 ## 3.2 BPM Evidence
 
-BPM can establish:
-- whether portable development generated a source-relevant delta;
-- whether the delta was portability-only, clarificatory, general, failure-related, interface-related, recovered architecture or source-specific;
-- whether a bounded return was justified;
-- whether architectural interfaces survived regression.
-
-This is evidence about source relationship and integration.
-
-It is not automatically evidence that the module improves real-world outcomes.
+BPM identifies source-relevant deltas (portability-only, clarificatory, general, failure/interface-related, recovered or source-specific), justified bounded return and interface regression evidence. It does not establish improved real-world outcomes (BPM v1.0 §§4–7,12–13).
 
 ## 3.3 Historical Concord Development
 
-Some portable modules existed as methods or architectures before formal extraction and were used during Concord development.
+Original method use may provide observational, process, provenance, repeated-use, generated-output and error/revision evidence. It does not independently prove cause, superiority, independence, generality or civilisational performance.
 
-The repository's `10_Reference_and_Development/Empirical_Evidence` area already preserves an important distinction:
-
-> evidence that a methodology has been used in practice is not the same as evidence that individual systems or principles are effective.
-
-Historical Concord use may therefore provide:
-- observational case evidence;
-- implementation/process evidence;
-- provenance;
-- evidence of repeated use;
-- evidence of generated outputs;
-- evidence of discovered errors or revisions.
-
-It does not by itself establish:
-- causal effectiveness;
-- superiority over alternatives;
-- independence;
-- generality;
-- real-world civilisational performance.
+> **Evidence of use ≠ evidence that individual systems or principles are effective.**
 
 ---
 
@@ -375,54 +325,17 @@ For qualitative outcomes, the evaluation protocol should be explicit enough that
 
 # 11. Independence
 
-Portable-module validation is especially vulnerable to circularity because Concord generated:
-- the source;
-- the extraction method;
-- many of the modules;
-- many test scenarios;
-- and much of the evaluation language.
-
-Independence should therefore be represented dimensionally.
-
-Possible dimensions:
-- different model family;
-- different human evaluator;
-- independent case generation;
-- blinded target answer;
-- independent outcome key;
-- independent implementation;
-- independent domain;
-- independent analysis;
-- independent replication.
-
-No single dimension proves full independence.
+Concord may supply source, extraction method, module, cases and evaluation language. Record independence dimensionally: model family, human evaluator, case generation, blinded target answer, outcome key, implementation, domain, analysis and replication (EVA §17).
 
 > **Different Instance ≠ Fully Independent Evidence**
+
+No single dimension proves full independence.
 
 ---
 
 # 12. Failed and Ambiguous Results
 
-The programme must preserve:
-- failures;
-- partial transfers;
-- inconclusive tests;
-- evaluator disagreement;
-- implementation errors;
-- protocol defects;
-- unexpected findings.
-
-A failed test should be localised where possible:
-
-**Claim failure?**
-**Module defect?**
-**Implementation defect?**
-**Test defect?**
-**Context mismatch?**
-**Measurement defect?**
-**Unknown?**
-
-The classification itself may remain unresolved.
+Preserve failures, partial transfers, ambiguous results, evaluator disagreement, implementation/protocol defects and unexpected findings. Localise where possible: claim, module, implementation, test, context, measurement or unknown; classification may remain unresolved (EVA §§8,15–16).
 
 ---
 
@@ -460,18 +373,7 @@ Empirical evidence must not silently overwrite the graduated package.
 
 # 14. Relationship to BPM
 
-BPM asks whether portable development should change the source architecture.
-
-Empirical validation asks whether claims about module behaviour are supported by evidence.
-
-These questions may interact but remain distinct.
-
-A later empirical finding may justify:
-- portable-module revision;
-- new PMEDG testing;
-- BPM reopening;
-- source correction;
-- or no source change.
+BPM concerns source relevance; empirical validation concerns evidence of module behaviour. Findings may justify portable revision, PMEDG retesting, BPM reopening, authorised source correction or no source change.
 
 > **Empirical Finding ≠ Automatic Back-Propagation**
 
@@ -547,15 +449,11 @@ The programme should prefer falsifiable claims over impressive demonstrations.
 
 # 18. Development Boundary
 
-This note does **not** establish that any graduated portable module is empirically validated.
+This methodology establishes no empirical validation by itself.
 
-It establishes a development architecture for asking the question without collapsing distinct evidence states.
+> **Select one graduated module, decompose its claims, reconstruct legitimate historical evidence, freeze and execute one prospective low-consequence test under EVA-compatible provenance.**
 
-The immediate next research step is:
-
-> **select one graduated portable module, decompose its claims, reconstruct any legitimate historical evidence, freeze one prospective low-consequence empirical test, and execute it under EVA-compatible provenance.**
-
-Only after that cycle should this methodology itself be revised.
+Revise this methodology after the cycle.
 
 ---
 
