@@ -7,47 +7,13 @@
 
 # 1. Finding
 
-Civilisational systems should not be assessed for developmental maturity only in isolation.
+**Developmental Dependency Gap (DDG):** a required capability has an identifiable legitimate owning system, but that upstream system has not reached the maturity required by one or more dependents. Local coherence does not imply ability to advance.
 
-A system can be locally coherent at its current level while being unable to advance because a capability it legitimately depends upon belongs to another architectural unit that has not yet developed far enough.
-
-This produces a distinct condition:
-
-# **Developmental Dependency Gap (DDG)**
-
-> A required capability has an identifiable legitimate owning system, but that upstream system has not yet reached the developmental level required by one or more downstream dependents.
-
-This differs from:
-
-- **Structural Gap** — no adequate civil function/owner has been identified;
-- **Integration Gap** — adequate function exists but the requiring system is not properly connected to it;
-- **Developmental Dependency Gap** — the correct owner exists, but its current maturity does not yet satisfy the dependent requirement.
+Distinguish Structural Gap (no adequate function/owner), Integration Gap (adequate function exists but connection is inadequate), and DDG (correct owner, insufficient maturity). See CRADP §§13–14 and CDT Foundations §§4–10.
 
 # 2. Core Relation
 
-Let system A require capability x supplied by system B:
-
-A --requires x--> B.
-
-Let:
-
-- M(B) = current maturity of B;
-- R(B|A,x) = maturity/capability level B must possess to satisfy A's requirement.
-
-Then a developmental dependency gap exists where:
-
-M(B) < R(B|A,x).
-
-The appropriate response is not automatically to create a new subsystem inside A.
-
-Instead:
-
-Detect unmet requirement
-→ identify legitimate capability owner
-→ assess owner maturity
-→ develop owner
-→ propagate capability downstream
-→ retest dependent.
+A --requires x--> B; M(B) < R(B|A,x), where M is owner maturity and R the maturity/capability required to satisfy A. This is a DDG: identify the legitimate owner, assess maturity, develop the owner, propagate and retest rather than automatically invent a local subsystem. See CRADP §§12–19.
 
 # 3. Bidirectional Developmental Information
 
@@ -77,25 +43,7 @@ This creates a recursive developmental feedback structure.
 
 # 4. Upstream Bottlenecks
 
-If multiple systems independently expose requirements owned by the same immature upstream system, apparently separate development gaps may have a common cause.
-
-For systems A, B, C and D:
-
-A → U
-B → U
-C → U
-D → U
-
-where U is underdeveloped, local patching of A–D may be inefficient or structurally wrong.
-
-The preferred sequence may be:
-
-Develop U
-→ propagate new capability
-→ retest A,B,C,D
-→ retain only surviving local residuals.
-
-This condition is an **Upstream Development Bottleneck (UDB)**.
+**Upstream Development Bottleneck (UDB):** multiple independent systems A–D require a capability legitimately owned by the same insufficiently developed upstream system U. Prefer developing U, propagating the capability, retesting A–D and retaining surviving local residuals over independent local patches. See CDT Foundations §§9–10,16; Mathematical CDT §§20–24.
 
 # 5. Development Priority
 
@@ -117,24 +65,7 @@ The dependency graph itself should first be tested as a qualitative prioritisati
 
 # 6. Developmental Levelling Reinterpreted
 
-Earlier developmental levelling can now be refined.
-
-Do not simply raise every system independently toward the same nominal maturity.
-
-Instead:
-
-Map systems
-→ map owned capabilities
-→ map dependencies
-→ identify maturity deficits
-→ identify upstream bottlenecks
-→ develop prerequisite systems
-→ propagate capabilities
-→ retest dependents
-→ repeat
-→ then advance abstraction layer.
-
-Thus levelling is **dependency-aware**.
+Levelling is dependency-aware, not uniform nominal maturity: map owned capabilities and dependencies, identify maturity deficits and bottlenecks, develop prerequisites, propagate, retest, repeat, then advance abstraction layer when sufficient. See CDT Foundations §§18,24 and CRADP operating cycle.
 
 # 7. Gap Attribution Rule
 
@@ -204,17 +135,4 @@ If multiple independently identified downstream problems converge on the same mi
 
 # 11. Broader Implication
 
-If supported, civilisational topology can perform more than structural gap detection.
-
-It can potentially answer:
-
-- what is missing;
-- where the missing capability belongs;
-- which system is underdeveloped;
-- what other systems depend upon it;
-- which upstream development has the greatest downstream leverage;
-- and what order of development should be tested next.
-
-This would turn the maturity map into a **dependency-aware civilisational development planner**.
-
-This remains a prospective, falsifiable finding.
+If supported, topology identifies missing functions, legitimate owners, underdevelopment, dependents and development leverage to test development order. This remains a prospective, falsifiable finding; it does not establish empirical efficiency or an authoritative planner.
