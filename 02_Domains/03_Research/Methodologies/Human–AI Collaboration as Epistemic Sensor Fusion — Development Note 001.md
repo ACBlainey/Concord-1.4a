@@ -148,49 +148,23 @@ The objective is improved contact with reality, not rapid consensus.
 
 # 6. Recovered Concord Development Case
 
-The originating sketch records a V1.2 development example involving **perpetual creator liability**.
+The V1.2 perpetual creator liability case illustrates **apparently rational local analysis + incomplete historical field → risk of defective revision**, followed by **disagreement → missing-context recovery → revised examination**. The missing context concerned liability evasion through a child AI. The full developmental example survives in the V1.3 original.
 
-The AI collaborator identified downstream difficulties in the surviving proposition. The human collaborator retained historical rationale not visible in the surviving sketch: an anti-evasion concern in which a prohibited actor could create a child AI to perform the prohibited action and then claim independent responsibility.
-
-The case is useful because it illustrates:
-
-**apparently rational local analysis + incomplete historical field → risk of defective revision**
-
-followed by:
-
-**disagreement → missing-context recovery → revised examination**
-
-This is evidence that context asymmetry occurred in Concord development.
-
-It is not proof of the general sensor-fusion hypothesis, nor proof that the inherited liability proposition is correct.
-
-The case should be preserved as a candidate empirical case under EVA rather than used as self-validating theory.
+This is a candidate empirical case under EVA, not proof of sensor fusion or correctness of the inherited liability proposition.
 
 ---
 
 # 7. Composite Capability
 
-A collaborative system may perform a function that neither component can perform independently.
-
-Examples proposed in the source include:
-- human historical rationale + AI corpus comparison;
-- human tacit/contextual knowledge + AI formalisation;
-- human value/intent articulation + AI adversarial enumeration;
-- AI contradiction detection + human recovery of missing provenance.
-
-Therefore:
+A collaborative system may perform a function that neither component can perform independently, for example by combining historical or tacit context, intent articulation, formalisation, corpus comparison, contradiction detection and adversarial enumeration.
 
 > **Composite Capability May Be Real Capability**
 
-while:
-
 > **Composite Success ≠ Independent Competence of Every Component**
-
-and:
 
 > **Component Dependence ≠ Automatic Composite Incompetence**
 
-The location and dependencies of capability must be represented explicitly.
+Represent capability location and dependencies explicitly.
 
 ---
 
@@ -220,26 +194,11 @@ Output quality alone is insufficient.
 
 # 9. Provenance as Temporally Distributed Input
 
-The source proposes that preserved developmental rationale can function as a form of temporally distributed epistemic input.
-
-A future collaborator may encounter a question different from the one visible to the present developers.
-
-Information that appears redundant now may later expose:
-- an abandoned assumption;
-- a prior failure mode;
-- a reason for a safeguard;
-- a previously tested branch;
-- a hidden dependency.
-
-Therefore:
+Preserved developmental rationale may reveal abandoned assumptions, failure modes, safeguard reasons, previously tested branches or hidden dependencies to a future evaluator asking different questions.
 
 > **Information That Appears Redundant to the Present Model May Be Non-Redundant to a Future Model Operating With Different Questions**
 
-This does not prohibit pruning.
-
-It supports delayed, provenance-aware pruning after function is understood.
-
-This interfaces with KCS and continuity architecture but does not assign those systems new authority.
+This supports provenance-aware pruning after function is understood, not a prohibition on pruning. It interfaces with KCS and continuity without assigning new authority.
 
 ---
 
@@ -247,13 +206,9 @@ This interfaces with KCS and continuity architecture but does not assign those s
 
 Unknown unknowns cannot be exhaustively requested.
 
-A differently situated collaborator may therefore contribute not merely by answering existing questions but by generating questions outside another participant's current question set.
-
-Candidate proposition:
-
 > **Epistemic collaboration may improve coverage when one participant exposes that another participant is asking an incomplete set of questions.**
 
-This is stronger than information retrieval but remains empirically unresolved.
+Beyond information retrieval, this remains an empirically unresolved candidate proposition.
 
 ---
 
@@ -283,19 +238,11 @@ Routine legitimate collaboration should not be made artificially adversarial whe
 
 # 12. Cultural Possibility-Space Inputs
 
-The source cross-links **Artistic Speculation as Possibility-Space Research**.
-
-This is a related but distinct hypothesis.
-
-Fiction, design fiction, games, myths and conceptual art may introduce candidate branches absent from the current human–AI trajectory.
-
-They are not evidence merely because they expand possibility space.
-
-A useful distinction is:
+*Artistic Speculation as Possibility-Space Research* is a distinct hypothesis: fiction, design fiction, games, myths and conceptual art may introduce otherwise absent candidate branches.
 
 > **Possibility-Space Expansion ≠ Empirical Confirmation**
 
-This candidate interface should remain separate until tested.
+Keep this interface separate until tested.
 
 ---
 
