@@ -25,28 +25,9 @@ Earlier System(S,t1)
 + MissingApplication(S,L)
 → Candidate Temporal Propagation Gap.
 
-# 2. Motivation
+# 2. Source lineage
 
-CH001 and CH002 both concern older or independently developed systems in which participant-specific reliability assessments can produce access or participation consequences.
-
-Later Concord work contains substantially more explicit architectures for:
-
-- consequential personal models;
-- participant contestability;
-- correction propagation;
-- provenance;
-- epistemic review;
-- contextual classification;
-- recursive oversight.
-
-One possible explanation is therefore developmental chronology:
-
-System developed
-→ civilisation learns additional safeguard
-→ safeguard implemented in newer architecture
-→ older system not yet recursively revisited.
-
-This is a prospective hypothesis, not a retrospective conclusion.
+CH001/CH002: see KCS Error Correction Candidate 001 §§3–11, CH002 Source Test §§10–13 and Operational Audit Source Register L1-04. Original §§2,5 narrative is archived at the same path in Concord-1.3 @ `ba5742d71fa786b80ea5456acf9cd388603abab2`, blob `019d1bae9ee444f831db20aa1c1adaa49df54aac`. All other sections remain unchanged.
 
 # 3. Distinction From Other Gap Classes
 
@@ -85,21 +66,9 @@ This is not automatic retroactive rewriting.
 
 The trigger condition must be demonstrated for each affected system.
 
-# 5. Why Periodicity Matters
+# 5. Operational successor and boundary
 
-A large civilisational corpus cannot safely assume that later learning automatically propagates backwards.
-
-Without periodic recursion:
-
-New Knowledge accumulates at frontier
-while
-Older Architecture retains earlier assumptions.
-
-The result can be locally mature new work embedded in a globally uneven architecture.
-
-Periodic recursive integration converts development from a predominantly forward process into a bidirectional one:
-
-Past Architecture ↔ Present Learning.
+Maturity Map 002 §§8,10–12 formalises all-mapped-system trigger searches. CDT/CRADP, KCS Change Propagation, Clock and BPM provide selective review/propagation; known-edge traversal alone does not establish complete applicability. Preserve the periodic search and comparative tests; no full-corpus validation implied.
 
 # 6. Prospective Tests
 
