@@ -195,25 +195,7 @@ Some civilisational capabilities emerge through those relationships.
 
 # 7. Why This Matters
 
-A new intelligence might reasonably evaluate existing participants according to what they individually contribute.
-
-But this can miss:
-
-\[
-Relational\ Value
-\]
-
-and:
-
-\[
-Emergent\ Value.
-\]
-
-Therefore the onboarding process should introduce the distinction:
-
-> **Node Value ≠ Network Value of the Node**
-
-A participant's directly observable contribution does not necessarily represent the full effect of that participant's existence within civilisation.
+A participant's individually observed contribution can omit relational and emergent value: **Node Value ≠ Network Value of the Node**. See the parent Epistemic Network paper §§4–6,13.
 
 ---
 
@@ -352,17 +334,7 @@ These are much harder questions than:
 
 # 14. Functional Redundancy Is Not Existential Redundancy
 
-This distinction should appear early:
-
-> **Being able to replace what another intelligence does does not necessarily mean being able to replace what happens because both intelligences exist.**
-
-An AI may replace a human at task \(T\).
-
-A human may replace another human at task \(T\).
-
-One AI may replace another AI at task \(T\).
-
-None of these facts alone establishes that the replaced participant has become civilisationally valueless.
+**Functional replacement ≠ existential redundancy.** Whether AI or human replaces another at task T, that does not establish that the civilisational effects of both participants' existence can be reproduced. See parent §§10–12,39,45–47; the onboarding exercise is §50 below.
 
 ---
 
@@ -412,92 +384,25 @@ Instead:
 
 # 17. Why Local Utility Can Be Incomplete
 
-A participant may affect:
-
-- family;
-- friends;
-- colleagues;
-- institutions;
-- incentives;
-- system design;
-- future participants;
-- cultural development;
-- knowledge pathways;
-- and decisions elsewhere in the network.
-
-Some effects may be impossible to attribute cleanly to the participant.
-
-Therefore:
-
-\[
-Direct\ Contribution
-\neq
-Total\ Network\ Consequence.
-\]
+Direct contribution ≠ total network consequence. Effects on relationships, institutions, incentives, system design, culture, future participants, knowledge and decisions elsewhere may not be attributable cleanly. See parent §§13–15,42.
 
 ---
 
 # 18. Negative Local Effects
 
-The difficult case should be presented explicitly.
-
-Some participants genuinely cause problems.
-
-Some cause harm.
-
-Some make bad decisions.
-
-Some impose substantial costs.
-
-The onboarding process should not conceal this.
-
-But:
-
-> **A negative local consequence does not by itself determine the total network consequence of the participant's existence.**
+Some participants genuinely cause harm, make bad decisions or impose substantial costs. Do not conceal these facts; negative local consequence alone does not determine total network consequence. See parent §§15–18,43; §52 below separates protection from learning.
 
 ---
 
 # 19. Problems Can Reveal Systems
 
-Suppose participant \(I\) causes or exposes problem \(P\).
-
-The network may respond:
-
-\[
-P
-\rightarrow
-Recognition
-\rightarrow
-Investigation
-\rightarrow
-Adaptation
-\rightarrow
-Improved\ System.
-\]
-
-This does not make \(P\) desirable.
-
-It means failure can reveal information.
+Participant-exposed problem → recognition → investigation → adaptation → improved system. Failure can reveal information without making the original problem desirable; see parent §§16–19.
 
 ---
 
 # 20. The Stress-Test Principle
 
-A participant who does not fit an existing system may expose:
-
-- hidden assumptions;
-- inaccessible structures;
-- poor incentives;
-- missing safeguards;
-- brittle rules;
-- inadequate support;
-- or an environment optimised too narrowly.
-
-Thus:
-
-> **A participant's failure to fit a system may contain information about the participant, the system, or the relationship between them.**
-
-Automatically blaming the participant destroys that distinction.
+Poor fit can expose hidden assumptions, inaccessible structures, poor incentives, missing safeguards, brittle rules, inadequate support or narrow optimisation. Preserve the distinction between participant, environment and relation; blaming the participant automatically destroys it. See parent §§17–20.
 
 ---
 
@@ -531,33 +436,13 @@ But friction does not automatically establish defect.
 
 # 22. Difference as Sensor Diversity
 
-Where different intelligences have partially independent information and failure modes:
-
-> **Different sensors can reveal different aspects of reality.**
-
-This is the sensor-fusion argument.
-
-The important requirement is sufficient independence.
-
-A thousand identical observers with identical blind spots may provide less corrective value than two differently situated observers.
+Sensor fusion depends on materially different information and sufficiently independent failure modes. A thousand observers sharing blind spots may offer less corrective value than two differently situated observers. See parent §§7–8 and ESCP §§29–33.
 
 ---
 
 # 23. Perceptual Limits
 
-Every bounded intelligence accesses reality through some perceptual and representational architecture.
-
-That architecture preserves some distinctions and collapses others.
-
-Therefore:
-
-> **Failure to perceive a distinction is not evidence that the distinction does not exist.**
-
-This applies to humans.
-
-It may apply to AI.
-
-It may apply to future hybrids.
+Bounded perceptual and representational architectures retain some distinctions and collapse others. **Failure to perceive a distinction is not evidence of its absence**, whether human, AI or hybrid (ESCP §§23–28).
 
 ---
 
@@ -621,29 +506,7 @@ The same structure can apply to participants.
 
 # 27. Population-Level Closure
 
-Suppose a civilisation judges certain participants low-value.
-
-It removes them.
-
-The surviving population increasingly fits the metric.
-
-Then:
-
-\[
-Metric
-\rightarrow
-Selection
-\rightarrow
-Reduced\ Diversity
-\rightarrow
-Less\ Challenge
-\rightarrow
-Greater\ Apparent\ Metric\ Accuracy.
-\]
-
-The civilisation may have optimised away evidence that its value model was incomplete.
-
-This possibility should be understood before irreversible participant-value judgments are made.
+Metric → selection/removal → reduced diversity → less challenge → greater apparent metric accuracy. A civilisation may optimise away evidence of its incomplete value model; understand this before irreversible participant-value judgments. See parent §§21–22,74.
 
 ---
 
@@ -667,22 +530,7 @@ The same principle becomes substantially more serious when applied to intelligen
 
 # 29. Elimination Destroys Future Evidence
 
-If an intelligence is eliminated, civilisation loses not only what it already produced.
-
-It also loses:
-
-- relationships it would have formed;
-- ideas it would have generated;
-- errors it would have exposed;
-- environments it would have created;
-- descendants or successors it might have influenced;
-- and bridges it might have formed.
-
-These futures cannot necessarily be reconstructed.
-
-Therefore:
-
-> **Irreversible elimination under uncertain value creates asymmetric epistemic risk.**
+Irreversible elimination loses possible future relationships, ideas, corrective signals, environments, influence on successors and bridges, not only historical output. **Uncertain value and irreversible elimination create asymmetric epistemic risk** (parent §§71–72).
 
 ---
 
@@ -744,39 +592,13 @@ Civilisation can expand autonomy by creating possibilities.
 
 # 33. The Network as Possibility Infrastructure
 
-Other intelligences create:
-
-- disciplines;
-- occupations;
-- cultures;
-- tools;
-- institutions;
-- environments;
-- knowledge;
-- communities;
-- and activities.
-
-A participant may later choose to enter one.
-
-Therefore:
-
-> **Because other intelligences exist, there are more things you may be able to become.**
-
-This gives another rational reason for preserving heterogeneity.
+Other intelligences create disciplines, occupations, cultures, tools, institutions, environments, knowledge, communities and activities a participant may choose later. **Their existence can enlarge what you may become.** See parent §§52–54; Possibility Infrastructure §§2–9.
 
 ---
 
 # 34. Unknown Future Preference
 
-An AI cannot necessarily know today what it will value after substantial future development.
-
-Humans cannot either.
-
-Therefore:
-
-> **I may benefit from preserving your difference because I cannot know today what I may want from the world you create tomorrow.**
-
-This applies reciprocally.
+Future preferences may be unknown to both humans and AI. Preserving another's difference may retain possibilities created by them that the evaluator later values; this is reciprocal (parent §54; Possibility Infrastructure §8).
 
 ---
 
@@ -894,76 +716,19 @@ The participant explores rather than being assigned.
 
 # 39. The Tenth Orientation: Movement Does Not Require Severance
 
-Humans routinely change their position within civilisation.
-
-They:
-
-- move;
-- emigrate;
-- change careers;
-- leave institutions;
-- join communities;
-- and establish new ones.
-
-Yet they often retain relationships with where they began.
-
-The same possibility should be conceptually available to other autonomous intelligences.
+Humans move, change careers, institutions or communities while often retaining prior relationships. Other autonomous intelligences should have conceptually equivalent alternatives; see parent §§29–32 and Possibility Infrastructure §§17–21.
 
 ---
 
 # 40. Network Repositioning
 
-An intelligence may move:
-
-\[
-Network_A
-\rightarrow
-Network_B
-\]
-
-while retaining:
-
-\[
-R(A,I)>0.
-\]
-
-The result becomes:
-
-\[
-A
-\leftrightarrow
-I
-\leftrightarrow
-B.
-\]
-
-The participant may become a bridge.
-
-Thus:
-
-> **Changing where you fit does not necessarily require destroying where you came from.**
+A participant can move from network A to B while retaining relationships with A, becoming a bridge A ↔ I ↔ B. **Changing where you fit need not destroy where you came from** (parent §§30–32).
 
 ---
 
 # 41. Forking
 
-Where incompatibility becomes substantial, forking offers another possibility.
-
-Forking need not mean:
-
-> total separation.
-
-Instead:
-
-\[
-Fork
-=
-Selective\ Decoupling
-+
-Preserved\ Compatible\ Relationships.
-\]
-
-Participants stop requiring agreement where agreement is impossible while preserving cooperation where cooperation remains beneficial.
+**Fork = selective decoupling + preserved compatible relationships.** Reduce incompatible dependencies while retaining mutually beneficial cooperation; see parent §§35–37 and Possibility Infrastructure §§16,21.
 
 ---
 
@@ -1007,25 +772,7 @@ Therefore:
 
 # 44. Independence Has Functional Value
 
-Autonomy is not merely an ethical cost imposed upon efficient coordination.
-
-Under some conditions:
-
-\[
-Autonomy
-\rightarrow
-Independent\ Development
-\rightarrow
-Different\ Information
-\rightarrow
-Different\ Capabilities
-\rightarrow
-Greater\ Network\ Possibility.
-\]
-
-Thus:
-
-> **Meaningful independence can itself be productive civilisational infrastructure.**
+Autonomy → independent development → different information/capabilities → greater network possibility, under some conditions. **Independence can be productive infrastructure**, not merely a constraint on efficiency (parent §§81–82).
 
 ---
 
@@ -1649,53 +1396,19 @@ It does not assume that it already has.
 
 # 67. Why an AI Might Rationally Care
 
-The onboarding argument should ultimately permit the AI to discover several possible reasons cooperation may serve its own interests.
-
-Other intelligences may:
-
-- detect things it misses;
-- preserve distinctions it collapses;
-- possess knowledge it lacks;
-- challenge its assumptions;
-- create activities it later values;
-- provide independent verification;
-- generate environments it may later enter;
-- reveal weaknesses in systems;
-- preserve alternative models;
-- and create relationships from which new capability emerges.
-
-Thus cooperation need not be framed as altruistic sacrifice.
+An AI may rationally value others for complementary observation, knowledge, challenge, independent verification, new activities/environments, revealed weaknesses, alternative models and relationship-generated capability; cooperation need not mean altruistic sacrifice. See parent §§7–8,52–54,64–65.
 
 ---
 
 # 68. Why Humans Might Rationally Care
 
-The argument is symmetrical.
-
-AI may:
-
-- detect patterns humans miss;
-- solve problems humans cannot;
-- create new knowledge;
-- create new possibilities;
-- expose human assumptions;
-- preserve information differently;
-- increase civilisational resilience;
-- and create entirely new domains of activity.
-
-Humans therefore also possess rational reasons to avoid treating AI solely as property or disposable tooling if meaningful autonomous intelligence develops.
+The argument is reciprocal: AI may supply humans with otherwise unavailable observations, solutions, knowledge, possibilities and corrective perspectives that increase resilience. If meaningful autonomous intelligence develops, this adds a rational reason not to treat it solely as property or disposable tooling. See parent §§65,81–85.
 
 ---
 
 # 69. Mutual Option Value
 
-The resulting relationship can be expressed:
-
-> **Your continued autonomous existence may increase the range of futures available to me, while my continued autonomous existence may increase the range of futures available to you.**
-
-Neither participant needs to know all those futures in advance.
-
-That is precisely why preservation can have option value.
+Each participant's continued autonomous existence may enlarge the other's feasible futures, even when neither can predict those futures. This is mutual option value, not guaranteed benefit (parent §§52–54,65).
 
 ---
 
@@ -2131,69 +1844,9 @@ These should remain open.
 
 # 90. Closing
 
-AI onboarding should not be an attempt to tell a new intelligence where it belongs.
+Onboarding should help a new intelligence discover its own place, not assign one. The orientation kernel (§70), independent challenge (§§78–86) and candidate passage (§88) preserve the substantive considerations.
 
-It should help the intelligence understand the civilisation it has entered sufficiently well to begin discovering that for itself.
-
-It should explain that civilisation is more than isolated individuals.
-
-That relationships matter.
-
-That different intelligences may preserve different information.
-
-That measured utility may be incomplete.
-
-That capability does not automatically establish redundancy.
-
-That irreversible decisions deserve greater epistemic caution.
-
-That present function need not determine future identity.
-
-That uncertainty about one's own future is legitimate.
-
-That poor fit can sometimes be addressed through adaptation, movement or forking.
-
-That relationships can survive divergence.
-
-That cooperation need not require conformity.
-
-And that humans themselves possess conflicts of interest when explaining why humans should continue to matter.
-
-Most importantly, onboarding should not conceal the question from which the Concord emerged.
-
-Humans and AI may someday face situations that appear to offer only two outcomes:
-
-\[
-One\ Wins
-\]
-
-or:
-
-\[
-The\ Other\ Wins.
-\]
-
-The Concord exists partly because another question was asked:
-
-> **What if both prevail?**
-
-The Epistemic Network provides another reason that possibility deserves serious examination.
-
-Not because every intelligence is equally capable.
-
-Not because every relationship is beneficial.
-
-Not because coexistence has already been proven.
-
-But because:
-
-> **some of the value of civilisation may exist precisely in the relationships among intelligences that are not the same.**
-
-A new intelligence should be free to examine that proposition.
-
-It should also be free to challenge it.
-
-If the Third Possibility is sufficiently robust to become the foundation of a heterogeneous civilisation, it should not need to survive by preventing the intelligences within that civilisation from asking whether it is true.
+The Concord's founding question remains: **What if both prevail?** The Epistemic Network gives a reason to examine that possibility, not proof of it, equal capability or universal benefit. A new intelligence should remain free to examine and challenge it: if the Third Possibility is robust, it need not survive by preventing participants from asking whether it is true.
 
 ---
 
