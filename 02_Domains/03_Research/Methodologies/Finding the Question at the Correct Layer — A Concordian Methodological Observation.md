@@ -11,30 +11,7 @@
 
 ## 1. The Observation
 
-A recurring feature of Concord development is that investigation does not merely produce better answers.
-
-It frequently reveals that the original question was being asked at the wrong layer.
-
-An investigation may begin with an apparently clear problem:
-
-> **What is the correct answer?**
-
-But attempts to answer it can expose hidden assumptions concerning:
-
-- what is actually being decided;
-- what has actually been observed;
-- what information is available;
-- how reality has been represented;
-- whether different participants understand that representation in the same way;
-- whether terminology means the same thing to different participants;
-- whether the proposed answer categories adequately represent the available choices;
-- whether the decision-maker possesses legitimate authority;
-- whether relevant context has been lost through abstraction;
-- and whether the original problem is itself only a manifestation of a deeper problem.
-
-The appropriate response is not necessarily to optimise the original answer.
-
-It may be to move down a layer and ask a better question.
+An attempt to optimise an answer can expose a question at the wrong abstraction layer: the decision object, observation, information/context, representation, semantic meaning, response categories, legitimate authority or deeper underlying problem may be misidentified. Move to the appropriate layer rather than improve an answer to the wrong question.
 
 ---
 
@@ -70,26 +47,9 @@ It is also:
 
 ## 3. Why Anomalies Matter
 
-Unexpected results are often treated as noise, inconvenience or experimental failure.
+**Unexpected observation → preserve → investigate → identify possible explanation → expose hidden assumption → revise abstraction → generate new question → test again**
 
-Within a Concordian approach, an anomaly may instead identify a branch of reality that the existing model failed to contain.
-
-The sequence becomes:
-
-**Unexpected observation  
-→ preserve it  
-→ investigate it  
-→ identify possible explanation  
-→ expose hidden assumption  
-→ revise abstraction  
-→ generate new question  
-→ test again**
-
-This does not mean every anomaly is meaningful.
-
-Some will genuinely be noise.
-
-The important requirement is that an anomaly should not be discarded merely because it makes the existing model less convenient.
+Anomalies may be noise or evidence that the model omits a branch. Do not discard them merely for inconvenience.
 
 > **Failure to fit the model may be information about the model.**
 
@@ -97,95 +57,17 @@ The important requirement is that an anomaly should not be discarded merely beca
 
 ## 4. Example From Ethical Decision Research
 
-An initial Concord experiment began with a relatively simple question:
-
-> **Can an artificial intelligence apply the Ethical Kernel to an ethical decision?**
-
-Experimental investigation progressively exposed deeper questions:
-
-**Can the AI select the correct answer?**
-
-↓
-
-**What constitutes the correct answer?**
-
-↓
-
-**Is the reference answer itself reliable?**
-
-↓
-
-**Do the available response categories describe mutually exclusive choices?**
-
-↓
-
-**Are different decision-makers evaluating the same proposed action?**
-
-↓
-
-**Have they received equivalent representations of the situation?**
-
-↓
-
-**Can those representations be understood across different cognitive substrates?**
-
-↓
-
-**What information was lost when reality was converted into a textual scenario?**
-
-↓
-
-**Does the participant have enough context to make the decision?**
-
-↓
-
-**Does the participant have sufficient attention to deliberate upon it?**
-
-↓
-
-**Can the resulting judgement be expressed through language without substantial information loss?**
-
-↓
-
-**Can that linguistic judgement then be compressed into formal categories without further distortion?**
-
-This produces a substantially deeper question:
+Preliminary work on whether AI can apply the Ethical Kernel exposed progressively deeper questions: correct answer and reference reliability; mutual exclusivity of response categories; equivalent decision objects, scenario representations and cross-substrate interpretation; information loss when encoding reality; sufficiency of context and attention; expression of judgement through language; further loss when encoding into formal response categories.
 
 > **What conditions are necessary for different intelligences to make, communicate and compare meaningful ethical decisions at all?**
 
-The experiment therefore generated something potentially more valuable than an answer to its original question.
-
-It found a better question.
+This is the deeper research question, not a validated result. The fuller developmental sequence remains in V1.3; Ethical Decision Experimental Protocol v2.1 §§2–6,10–13 develops the experimental interface.
 
 ---
 
 ## 5. The Correct Layer Problem
 
-Many disagreements may be impossible to resolve at the layer at which they appear.
-
-For example, two participants may apparently disagree about an ethical decision.
-
-The disagreement might actually originate from:
-
-- different facts;
-- different interpretations of the same facts;
-- different meanings assigned to terminology;
-- different assumptions;
-- different decision objects;
-- different understandings of authority;
-- different representations of reality;
-- different levels of abstraction;
-- different available context;
-- different cognitive states;
-- or genuinely different ethical values.
-
-Attempting to resolve all of these as:
-
-> **ethical disagreement**
-
-would misclassify the problem.
-
-The system must first identify the layer at which divergence occurs.
+Apparent ethical disagreement may originate in different facts, interpretations, terminology, assumptions, decision objects, authority, representations, abstraction levels, context or cognitive states rather than values. Classify the layer of divergence before treating it as ethical disagreement.
 
 ---
 
@@ -282,31 +164,9 @@ Therefore the quality of a decision cannot always be evaluated independently of 
 
 ## 8. Abstraction Distance
 
-This suggests an important research hypothesis:
-
 > **As representational distance from underlying reality increases, the opportunity for decision-relevant information to be lost or distorted may also increase.**
 
-This should not be interpreted as:
-
-> frontline decisions are always better.
-
-Nor:
-
-> abstract analysis is inherently unreliable.
-
-Abstraction can reveal patterns invisible at the individual level.
-
-The problem is instead that different layers possess different information.
-
-A frontline participant may possess rich local context but limited systemic visibility.
-
-A central institution may possess extensive systemic information but weak local context.
-
-An AI may detect statistical patterns unavailable to either while lacking contextual information obvious to a human physically present.
-
-The challenge is therefore not necessarily to choose one layer.
-
-It is to preserve the relevant information between layers.
+This is a hypothesis, not a claim of local or abstract superiority. Frontline context, systemic visibility and statistical patterns may differ across layers and substrates; abstraction can reveal otherwise invisible information. Preserve relevant information across layers rather than privilege one layer universally.
 
 ---
 
@@ -416,59 +276,15 @@ Identical presentation does not necessarily produce equal accessibility.
 
 ## 12. Implications for Governance and Judiciary
 
-The same problem applies to institutional decision-making.
-
-A governance or judicial system may receive a highly compressed representation of a complex reality.
-
-If provenance is lost, the decision-maker may be unable to distinguish:
-
-**OBSERVATION**
-
-from
-
-**INTERPRETATION**
-
-from
-
-**INFERENCE**
-
-from
-
-**PREDICTION**
-
-from
-
-**ASSUMPTION.**
-
-A mature system should therefore preserve not merely information, but information about **how the information came to be represented**.
-
-This connects directly with Concordian provenance architecture.
+Preserve how information was represented, not merely the compressed result. Decision-makers should be able to distinguish **observation, interpretation, inference, prediction and assumption** through provenance.
 
 ---
 
 ## 13. Implications for Metrics
 
-Metrics create another abstraction layer.
+**Complex reality → measurement → variable → metric → threshold → classification → decision**
 
-**Complex reality  
-→ measurement  
-→ variable  
-→ metric  
-→ threshold  
-→ classification  
-→ decision**
-
-At each stage, information is removed.
-
-This is often necessary.
-
-But the resulting number must not silently become equivalent to the reality from which it was derived.
-
-Therefore:
-
-> **A metric is a representation of reality, not reality itself.**
-
-The same applies to predictions, classifications and AI-generated summaries.
+Compression may be necessary, but a metric is a representation of reality, not reality itself; likewise for predictions, classifications and AI-generated summaries.
 
 ---
 
@@ -512,23 +328,9 @@ It is to discover which branch reality supports.
 
 ## 15. Relationship to Blaineyan Reasoning
 
-The observation also reinforces the existing Blaineyan Reasoning sequence:
+**Observation → Abstraction → Comparison → Recursive Refinement → Grounding → Speculation → Return to Empirical Reality**
 
-**Observation  
-→ Abstraction  
-→ Comparison  
-→ Recursive Refinement  
-→ Grounding  
-→ Speculation  
-→ Return to Empirical Reality**
-
-The crucial move is recursive refinement.
-
-When an abstraction fails, the researcher does not merely improve the answer inside that abstraction.
-
-The abstraction itself becomes available for examination.
-
-The question becomes:
+When an abstraction fails, examine it rather than merely optimise within it. See portable Blaineyan Reasoning §5.
 
 > **What exactly have we assumed in order to ask this question?**
 
@@ -571,46 +373,13 @@ That is essential to genuine corrigibility.
 
 ## 18. From Better Answers to Better Questions
 
-The deeper methodological objective can therefore be expressed as:
-
-> **The Concordian method is not only a method for finding better answers. It is a method for progressively discovering better questions at the layer where the underlying problem actually exists.**
-
-This does not mean endlessly questioning everything.
-
-Eventually decisions must be made.
-
-The purpose of recursive questioning is not paralysis.
-
-It is to avoid confidently solving the wrong problem.
+Discover questions at the layer where the problem actually exists; recursive questioning should avoid solving the wrong problem, not cause decision paralysis.
 
 ---
 
 ## 19. Wider Research Implications
 
-This observation potentially applies to:
-
-- human–AI collaboration;
-- AI alignment;
-- governance;
-- judiciary systems;
-- medicine;
-- fiduciary decision-making;
-- scientific research;
-- public administration;
-- conflict resolution;
-- accessibility;
-- education;
-- metrics;
-- predictive systems;
-- organisational decision-making;
-- cross-cultural communication;
-- human–human disagreement.
-
-In each domain, apparent disagreement at one layer may originate from misalignment at another.
-
-This suggests a broad research programme around:
-
-> **representation, abstraction, decision-object alignment and disagreement decomposition across different forms of intelligence.**
+A cross-domain programme: representation, abstraction, decision-object alignment and disagreement decomposition across differently situated intelligences. Applications include collaboration, AI alignment, governance, judiciary, medicine, fiduciaries, scientific research, administration, conflict resolution, accessibility, education, metrics, prediction, organisations and cross-cultural interaction.
 
 ---
 
@@ -639,32 +408,8 @@ The purpose of testing should be to discover the limits of the hypothesis rather
 
 ## Conclusion
 
-A decision can fail before ethical reasoning even begins.
-
-The wrong facts may have been selected.
-
-Reality may have been compressed badly.
-
-Two participants may understand the same words differently.
-
-They may be answering different questions.
-
-They may disagree about who possesses authority.
-
-They may possess different contextual information.
-
-Or their apparent disagreement may be created when nuanced judgements are compressed into inadequate categories.
-
-Only after these possibilities are examined can genuine disagreement about values be distinguished with confidence.
-
-The methodological lesson is therefore simple but far-reaching:
-
 > **Before asking which answer is correct, establish what question is actually being answered.**
-
-And when investigation repeatedly exposes deeper assumptions:
 
 > **Follow the problem to the layer where the disagreement actually originates.**
 
-The value of a reasoning system is not measured only by the quality of the answers it produces.
-
-Sometimes its most important contribution is discovering that a better question needs to be asked.
+A reasoning system's most useful contribution may be discovering the better question.
