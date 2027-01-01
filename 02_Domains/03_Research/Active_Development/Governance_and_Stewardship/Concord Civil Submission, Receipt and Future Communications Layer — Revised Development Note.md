@@ -11,25 +11,9 @@
 
 ## 1. Revision
 
-The earlier proposal considered a distributed encrypted message board carrying general civil correspondence.
+Reject civilisation-scale replication of general encrypted correspondence: storage, transmission, indexing, retention and migration burdens would be disproportionate. Retain a **Distributed Civil Submission and Receipt Layer** only where tamper-evident civil provenance materially justifies replication cost; ordinary messaging, storage and document systems remain separate.
 
-Further examination identifies a major practical objection:
-
-> **Civilisation-scale replication of general correspondence would create an unjustifiable storage and infrastructure burden.**
-
-Even encrypted data must still be stored, transmitted, indexed, replicated, retained and eventually migrated. If every civil message and attachment were copied across many distributed nodes, total storage requirements could become extreme.
-
-The broad distributed-message-board concept should therefore be **downgraded and simplified**.
-
-The useful part of the idea survives in a much narrower form:
-
-> **Use distributed append-only mechanisms only where tamper-evident civil provenance materially justifies the replication cost.**
-
-The candidate architecture is therefore renamed conceptually:
-
-# **Distributed Civil Submission and Receipt Layer**
-
-It is not intended to replace ordinary messaging, data storage or document systems.
+The current *Official Concord Communications System — Cross-Domain Channel Architecture 001* §§1–6 explicitly extends this source. Transport, delivery, authenticated receipt, acceptance, lawful authorisation and execution remain distinct; this note specifies candidate provenance and technology-neutral implementation details, not a separate official communications system.
 
 ---
 
@@ -67,7 +51,7 @@ The distributed civil layer records:
 \{h,SubmissionProof,Timestamp,Destination\}
 \]
 
-The purpose is **proof and resilience**, not bulk storage.
+Record submission/commitment evidence, not bulk storage. A hash alone does not prove delivery, authorship, content truth or lawful acceptance; the receipt must bind the relevant event and its issuer/state (Official Communications §3; CMSS Verifiable Receipt and Key Custody §§3,6).
 
 ---
 
@@ -97,8 +81,6 @@ Distributed\ Provenance\ Layer \neq General\ Data\ Storage
 ---
 
 ## 4. Minimal Civil Function
-
-The strongest surviving use case is extremely simple:
 
 > **I sent this communication to this civil service at this time, and the system cannot quietly pretend that I did not.**
 
@@ -138,23 +120,13 @@ while:
 Hash(Document)\rightarrow DistributedReceiptLayer
 \]
 
-The ledger proves the submitted document has not subsequently been substituted without forcing the network to replicate the document itself.
+A legitimately issued receipt binding the hash and event supports later integrity comparison without network-wide payload replication. It does not itself prove the payload remains available or was accepted, truthful or authorised.
 
 ---
 
 ## 6. Practicality Constraint
 
-A Concordian system should not adopt decentralisation merely because decentralisation is technologically possible.
-
-The architecture should ask:
-
-> **What failure does replication prevent, and is preventing that failure worth the replication cost?**
-
-For civil submission receipts, the answer may be yes.
-
-For billions or trillions of ordinary messages and large files, the answer may be no.
-
-This is an application of Architectural Ethics and resource stewardship.
+**What failure does replication prevent, and is preventing that failure worth the replication cost?** Apply this to candidate receipts versus general messages and large payloads.
 
 ---
 
@@ -176,7 +148,7 @@ When the network accepted it.
 
 ### Authentication
 
-Evidence that the submission came from an authorised credential.
+Evidence of origin/authentication; verify current entitlement, permission and authority separately.
 
 ### Distributed commitment
 
@@ -196,13 +168,9 @@ DistributedCommitment
 VerifiableReceipt
 \]
 
-That may be sufficient.
-
 ---
 
 ## 8. No Need for a Cryptocurrency-Style Blockchain
-
-The simplified use case further weakens the case for a conventional blockchain.
 
 The system may only need:
 
@@ -229,17 +197,7 @@ The appropriate implementation should be selected only after the required civil 
 
 ## 9. A Different Future Possibility
 
-Future quantum communication technologies could substantially change the communications architecture assumed by the Concord.
-
-This possibility is worth preserving as a **future technology horizon**, but it must be separated carefully from capabilities that have actually been demonstrated.
-
-Quantum communication may eventually provide extremely strong security properties for key exchange, authentication or tamper/eavesdropping detection.
-
-If future technology developed beyond current capabilities, the optimal Concord communications architecture could differ substantially from today's network assumptions.
-
-Therefore:
-
-> **The Constitution should specify required communication properties rather than constitutionalising today's communications technology.**
+Future quantum communications are a technology horizon, not an assumed capability. **Specify required communication properties rather than constitutionalising today's communications technology.** Specific possible security applications are distinguished in §§10–12.
 
 ---
 
@@ -248,8 +206,6 @@ Therefore:
 The strongest version of the idea would be:
 
 > Every citizen possesses an entangled communications endpoint allowing messages to appear directly at another endpoint without conventional routing.
-
-That would indeed radically reduce many conventional routing and interception problems.
 
 However, **known quantum mechanics does not currently permit quantum entanglement by itself to transmit usable information instantaneously or independently of a classical communications channel.**
 
@@ -286,15 +242,11 @@ Therefore quantum teleportation, as presently understood, does not eliminate com
 
 It also does not permit faster-than-light information transfer.
 
-This matters especially for the Concord's Earth–Mars and deep-space architecture.
-
 ---
 
 ## 12. What Quantum Technology Could Realistically Change
 
-Quantum communications may nevertheless be highly relevant.
-
-Potential applications include:
+Candidate application categories:
 
 ### Quantum Key Distribution
 
@@ -322,27 +274,7 @@ Thus quantum technology may transform the **security layer** before it transform
 
 ## 13. The More General Concordian Insight
 
-The speculative quantum case reveals a deeper architectural principle.
-
-The Concord should not define official communication as:
-
-> **email**
-
-or:
-
-> **IP routing**
-
-or:
-
-> **blockchain**
-
-or even:
-
-> **quantum networking**.
-
-Instead it should define the properties a civil communications system must provide.
-
-For example:
+Define civil communications properties, not a particular technology (email, IP routing, blockchain or quantum networking):
 
 \[
 Confidentiality
@@ -386,8 +318,6 @@ The implementation can then evolve.
 
 ## 14. Technology-Neutral Communication Identity
 
-This strengthens the earlier separation:
-
 \[
 CitizenID \neq NetworkAddress
 \]
@@ -412,8 +342,6 @@ QuantumSecuredNetwork
 
 or some presently unknown communications substrate.
 
-The Citizen ID architecture therefore becomes more future-proof precisely by refusing to encode current networking technology into the identity itself.
-
 ---
 
 ## 15. If Routing-Free Quantum Communication Ever Became Possible
@@ -430,9 +358,7 @@ Suppose future physics or engineering enables direct participant-to-participant 
 - provides confidentiality;
 - operates at civilisational scale.
 
-If such a technology became real, many current privacy problems would change radically.
-
-Potential consequences could include:
+Conditional potential consequences:
 
 - dramatically reduced routing metadata;
 - reduced central communications surveillance;
@@ -441,9 +367,7 @@ Potential consequences could include:
 - highly decentralised communications;
 - reduced reliance on communication service providers.
 
-That would be extremely attractive for the Concord.
-
-But it should remain:
+Status:
 
 **SPECULATIVE FUTURE TECHNOLOGY / NOT AN ASSUMED CAPABILITY**
 
@@ -497,11 +421,7 @@ How did the message physically or digitally get from A to B?
 
 Can A or B later prove that a particular official communication occurred?
 
-A future communications technology might solve the first almost perfectly while leaving the second unchanged.
-
-This strengthens the case for the **small Distributed Civil Submission and Receipt Layer**.
-
-It records the civil event without needing to record the transport path.
+The proposed receipt layer records the civil event without needing to record the transport path; strong transport privacy would not eliminate that requirement.
 
 ---
 
@@ -559,8 +479,6 @@ without changing the participant's fundamental civil identity.
 
 ## 19. Revised Candidate Architecture
 
-The earlier broad message-board proposal is therefore replaced by two much smaller ideas.
-
 ### A. Distributed Civil Submission and Receipt Layer
 
 Purpose:
@@ -596,50 +514,10 @@ This layer should not assume that today's IP-based routing is permanent.
 
 ## 21. Current Assessment
 
-The broad distributed encrypted message-board concept should **not** be pursued as a general Concord communications architecture.
-
-Its storage, replication, metadata and long-term maintenance requirements are disproportionate.
-
-A narrow component remains promising:
-
-> **Distributed Civil Submission and Receipt Layer**
-
-This could provide a resilient "contact us", complaint, appeal, petition, filing and official-notice mechanism in which participants and authorities receive tamper-evident proof without replicating civilisation's general data.
-
-The quantum possibility should remain in the research map, but with a strict distinction between established physics and future speculation.
-
-The most durable conclusion is therefore architectural rather than technological:
-
-> **The Concord should give each participant a persistent civil communications identity while refusing to bind that identity permanently to any particular routing technology.**
-
-That allows the system to use today's classical networks, tomorrow's quantum-secured networks, or a future communications technology that does not yet exist.
+Retain the limited submission/receipt candidate, not a general replicated message board, alongside technology-neutral civil communications. The quantum branch remains speculative. The current Official Communications §§1–6 and CMSS VER source resolution §§3,6–7 preserve receipt-state distinctions, privacy, interoperability and failure requirements; distributed commitment and technology implementation remain to be designed and tested.
 
 ---
 
 ## 22. Research-State Transition
 
-The communications investigation has now moved:
-
-**UNIQUE CITIZEN ID**
-
-→ **PERMANENT NETWORK ADDRESS IDEA**
-
-→ **PRIVACY-PRESERVING LOGICAL ROUTING**
-
-→ **DISTRIBUTED ENCRYPTED MESSAGE BOARD**
-
-→ **SCALABILITY FAILURE IDENTIFIED**
-
-→ **NARROW DISTRIBUTED CIVIL RECEIPT LAYER**
-
-while a separate future branch remains:
-
-**CURRENT CLASSICAL NETWORKING**
-
-→ **QUANTUM-SECURED NETWORKING**
-
-→ **POSSIBLE UNKNOWN FUTURE COMMUNICATION SUBSTRATES**
-
-This is a useful example of Concordian refinement:
-
-> **A promising idea need not survive in its original form for part of it to become a stronger architecture.**
+The broad message-board proposal has been rejected; its narrow receipt mechanism and technology-neutral logical communications identity survive (§§1–8,13–20). The original development sequence is archived in Concord-1.3. No routing-free transport capability is assumed.
