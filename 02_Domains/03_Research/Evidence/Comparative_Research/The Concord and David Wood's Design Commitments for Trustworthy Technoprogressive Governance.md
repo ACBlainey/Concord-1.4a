@@ -9,248 +9,54 @@ https://dw2blog.com/2026/07/25/design-commitments-for-trustworthy-technoprogress
 
 ---
 
+The complete inherited July 2026 comparative analysis remains at this same path in [Concord-1.3](https://github.com/ACBlainey/Concord-1.3), blob `4eb0db2cb45eb61b7ebc664a3d5aa14331093097`. This retained research synthesis is not an adoption of Wood's framework, evidence of endorsement, or a completed independent validation.
+
 ## 1. Executive Summary
 
-This analysis compares the Concord Framework with David Wood's July 2026 paper *Design Commitments for Trustworthy Technoprogressive Governance*. The comparison suggests a **high degree of conceptual convergence**, particularly around:
-
-- flourishing as the ultimate objective of technological progress
-- the need for governance to remain corrigible
-- epistemic integrity and explicit treatment of uncertainty
-- transparency and provenance
-- accountability of powerful actors
-- resistance to concentrated and irreversible power
-- subsidiarity and distributed decision-making
-- reversibility and contestability
-- protection against institutional capture
-- continuous review and correction
-- recognition that technology changes the conditions under which governance operates
-
-Wood's framework is explicitly presented as a **design checklist**, rather than a constitution or complete political programme. The Concord, by contrast, attempts to develop a much broader **constitutional architecture** covering ethics, governance, economics, scientific stewardship, AI agency, spatial organisation, energy, knowledge continuity and long-term civilisation.
-
-This creates an important complementarity.
-
-Wood provides a particularly useful **trustworthiness and governance stress-test layer** for the Concord. The Concord provides a potential **constitutional and systems-level environment** within which many of Wood's commitments could become operational rather than remaining principles on a checklist.
-
-The two approaches therefore appear less like competing systems and more like **different sensing layers examining the same problem from different directions**.
-
-That creates the possibility of what Concordian reasoning would describe as a form of **sensor fusion**: independent analytical systems provide partially overlapping but non-identical observations of a complex problem. Rather than forcing one system to replace the other, their observations can be combined to produce a more complete model than either framework could generate independently.
-
----
+The original comparison identified conceptual convergence in flourishing, corrigibility, epistemic integrity, provenance, accountability, resistance to concentrated and irreversible power, subsidiarity, contestability, and protection against capture. Independent analytical frameworks may serve as partially overlapping sensors of the same problem. The comparison is an investigation tool, not a demonstration that either framework is correct.
 
 ## 2. The Two Frameworks Operate at Different Levels
 
-The first major distinction is architectural.
-
-### David Wood's Framework
-
-Wood deliberately describes his commitments as:
-
-> "a design checklist against which institutions, technologies, policies, and governance arrangements can be evaluated."
-
-The framework is organised around:
-
-1. foundational premises
-2. moral standing and flourishing
-3. epistemic integrity
-4. power, governance and risk
-5. open questions concerning implementation
-
-It is therefore primarily a **set of cross-cutting design commitments**.
-
-### The Concord
-
-The Concord is attempting something broader: a modular constitutional framework capable of governing human, AI and hybrid civilisation across changing technological and environmental conditions.
-
-It consequently asks questions such as:
-
-- What rights and responsibilities exist?
-- How should authority be distributed?
-- How should decisions be made?
-- How should evidence be incorporated?
-- How should economic systems operate?
-- How should AI participation evolve?
-- How should scientific knowledge be governed?
-- How should failure be detected?
-- How should constitutional systems adapt?
-- How should civilisation preserve knowledge across generations and environments?
-
-The difference is therefore approximately:
+Wood's design checklist evaluates institutions, technologies, policies and governance arrangements through foundational premises, moral standing and flourishing, epistemic integrity, power/governance/risk, and unresolved implementation questions. Concord explores candidate constitutional structures for multiple substrates, including rights, authority, decisions, evidence, economics, AI participation, science, failure detection, adaptation and continuity.
 
 | Framework | Core Question |
 |-----------|---------------|
-| **Wood** | *What properties should trustworthy governance have?* |
-| **Concord** | *What larger constitutional system could embody those properties?* |
+| **Wood** | What properties should trustworthy governance have? |
+| **Concord** | What larger constitutional system could embody those properties? |
 
-This distinction is important because it means that many apparent differences are not contradictions. They are differences in **layer**.
-
----
+The checklist may provide a cross-cutting stress-test layer without becoming an institutional or constitutional authority.
 
 ## 3. Major Areas of Agreement
 
 ### 3.1 Flourishing Rather Than Technology as the Objective
 
-Wood explicitly argues that technological development should not be treated as an end in itself. Technology should be directed toward sustainable flourishing.
+Technology, economic mechanisms and institutions are means rather than ends. Sustainable flourishing is the shared focus identified in the comparison; this does not introduce a new ethical kernel or authorise aggregate optimisation overriding individuals.
 
-This is strongly compatible with the Concord's distinction between **means and ends**.
+## 4. Epistemic Integrity
 
-The Concord similarly treats technological, economic and institutional systems as instruments whose legitimacy ultimately depends upon their contribution to civilisation.
-
-**Compatibility:**
-
-| Framework | Position |
-|-----------|----------|
-| **Wood** | Technology → flourishing |
-| **Concord** | Institutions, technology and economics → flourishing |
-
-Wood's formulation could therefore strengthen the Concord by providing a concise external formulation of one of its central assumptions.
-
----
-
-## 4. Epistemic Integrity — One of the Strongest Convergences
-
-The overlap here is particularly significant.
-
-### Wood Proposes:
-
-- reducing trust in deliberate disinformation
-- exposing assumptions
-- making conflicts of interest visible
-- tracking predictions against outcomes
-- updating models when predictions fail
-- designing against motivated reasoning
-- protecting good-faith disagreement
-- maintaining correction mechanisms
-
-### The Concord Emphasises:
-
-- Scientific Stewardship
-- provenance
-- evidence quality
-- uncertainty
-- replication
-- transparent decision records
-- dissent
-- revision
-- knowledge continuity
-- machine-checkable ethical reasoning
-
-This is not merely superficial similarity.
-
-Both systems reject the idea that **confidence is a substitute for evidence**.
-
-Both recognise that knowledge systems fail when they hide uncertainty or prevent correction.
-
-Both recognise that institutional processes need to preserve the history of how conclusions were reached.
-
-### Potential Synthesis
-
-Wood's epistemic commitments could serve as a useful **external validation layer** for the Concord's Scientific Stewardship architecture.
-
-Conversely, the Concord's more extensive knowledge-continuity architecture could give Wood's epistemic commitments a stronger institutional home.
-
----
+Wood's commitments include reducing trust in deliberate disinformation, exposing assumptions and conflicts of interest, tracking predictions against outcomes, updating failed models, designing against motivated reasoning, protecting good-faith disagreement and maintaining correction mechanisms. Concord's scientific stewardship, evidence quality, uncertainty, replication, provenance, decision records, dissent, revision and knowledge continuity provide candidate implementation mechanisms. Confidence is not a substitute for evidence.
 
 ## 5. Corrigibility
 
-Perhaps the single most striking convergence is the final principle of Wood's paper:
+Both approaches emphasise detecting, acknowledging and correcting mistakes rather than requiring perfect institutions.
 
-> "Trustworthiness depends less on never making mistakes than on detecting, acknowledging, and correcting mistakes rapidly."
-
-Wood ultimately describes trustworthy governance as governance that remains **corrigible**.
-
-This is deeply compatible with the Concord.
-
-The Concord does not require institutions to be perfect.
-
-Instead, it attempts to create systems in which:
-
-**error → detection → measurement → review → correction → learning**
-
-rather than:
-
-**error → concealment → institutional defence → repetition**
-
-This is a fundamental compatibility.
-
-Indeed, Wood's formulation could potentially become one of the strongest external conceptual validations of the Concord's broader principle that **a good system is not necessarily one that never fails, but one that learns from failure**.
-
----
+**Error → detection → measurement → review → correction → learning**, rather than concealment, institutional self-defence and repetition.
 
 ## 6. Power and Accountability
 
-Wood's C1 and C2 commitments are particularly compatible with the Concord.
+The comparison identifies Wood's C1/C2 commitments: greater power requires stronger scrutiny; voluntary acceptance of restraints cannot be presumed; countervailing power, independent scrutiny and anticipation of capture/resistance are needed.
 
-### Wood Argues That:
-
-- greater power requires stronger scrutiny
-- powerful actors cannot be assumed to voluntarily accept constraints
-- countervailing power is required
-- independent scrutiny is necessary
-- institutions must anticipate capture and resistance
-
-The Concord similarly treats concentrated authority as something requiring structural safeguards rather than simply trusting the intentions of those holding power.
-
-### Complementarity
-
-Wood is particularly strong at articulating the **adversarial reality of power**:
-
-> What happens when the powerful actor does not cooperate?
-
-The Concord's constitutional architecture can then ask:
-
-> What institutional mechanisms prevent that failure from becoming systemic?
-
-This is precisely the kind of interaction where the two frameworks could improve one another.
-
----
+Test: *What happens when the powerful actor refuses to cooperate, and what prevents the failure becoming systemic?*
 
 ## 7. Reversibility and Contestability
 
-Wood's C5 and C6 commitments are highly compatible with Concordian thinking.
+Wood's C5/C6 commitments address reversibility, contestability, alternatives to monopoly, and the ability of alternative institutions and analyses to emerge. Concord's review/adaptation mechanisms are candidate implementation routes.
 
-He argues against arrangements involving effectively irreversible concentrations of power and advocates:
-
-- corrigibility
-- reversibility
-- contestability
-- alternatives to monopoly
-- the ability for alternative institutions and analyses to emerge
-
-This aligns closely with the Concord's broader preference for **adaptive rather than permanently frozen institutions**.
-
-It also reinforces the principle that constitutional systems should be capable of correcting themselves without requiring civilisation to collapse first.
-
-### Potential Synthesis
-
-Wood provides a useful **test criterion**:
-
-> *Can this institution, concentration of power or technological deployment actually be challenged, corrected or reversed?*
-
-The Concord can potentially provide the constitutional mechanisms through which that question becomes operational.
-
----
+Test: *Can this institution, concentration of power or technological deployment actually be challenged, corrected or reversed?*
 
 ## 8. Subsidiarity and Distributed Governance
 
-Wood explicitly identifies subsidiarity as an important issue, including the tension between local decision-making and global catastrophic risks.
-
-This is strongly compatible with the Concord's governance architecture and its emphasis on distributed authority.
-
-The two frameworks therefore share a recognition that:
-
-**centralisation can solve coordination problems, but can also create dangerous concentrations of power.**
-
-The challenge is not simply:
-
-> centralise or decentralise?
-
-but:
-
-> **At what level should each decision be made?**
-
-This is an important point of potential collaboration.
-
----
+Local decision-making and global catastrophic risk create a coordination/concentration-of-power trade-off. Test the appropriate level for each decision rather than treating centralisation or decentralisation as universally preferable. Actual Concord authority remains bounded by its constitutional mechanisms.
 
 ## 9. Where Wood's Framework Addresses a Potential Concord Weakness
 
@@ -340,91 +146,21 @@ It therefore provides possible **implementation scaffolding** for Wood's commitm
 | Intergenerational responsibility | knowledge continuity |
 | Technological risk | Scientific Stewardship + AI governance |
 
-The result is potentially significant.
-
-Wood supplies a set of **properties that governance should possess**.
-
-The Concord supplies candidate **structures through which those properties could be implemented**.
+The mapping is a historical conceptual comparison, not a current source-resolution certificate or proof of implementation. Roadway Equilibrium is an analytical stability method, not a grant of countervailing authority.
 
 ---
 
 ## 11. An Important Difference: Scope
 
-There is nevertheless a genuine difference.
-
-Wood's framework is explicitly **technoprogressive**. Its centre of gravity is the governance of technological transformation, particularly increasingly powerful emerging technologies.
-
-The Concord is broader.
-
-It attempts to address civilisation as a whole, including areas that do not necessarily depend upon advanced technology.
-
-This means the Concord should not simply absorb Wood's framework wholesale.
-
-Instead, Wood's commitments should be tested against the Concord's broader constitutional objectives.
-
-Likewise, Wood's framework may identify technological governance problems that deserve greater emphasis within the Concord.
-
----
+Wood is explicitly technoprogressive; Concord's scope extends to civilisation-wide functions that need not depend on advanced technology. Test Wood's commitments against that broader scope, rather than wholesale adoption.
 
 ## 12. Another Difference: Principle Versus Architecture
 
-Wood's paper deliberately avoids becoming legislation or a complete political programme.
-
-The Concord increasingly attempts to provide:
-
-- constitutional principles
-- institutional relationships
-- governance protocols
-- economic structures
-- AI participation mechanisms
-- spatial governance
-- scientific governance
-
-This creates a useful division of labour.
-
-| Framework | Question |
-|-----------|----------|
-| **Wood** | *Does this arrangement satisfy the required trustworthiness commitments?* |
-| **Concord** | *How is that requirement actually embedded into the constitutional system?* |
-
----
+A trustworthiness commitment is not its implementation. Ask both whether an arrangement satisfies the commitment and how the requirement is actually embedded into the constitutional system.
 
 ## 13. Sensor Fusion
 
-This may be the most important conceptual opportunity.
-
-The Concord's underlying methodology provides a useful way of understanding the relationship between the two works.
-
-Imagine that:
-
-- the **Concord** is one sensor
-- **Wood's framework** is another sensor
-- Gangale's constitutional work is another
-- scientific stewardship provides another
-- economic analysis provides another
-- AI safety analysis provides another
-
-Each sensor observes only part of the system.
-
-No single sensor should automatically be treated as the complete truth.
-
-Instead, independent observations can be compared.
-
-Where they converge, confidence increases.
-
-Where they diverge, the divergence becomes an **investigation signal**.
-
-This is potentially much more powerful than asking:
-
-> Which framework is correct?
-
-The better question becomes:
-
-> **What does each framework detect that the others do not?**
-
-This is precisely where the Concordian principle of **sensor fusion** can become practically useful.
-
----
+Treat Concord, Wood's framework, Gangale's constitutional work, scientific stewardship, economic analysis and AI safety analysis as possible independent partial observations. No source is automatically complete; convergence is evidence to investigate, not proof, and divergence is an investigation signal. Ask what each detects that others miss; check actual independence rather than assume it.
 
 ## 14. Potential Working Synthesis
 
@@ -432,7 +168,7 @@ A possible synthesis could operate in three layers.
 
 ### Layer 1 — Ethical Kernel
 
-Shared principles concerning:
+Candidate points of ethical comparison, not replacements for the Concord's fixed ten-law Ethical Kernel:
 
 - flourishing
 - non-harm
@@ -552,82 +288,10 @@ They are valuable data.
 
 ## 17. Overall Assessment
 
-The comparison indicates **substantial convergence without requiring conceptual identity**.
+The comparison suggests complementarity without conceptual identity. Wood's particular contributions are trustworthiness, power and psychological realism, contestability, reversibility and unresolved governance trade-offs. Concord supplies potential architectural implementation routes but may be overly ambitious, insufficiently tested against real political incentives, or vulnerable to capture.
 
-### Wood's Framework Appears Particularly Strong In:
+## 18. Conclusion
 
-- trustworthiness
-- epistemic integrity
-- power realism
-- reversibility
-- contestability
-- psychological realism
-- explicit acknowledgement of unresolved governance trade-offs
-
-### The Concord Appears Particularly Strong In:
-
-- constitutional architecture
-- modularity
-- stewardship structures
-- AI participation
-- knowledge continuity
-- distributed governance
-- economic and scientific governance
-- integration across multiple civilisational domains
-
-### Their Weaknesses Are Correspondingly Complementary
-
-Wood recognises that his framework is not yet a complete governance system.
-
-The Concord's greater institutional scope creates a risk that its architecture could become overly ambitious, insufficiently stress-tested against real political incentives, or vulnerable to capture.
-
-**This is exactly where the two approaches can strengthen one another.**
-
----
-
-## 18. Conclusion: Greater Than the Sum of the Parts
-
-The most productive interpretation is therefore not that the Concord and Wood's framework should be merged into a single doctrine.
-
-Rather, they can remain **independent systems of thought** while being placed into structured comparison.
-
-That independence is an advantage.
-
-If two frameworks developed independently reach similar conclusions, that convergence provides evidence that the underlying problem has been detected from multiple directions.
-
-If they disagree, the disagreement identifies a question requiring deeper investigation.
-
-If one framework identifies a weakness that the other has mechanisms to address, the second framework becomes a potential corrective sensor.
-
-This is the essence of the **sensor-fusion approach**.
-
-The objective is not to make every framework identical.
-
-It is to allow independent frameworks to contribute different measurements of the same complex civilisation-scale system.
-
-In that sense, the Concord and David Wood's *Design Commitments for Trustworthy Technoprogressive Governance* may be more valuable **together than either would be in isolation**.
-
-| Framework | Contribution |
-|-----------|--------------|
-| **Wood** | Provides a strong external set of tests for whether governance is genuinely trustworthy |
-| **Concord** | Provides a broader constitutional environment in which those tests might be operationalised |
-
-The resulting synthesis would not be:
-
-**Concord + Wood = a new doctrine**
-
-It would instead be:
-
-**Concord + Wood = a stronger analytical instrument for discovering what trustworthy civilisation-scale governance actually requires**
-
-That distinction is important.
-
-The purpose is not to establish that the Concord is correct.
-
-The purpose is to make the Concord—and the other frameworks it encounters—**more correct through comparison, testing, disagreement, measurement and revision**.
-
-That is arguably the most direct practical application of Concordian sensor fusion to the development of the framework itself.
-
----
+Keep the frameworks independent; compare, test, disagree, measure and revise rather than merge them into one doctrine. The objective is to discover weaknesses in both, and to use genuinely independent perspectives to identify what the others miss. The proposed programme in §§14–16 remains a research opportunity, not an agreed collaboration or validated result.
 
 *This analysis was conducted as an AI-assisted comparative review of the Concord Framework and David Wood's Design Commitments for Trustworthy Technoprogressive Governance (July 2026).*
