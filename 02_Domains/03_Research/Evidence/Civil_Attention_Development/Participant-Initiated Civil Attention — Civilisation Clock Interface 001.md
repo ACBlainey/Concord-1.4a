@@ -7,11 +7,7 @@
 
 ## Purpose
 
-Civil Attention requires a way to keep unresolved Issue Objects and Domain Action Objects from becoming inert while waiting for reviews, dependencies or inter-domain information.
-
-Source resolution shows that this function already belongs to the Civilisation Clock source family. The Clock is defined as a **State-Transition Scheduler + Review-Trigger Architecture**, with temporal, state, dependency, event, risk, recurrence, evidence, participant and compound triggers. STRA also supplies routing-unresolved, uncertainty, stale-trigger review and bounded backstops.
-
-The interface therefore reuses the existing Clock rather than inventing another scheduler.
+Keep unresolved Issues and Domain Action Objects (DAOs) from becoming inert. Reuse the Civilisation Clock/STRA source family, not a separate scheduler: state-transition/review-trigger architecture with temporal, state, dependency, event, risk, recurrence, evidence, participant and compound triggers, including unresolved routing, uncertainty, stale-trigger review and bounded backstops.
 
 ## Core interface
 
@@ -35,15 +31,13 @@ When a represented dependency reaches its required state, the waiting DAO become
 
 Clock triggers may support next-review conditions, dependency completion, inter-domain communication prompts, Response-State reassessment, responsibility review, evidence or Problem-State change, and temporal backstops.
 
-A domain queue can become distorted if easy work is repeatedly selected while difficult legitimate problems remain indefinitely deferred. The Clock should not assign substantive priority, but it can make deferral visible and require a reason and review condition.
+Make indefinite deferral of difficult work visible even when easier work proceeds; the Clock does not assign substantive priority.
 
 > **Deferral Requires a State, Reason and Review Condition.**
 
-A difficult case may legitimately remain unresolved because evidence, capability, authority or resources are missing. In that case the dependency should be represented.
-
 Capability-blocked work becomes review-due when the required capability becomes available, validated or authorised, as applicable.
 
-A temporal backstop can still check whether the dependency model itself has become stale. This prevents both futile constant reconsideration and permanent forgetting.
+A temporal backstop checks stale dependency models without futile constant reconsideration or permanent forgetting.
 
 > **No Actionable Issue Should Become Inert Merely Because It Is Waiting.**
 
@@ -58,8 +52,6 @@ Different domains legitimately operate at different speeds.
 but:
 
 > **Missed Legitimate Review Condition → Response-State Reassessment**
-
-Time can therefore reveal a response-state problem without manufacturing substantive problem priority.
 
 ## Inter-domain communication
 
@@ -132,4 +124,4 @@ These refinements make repeated avoidance of difficult work visible without impo
 
 ## Source and implementation boundary
 
-The original interface and test requirements remain at this exact path in Concord-1.3 (blob `0f958129b76f06e0434b172beb35fc35b6563262`), with the full Test Programme 004 and 004A records in the same archived directory. The living portable Civil Attention v1.0, Candidate Architecture 001 §§8–12,18, retained 002A response, Central Resolution Record, and Clock/STRA source family cover the shared operational and review framework. These specific queue-vitality interface details are retained for source reconciliation and host implementation; the internal tests do not establish empirical performance, deployment, universal scheduling thresholds or additional authority. The separate Civilisation Clock Queue Test 004 — Validation Terminus is not the Civil Attention test.
+Exact original and Test Programme 004/004A are preserved in the same directory in Concord-1.3 (interface blob `0f958129b76f06e0434b172beb35fc35b6563262`). Civil Attention v1.0, Candidate Architecture §§8–12,18, 002A, Central Resolution Record and Clock/STRA supply the shared framework. Retained interface details require host implementation; no empirical validation, deployment, universal thresholds or new authority. The separate Civilisation Clock Queue Test 004 — Validation Terminus is not this test.
