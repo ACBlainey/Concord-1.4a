@@ -16,7 +16,7 @@ Preserve first; resolve later. The participant need not know the final solution,
 
 # 4. Existing Sketch Pipeline
 
-The README currently expresses the development path as:
+The historical Sketch README expressed the development path as:
 
 **SKETCH IDEA**
 → **DEVELOPMENT NOTE**
@@ -33,7 +33,7 @@ The README currently expresses the development path as:
 → **REVIEW**
 → **ACTIVE / SUPERSEDED / ARCHIVED**
 
-The README also explicitly permits:
+The historical README also explicitly permitted:
 - stopping;
 - failure;
 - splitting;
