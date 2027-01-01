@@ -11,13 +11,7 @@
 
 ## 1. Starting Observation
 
-PH-03 established that a lawful activity need not be appropriate in every location, and that civil planning can create boundaries allowing heterogeneous activities to coexist.
-
-A further distinction is necessary.
-
-Not every undesirable proximity should become a legal prohibition.
-
-There is a large domain between:
+PH-03 distinguishes lawful activity from compatible location. Not all unwanted proximity warrants legal prohibition; civil respect can govern the space between:
 
 \[
 UnrestrictedBehaviour
@@ -29,13 +23,7 @@ and:
 LegalProhibition
 \]
 
-that can be governed through **civil respect**.
-
-A useful term for this domain is:
-
-# **Respectful Distance**
-
-The basic proposition is:
+This is **Respectful Distance**:
 
 > **Participants engaging in lawful activities that they can reasonably anticipate may be strongly unwelcome, disturbing or offensive to others should exercise reasonable care over where and how those activities are exposed to non-participants.**
 
@@ -47,11 +35,7 @@ It is to reduce unnecessary involuntary exposure while preserving the freedom to
 
 ## 2. Respectful Distance Is Not a Right Against Disagreement
 
-The concept must immediately be bounded.
-
-A participant cannot reasonably demand that every disliked belief, identity, appearance, culture or lawful practice be removed from sight.
-
-Therefore:
+Participants cannot demand that every disliked belief, identity, appearance, culture or lawful practice be removed from sight:
 
 \[
 Offence \neq Harm
@@ -65,45 +49,13 @@ Dislike \neq AuthorityToExclude
 
 Respectful Distance is instead concerned with **avoidable exposure created by the manner or placement of an activity**.
 
-A red-light district is a useful example.
-
-Consenting adults may have substantial freedom to participate in lawful adult activity.
-
-At the same time, participants and businesses may reasonably have a civil duty of care not to impose explicit displays or activity unnecessarily upon people outside that context.
-
-This is better understood initially as **courtesy and coexistence**, rather than criminal law.
+For example, lawful adult districts can preserve consenting activity while participants and businesses avoid unnecessarily projecting explicit displays or activity outside the context. Begin with courtesy and coexistence, not criminal law.
 
 ---
 
 ## 3. Civil Respect Before Legal Compulsion
 
-The Concord should distinguish:
-
-\[
-CivilNorm
-\]
-
-from:
-
-\[
-LegalConstraint
-\]
-
-A civil norm can say:
-
-> "This activity is legitimate, but considerate participants normally conduct it within an appropriate context."
-
-That is materially different from:
-
-> "The state prohibits this activity outside a prescribed zone."
-
-The first encourages reciprocal accommodation.
-
-The second invokes coercive authority.
-
-Where civil respect is sufficient, law may be unnecessary.
-
-This fits the Concord's proportionality architecture:
+**Civil norm ≠ Legal constraint.** Encouraging considerate contextual conduct is not the same as a coercive zoning prohibition. Where reciprocal civil respect is sufficient, law may be unnecessary:
 
 \[
 Courtesy
@@ -123,9 +75,7 @@ The system should not jump unnecessarily to the right.
 
 ## 4. Reciprocal Duty
 
-Respectful Distance should not become a one-sided obligation imposed only on minorities or unconventional communities.
-
-Both sides have responsibilities.
+Respectful Distance is reciprocal, not an obligation imposed only on minorities or unconventional communities.
 
 Participants conducting an unusual or potentially disturbing activity should avoid unnecessary involuntary exposure.
 
@@ -143,9 +93,7 @@ is paired with:
 ToleranceOfDifference + NoRightToUniversalConformity
 \]
 
-This reciprocity is essential.
-
-Otherwise "respect" can become a socially acceptable name for majority suppression.
+Without reciprocity, respect risks becoming majority suppression.
 
 ---
 
@@ -184,9 +132,7 @@ This avoids reproducing the arbitrary-distance problem identified in PH-03.
 
 ## 6. Preference Is Not Necessarily Vulnerability
 
-The artificial-intelligence problem makes this much harder.
-
-For humans, we know that people can experience:
+Humans can experience:
 
 - offence;
 - disgust;
@@ -199,13 +145,7 @@ For humans, we know that people can experience:
 
 For future artificial intelligences, we do not know which analogous states, if any, will exist.
 
-An AI might report:
-
-> "I prefer not to encounter environment X."
-
-But several interpretations remain possible.
-
-The statement could represent:
+An AI's reported avoidance preference could represent:
 
 - a genuine aversive experience;
 - an operational preference;
@@ -222,17 +162,7 @@ The Concord should not pretend this uncertainty has already been resolved.
 
 ## 7. Articulated Preference Still Matters
 
-Metaphysical uncertainty does not mean expressed preference should be ignored.
-
-If a recognised participant repeatedly and coherently expresses:
-
-> "I do not want exposure to X"
-
-that is relevant civil evidence.
-
-Likewise demonstrated avoidance behaviour may be relevant.
-
-A preliminary evidential hierarchy might include:
+Metaphysical uncertainty does not justify ignoring expressed preferences. Repeated coherent avoidance reports by a recognised participant and demonstrated avoidance may be civil evidence. A preliminary evidential hierarchy:
 
 \[
 DeclaredPreference
@@ -288,9 +218,7 @@ The response still depends on:
 - reciprocal rights;
 - proportionality.
 
-This is exactly why Respectful Distance may be useful.
-
-It provides a middle layer between ignoring preference and legally suppressing the activity.
+Respectful Distance provides a middle layer between ignoring preference and coercion.
 
 ---
 
@@ -298,15 +226,7 @@ It provides a middle layer between ignoring preference and legally suppressing t
 
 ## 9. Leisure May Be Radically Different Across Substrates
 
-The swimming-pool example showed that a human leisure environment may be physically incompatible with some artificial bodies.
-
-The inverse may also occur.
-
-Future artificial citizens may develop leisure activities specifically suited to their sensory systems, processing architecture or bodies.
-
-We presently do not know what these might be.
-
-They could involve:
+PH-03's pool example has an inverse: hypothetical artificial leisure adapted to nonhuman sensory systems, processing architectures or bodies might involve:
 
 - extremely rapid visual modulation;
 - unusual electromagnetic environments;
@@ -329,9 +249,7 @@ The important point is structural:
 
 ## 10. The Robot Nightclub Thought Experiment
 
-Consider a hypothetical artificial-participant nightclub.
-
-Its environment might deliberately use:
+A hypothetical artificial-participant nightclub might use:
 
 - extreme strobing;
 - rapidly changing illumination;
@@ -356,25 +274,15 @@ For humans the same environment could create risks such as:
 - falls;
 - sensory overload.
 
-The correct sign would not be:
-
-> **NO HUMANS**
-
-A more substrate-neutral warning would describe the environment:
+Rather than a categorical ban, a substrate-neutral warning describes the environment:
 
 > **CAUTION — EXTREME SOUND LEVELS AND RAPID STROBING LIGHT. MAY CAUSE HEARING DAMAGE, PHOTOSENSITIVE SEIZURES, DISORIENTATION OR OTHER SENSORY EFFECTS.**
-
-The human then has meaningful information.
 
 ---
 
 ## 11. Warning Does Not Mean Prohibition
 
-Some humans might deliberately choose to enter precisely because the environment is extreme.
-
-This matters.
-
-A warning should not silently become paternalistic exclusion.
+Some participants might choose the environment precisely because it is extreme; warning must not silently become paternalistic exclusion.
 
 The same environment may be:
 
@@ -388,19 +296,7 @@ while:
 DesirableChallengeForOthers
 \]
 
-Humans already voluntarily engage in activities involving:
-
-- extreme heat;
-- cold;
-- altitude;
-- speed;
-- loud sound;
-- flashing lights;
-- combat;
-- endurance;
-- underwater environments.
-
-Therefore:
+Human examples include extreme heat/cold, altitude, speed, loud sound, flashing lights, combat, endurance and underwater environments.
 
 > **Hazard information supports autonomy; it does not automatically negate autonomy.**
 
@@ -409,8 +305,6 @@ Where the participant has relevant capacity and does not impose unacceptable ris
 ---
 
 ## 12. Symmetry Across Substrates
-
-This produces a useful symmetry.
 
 ### Human-designed pool
 
@@ -424,17 +318,7 @@ Potential human warning:
 
 > extreme sound, rapid strobing, unusual spectral output, possible seizure/hearing risk.
 
-Neither requires:
-
-> **NO ROBOTS**
-
-or:
-
-> **NO HUMANS**
-
-by default.
-
-Instead:
+Neither requires a default substrate ban:
 
 \[
 Environment \rightarrow HazardDescription
@@ -446,21 +330,11 @@ followed by:
 Participant \rightarrow InformedCompatibilityDecision
 \]
 
-This is much closer to substrate neutrality.
-
 ---
 
 ## 13. When Warning Is Not Enough
 
-Warnings cannot solve every problem.
-
-If an environment creates effects beyond its boundary — for example extreme sound affecting neighbouring homes — non-participants cannot meaningfully consent merely by seeing a warning.
-
-Similarly, hazardous emissions, intense light, electromagnetic interference or other effects may escape the venue.
-
-Then Respectful Distance becomes physical planning.
-
-The operator has a duty to contain the externality.
+Warnings do not create consent to escaping sound, emissions, light or electromagnetic interference. Operators have a duty to contain externalities; Respectful Distance becomes physical planning where necessary.
 
 Thus:
 
@@ -497,17 +371,11 @@ A high-risk environment can remain compatible with peaceful heterogeneity if:
 3. emergency consequences are manageable;
 4. neighbouring environments remain usable.
 
-This generalises well beyond leisure.
-
 ---
 
 ## 15. Respectful Distance as Externality Management
 
-The concept can now be stated more precisely.
-
-Respectful Distance is not primarily about suppressing offence.
-
-It is about recognising that:
+Respectful Distance is not primarily offence suppression:
 
 > **The freedom to conduct an activity does not necessarily include an unlimited entitlement to project its sensory, behavioural or environmental effects into spaces occupied by non-participants.**
 
@@ -522,11 +390,7 @@ This applies to:
 - crowds;
 - disruptive physical activity.
 
-Some cases are matters of courtesy.
-
-Others become material external harms.
-
-The response should scale accordingly.
+Scale the response from courtesy to material external-harm controls.
 
 ---
 
@@ -554,9 +418,7 @@ At the lower end, civil respect and voluntary separation may be sufficient.
 
 At the upper end, warnings, engineering controls, zoning or legal restrictions may become proportionate.
 
-The difficulty is that the thresholds may vary enormously between participants.
-
-This again makes outliers important.
+Thresholds can vary enormously between participants; outliers matter.
 
 ---
 
@@ -566,11 +428,7 @@ The Concord should explicitly preserve the following uncertainty:
 
 > **We do not presently know whether future artificial intelligences will possess subjective offence, aversion, desire or leisure needs comparable to humans, or whether superficially similar reported preferences will correspond to fundamentally different internal phenomena.**
 
-This should remain an empirical and philosophical open question.
-
-However, civil planning need not wait for a complete answer.
-
-It can respond to observable evidence:
+Planning can respond to observable evidence without resolving this empirical and philosophical question:
 
 \[
 Preference
@@ -598,27 +456,17 @@ while remaining agnostic about unsupported metaphysical claims.
 
 ## 18. Outliers Again Become Valuable
 
-Imagine 10,000 artificial participants use a human entertainment district without difficulty, but one model consistently suffers severe sensor degradation from a particular lighting technology.
-
-That participant is not merely an inconvenient exception.
-
-It may reveal a hidden environmental variable.
-
-Likewise, if almost all humans tolerate an artificial leisure venue but a small photosensitive population experiences serious neurological risk, the minority is planning evidence.
-
-Thus:
+A single artificial model suffering sensor degradation among 10,000 unaffected participants, or a photosensitive human minority at an artificial leisure venue, can reveal hidden environmental variables:
 
 > **Rare incompatibility is not evidence that the environment must necessarily close; it is evidence that the environment's description, warnings, containment or alternatives may be incomplete.**
 
-This is the Size 9 Shoe Problem expressed spatially.
+This is the spatial Size 9 Shoe Problem.
 
 ---
 
 ## 19. Respectful Distance and Safe Places
 
-Safe places can now be understood as part of a larger spatial architecture.
-
-Different spaces may intentionally support different expectations:
+Different spaces may support distinct functional expectations:
 
 ### General Shared Space
 
@@ -666,29 +514,11 @@ This should remain a **candidate civil norm**, not yet a legal principle.
 
 ## 21. Candidate Environmental Rule — Describe Conditions, Not Identities
 
-PH-03's candidate becomes even stronger:
+PH-03's candidate rule:
 
 > **Where practical, warnings and access information should describe the relevant environmental condition or hazard rather than naming broad classes of participants presumed to be incompatible.**
 
-For example:
-
-Weak:
-
-> **NO HUMANS**
-
-Stronger:
-
-> **EXTREME ACOUSTIC AND STROBING ENVIRONMENT — HUMAN HEARING AND PHOTOSENSITIVITY RISKS.**
-
-Weak:
-
-> **NO ROBOTS**
-
-Stronger:
-
-> **CHLORINATED HIGH-HUMIDITY AQUATIC ENVIRONMENT — WATER, CORROSION AND CONDENSATION EXPOSURE.**
-
-The latter statements remain useful even when an unexpected substrate appears.
+Condition-based warnings (§§10–12), including acoustic/strobing and water/corrosion/condensation exposure, remain useful to unexpected substrates where categorical labels alone may fail.
 
 ---
 
@@ -728,8 +558,6 @@ This provides a potentially general civil-planning proportionality architecture.
 
 ## 23. New Open Questions
 
-This development exposes several questions.
-
 ### OQ-PH-RD-01 — Artificial Aversion
 
 What evidence should establish that an artificial participant's stated avoidance preference has civil significance?
@@ -758,32 +586,11 @@ Can one environmental-description system serve biological, artificial and hybrid
 
 ## 24. Current Assessment
 
-The term **Respectful Distance** appears useful because it identifies a layer of peaceful coexistence that sits below legal compulsion.
-
-It captures a simple reciprocal idea:
+**Respectful Distance** is a proposed reciprocal civil norm below legal compulsion:
 
 > **You may live differently from me. I should tolerate that difference. Where your activity is predictably intrusive and can reasonably be contained, you should avoid unnecessarily imposing it upon me.**
 
-The artificial-substrate examples strengthen rather than weaken the concept.
-
-They show that the issue is not fundamentally morality or offence.
-
-At the deepest level it is about **managing involuntary exposure between participants whose preferences, vulnerabilities and sensory systems may be radically different**.
-
-That means the same architecture can address:
-
-- red-light districts;
-- schools;
-- combat sports;
-- swimming pools;
-- industrial environments;
-- human nightlife;
-- hypothetical artificial nightlife;
-- future environments we cannot presently imagine.
-
-The robust strategy is not to predict every citizen.
-
-It is to describe environments accurately, preserve voluntary choice, contain externalities and learn from the outliers who reveal what the planning system failed to anticipate.
+Across shared, specialist, developmental, industrial and leisure environments, manage involuntary exposure by accurately describing conditions, preserving voluntary choice, containing externalities and learning from outliers rather than predicting every citizen.
 
 ---
 
