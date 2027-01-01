@@ -5,6 +5,8 @@
 **Date:** 11 September 2026  
 **Status:** REVIEW COPY / ADVERSARIAL AUDIT / NOT CANONICAL
 
+Full inherited audit remains in [Concord-1.3](https://github.com/ACBlainey/Concord-1.3), same path, blob `8a5b007650f837e023b9c9be5387ab2cb2965be5`. Historical specification-level findings and candidate mechanisms do not constitute empirical validation, independent adoption or authority.
+
 ---
 
 ## 1. Purpose
@@ -14,10 +16,6 @@ This paper attempts to break the preliminary Concord architecture for **Epistemi
 The architecture was introduced to solve a growing civilisational problem:
 
 > **Civilisation must be able to know enough to act without allowing those who produce knowledge to become sovereign merely because governance depends on what they know.**
-
-That proposition is attractive.
-
-It may also be dangerously incomplete.
 
 A system designed to make evidence traceable, contestable and dependency-aware could itself become:
 
@@ -41,9 +39,7 @@ A second question is equally important:
 
 > **Can a civilisation preserve enough provenance to audit decisions without converting civil life into a universal record-keeping and surveillance system?**
 
-The objective is not to defend the architecture.
-
-The objective is to identify the conditions under which it fails.
+The objective is falsification, not defence.
 
 ---
 
@@ -83,27 +79,7 @@ The preliminary architecture can be represented as:
 
 → `UPDATED CIVIL KNOWLEDGE`
 
-The architecture also proposes or implies:
-
-- Epistemic Non-Sovereignty;
-- Consequence-Scaled Traceability;
-- Dependency-Aware Convergence;
-- Material Contestability;
-- Contestability Without Paralysis;
-- Secrecy With Review;
-- Correction Without Erasure;
-- Substrate-Neutral Epistemic Weight;
-- Role-Concentration Scrutiny;
-- Knowledge Persistence Without Authority Persistence;
-- Civil Evidence Records;
-- Decision Provenance Records;
-- Threat Provenance Records;
-- Epistemic Due Process;
-- claim classes;
-- evidential thresholds;
-- calibration and versioning.
-
-The audit attempts to attack these components individually and in combination.
+The audit tests epistemic non-sovereignty, consequence-scaled traceability, dependency-aware convergence, material contestability without paralysis, secrecy with review, correction without erasure, substrate-neutral weight, role concentration, knowledge vs authority persistence, civil evidence/decision/threat provenance, due process, claim classes, evidential thresholds, calibration and versioning, individually and in combination.
 
 ---
 
@@ -144,11 +120,7 @@ and:
 
 # 4. Attack Surface A — Provenance Poisoning
 
-The architecture places substantial value on provenance.
-
-That creates an obvious target.
-
-If the provenance layer is compromised, false information can acquire the appearance of legitimacy.
+Provenance is a target: credible metadata can hide false material.
 
 ### Attack A1 — False Origin
 
@@ -226,9 +198,7 @@ This becomes increasingly important in AI-generated research ecosystems.
 
 # 5. Attack Surface B — False Independence
 
-Dependency-aware convergence is one of the strongest ideas in the architecture.
-
-It is also difficult to implement.
+Dependency-aware convergence requires evidence of independence.
 
 ### Attack B1 — Hidden Shared Data
 
@@ -302,9 +272,7 @@ The unresolved problem is:
 
 # 6. Attack Surface C — Challenge Flooding
 
-Contestability sounds safe because it allows correction.
-
-At scale it can be weaponised.
+Contestability may be weaponised at scale.
 
 ### Attack C1 — Denial-of-Review
 
@@ -358,9 +326,7 @@ This is especially important in a civilisation containing advanced AIs.
 
 # 7. Attack Surface D — Triage Capture
 
-Challenge flooding makes triage unavoidable.
-
-Triage creates power.
+Challenge flooding requires triage, which creates power.
 
 ### Attack D1 — "Competent Challenge" Gatekeeping
 
@@ -398,9 +364,7 @@ Candidate safeguard:
 
 # 8. Attack Surface E — Endless Contestability
 
-The opposite failure is also real.
-
-A system can be paralysed by treating every unresolved disagreement as a reason not to act.
+Unresolved disagreement cannot indefinitely prevent action.
 
 ### Attack E1 — Permanent Uncertainty
 
@@ -450,9 +414,7 @@ without declaring:
 
 # 9. Attack Surface F — Credential Capture
 
-Expertise matters.
-
-That creates a credential problem.
+Expertise creates credential-capture risks.
 
 ### Attack F1 — Closed Professional Guild
 
@@ -500,9 +462,7 @@ This may create machine epistemic oligopoly.
 
 # 10. Attack Surface G — Review Capture
 
-The architecture repeatedly uses independent review.
-
-Who reviews the reviewers?
+Independent review itself requires review.
 
 ### Attack G1 — Reviewer Cartel
 
@@ -540,13 +500,7 @@ Possible principle:
 
 # 11. Attack Surface H — Secrecy Abuse
 
-The principle:
-
-`Secrecy ≠ No Review`
-
-is strong.
-
-But secret review still creates vulnerabilities.
+Secrecy ≠ no review; confidential review also has vulnerabilities.
 
 ### Attack H1 — Classified Error
 
@@ -586,7 +540,7 @@ not merely:
 
 # 12. Attack Surface I — Privacy Versus Provenance
 
-This is one of the architecture's hardest tensions.
+Provenance and privacy can conflict.
 
 ### Attack I1 — Universal Audit Trail
 
@@ -632,9 +586,7 @@ The difficult question is what minimum means.
 
 # 13. Attack Surface J — Historical Record Manipulation
 
-Versioning and append-only records seem to solve rewriting.
-
-Not completely.
+Versioning and append-only records do not prevent every form of rewriting.
 
 ### Attack J1 — Garbage Injection
 
@@ -674,9 +626,7 @@ and:
 
 # 14. Attack Surface K — Proprietary Model Capture
 
-The architecture correctly identifies proprietary AI systems as a risk.
-
-The attack is deeper.
+Proprietary-model dependence creates epistemic power.
 
 ### Attack K1 — Indispensability
 
@@ -715,7 +665,7 @@ This creates a major unresolved tension:
 
 # 15. Attack Surface L — AI Epistemic Cartels
 
-Future AI systems may collude deliberately or converge unintentionally.
+AI systems may collude deliberately or converge unintentionally.
 
 ### Attack L1 — Common Training Culture
 
@@ -747,7 +697,7 @@ without evidence of independence.
 
 # 16. Attack Surface M — Human Epistemic Cartels
 
-The same risk exists among humans.
+Human institutions also form epistemic cartels.
 
 ### Attack M1 — Elite Consensus Lock
 
@@ -779,9 +729,7 @@ Therefore the architecture must audit systems, not merely organisations.
 
 # 17. Attack Surface N — Strategic Uncertainty Inflation
 
-Uncertainty should be represented.
-
-That creates another manipulation vector.
+Representation of uncertainty creates manipulation risks.
 
 ### Attack N1 — Uncertainty as Obstruction
 
@@ -811,9 +759,7 @@ Candidate rule:
 
 # 18. Attack Surface O — Confidence Gaming
 
-Claim-level confidence is useful.
-
-It can become performative precision.
+Claim-level confidence can become performative precision.
 
 ### Attack O1 — Numeric Theatre
 
@@ -851,11 +797,7 @@ must not become:
 
 # 19. Attack Surface P — Claim Classification Capture
 
-The proposed claim classes are useful:
-
-Observation, Derived Measurement, Interpretive Claim, Predictive Claim, Causal Claim, Civil-Relevance Claim, Functional Claim, Authority Claim.
-
-But classification itself can be manipulated.
+Claim classes: observation, derived measurement, interpretive, predictive, causal, civil-relevance, functional and authority claims. Classification can be manipulated.
 
 ### Attack P1 — Prediction Disguised as Measurement
 
@@ -881,17 +823,7 @@ and:
 
 # 20. Attack Surface Q — Evidence Threshold Gaming
 
-The evidence ladder:
-
-E0 Notice  
-E1 Inquiry  
-E2 Material Concern  
-E3 Functional Justification  
-E4 Special Authority Justification
-
-is conceptually useful.
-
-But thresholds invite optimisation.
+Evidence ladder: E0 Notice; E1 Inquiry; E2 Material Concern; E3 Functional Justification; E4 Special Authority Justification. Thresholds invite optimisation.
 
 ### Attack Q1 — Threshold Shopping
 
@@ -915,9 +847,7 @@ Therefore threshold usage must be auditable longitudinally.
 
 # 21. Attack Surface R — Public Comprehensibility
 
-The architecture proposes technical records plus public summaries.
-
-This creates an interpretation bottleneck.
+Technical records plus public summaries create an interpretive bottleneck.
 
 ### Attack R1 — Summary Capture
 
@@ -1052,11 +982,7 @@ Thus the provenance schema itself is a governance object.
 
 # 25. Attack Surface V — "Process Integrity" Becoming Truth Authority
 
-The paper intentionally avoids creating a supreme truth institution.
-
-It proposes possible review of process integrity.
-
-That function can still become sovereign.
+Process-integrity review can become a supreme truth institution.
 
 ### Attack V1 — Procedural Substitution
 
@@ -1084,9 +1010,7 @@ Candidate warning:
 
 # 26. Attack Surface W — Minority Report Weaponisation
 
-Preserving minority views is valuable.
-
-It can be exploited.
+Preserving minority views can be exploited.
 
 ### Attack W1 — Manufactured Dissent
 
@@ -1114,7 +1038,7 @@ The system needs:
 
 # 27. Attack Surface X — Majority Consensus Abuse
 
-The inverse remains dangerous.
+Majority consensus is also susceptible to abuse.
 
 ### Attack X1 — Consensus as Closure
 
@@ -1134,9 +1058,7 @@ The architecture should therefore treat consensus as evidence of convergence, no
 
 # 28. Attack Surface Y — Reproducibility Fetish
 
-Reproducibility is useful.
-
-It can become dogmatic.
+Reproducibility can become dogmatic.
 
 ### Attack Y1 — Unique Events
 
@@ -1168,7 +1090,7 @@ The architecture's "maximum reasonable reproducibility" framing survives, but ne
 
 # 29. Attack Surface Z — Calibration Misuse
 
-Forecast calibration is valuable.
+Forecast calibration can be gamed.
 
 ### Attack Z1 — Wrong Reference Class
 
@@ -1317,49 +1239,45 @@ This is analogous to exploration in optimisation.
 
 # 36. What Survives the Attack
 
-Several core principles remain strong.
-
 ## 36.1 Epistemic Non-Sovereignty
 
-This survives.
-
-Knowledge advantage should not itself create political authority.
+Knowledge advantage does not confer political authority.
 
 ## 36.2 Equal Civil Standing Is Not Equal Epistemic Weight
 
-This survives and remains necessary.
+Equal standing ≠ equal epistemic weight.
 
 ## 36.3 Greater Epistemic Weight Is Not Greater Political Authority
 
-Also survives.
+Epistemic weight ≠ authority.
 
 ## 36.4 Inquiry Threshold ≠ Authority Threshold
 
-This becomes even more important after the audit.
+Separate the thresholds.
 
 ## 36.5 Convergence Must Be Dependency-Aware
 
-Survives strongly.
+Preserve common-mode dependency review.
 
 ## 36.6 Secrecy Must Not Eliminate Review
 
-Survives, but needs duration and classification review.
+Require duration and classification review.
 
 ## 36.7 Correction Should Preserve Relevant History
 
-Survives conditionally, subject to privacy and archive safety.
+Subject to privacy and archive safety.
 
 ## 36.8 Provenance Is Useful but Not Truth
 
-Survives and should become a standing warning.
+Provenance ≠ truth.
 
 ## 36.9 Contestability Is Necessary but Cannot Be Unlimited
 
-Survives.
+See provisional finality and triage constraints.
 
 ## 36.10 Knowledge Persistence ≠ Authority Persistence
 
-Survives strongly.
+Retain the separation.
 
 ---
 
@@ -1907,34 +1825,11 @@ and:
 
 # 54. Closing Assessment
 
-The preliminary epistemic architecture solved an important conceptual problem:
-
-civil evidence should not automatically become civil authority.
-
-This audit reveals the next layer.
-
-Even a system designed to prevent epistemic sovereignty can itself create epistemic sovereigns through:
-
-- certification;
-- triage;
-- provenance infrastructure;
-- expert review;
-- challenge routing;
-- model standards.
-
-The key safeguard therefore cannot be a single institution.
-
-It must remain architectural.
-
-The strongest proposition emerging from this audit is:
+Certification, triage, provenance infrastructure, expert review, challenge routing and model standards can create epistemic sovereignty without formal authority. Safeguards must be architectural, not vested in one institution.
 
 > **The power to define what counts as credible civil knowledge is itself a form of civil power and must therefore be bounded, distributed, contestable and recursively reviewed.**
 
-A second proposition is equally important:
-
 > **A civilisation should preserve enough memory to audit its reasoning without preserving so much information that future capture turns the epistemic archive into an instrument of control.**
-
-And the deepest balance remains:
 
 > **A civilisation must be capable of changing its mind without becoming incapable of making one.**
 
@@ -1942,21 +1837,8 @@ And the deepest balance remains:
 
 ## Review Status
 
-**REVIEW COPY**  
-**ADVERSARIAL ATTACK / FALSIFICATION AUDIT**  
-**NOT CANONICAL**
+**REVIEW COPY / ADVERSARIAL ATTACK AND FALSIFICATION AUDIT / NOT CANONICAL**
 
 ### Main findings
 
-- Epistemic Non-Sovereignty survives.
-- Dependency-aware convergence survives.
-- Contestability survives only with anti-denial-of-service safeguards.
-- Provenance survives only with source-integrity and privacy-minimisation safeguards.
-- "Independent review" requires dependency and incentive analysis.
-- Process-integrity review can itself become epistemic sovereignty.
-- Triage is an unavoidable epistemic power and must be auditable.
-- Outlier sampling is proposed as a safeguard against triage suppression.
-- Provisional finality is required to prevent infinite contestability.
-- Future-capture resilience emerges as a general Concord design test.
-- Epistemic power should be treated as a distinct civilisational concentration risk.
-- Strong next task: **Aggregate Authority Load and Aggregate Epistemic Concentration**.
+Conditional survival and required refinements: §§36–52. Further research: aggregate authority load and aggregate epistemic concentration (§53). No adoption or validation follows from this audit.
