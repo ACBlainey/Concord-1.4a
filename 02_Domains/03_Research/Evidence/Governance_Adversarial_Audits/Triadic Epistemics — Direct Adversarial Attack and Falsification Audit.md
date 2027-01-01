@@ -11,11 +11,7 @@
 
 # 1. Purpose
 
-This paper attempts to break **Triadic Epistemics**.
-
-It is not written to defend the architecture.
-
-Its purpose is to determine whether a system based upon:
+This audit tests whether **Triadic Epistemics**, based upon:
 
 `Triadic Formal Measurement`
 
@@ -88,11 +84,7 @@ The architecture's central propositions include:
 
 > **Civilisation should be capable of noticing when its formal description of reality and the reality experienced by its participants cease to match.**
 
-The triadic form also has an architectural rationale.
-
-It maps cleanly onto other triadic units and structures already developing within the Concord.
-
-The attack must therefore test two claims separately:
+The triadic form maps onto other Concord structures. Test two claims separately:
 
 ### Claim E — Epistemic Value
 
@@ -102,13 +94,7 @@ Does triadic observation improve detection of error, manipulation, blind spots a
 
 Does mapping epistemic structures onto existing Concordian triadic structures improve implementation and civil coherence without creating correlated system-wide vulnerabilities?
 
-These claims are related but not identical.
-
-Triadic integration could succeed architecturally while failing epistemically.
-
-It could succeed epistemically while proving dangerous when integrated with other triadic Concord systems.
-
-The audit must therefore attack both.
+Integration and epistemic performance can succeed or fail independently; both must be tested.
 
 ---
 
@@ -147,13 +133,7 @@ Triadic Epistemics should be considered seriously weakened if one or more of the
 29. triadic structure systematically suppresses genuinely binary or highly plural epistemic problems;
 30. the architecture cannot specify what evidence would cause it to abandon the triadic form.
 
-The strongest outcome of this audit would not necessarily be:
-
-`Triadic Epistemics survives unchanged.`
-
-A more valuable outcome may be:
-
-`Core architecture survives + hidden assumptions exposed + explicit constraints required.`
+The audit seeks exposed assumptions and necessary constraints, not unchanged survival.
 
 ---
 
@@ -221,7 +201,7 @@ Who governs changes to the observer itself?
 
 Does architectural consistency produce shared vulnerability?
 
-The final transition is particularly important because it is created by the very feature that makes Triadic Epistemics attractive within the Concord.
+T10 tests whether integration itself creates correlated vulnerability.
 
 ---
 
@@ -3406,8 +3386,6 @@ The audit should not assume structural uniqueness is always superior.
 
 # 154. Preliminary Survival Assessment by Component
 
-The attack suggests different survival levels for different parts of the architecture.
-
 ### 154.1 Plural Formal Observation
 
 **Survives provisionally.**
@@ -3993,61 +3971,9 @@ under realistic common-mode and capture scenarios.
 
 # 164. Does the Architecture Survive the Attack?
 
-**Preliminary answer: yes, but not unchanged.**
-
-The audit does **not** reveal a fatal logical contradiction in Triadic Epistemics.
-
-The strongest parts survive:
-
-- plural observation;
-- dependency-aware convergence;
-- participant-derived evidence;
-- preservation of meaningful outliers;
-- distinction between inquiry and authority;
-- reality-based calibration;
-- separation between epistemic influence and formal governance.
-
-However, several assumptions need strengthening.
-
-Most importantly, the architecture cannot safely be interpreted as:
-
-`Three Independent Offices → Reliable Reality`.
-
-The stronger surviving concept is:
-
-`Triadic Concordian Structure`
-
-+
-
-`Layer-Specific Dependency Awareness`
-
-+
-
-`Participant / External Corrective Channels`
-
-+
-
-`No 2–1 Truth Rule`
-
-+
-
-`Auditable Anomaly Triage`
-
-+
-
-`Open Challenge`
-
-+
-
-`Outcome Calibration`.
-
-The triadic structure remains useful precisely because of its compatibility with existing Concord architecture.
-
-But that compatibility itself creates a new design requirement:
+**Preliminary answer: yes, but not unchanged.** No fatal logical contradiction was identified in this conceptual audit; the refinements in §§154–156 remain necessary. Three nominally independent offices do not establish reliable reality. Preserve meaningful outliers, open external challenge and the distinction between inquiry and authority alongside participant evidence and reality-based calibration.
 
 > **Triadic structures reused across different civil layers must not become correlated branches whose common identities, dependencies or coalition logic permit cross-layer capture.**
-
-This appears to be the most important new finding of the audit.
 
 ---
 
@@ -4063,26 +3989,7 @@ This should become the central test going forward.
 
 # 166. Recommended Next Development Step
 
-The architecture appears strong enough to continue development.
-
-The next step should **not** be canonicalisation.
-
-It should be a revision of the Triadic Epistemics development note incorporating the findings of this audit.
-
-Particular additions should include:
-
-- the explicit reason triadic form maps onto existing Concordian structures;
-- the distinction between architectural compatibility and epistemic independence;
-- cross-layer correlated triadic capture;
-- investigation/attention scarcity;
-- layer-specific independence;
-- open admission of out-of-schema evidence;
-- explicit rejection of 2–1 truth voting;
-- protection against triadic ritualisation;
-- proportional application;
-- the ability to use non-triadic epistemic structures where justified.
-
-After revision, the architecture should proceed to **simulation-based adversarial testing**.
+Revise the Triadic Epistemics development note using §§154–156, then proceed to **simulation-based adversarial testing**, not canonicalisation.
 
 The highest-priority simulations should be:
 
@@ -4112,66 +4019,4 @@ These should be attempted before any claim that Triadic Epistemics is ready for 
 
 **TRIADIC EPISTEMICS SURVIVES INITIAL DIRECT ADVERSARIAL ATTACK, BUT REQUIRES MATERIAL REFINEMENT BEFORE EMPIRICAL TESTING.**
 
-### Strongest surviving propositions
-
-- Plural epistemic observation is valuable.
-- Independent convergence is stronger than repeated agreement.
-- Independence must be evaluated relative to failure modes.
-- Institutional difference does not establish epistemic independence.
-- Participant-derived evidence is a valuable corrective channel.
-- 2–1 disagreement is diagnostic, not a truth vote.
-- Material outliers should remain inspectable.
-- Epistemic anomalies may justify inquiry but not authority.
-- Measurement institutions must not become governing authorities.
-- Outcome calibration remains necessary.
-- Corrigibility remains a more defensible goal than epistemic certainty.
-
-### Major vulnerabilities exposed
-
-- false independence;
-- predictable 2-of-3 capture;
-- cross-layer triadic coalition capture;
-- triadic faction formation;
-- participant flooding;
-- participant suppression;
-- minority invisibility;
-- definition and proxy capture;
-- dependency drift;
-- anomaly overload;
-- attention-allocation capture;
-- investigation-body capture;
-- epistemic bureaucracy;
-- methodological monoculture;
-- metric surveillance expansion;
-- governance manipulation of epistemics;
-- epistemic agenda power;
-- summary/compression capture;
-- architectural ritualisation.
-
-### Most important new principle
-
-> **Architectural consistency must not be mistaken for structural independence.**
-
-### Most important new systems problem
-
-> **Who controls scarce epistemic attention when plural observation produces more anomalies than civilisation can investigate?**
-
-### Most important Concord-wide risk
-
-> **If triadic structures recur across epistemic, governance, oversight and regional systems, can an adversary exploit the same two-of-three coalition logic across multiple layers and thereby achieve systemic capture without capturing the majority of the civilisation's institutions?**
-
-### Recommended next task
-
-Revise the Triadic Epistemics development note against this audit, then construct explicit adversarial simulations for:
-
-`False Independence`
-
-`2-of-3 Capture`
-
-`Cross-Layer Triadic Capture`
-
-`Participant Manipulation`
-
-`Anomaly Overload`
-
-`Minority Invisibility`.
+See §§154–156 for the component assessments, findings and candidate refinements, and §§157–166 for the proposed simulations, falsification criteria and development priorities. Architectural consistency is not structural independence; corrigibility is preferable to claimed certainty. This is a conceptual audit, not empirical validation.
