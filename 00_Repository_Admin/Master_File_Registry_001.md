@@ -419,7 +419,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `Peaceful Distance as Relational Separation — Shielding and Co-Located Incompatible Domains — Development Note 001.md` | UNREVIEWED | PENDING | — | Live Git blob cff4fcc88275; no final review disposition matched |
 | `Research Data Withdrawal, Derived Knowledge and Model Unlearning — Domain Companion 001.md` | UNREVIEWED | PENDING | — | Live Git blob 067651ac7e2f; no final review disposition matched |
 | `Sketch Idea — Bottom-Up Functional Need and Civilisational Protection.md` | UNREVIEWED | PENDING | — | Live Git blob 4be7da88750b; no final review disposition matched |
-| `Triadic Epistemics — Independent Measurement, Participant Evidence and Epistemic Anomaly Detection.md` | UNREVIEWED | PENDING | — | Live Git blob a3e53ed0051c; no final review disposition matched |
+| `Triadic Epistemics — Independent Measurement, Participant Evidence and Epistemic Anomaly Detection.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-TRIADIC-MEASUREMENT-20270101T114629859Z / 2027-01-01T11:46:29.859Z | exact path: 02_Domains/03_Research/Active_Development/Governance_and_Stewardship/Triadic Epistemics — Independent Measurement, Participant Evidence and Epistemic Anomaly Detection.md; inherited exact archive a3e53ed0051cfd4646e898a3e2d62e8e7bff3daa; Research scope only |
 | `Triadic Epistemics — Recursive GTP Mesh Architecture for Distributed Civil Observation.md` | UNREVIEWED | PENDING | — | Live Git blob cbd8fa207451; no final review disposition matched |
 
 ### `02_Domains/03_Research/Active_Development/Governance_and_Stewardship/Peaceful_Heterogeneity`
