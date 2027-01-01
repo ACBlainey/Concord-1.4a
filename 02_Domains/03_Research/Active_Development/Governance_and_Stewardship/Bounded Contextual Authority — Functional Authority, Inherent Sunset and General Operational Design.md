@@ -10,32 +10,13 @@
 
 ## 1. Purpose
 
-Recent Concord work on boxing, civil-space classification, workers entering Protected homes, Restricted civic departments, emergency access and purpose-limited information has repeatedly produced the same structural pattern.
-
-An action or access right that is ordinarily prohibited, restricted or permission-dependent may become legitimate because a specific context creates a legitimate function.
-
-The authority produced by that context is not general.
-
-It is bounded by the function that justifies it.
-
-When the function ends, the authority appears to contain its own logical termination condition.
-
-The emerging candidate is:
+This historical candidate generalises the recurring structure in consensual activity, civil-space access, professional functions, emergency response and information access:
 
 > **Bounded Contextual Authority: authority exists only to the extent required by a legitimate function within a valid context, and authority derived solely from that context terminates when the function or context that justified it terminates.**
 
-The purpose of this paper is to:
+The document tests role/status separation, functional sunset, general operational design and possible falsifiers across civil, legal, technical and interpersonal contexts.
 
-1. define the candidate architecture;
-2. distinguish it from role-based, status-based and permanent authority;
-3. examine the apparent inherent sunset mechanism;
-4. test it across civil, professional, emergency, legal, digital, computational and interpersonal cases;
-5. identify where it fails, requires qualification or creates dangerous ambiguity;
-6. determine whether it is strong enough to continue toward Layer 0 architectural development.
-
-This is not yet a canonical Concordian principle.
-
-It is a candidate requiring attempted falsification.
+**Current constitutional reading:** Governance V2.2 §§1.23–24, 28.11 and 30.10.7 and the explicit-method rule govern these historical candidate diagrams. Function, necessity, credentials, consent, context or urgency do not in themselves establish a missing institutional mandate. Every consequential exercise requires the independently lawful authorising mechanism and current act-time conditions; a personal right or voluntary permission is not a general institutional power. A standing mandate/envelope may define eligibility and conditions, not a reservoir of activated authority. Each valid commitment consumes its particular authority. Historical examples and candidate tests below must be read within those boundaries, not as adoption of any new permission.
 
 ---
 
@@ -236,105 +217,13 @@ Its purpose is architectural: to identify what makes authority legitimate and wh
 
 # 4. Authority Is Function-Derived, Not Person-Derived
 
-The architecture draws a strong distinction between:
-
-\[
-PersonHasAuthority
-\]
-
-and:
-
-\[
-PersonIsAuthorisedToPerformFunction
-\]
-
-The second is generally safer.
-
-A role can be evidence that a participant repeatedly performs a particular function, but the role is not the ultimate source of unlimited power.
-
-Thus:
-
-\[
-Role
-\rightarrow
-EvidenceOfLikelyFunction
-\]
-
-not:
-
-\[
-Role
-\rightarrow
-GeneralAuthority
-\]
-
-Examples:
-
-- a doctor may examine a patient for treatment;
-- an IT technician may access a workstation for repair;
-- a manager may enter another department for a meeting;
-- an emergency responder may enter a home to rescue an occupant;
-- a guardian may make some decisions for a developmental participant;
-- a judge may exercise defined adjudicative powers within a case;
-- a system administrator may modify systems within a maintenance function.
-
-In each case, legitimate authority remains connected to a function.
+A role may establish evidence of recurring function, competence or standing eligibility, not unlimited authority. Doctors, technicians, managers, responders, guardians, judges and administrators exercise only the independently lawful powers necessary for their specific function and current context.
 
 ---
 
 # 5. The Inherent Sunset Mechanism
 
-The strongest apparent property of Bounded Contextual Authority is that its sunset clause is not merely an additional policy control.
-
-It follows from the same logic that created the authority.
-
-If:
-
-\[
-Function
-\rightarrow
-NeedForAuthority
-\]
-
-then:
-
-\[
-FunctionEnds
-\rightarrow
-NeedForThatAuthorityEnds
-\]
-
-and therefore, where no independent justification exists:
-
-\[
-FunctionEnds
-\rightarrow
-ContextDerivedAuthorityEnds
-\]
-
-This suggests:
-
-> **Context-derived authority contains an inherent sunset condition because the continued existence of the authority depends upon the continued existence of the function that justified it.**
-
-The architecture can be stated even more strongly:
-
-\[
-AuthorityPersistence
-\Rightarrow
-CurrentJustification
-\]
-
-rather than:
-
-\[
-PastJustification
-\Rightarrow
-PermanentAuthority
-\]
-
-This reverses an important institutional default.
-
-Instead of requiring someone to prove why a temporary authority should be removed, the holder of the authority must be able to identify the current function that continues to justify it.
+If a function ends and no independent continuing justification exists, its sole function-derived permission ends. Continued authority requires current justification, not merely a historical grant. The holder must establish the function that still needs the power; the affected participant need not prove why temporary authority should end. Functional sunset does not erase independently justified duties (§§6–7,22.5).
 
 ---
 
@@ -1663,13 +1552,15 @@ Provenance
 \}
 \]
 
+Historical notation in §23: CAP denotes Contextual Authority Package here, not capability in the current CAP ≠ PERM ≠ AUTH architecture.
+
 Permissions are what the participant may do.
 
 Restrictions define what remains prohibited.
 
 Duties define what the participant must do.
 
-The trigger activates context-derived permissions.
+The trigger tests activating conditions of an independently authorised context-derived permission; it is not an authorising source.
 
 The termination condition ends permissions when their justification ends.
 
@@ -1748,51 +1639,7 @@ A system need not treat every eligible participant as continuously exercising ev
 
 # 25. Bounded Contextual Authority and Anti-Capture
 
-BCA appears naturally compatible with anti-capture architecture because it resists accumulation of authority around identity or office.
-
-The preferred relationship is:
-
-\[
-Function
-\rightarrow
-Authority
-\]
-
-not:
-
-\[
-Office
-\rightarrow
-PermanentPower
-\]
-
-and:
-
-\[
-AuthorityPersistence
-\Rightarrow
-CurrentFunction
-\]
-
-This creates a standing architectural question:
-
-> **What present function still requires this power?**
-
-If no defensible answer exists:
-
-\[
-NoCurrentFunction
-\rightarrow
-NoContextDerivedAuthority
-\]
-
-This does not eliminate every form of institutional capture.
-
-A captured institution could invent functions, manipulate emergency definitions or preserve indefinite mandates.
-
-But it gives auditing systems a much clearer target.
-
-Instead of debating whether an office “deserves” power, the system can ask whether a current legitimate function requires a specific power.
+Trace power to a current legitimate function, rather than office identity or past use. An institution could invent functions, manipulate emergency definitions or prolong mandates; independent recognition and validation are therefore essential. What present function still requires the power, and what lawful source and current conditions authorise this act? See §§22.3,28, and the later Authority Justification Chain.
 
 ---
 
@@ -1951,68 +1798,7 @@ The system must be able to resolve overlapping permissions, restrictions and dut
 
 # 29. Preliminary Assessment
 
-The initial adversarial programme strongly suggests that the architecture is more general than the original boxing or civil-space examples.
-
-It appears to survive cases involving:
-
-- sport;
-- routine home access;
-- professional work;
-- civic departments;
-- cross-functional meetings;
-- emergency response;
-- public evacuation;
-- medicine;
-- guardianship;
-- judicial functions;
-- technical administration;
-- AI agents;
-- delegated access;
-- commercial contracts;
-- temporary public events;
-- information governance.
-
-The testing also exposed important qualifications.
-
-The strongest original claim:
-
-\[
-FunctionEnds
-\rightarrow
-AuthorityEnds
-\]
-
-needs refinement.
-
-The better form is:
-
-\[
-FunctionEnds
-\land
-NoIndependentContinuingJustification
-\rightarrow
-ContextDerivedPermissionEnds
-\]
-
-The tests also reveal:
-
-\[
-PermissionSunset
-\neq
-DutySunset
-\]
-
-and:
-
-\[
-StandingEligibility
-\neq
-ActivatedAuthority
-\]
-
-These are not weaknesses in the idea.
-
-They make the architecture more precise.
+The 77 initial conceptual cases suggest applicability beyond boxing and spatial access. Retain the qualifications: a function ending terminates only permission derived solely from it; permission sunset ≠ duty sunset; standing eligibility ≠ activated authority. These are conceptual findings, not empirical validation.
 
 ---
 
@@ -2245,7 +2031,7 @@ Current Exercise
 + Current Bounds
 ```
 
-Where a continuous authority envelope is itself legitimately justified, individual actions may occur inside that envelope until its functional or contextual termination condition is reached.
+Where a continuous authority envelope is independently legitimately justified, routine actions may occur within the defined function and conditions until termination. Under current Governance V2.2 §§1.23–24, a mandate establishes bounded eligibility and not a reusable stock of exercisable authority; every consequential act must satisfy its actual act-time conditions and consumes its committed authority.
 
 Where a new act exceeds or materially changes that envelope, a new justification is required.
 
@@ -2409,29 +2195,6 @@ These should be tested before promotion.
 
 ## Working Conclusion
 
-The repeated convergence across unrelated cases is significant.
+The candidate is a general operational, legal and institutional architecture, not merely a spatial rule. Its core proposition and limits are in §§3–20,22–30A; initial 77 conceptual cases, ten failure modes and 20 further test targets remain recorded. Independent legitimate successor functions and surviving duties require separate justification; past legitimate acts confer no reusable authority.
 
-Boxing, workers entering homes, managers attending cross-department meetings, IT personnel, emergency responders, public evacuation through Restricted areas, medical treatment, AI diagnostics and temporary system privileges all appear to instantiate the same underlying architecture:
-
-\[
-Context
-\rightarrow
-Function
-\rightarrow
-BoundedAuthority
-\rightarrow
-Action
-\rightarrow
-FunctionalSunset
-\]
-
-The strongest current result is:
-
-> **Authority should not persist because it was once legitimately granted. It should persist only while a legitimate function continues to require it.**
-
-This gives temporary authority a natural logical sunset while preserving the possibility of continuing or successor functions where independently justified.
-
-The principle therefore appears promising not merely as a civil rule, but as a general architecture for operational, legal, institutional and machine-mediated authority.
-
-**Current status:**  
-**CANDIDATE GENERAL ARCHITECTURAL PRINCIPLE / 77 INITIAL ADVERSARIAL CASES EXAMINED / INHERENT FUNCTIONAL SUNSET REFINED / STANDING ELIGIBILITY DISTINGUISHED FROM ACTIVATED AUTHORITY / PERMISSION SUNSET DISTINGUISHED FROM DUTY SUNSET / HIGH-RISK CAPTURE CASES REMAIN OPEN / NOT CANONICAL**
+**Current status:** CANDIDATE GENERAL ARCHITECTURAL PRINCIPLE / HIGH-RISK CAPTURE CASES REMAIN OPEN / NOT CANONICAL. Conceptual case review does not establish operational adoption or empirical validation.
