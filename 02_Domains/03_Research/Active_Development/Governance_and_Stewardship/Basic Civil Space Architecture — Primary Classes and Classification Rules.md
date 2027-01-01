@@ -10,13 +10,7 @@
 
 ## 1. Purpose
 
-The preceding Basic Civil Space Classification work has developed far enough that the Concord can now attempt a more demanding step: define a **small, stable set of primary civil-space classes**.
-
-The purpose of this architecture is not to enumerate every room, building, network, habitat, computational environment or future substrate-specific facility.
-
-It is to establish the minimum distinctions required for a civilisation to answer a more fundamental question:
-
-> **What is the ordinary civil relationship between a participant and a space?**
+Define a small, stable set of primary civil-space classes: **What is the ordinary civil relationship between a participant and a space?**
 
 A successful primary classification should remain understandable at Layer 0 while allowing increasingly specialised rules to be derived above it.
 
@@ -51,37 +45,7 @@ A fourth concept, **Unclassified or Transitional Space**, is retained as a tempo
 
 ## 2. Why Three Primary Classes
 
-Earlier work began with a public/private distinction.
-
-That remains useful, but subsequent cases reveal a third relationship that should not be forced into either category.
-
-A public park, an occupied toilet cubicle and a hazardous reactor chamber are not merely different subtypes of the same access relationship.
-
-Their presumptions differ fundamentally.
-
-### Public Space
-
-\[
-PublicSpace \rightarrow PresumptionOfAccess
-\]
-
-The ordinary participant may enter or use the space unless a legitimate contextual condition says otherwise.
-
-### Protected Space
-
-\[
-ProtectedSpace \rightarrow PresumptionOfControlledAccess
-\]
-
-A participant, group or legitimate occupant has presumptive control over access, interaction or interference.
-
-### Restricted Space
-
-\[
-RestrictedSpace \rightarrow PresumptionOfNoAccessWithoutSpecificJustification
-\]
-
-Entry depends upon a defined civil, operational, safety, qualification or authority condition.
+A public park, an occupied toilet cubicle and a hazardous reactor chamber have distinct presumptions of access (definitions in §§3–5).
 
 These produce three distinct default questions:
 
@@ -90,8 +54,6 @@ These produce three distinct default questions:
 **Protected:** Has the controlling participant or legitimate civil rule permitted access?
 
 **Restricted:** What specific condition authorises this participant to enter?
-
-This difference is substantial enough to justify three primary classes.
 
 ---
 
@@ -524,8 +486,6 @@ A space can therefore be:
 - privately operated but subject to public-access obligations;
 - temporarily Restricted while normally Public.
 
-This prevents inherited property terminology from silently controlling access architecture.
-
 ---
 
 # 9. Classification Is Separate from Current State
@@ -669,10 +629,6 @@ Therefore:
 \[
 FreedomOfMovement \neq UniversalRightOfEntry
 \]
-
-This does not weaken freedom of movement.
-
-It gives the right a usable boundary compatible with the equal autonomy and Safe Space of others.
 
 ---
 
@@ -1101,8 +1057,6 @@ That is encouraging but not yet validation.
 
 # 24. Nested Access, Hazard Communication and Autonomous Choice
 
-The three-class architecture becomes more convincing when the same nested structure appears across very different substrates.
-
 ## 24.1 Human Functional Facility
 
 A conventional changing or sanitation facility can contain all three primary relationships.
@@ -1149,15 +1103,13 @@ ProtectedDiagnosticSpace
 
 The maintenance environment may contain exposed electrical systems, corrosive substances, toxic atmospheres, moving machinery, temperatures or other conditions that make ordinary access unsafe for some embodiments.
 
-The abstract civil topology is therefore the same even though the substrate-specific function is different.
-
-This is evidence that the architecture may be identifying a general civil relationship rather than merely generalising a human convention.
+The civil topology is shared despite different substrate-specific functions.
 
 ## 24.3 Access Inherits Enclosing Boundaries
 
 A locally shared area inside a Restricted facility does not become Public merely because all authorised entrants may use it.
 
-A participant must satisfy the relevant enclosing boundaries before a child space can become accessible.
+For the particular access path, a participant must satisfy the relevant enclosing reachability conditions before a child space can become accessible. This is not automatic inheritance of the enclosing context's internal rules or permissions; alternative legitimate routes and distinct overlapping contexts require their own analysis (CWA §§6.12–6.17).
 
 Conceptually:
 
@@ -1221,8 +1173,6 @@ ProtectedChoice \neq EvidenceOfHumanLikeEmbarrassment
 A candidate architectural rule is therefore:
 
 > **Where a legitimate civil function can reasonably be performed either communally or within a Protected Functional Safe Space, architecture should permit participant choice where resources, safety and the equal rights of others allow it.**
-
-This creates a practical route from civil-space architecture to Self-Stewardship without requiring civilisation to prescribe the participant's internal preference.
 
 ## 24.5 Hybrids Expose the Weakness of Substrate Labels
 
@@ -1562,13 +1512,9 @@ PreserveAutonomy
 ApplyOnlyNecessaryRestriction
 \]
 
-This is particularly important in a civilisation intended to accommodate participant forms that its designers cannot predict.
-
 ---
 
 # 25. Functional Restriction, Information Protection and Purpose-Limited Access
-
-The civic-building case exposes another major reason for Restricted Space that is neither primarily physical danger nor participant privacy in the spatial sense.
 
 A publicly owned civic building may contain several nested access relationships:
 
@@ -1620,8 +1566,6 @@ This produces a candidate rule:
 
 > **Access to a Restricted operational space should ordinarily follow legitimate functional need, not status alone.**
 
-The purpose of the restriction is protection of the civil function and the rights implicated by it.
-
 ## 25.2 Departmental Separation
 
 The same rule applies inside the civic workforce.
@@ -1664,9 +1608,7 @@ Some civil functions inherently cross departmental boundaries.
 
 Managers, coordinators, auditors, interoperability staff or other legitimate cross-functional roles may require access to several Restricted environments.
 
-Their access is not an exception to function-based restriction.
-
-Their cross-functional responsibility is itself the relevant function.
+Their cross-functional responsibility is the relevant function.
 
 \[
 CrossFunctionalNeed
@@ -1721,13 +1663,9 @@ InformationAccess
 AuthorityToUseInformation
 \]
 
-This is important because civil-space architecture must not silently convert necessary operational access into general informational authority.
-
 ## 25.5 Function Before Job Title
 
-The architecture should resist treating job title as the ultimate source of permission.
-
-A title can be a useful proxy for recurring legitimate functions, but the underlying justification remains the function.
+A job title is evidence of possible recurring legitimate functions, not the source of permission.
 
 Therefore:
 
@@ -1761,17 +1699,11 @@ This supports a general candidate principle:
 
 ## 25.6 Emergency Conditions Demonstrate Why Function Must Remain Dynamic
 
-Emergency cases expose the danger of rigid role-based access.
-
 Suppose a fire makes the ordinary evacuation route unusable.
 
 A participant may need to cross an office or department that they would never ordinarily have reason to enter.
 
 Stopping them solely because their normal job title lacks departmental access would invert the purpose of the restriction.
-
-The original restriction exists to protect legitimate civil interests.
-
-It should not be interpreted in a way that creates greater immediate harm when the underlying conditions have radically changed.
 
 Therefore:
 
@@ -1793,9 +1725,7 @@ This remains consistent with the existing principle:
 Emergency \not\Rightarrow Authority
 \]
 
-The emergency does not magically create unlimited authority.
-
-Instead, the changed conditions may create a new legitimate function or necessity:
+Changed conditions may establish a new necessity; exceptional access still requires an independently legitimate basis under applicable rights and law (Governance V2.2 §§1.21–1.23):
 
 \[
 ImmediateEscapeNeed
@@ -1889,8 +1819,6 @@ ProcessedWithinRestrictedOperationalSpace
 AccessedFromPublicServiceInterface
 \]
 
-The classes describe different civil relationships operating together.
-
 ## 25.9 Purpose-Limited Access as a General Restricted-Space Rule
 
 The cases examined so far suggest that Restricted Space may be unified by a deeper rule:
@@ -1916,11 +1844,7 @@ LawfulAuthority
 \}
 \]
 
-These reasons differ, but they share the same primary access relationship:
-
-> **Access is not presumed; a relevant legitimate condition must be satisfied.**
-
-This is evidence in favour of retaining them as reasons or subtypes of Restricted Space rather than promoting each to a separate primary class.
+These remain candidate reasons or subtypes of the same primary class, not separate primary classes.
 
 ## 25.10 Least Necessary Access
 
@@ -1937,8 +1861,6 @@ MinimumReasonableAccess(LegitimateFunction, CurrentContext)
 \]
 
 This remains a candidate architecture rather than a final mathematical rule.
-
-Its importance is that it links physical space, digital systems, information rights, civil roles and emergency exceptions without requiring separate foundational principles for each.
 
 ## 25.11 Architectural Chain
 
@@ -1974,19 +1896,7 @@ PurposeBoundedUse
 ReturnToOrdinaryBoundary
 \]
 
-This suggests that Restricted Space is not fundamentally a category of exclusion.
-
-It is a category of **justified conditional access**.
-
-That distinction is important.
-
-The architectural question is not primarily:
-
-> **Who are we keeping out?**
-
-It is:
-
-> **What legitimate function or condition makes access appropriate here, now, for this participant?**
+Restricted Space is **justified conditional access**: what legitimate function or condition makes access appropriate here, now, for this participant?
 
 ---
 
@@ -2051,67 +1961,13 @@ An operational rule that cannot be traced upward becomes a candidate anomaly for
 
 # 28. Candidate Primary Architecture
 
-The current architecture candidate can be stated compactly.
-
-## PUBLIC
-
-> **Ordinary lawful access is presumed.**
-
-\[
-Default = ACCESS
-\]
-
-## PROTECTED
-
-> **Access or interference is presumptively controlled by a legitimate participant, occupant, group or protected function.**
-
-\[
-Default = CONTROLLED\ ACCESS
-\]
-
-## RESTRICTED
-
-> **Access is not presumed and requires satisfaction of a defined legitimate condition.**
-
-\[
-Default = NO\ ACCESS\ WITHOUT\ CONDITION
-\]
-
-## UNCLASSIFIED / TRANSITIONAL
-
-> **The legitimate civil relationship is not yet sufficiently established to assign a stable primary class.**
-
-\[
-Default = EXAMINE\ AND\ APPLY\ PROPORTIONATE\ PRECAUTION
-\]
-
-The first three are candidate permanent primary classes.
-
-The fourth is an epistemic and administrative state.
+Three candidate primary access classes: Public (ordinary lawful access presumed), Protected (legitimate boundary control presumed), Restricted (specific legitimate access condition required). Unclassified/Transitional is an epistemic and administrative state requiring examination and proportionate precaution, not a fourth ordinary class. See §§3–6 and classification test §20.
 
 ---
 
 # 29. Current Assessment
 
-The three-class model appears substantially stronger than a simple public/private binary because it distinguishes two fundamentally different reasons for non-public access:
-
-\[
-Protected
-\rightarrow
-BoundaryControl
-\]
-
-versus:
-
-\[
-Restricted
-\rightarrow
-ConditionedEligibility
-\]
-
-This prevents a participant's home, an occupied toilet cubicle and a hazardous power-control room from being treated as though they possess the same civil boundary.
-
-At the same time, the model remains small enough to function at Layer 0.
+Protected boundary control differs from Restricted conditioned eligibility. Adversarial validation remains open (see §§23, 26, 30; current Open Questions PH-03 and R2-CS-01).
 
 Current status:
 
@@ -2143,5 +1999,3 @@ Current status:
 ## Working Proposition
 
 > **A multisubstrate civilisation may be able to organise its basic civil-space relationships around three primary access classes: Public Space, where ordinary access is presumed; Protected Space, where boundary control is presumed; and Restricted Space, where access requires a defined legitimate condition. Ownership, provision, substrate, purpose and temporary state remain separate dimensions.**
-
-This proposition is now ready for attempted falsification rather than further expansion by assumption.
