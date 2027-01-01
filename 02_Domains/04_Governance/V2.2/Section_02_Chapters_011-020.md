@@ -797,6 +797,14 @@ A new session, stage label, constituent identifier or technical retry cannot its
 
 The decision event must record its question/version, lawful mandate and jurisdiction, position graph, unique-holder mapping, stage ancestry, quorum source, expiry, and commit state. Identity uniqueness is checked across all Steward-occupied positions in that event, including privacy-protected aliases. No vote-specific authority survives merely because an outcome is pending implementation.
 
+### 12.9.3b Architecture to be designed — recursive composition beyond the first outward expansion
+
+Where the ordinary expanded triadic mechanism is further extended beyond the specified first outward expansion, the recursive aggregation topology remains to be designed. Specify how more than three constituent regional resultants would be grouped and weighted into three independent resultant positions, including recursive tie and abstention/Unresolved handling, composition across GTP resolutions, and how the recursion terminates. Arbitrary numbers of regional votes must not be assumed reducible to three without a published grouping and weighting rule.
+
+For further expansion, specify the additional requirements for the existing expansion record (§12.0b and §12.11): why parallel review, lawful substitution or local reconstitution is insufficient, and how the proposed decision field would produce three independent resultant votes. These additional safeguards and the recursive composition mechanism require dedicated design and adversarial testing before operational use.
+
+This design requirement concerns further recursion of the ordinary expanded triadic mechanism only. It does not prescribe triadic composition for every separately constituted larger-scale decision event (see §§1.24, 9.20.2–9.20.3 and 132.0). No additional voting authority, alternative counting rule or geographic command hierarchy follows from the unresolved design. The authority-conserving, distinct-holder, no-pooling and mandatory ordinary completion rules in §§12.9.3–12.9.4 remain controlling, subject only to the separately authorised emergency exception.
+
 ### 12.9.4 Two-stage voting
 
 Within each lawfully constituted three-holder constituent triad, two matching F ballots fix a mathematical F majority and two matching A ballots fix a mathematical A majority. **All three official constituent ballots are required before its ordinary resultant takes effect.** The final virtual triad similarly requires all three official constituent resultants before ordinary effect: two matching F resultants fix F, two matching A resultants fix A, and other fully received combinations yield U. A missing ballot or resultant is **pending**, not automatically U. Only separately authorised emergency action may trigger after two matching valid ballots/resultants under its own mandate.
