@@ -10,141 +10,21 @@
 
 ## 1. Purpose
 
-The Bounded Contextual Authority work has reached a clear boundary.
+Bounded Contextual Authority can delimit authority for a legitimate function but cannot establish the legitimacy of the function itself. The candidate Authority Justification Chain traces the Ethical Kernel → rights → legitimate civil objective → legitimate function → demonstrated functional need → bounded authority. Follow it forward for proposed authority and backward for audit.
 
-It can answer:
-
-> **Given a legitimate function, what authority may reasonably attach to it, how should that authority be bounded, and when should it end?**
-
-It cannot by itself answer:
-
-> **What makes the function legitimate in the first place?**
-
-This distinction is fundamental.
-
-If a declared function could legitimise itself merely by existing, any institution could manufacture authority by writing a sufficiently broad mission statement.
-
-If existing authority could prove the legitimacy of its own function, power would become circularly self-justifying.
-
-The purpose of this paper is therefore to examine the missing part of the architecture:
-
-\[
-EthicalKernel
-\rightarrow
-Rights
-\rightarrow
-LegitimateCivilObjective
-\rightarrow
-LegitimateFunction
-\rightarrow
-FunctionalNeed
-\rightarrow
-BoundedContextualAuthority
-\]
-
-The central hypothesis is:
-
-> **Authority should primarily derive from a legitimate functional need. Authority itself does not make a function legitimate and does not prove that the authority is necessary.**
-
-The paper develops an **Authority Justification Chain** capable of being followed downward when creating authority and upward when auditing existing authority.
+**Current constitutional reading:** Governance V2.2 §§1.23–24, 28.11 and 30.10.7 govern this historical candidate. These diagrams describe necessary justification, not self-creating authorisation. Capability, standing, functional need, ordinary consent, urgency and necessity do not by themselves supply a missing institutional mandate. Each consequential exercise needs its independently lawful authorising mechanism and current contextual conditions; personal rights and valid voluntary permissions remain distinct from institutional authority.
 
 ---
 
 # 2. The Direction of Justification
 
-The proposed direction is:
-
-\[
-Legitimacy
-\rightarrow
-Function
-\rightarrow
-Need
-\rightarrow
-Authority
-\]
-
-not:
-
-\[
-Authority
-\rightarrow
-Function
-\rightarrow
-Legitimacy
-\]
-
-This gives three immediate anti-circularity rules:
-
-\[
-AuthorityExists
-\not\Rightarrow
-FunctionIsLegitimate
-\]
-
-\[
-AuthorityExists
-\not\Rightarrow
-AuthorityIsNecessary
-\]
-
-\[
-HistoricalAuthority
-\not\Rightarrow
-PresentJustification
-\]
-
-Existing power may show that authority was granted at some earlier point.
-
-It does not establish that the original reasoning was correct, that conditions remain unchanged, or that the same scope remains proportionate.
+Legitimacy → function → need → authority, not authority → function → legitimacy. Existing authority proves neither legitimate function nor necessity; prior authorisation does not establish current justification, unchanged conditions or proportionate scope.
 
 ---
 
 # 3. Function Legitimacy and Authority Necessity Are Different Questions
 
-A function may be legitimate while a proposed authority is unnecessary.
-
-For example:
-
-\[
-PreventFraud
-\]
-
-may be a legitimate civil objective.
-
-It does not follow that:
-
-\[
-UniversalSurveillance
-\]
-
-is necessary or proportionate.
-
-Similarly:
-
-\[
-ProtectPublicSafety
-\]
-
-may be legitimate without justifying unrestricted entry to all Protected homes.
-
-Therefore:
-
-\[
-FunctionLegitimacy
-\neq
-AuthorityNecessity
-\]
-
-and:
-
-\[
-LegitimateObjective
-\not\Rightarrow
-AnyEffectiveMeansIsLegitimate
-\]
-
-This distinction prevents good purposes from becoming blank cheques.
+Fraud prevention does not justify universal surveillance; public safety does not justify unrestricted entry to Protected homes. A legitimate objective does not make every effective means legitimate. Function legitimacy ≠ authority necessity.
 
 ---
 
@@ -521,67 +401,15 @@ The correct response is examination, not automatic deletion.
 
 # 13. Existing Authority Is Not Evidence of Need
 
-A particularly important anti-capture rule is:
-
 > **Power cannot cite its own existence as evidence that it ought to exist.**
 
-Formally:
-
-\[
-ExistingAuthority
-\not\Rightarrow
-CurrentNeed
-\]
-
-Likewise:
-
-\[
-LongStandingAuthority
-\not\Rightarrow
-GreaterLegitimacy
-\]
-
-Duration may provide historical evidence that a function has existed.
-
-It does not prove the function remains legitimate or that the present scope remains proportionate.
+Historical duration may evidence that a function existed, not its present legitimacy, necessity or proportionate scope (§2, reverse audit §12).
 
 ---
 
 # 14. A Function Cannot Legitimate Itself
 
-The BCA attack exposed circular functions.
-
-Example:
-
-> “Our function is universal oversight, therefore universal oversight is legitimate.”
-
-This is invalid.
-
-\[
-DeclaredFunction
-\neq
-LegitimateFunction
-\]
-
-A proposed function needs an upstream justification.
-
-The architecture therefore requires:
-
-\[
-Function
-\leftarrow
-LegitimateObjective
-\leftarrow
-RightsRelevantProblem
-\]
-
-not:
-
-\[
-Function
-\rightarrow
-FunctionIsLegitimate
-\]
+Declared function ≠ legitimate function: trace it upstream to a rights-relevant problem and rights-compatible objective; universal oversight cannot prove its own legitimacy by declaration.
 
 ---
 
@@ -1008,7 +836,7 @@ The authority is not legitimate because the responder is a firefighter.
 
 The firefighter's role provides standing eligibility and evidence of competence.
 
-The actual emergency function activates the relevant authority.
+Under the current explicit-method rule, the actual emergency function is an activation predicate, not an authorising source. The responder must already be lawfully empowered for the particular act, or a competent actor must lawfully activate a bounded exceptional power.
 
 \[
 StandingEligibility
@@ -1433,47 +1261,7 @@ The next paper should attack the chain directly rather than merely adding exampl
 
 # 36. Preliminary Result
 
-The developing architecture now permits a clearer statement:
-
-> **Authority should primarily derive from legitimate functional need. The existence of authority does not make the function legitimate, does not prove that the authority is necessary, and does not justify authority beyond the function's present proportionate requirements.**
-
-This produces:
-
-\[
-LegitimateFunction
-+
-DemonstrableNeed
-\rightarrow
-PotentialAuthority
-\]
-
-but:
-
-\[
-Authority
-\not\Rightarrow
-Legitimacy
-\]
-
-and:
-
-\[
-Authority
-\not\Rightarrow
-Need
-\]
-
-and:
-
-\[
-PastNeed
-\not\Rightarrow
-PresentNeed
-\]
-
-The justification chain therefore runs downward.
-
-The audit chain runs upward.
+A legitimate function and demonstrated need support consideration of proportionate authority, subject to the separately lawful authorising conditions. Existing authority proves neither legitimacy nor present need. Creation follows the chain forward; audit traces it backward.
 
 ---
 
@@ -1516,42 +1304,4 @@ This may become the upstream legitimacy architecture required by Bounded Context
 
 ## Working Proposition
 
-> **A legitimate function may justify authority where authority is demonstrably necessary and proportionate to perform that function. Authority itself cannot establish the legitimacy of the function, prove the necessity of its own existence, or justify its continuation beyond the current need.**
-
-This gives the Concord a candidate two-way architecture:
-
-\[
-EthicalKernel
-\rightarrow
-Rights
-\rightarrow
-Objective
-\rightarrow
-Function
-\rightarrow
-Need
-\rightarrow
-BoundedAuthority
-\]
-
-for creation,
-
-and:
-
-\[
-ExistingAuthority
-\rightarrow
-Need
-\rightarrow
-Function
-\rightarrow
-Objective
-\rightarrow
-Rights
-\rightarrow
-EthicalKernel
-\]
-
-for audit.
-
-Where the reverse chain breaks, the authority becomes a question rather than an assumption.
+A legitimate function may support consideration of necessary and proportionate authority; it cannot create authority without the current lawful mechanism. Existence of power does not establish function legitimacy, necessity or justified continuation. The creation and reverse audit methods are specified in §§4–12 and 29–32. A broken trace triggers review rather than an automatic abolition decision.
