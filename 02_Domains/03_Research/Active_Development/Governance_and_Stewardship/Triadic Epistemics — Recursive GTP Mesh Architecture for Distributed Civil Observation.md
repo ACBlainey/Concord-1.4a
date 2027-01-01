@@ -10,232 +10,35 @@
 
 # 1. Purpose
 
-This development note defines and substantially extends the proposed **Triadic Epistemics** architecture of the Concord.
-
-The architecture should not be understood as:
-
-> three metrics institutions measuring the same thing.
-
-That description is incomplete and potentially misleading.
-
-Triadic Epistemics is better understood as a **distributed, recursive, geographically embedded epistemic mesh** operating through the wider structural principles of the Concord.
-
-Its purpose is to make civil observation:
-
-- plural;
-- locally responsive;
-- externally comparable;
-- recursively scalable;
-- resistant to single-point failure;
-- resistant to local capture;
-- capable of detecting disagreement;
-- capable of detecting localised harm;
-- capable of detecting system-wide trends;
-- capable of distinguishing likely real-world anomalies from possible measurement failure;
-- capable of escalating observation without automatically escalating authority;
-- and capable of correcting itself through comparison with reality.
-
-The architecture combines:
-
-**triadic reasoning**
-
-with
-
-**GTP spatial recursion**
-
-with
-
-**participant-derived evidence**
-
-with
-
-**cross-regional comparison**
-
-with
-
-**cross-scale comparison**
-
-with
-
-**dependency-aware provenance**
-
-with
-
-**recursive review and calibration**.
-
-The objective is not to create an infallible measurement system.
-
-The objective is to make consequential epistemic failure harder to create, harder to conceal, easier to localise, and easier to correct.
+Triadic Epistemics is a **distributed, recursive, geographically embedded epistemic mesh**, not merely three institutions measuring the same thing. It combines triadic comparison, GTP spatial recursion, participant evidence, cross-regional and cross-scale comparison, dependency-aware provenance, review and calibration. It aims to make consequential epistemic failure harder to create or conceal, easier to localise and correct, with local responsiveness, external comparability and observation escalation distinct from authority escalation.
 
 ---
 
 # 2. The Central Proposition
 
-A civilisation cannot govern responsibly if it cannot observe itself with sufficient reliability.
-
-Yet observation itself can fail.
-
-Sensors fail.
-
-Definitions fail.
-
-Models fail.
-
-Institutions fail.
-
-People fail.
-
-AI systems fail.
-
-Data can be corrupted.
-
-Proxies can become detached from reality.
-
-Organisations can be captured.
-
-Citizens can report genuine problems that formal metrics miss.
-
-Citizens can also be misled.
-
-Majorities can be wrong.
-
-Experts can be wrong.
-
-Local systems can fail.
-
-Central systems can fail.
-
-A civilisation therefore requires an architecture capable of asking not only:
-
-> What does the metric say?
-
-but also:
-
-> Why does it say that?
-
-> What do independent pathways say?
-
-> What do the people experiencing the condition report?
-
-> What do neighbouring regions observe?
-
-> What do finer-grained local regions observe?
-
-> What does the larger containing region observe?
-
-> Is this an isolated local condition, an early warning, a propagating pattern, a measurement failure, or evidence of interference?
-
-> What dependencies could cause these observations to fail together?
-
-Triadic Epistemics is intended to provide a structural answer to these questions.
+For each material observation, examine the evidence and plausible failure dependencies, the independent pathways and lived experience, neighbouring and finer-scale regions, larger spatial context and functional networks. Determine whether the anomaly is local, an early warning, a propagating pattern, measurement error, interference or unresolved. Neither central/local systems, experts, AI nor majorities are infallible.
 
 ---
 
 # 3. Why the Triadic Structure Is Not Arbitrary
 
-The use of three within the Concord is not simply a recurring aesthetic motif.
+A triad can express convergence, divergence and a minority position with manageable coordination, identifiable responsibility and internal redundancy; a single node cannot compare internally, a pair cannot express a third position, and larger groups increase coordination cost. This is a candidate integration advantage, not proof that three is universally optimal. The shared pattern across governance, adjudication, measurement, stewardship, review and anomaly evaluation is:
 
-Nor is it based on the claim that three is a universally optimal number in every possible system.
+`Independent Initial State → Comparison → Convergence / Divergence → Deliberation or Investigation → Escalation when necessary → Review`.
 
-Its deeper value is **structural**.
-
-A triad is the smallest decision or comparison structure that naturally permits all of the following simultaneously:
-
-- more than one independent perspective;
-- visible convergence;
-- visible disagreement;
-- a minority position;
-- internal redundancy;
-- identifiable responsibility;
-- manageable coordination;
-- low enough overhead for repeated use;
-- and transferability across multiple institutional domains.
-
-A single node has no internal comparison.
-
-A pair can disagree but cannot internally express a third position or distinguish certain forms of divergence without external reference.
-
-A larger group may offer greater plurality but introduces increasing coordination cost, diffusion of responsibility, faction formation, slower deliberation and greater implementation complexity.
-
-Three therefore occupies a useful structural position.
-
-But in the Concord its importance goes further.
-
-Triadic structures can be transferred across:
-
-- governance;
-- judiciary;
-- measurement;
-- scientific review;
-- stewardship;
-- organisational decision-making;
-- anomaly evaluation;
-- and potentially AI-assisted civil systems.
-
-This creates a shared civil architecture.
-
-Participants need not learn an entirely different structural logic for every domain.
-
-The same basic concepts recur:
-
-`Independent Initial State`
-
-→ `Comparison`
-
-→ `Convergence / Divergence`
-
-→ `Deliberation or Investigation`
-
-→ `Escalation when necessary`
-
-→ `Review`
-
-This does not mean the domains are identical.
-
-A decision triad exercises delegated authority.
-
-A metrics triad does not.
-
-A judicial triad adjudicates.
-
-A measurement triad observes.
-
-The shared structure is therefore **transferable without being functionally interchangeable**.
+Transferability does not imply interchangeability: a governance decision triad exercises lawful contextual authority, a judicial triad adjudicates, and a measurement triad observes without governance authority.
 
 ---
 
 # 4. Triadic Architecture as a Concordian Structural Grammar
 
-The Concord increasingly appears to use triadic principles as a common structural grammar rather than as one isolated mechanism.
-
-Examples include:
-
-- triadic decision units;
-- triadic judicial reasoning;
-- recursive judicial triads;
-- triangular GTP spatial organisation;
-- triangulation as a means of reducing dependence upon single reference points;
-- multiple independent reasoning paths;
-- comparison of divergent interpretations;
-- and now triadic epistemic observation.
-
-The important point is not that every Concord system contains exactly three of everything.
-
-The important point is that the architecture repeatedly favours:
-
-> **plural independent inputs capable of comparison within a bounded, comprehensible structure.**
-
-Triadic systems can then connect to other triadic systems.
-
-The result is not merely a collection of isolated triangles.
-
-It is a **mesh**.
+Triadic decision and judicial units, triangular GTP geometry and independent reasoning paths embody a reusable pattern of plural comparable inputs in a bounded comprehensible structure. Connected units form a mesh; they need not all contain exactly three pathways (see §§6,76–83).
 
 ---
 
 # 5. GTP as the Spatial Substrate
 
-The Global Triangulation Principle provides the spatial architecture through which Triadic Epistemics can become geographically distributed and recursively scalable.
+The Global Triangulation Principle provides the spatial architecture through which Triadic Epistemics can become geographically distributed and recursively scalable. (Historical terminology: current Governance V2.2 §§132.0–132.3 uses Geodesic Triangular Partitioning, a multiresolution spatial reference and coordination mesh; parent/child denotes geometry only, never inherited governance authority.)
 
 GTP subdivides planetary space through recursive triangular tessellation.
 
@@ -340,50 +143,7 @@ The purpose is enough difference that one plausible failure is less likely to in
 
 # 8. Local Triadic Epistemics Is Not Voting
 
-A crucial distinction must remain explicit.
-
-Triadic Epistemics does not determine factual truth by majority vote.
-
-Therefore:
-
-`A agrees with B`
-
-and
-
-`C disagrees`
-
-does not establish:
-
-`A + B = Truth`.
-
-A 2–1 pattern is information about the epistemic state.
-
-It can indicate:
-
-- possible C failure;
-- possible A/B common dependency;
-- early detection by C;
-- differing definitions;
-- scale mismatch;
-- temporal mismatch;
-- model divergence;
-- or genuine unresolved uncertainty.
-
-The correct default is therefore:
-
-`Material Divergence → Diagnostic Attention`
-
-not:
-
-`2–1 → Truth`.
-
-This is one of the major differences between triadic **decision architecture** and triadic **epistemic architecture**.
-
-A governance triad may under some constitutional conditions authorise a state change through a defined decision threshold.
-
-A metrics triad is not exercising authority.
-
-Its outputs are evidence.
+A/B agreement against C is diagnostic, not truth. Consider C error, A/B common dependency, earlier C detection, definition, scale or time mismatch, model divergence and unresolved uncertainty. Material divergence warrants proportionate attention. A lawful governance vote may authorise a state transition; a metrics triad provides evidence only.
 
 ---
 
@@ -439,40 +199,7 @@ It is a separate evidence class.
 
 # 10. Formal Evidence and Participant Evidence Have Different Failure Modes
 
-Formal metrics may fail through:
-
-- sensor error;
-- bad definitions;
-- proxy failure;
-- model error;
-- aggregate smoothing;
-- data corruption;
-- institutional capture;
-- software error;
-- shared dependency;
-- or incomplete conceptualisation.
-
-Participant evidence may fail through:
-
-- misinformation;
-- coordinated campaigns;
-- bot flooding;
-- repeated common narratives;
-- fear;
-- suppression;
-- reporting friction;
-- selective participation;
-- accessibility failure;
-- memory error;
-- and strategic manipulation.
-
-The fact that the two channels fail differently is valuable.
-
-A strong epistemic architecture does not assume either is inherently superior.
-
-Instead it asks:
-
-> **What does each channel see that the other may miss?**
+Formal measurement can fail through sensors, definitions, proxies, models, aggregation, corrupted data, capture, software, shared dependencies or incomplete concepts. Participant reporting can fail through misinformation, campaigns, flooding, repeated narratives, fear, suppression, access/reporting friction, selective participation, memory error and manipulation. Neither class is inherently superior; differently situated channels may reveal each other's blind spots.
 
 ---
 
@@ -2121,24 +1848,7 @@ The system investigates structure rather than counting votes.
 
 # 64. Why the Mesh Is Stronger Than an Isolated Triad
 
-An isolated triad provides:
-
-- internal redundancy;
-- divergence visibility;
-- resistance to one-node failure.
-
-A recursive GTP mesh adds:
-
-- lateral contradiction;
-- scale comparison;
-- local decomposition;
-- parent context;
-- external fallback;
-- geographical pattern detection;
-- distributed triage;
-- wider capture detection.
-
-The resilience is therefore multiplicative rather than merely additive.
+The proposed mesh adds lateral and cross-scale contradiction, spatial localisation, external fallback, distributed triage and wider capture detection to internal plural observation. These are comparative hypotheses, not validation (see §§119–123).
 
 ---
 
@@ -3651,117 +3361,31 @@ It is not sufficient proof.
 
 # 124. Preliminary Development Assessment
 
-The addition of the GTP mesh substantially strengthens Triadic Epistemics.
-
-The original local triadic design already provided:
-
-- internal plurality;
-- visible disagreement;
-- reduced single-node dependence.
-
-The GTP integration adds:
-
-- geographical external comparison;
-- recursive parent/child validation;
-- spatial localisation;
-- scale adjustment;
-- propagation detection;
-- distributed anomaly resolution;
-- external fallback;
-- increased capture cost;
-- and more powerful distinction between local and systemic failure.
-
-The combination is substantially more coherent with the wider Concord than an isolated three-institution metrics model.
+Candidate improvements over isolated triads: external geographic comparison, parent/child validation, scale adjustment, localisation, propagation detection, distributed anomaly resolution, external fallback and increased capture cost. These may improve discrimination of local versus systemic failure; test against §§119–123.
 
 ---
 
 # 125. Strongest Current Insight
 
-The strongest insight emerging from this development is:
-
 > **The resilience of the Concord's triadic architecture does not arise from isolated groups of three. It arises from triadic units embedded within a wider recursive mesh in which local systems can compare, escalate, decompose, contextualise and cross-check without surrendering their local autonomy.**
-
-This helps explain why the number three has recurring structural value within the Concord.
-
-Its strength is not mystical.
-
-It is architectural.
 
 ---
 
 # 126. Second Strongest Insight
 
-GTP transforms epistemic disagreement from a flat comparison into a spatial and recursive one.
-
-Instead of asking only:
-
-> Which metric is right?
-
-the civilisation can ask:
-
-> Where is the discrepancy?
-
-> At what scale does it exist?
-
-> Does it propagate?
-
-> Does it follow infrastructure?
-
-> Does it disappear at finer resolution?
-
-> Does it appear only in one measurement dependency?
-
-> Do participants experience it?
-
-This is a qualitatively richer epistemic architecture.
+GTP makes discrepancy spatially and recursively examinable: locate it, vary resolution, trace propagation and functional infrastructure, test shared measurement dependence and compare participant experience.
 
 ---
 
 # 127. Third Strongest Insight
 
-The same architecture simultaneously improves resilience and preserves subsidiarity.
-
-Local regions can resolve local anomalies.
-
-Surrounding regions provide comparison.
-
-Higher layers provide context.
-
-Only unresolved or system-level anomalies need broader investigation.
-
-Thus the system can become:
-
-`distributed`
-
-without becoming:
-
-`epistemically isolated`
-
-and:
-
-`coordinated`
-
-without requiring:
-
-`permanent central epistemic sovereignty`.
+The mesh supports local anomaly resolution and external comparison without automatic authority transfer or a permanent central epistemic institution; unresolved or systemic anomalies receive broader investigation.
 
 ---
 
 # 128. Current Development Status
 
-The architecture is now sufficiently developed to justify a second adversarial audit.
-
-The previous audit remains valuable because many of its failure modes still apply.
-
-However, several attacks must now be rerun against the **actual expanded target**.
-
-The revised target is not:
-
-`three metrics systems`.
-
-It is:
-
-> **a dependency-aware, participant-corrected, recursive triadic epistemic mesh operating across GTP spatial layers and functional civil networks.**
+The first audit remains relevant, but its attacks require retesting against a dependency-aware, participant-corrected, recursive GTP mesh across spatial layers and functional networks. The second audit in §129 is a proposed next task, not a completed result.
 
 ---
 
@@ -3808,24 +3432,4 @@ The objective should once again be:
 
 ## Provisional conclusion
 
-Triadic Epistemics should no longer be understood as a three-node metrics architecture.
-
-Its more complete form is a **recursive distributed epistemic mesh** in which triadic local observation is embedded within GTP's scalable spatial structure and supplemented by participant evidence, neighbouring-region comparison, parent/child-layer analysis, functional-network evidence, temporal analysis and dependency provenance.
-
-The triadic principle provides a transferable internal structure.
-
-GTP provides the recursive spatial mesh.
-
-Participant channels provide lived-reality correction.
-
-Dependency analysis prevents spatial plurality from being mistaken for genuine independence.
-
-Reality Trees and Blaineyan Reasoning preserve competing explanations.
-
-Ratchet provides outcome calibration.
-
-Governance and authority remain downstream and separate.
-
-The architecture therefore aims not to make civilisation certain.
-
-It aims to make civilisation **harder to fool, harder to capture, more capable of finding where its own understanding has failed, and more capable of correcting that failure without requiring a single central observer to be trusted as infallible.**
+See §§114–116 for the candidate principles, limits and integrated architecture; §§118–129 specify the experimental comparisons and proposed second audit. The aim is corrigible observation, not an infallible central observer or a new source of authority.
