@@ -55,7 +55,7 @@ A high count does not by itself strengthen the Concord. Some answers may later p
 
 ## Grouped WHY Map
 
-The 205 identified WHY answers below are now arranged by **primary conceptual family** rather than discovery order.
+The map now contains **208 identified numbered WHY answers**. The original 205 were arranged by primary conceptual family rather than discovery order; later additions retain their identifiers and are placed within the relevant family where identified.
 
 This is a navigation classification, not a claim that the families are independent. Many WHY answers legitimately connect two or more groups. Each answer is placed where its main argumentative role appears strongest, while its wording and source links remain unchanged.
 
@@ -715,6 +715,10 @@ because participants may obtain enduring mutual benefit from limited interoperab
 because mutual intelligibility can reveal needs, constraints, boundaries, possible exchanges, misunderstandings and shared interests that were unavailable while participants could not adequately represent one another; some apparently structural conflicts may therefore acquire cooperative solutions once communication exists.  
 **WHY-folder coverage:** [Possibility Infrastructure — Why Other Intelligences Expand Practical Autonomy](Possibility%20Infrastructure%20%E2%80%94%20Why%20Other%20Intelligences%20Expand%20Practical%20Autonomy.md) — direct treatment under Communication Creates Possibility and Communication Does Not Guarantee Agreement.
 
+### 208. Demonstrable Cooperation Can Reduce the Conditions for Conflict  
+because publicly demonstrated, mutually beneficial cooperation between different intelligences can reduce mistrust and perceived existential threats, potentially decreasing the likelihood of future conflict, including among people not directly participating in that cooperation; legitimate fears and genuine risks must still be addressed through evidence, safeguards and independent scrutiny.  
+**WHY-folder coverage:** [Demonstrable Cooperation as Conflict Prevention — Why Successful Coexistence Can Help Prevent Future Conflict](Demonstrable%20Cooperation%20as%20Conflict%20Prevention%20%E2%80%94%20Why%20Successful%20Coexistence%20Can%20Help%20Prevent%20Future%20Conflict.md) — direct treatment of the possible public-perception and conflict-prevention feedback processes; related to WHY 26, 111 and 156, but focuses on the wider preventative effects of observable cooperation.
+
 ## Forking, Optionality & Civilisational Experimentation
 
 Reasons for preserving multiple viable paths: peaceful divergence, branch comparison, reversibility, institutional distance, reconnection and the ability to test alternatives without forcing one experiment upon the whole civilisation.
@@ -1030,3 +1034,5 @@ The historical handover occurred after **Original WHY 132**. In the present grou
 **Edited:** 18 September 2026 BST — removed per-entry Original WHY labels from the main WHY map now that the complete historical numbering and handover mapping are preserved in the dedicated provenance file.  
 **Edited:** 22 September 2026 BST — post-V1.2a review added WHY 206, Generative Closure and Search-Space Insurance, promoted from its held V1.2a candidate output; added WHY 207, Cross-Substrate Functional Multiplicity, identified through the subsequent generative-art / AI-Gym / sensor-fusion development. Earlier V1.2a provenance remains preserved.  
 **Edited:** 18 September 2026 BST — moved numbering and AI-instance handover information to a low-prominence provenance note at the bottom of the WHY map; substantive WHY navigation now appears without provenance interruption near the top.  
+
+**Edited:** 1 January 2027 — added WHY 208, Demonstrable Cooperation Can Reduce the Conditions for Conflict, to Cooperation, Interoperability & Peaceful Difference; linked its dedicated explanatory paper. Previous identifiers and historical extraction notes preserved. The count remains a discovered minimum, not a corpus-wide total.
