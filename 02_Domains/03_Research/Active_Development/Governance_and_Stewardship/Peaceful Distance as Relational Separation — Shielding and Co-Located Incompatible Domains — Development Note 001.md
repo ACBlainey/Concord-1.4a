@@ -13,61 +13,27 @@
 
 ## 1. Purpose
 
-This Development Note clarifies one narrow but important ambiguity in the Concord concept of **Peaceful Distance**.
-
-Distance between incompatible participants or civil domains need not always be geographic.
-
-A participant need not necessarily leave, be expelled from, or occupy a remote territory merely because direct interaction with another participant or domain is unsafe, unintelligible or otherwise materially incompatible.
-
-The central proposition is:
+Direct incompatibility need not require territorial removal if its relevant conditions can be safely bounded:
 
 > **Peaceful distance is a relational condition, not necessarily a geographic condition.**
 
-Its compressed form is:
-
 > **Shielding can be distance.**
-
-This is an extension and clarification of existing Concord architecture, not a replacement for it.
 
 ---
 
 ## 2. Source-Resolution Result
 
-Source resolution found that the surrounding architecture is already substantially present elsewhere in Concord.
+Existing architecture supplies Safe Spaces/bounded jurisdictions, interaction-specific compatibility, fractal wrappers, consent and bounded mediation, interface non-sovereignty, externality recognition/remedy, anti-capture and peaceful heterogeneity. V1.2a independently derived **Compatibility can be constructed at interfaces**. Internal Peaceful Distance and Bounded Jurisdictional Variation §§3–14 now recovers the integrated operating chain; CWA §§4–6 and CBERRM separately supply contextual and externality machinery.
 
-Existing work already supports:
-
-- internal Peaceful Distance through Safe Spaces and bounded jurisdictions;
-- interoperability without forced internal uniformity;
-- distinction between internal compatibility and boundary compatibility;
-- domain-specific compatibility;
-- scale-independent and fractal wrapper interfaces;
-- bounded mediation;
-- interface non-sovereignty;
-- participant warning, consent, responsibility and remedy;
-- externality management;
-- anti-capture constraints;
-- peaceful heterogeneity without compulsory conformity.
-
-V1.2a independently derived the proposition that:
-
-> **Compatibility can be constructed at interfaces.**
-
-Accordingly, this Development Note does **not** recreate wrapper architecture or claim that interface compatibility originates here.
-
-Its residual contribution is the explicit generalisation of Peaceful Distance to **relational separation**, especially in the extreme case of geographically co-located but directly incompatible participant domains.
+The residual contribution here is relational separation, especially directly incompatible, geographically co-located domains.
 
 ---
 
 ## 3. The Hidden Geographic Assumption
 
-The ordinary language of “distance,” “separation,” “fork,” and “secession” can silently imply territorial movement.
-
-A difficult civil disagreement can therefore appear to produce only three choices:
+Avoid assuming that civil disagreement requires one of three choices:
 
 **Assimilation OR Departure OR Expulsion**
-
-That framing is unnecessarily narrow.
 
 Where the incompatibility can be safely bounded, another branch may exist:
 
@@ -75,12 +41,6 @@ Where the incompatibility can be safely bounded, another branch may exist:
 → Establish Sufficient Shielding  
 → Preserve Distinct Domains  
 → Interoperate Where Mutually Desired**
-
-The relevant question is therefore not simply:
-
-> How far apart are the participants?
-
-It is:
 
 > **Is there sufficient separation between the interaction conditions that create the incompatibility?**
 
@@ -104,15 +64,11 @@ The city could contain distinct protected environments connected through:
 - shared neutral environments;
 - or other mutually accessible interfaces.
 
-The physical implementation is illustrative only.
-
-The important abstraction is:
+Illustrative physical means, not an adopted design:
 
 **Co-Location → Distinct Shielded Domains → Bounded Interoperability → Peaceful Coexistence**
 
-The incompatibility remains real.
-
-The architecture does not solve it by pretending the participants are compatible. It creates sufficient relational distance around the incompatible condition.
+The incompatible condition remains real; the boundary must actually contain it.
 
 ---
 
@@ -135,9 +91,7 @@ Depending on the participants and problem, separation might be:
 - jurisdictional;
 - or some future form not presently anticipated.
 
-These are not proposed as a complete taxonomy.
-
-The architectural point is implementation-neutral:
+Non-exhaustive, technology-neutral taxonomy:
 
 > **The form of distance should follow the incompatibility that requires separation.**
 
@@ -155,9 +109,7 @@ Different forms may coexist.
 
 ## 6. Co-Located Civilisational Domains
 
-The strongest edge case is not ordinary local variation.
-
-It is the possibility that participant communities or civil domains become sufficiently different that direct common operation is no longer viable, while geographic co-location remains viable.
+The strongest edge case is directly incompatible civil communities that may remain co-located:
 
 This could arise from differences in:
 
@@ -172,17 +124,9 @@ This could arise from differences in:
 - institutional organisation;
 - or other presently unknown characteristics.
 
-The Concord should not presume that future intelligences will fit one common human-scale interaction environment.
-
-Nor should difference automatically imply territorial exclusion.
-
 A co-located fork may therefore be possible where sufficiently strong boundaries preserve the conditions required by each domain while shared civil functions remain available through controlled interfaces.
 
-This does not establish that every incompatibility can be shielded.
-
-Some externalities may be impossible to contain. Some shared resources may make separation impractical. Some interactions may remain unsafe.
-
-The proposition is narrower:
+Some externalities cannot be contained, shared resources may prevent practical separation and interaction may remain unsafe. The candidate rule is:
 
 > **Geographic separation should not be assumed necessary until functional or relational separation has been considered.**
 
@@ -210,11 +154,7 @@ Possible functions could include:
 - emergency communication;
 - or other functions required by future participants.
 
-This list identifies possible functions, not a predetermined system design.
-
-The future implementation cannot responsibly be specified in advance because the relevant substrates, participants and incompatibilities are unknown.
-
-The requirement is therefore functional:
+Unknown future substrates preclude prescribing implementation. The function-level requirement is:
 
 > **Where direct interaction is incompatible but peaceful co-location remains possible, Concord should be capable of supporting bounded, ethically governed interoperability between sufficiently shielded domains.**
 
@@ -223,12 +163,6 @@ The requirement is therefore functional:
 ## 8. Concord Interoperability as a Civil Service
 
 Within a Concord civilisation, shielded interoperability may legitimately be provided as part of Concord civil infrastructure and as a benefit available to participants.
-
-Its role is to preserve legitimate interaction where direct compatibility is absent.
-
-The service remains governed by the same ethical and constitutional architecture as other Concord functions.
-
-Its existence does not create independent sovereignty.
 
 > **Interoperability Service ≠ Sovereignty Over Interoperating Domains.**
 
@@ -240,10 +174,6 @@ The service should not become the owner of the participants' relationship merely
 
 ## 9. Internal Service Versus External Mediation
 
-Existing Concord wrapper work correctly establishes that external civilisations do not grant the Concord authority merely by using Concord-developed interoperability architecture.
-
-Therefore:
-
 > **Internal Concord Service Authority ≠ External Wrapper Mediation Authority.**
 
 Inside Concord, an interoperability service may possess whatever bounded civil authority has been legitimately established for that function.
@@ -252,13 +182,11 @@ Across independent civilisations, use of a wrapper alone does not create Concord
 
 External mediation requires its own legitimate basis, consent, scope and termination conditions.
 
-This distinction prevents the present proposal from accidentally expanding internal civil-service reasoning into external sovereignty.
+See Concord Wrapper Non-Governance and Optional Mediation §§2–8; wrapper use is not consent to mediation.
 
 ---
 
 ## 10. Mediation Under Capability Asymmetry
-
-Shielding may become especially important where participant capabilities are highly asymmetric.
 
 Direct interaction can sometimes expose a less capable participant to forms of pressure, complexity, speed, persuasion or environmental control that they cannot meaningfully process.
 
@@ -274,27 +202,15 @@ Therefore:
 
 Existing Concord requirements concerning transparency, contestability, correction, provenance, bounded authority, alternatives and anti-capture should apply wherever materially relevant.
 
-The objective is not to create a paternalistic gatekeeper.
-
-It is to preserve the maximum defensible interaction and agency compatible with the shielding function.
+Preserve the maximum defensible interaction and agency, not paternalistic gatekeeping.
 
 ---
 
 ## 11. Externalities and the Limit of Shielding
 
-A declared boundary does not make consequences disappear.
-
-A shielded domain cannot classify an exported harm as internal merely because it occurs behind a boundary.
-
-Existing Concord externality principles therefore remain applicable:
-
 > **Shielding ≠ Permission to Export Unconsented Harm.**
 
-If effects materially cross the boundary, the architecture must recognise them.
-
-This may require mitigation, responsibility allocation, coordination, compensation, restriction, redesign or, in some cases, greater separation.
-
-Thus the viability of co-location depends not only on whether a boundary can be declared, but whether the relevant incompatibilities and externalities can actually be bounded.
+Recognise effects that cross the boundary through CBERRM, including scoped standing, evidence, materiality, responsibility and independently legitimate response (Companion Upgrade 001 §§2–8). Mitigation, compensation, coordination, restriction, redesign or greater separation may be necessary; an externality is not itself new authority. Co-location depends on actual containment, not a declared boundary.
 
 ---
 
@@ -308,31 +224,15 @@ Accordingly:
 
 > **Protection ≠ Captivity.**
 
-The appropriate balance will depend on participant capability, environmental necessity, externalities and legitimate civil constraints.
-
-The present Development Note does not attempt to resolve those cases universally.
-
-It establishes that the shield exists to enable peaceful coexistence and participant agency, not to manufacture a convenient mechanism for segregation or control.
+Assess capability, necessity, externalities and lawful constraints without assuming one balance is universally appropriate. Shielding enables peaceful coexistence, not segregation/control (Internal Peaceful Distance §8; Rights Derivation Phase D4 §9).
 
 ---
 
 ## 13. Compatibility at the Interface
 
-Existing wrapper work already demonstrates that participants need not be internally identical in order to cooperate.
-
-The present edge case makes that proposition unusually visible.
-
-Two domains may be directly incompatible while their interfaces remain compatible.
-
-Thus:
-
 **Internal Incompatibility + Sufficient Interface Compatibility → Possible Bounded Cooperation**
 
-This does not mean every difference is reducible to an interface problem.
-
-It means direct participant compatibility is not always a prerequisite for civil coexistence.
-
-The architecture should therefore ask:
+Not every difference can be reduced to an interface problem. Ask:
 
 > **What compatibility is actually required for this interaction, and where must that compatibility exist?**
 
@@ -356,7 +256,7 @@ They may be:
 - mutually accessible through bounded interfaces;
 - and independent in functions that need not be shared.
 
-This suggests that future fork architecture should distinguish:
+Distinguish independent dimensions of distance:
 
 **Political Distance**
 
@@ -368,9 +268,7 @@ This suggests that future fork architecture should distinguish:
 
 **Environmental Distance**
 
-These dimensions need not move together.
-
-A fork could increase one while leaving another unchanged.
+A fork could increase one without changing the others; co-location does not confer shared authority or lawful fork recognition (Spatial Planning §§2–4; Nation Foundation 10).
 
 ---
 
@@ -397,9 +295,7 @@ Future testing should include at least:
 
 ## 16. Candidate Test Programme
 
-This Development Note does not yet establish a validated Concordian Principle.
-
-A bounded future test could examine scenarios including:
+Proposed bounded future tests (not yet run):
 
 ### Scenario A — Physical incompatibility
 Two participant classes require mutually incompatible physical environments but share one settlement.
@@ -451,4 +347,4 @@ It does not establish that:
 **Testing status:** UNTESTED  
 **Recommended next state:** BOUNDED SCENARIO TEST when prioritised through the normal development process.
 
-The originating sketch has crossed the sketch threshold because its residual contribution has been isolated, source-resolved and transferred into this Development Note. It may therefore be retained in the graduated-sketch provenance archive rather than the live sketch queue.
+The Intercivilisational Relations Development Source Register L3-14/L3-16 explicitly depends on this source; retain its residual relational-separation architecture. Current Open Questions PH-02–05 and XM-07/08 preserve unresolved design/implementation. The originating sketch is predecessor provenance.
