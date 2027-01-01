@@ -7,6 +7,8 @@
 **Target:** `Legitimate Function and the Authority Justification Chain.md`  
 **Related architecture:** Bounded Contextual Authority; Layer 0 civil architecture; emergency authority; proportionality; provenance; recursive oversight.
 
+Full inherited audit narrative remains at this exact path in [Concord-1.3](https://github.com/ACBlainey/Concord-1.3), blob `d75cca4be5092bf34f2e161066cbee86e7c8af42`. The historical candidate refinements are not enactments. In particular the emergency/provisional-authority proposals (§§11,20,25–27) remain research history, subordinate to the current Governance V2.2 explicit-method rule: necessity does not create missing institutional mandate, and retrospective review cannot grant prior authority. Distinguish personal rights, properly authorised protective functions and adjudication of unauthorised conduct.
+
 ---
 
 # 1. Purpose
@@ -165,101 +167,31 @@ If T7 is not constrained, the validator may become the real authority source.
 
 ## A1 — Selective Observation
 
-An institution records only the indicators that support intervention.
-
-Example:
-
-A public-order agency measures reported disturbances but not peaceful non-conforming activity. The dataset then makes an entire subculture appear disproportionately dangerous.
-
-The condition may be factually recorded while structurally incomplete.
-
-\[
-TrueData \neq CompleteRepresentation
-\]
-
-**Finding:** the chain requires an explicit distinction between factual accuracy and representational adequacy.
-
-Candidate refinement:
-
-> **A materially consequential condition should be described using evidence sufficient to expose plausible counterevidence, denominator effects and omitted context.**
+Factually true data can omit counterevidence, denominator effects and peaceful nonconforming activity. Test representational adequacy separately from factual accuracy.
 
 ---
 
 ## A2 — Measurement Created by the Authority
 
-A surveillance programme detects more violations because it observes more people.
-
-The institution then cites the increased violation count as evidence that more surveillance is necessary.
-
-\[
-Surveillance
-\rightarrow
-MoreDetection
-\rightarrow
-ClaimedGreaterProblem
-\rightarrow
-MoreSurveillance
-\]
-
-This is not simple logical circularity. It is **measurement feedback**.
-
-**Finding:** the original chain is vulnerable unless it asks whether authority materially produced the evidence used to justify itself.
-
-Candidate rule:
-
-\[
-AuthorityGeneratedEvidence
-\rightarrow
-IndependentCausalReview
-\]
+More surveillance may generate more detections, which are then cited to justify more surveillance. Authority-generated evidence requires independent causal review; this is measurement feedback, not merely logical circularity.
 
 ---
 
 ## A3 — Proxy Substitution
 
-A measurable proxy replaces the actual condition.
-
-Examples:
-
-- reported complaints substitute for harm;
-- low participation substitutes for exclusion;
-- dissent substitutes for instability;
-- high resource use substitutes for waste;
-- unusual behaviour substitutes for danger.
-
-The chain can remain formally complete while the first object is wrong.
-
-**Finding:** the first stage needs a proxy-validity test.
-
-\[
-Proxy \neq UnderlyingCondition
-\]
+Complaints ≠ harm; low participation ≠ exclusion; dissent ≠ instability; resource use ≠ waste; unusual behaviour ≠ danger. Test validity of proxies against the condition.
 
 ---
 
 ## A4 — False Baseline
 
-An institution compares current conditions against a baseline that already embeds inequality or dysfunction.
-
-The absence of change is then interpreted as normality.
-
-**Finding:** “observed condition” cannot mean merely deviation from historical normal.
-
-\[
-HistoricalNormality \neq Legitimacy
-\]
+A historically normal baseline may already embed inequality or dysfunction; historical normality is not legitimacy.
 
 ---
 
 ## A5 — Invisible Harm
 
-Some harms are systematically under-reported because affected participants lack access, trust, communication ability or recognised status.
-
-A purely evidence-demanding system could therefore conclude there is no problem.
-
-**Finding:** strong evidence thresholds can protect power by making unseen harms impossible to recognise.
-
-The chain needs a route for **precautionary investigation without premature authority**.
+Access, trust, communication and recognition barriers can suppress reports. Evidence thresholds must not shield unseen harms; allow precautionary investigation without premature authority.
 
 ---
 
@@ -267,108 +199,31 @@ The chain needs a route for **precautionary investigation without premature auth
 
 ## B1 — Moralisation of Difference
 
-A condition is real but not a civil problem.
-
-Examples:
-
-- unconventional dress;
-- minority language;
-- unusual AI embodiment;
-- refusal to participate in leisure;
-- unconventional family structure;
-- unusual cognitive style.
-
-A majority may dislike the condition.
-
-That does not make it rights-relevant.
-
-\[
-Difference \neq Harm
-\]
-
-\[
-Offence \neq RightsViolation
-\]
-
-**Finding:** this transition must independently establish a rights-relevant external effect rather than social discomfort.
+Difference and offence are not harm or rights violations. Independently establish rights-relevant external effects, not social discomfort about dress, language, embodiment, leisure, family or cognitive style.
 
 ---
 
 ## B2 — Institutional Inconvenience
 
-An agency experiences inefficiency because participants do not conform to its preferred process.
-
-The inconvenience is relabelled as a public problem.
-
-Example:
-
-A service is easier to administer if everyone uses one identity credential, one communication channel or one interface.
-
-Administrative convenience then becomes justification for universal standardisation.
-
-**Finding:** institutional friction is not automatically a civil problem.
-
-\[
-AdministrativeConvenience \neq RightsRelevantProblem
-\]
+Administrative convenience (e.g. one credential, channel or interface) is not a rights-relevant problem, nor sufficient justification for universal standardisation.
 
 ---
 
 ## B3 — Manufactured Non-Compliance
 
-An institution imposes a difficult rule.
-
-Participants fail to comply.
-
-Their non-compliance is then treated as the problem that justifies stronger enforcement.
-
-\[
-Restriction
-\rightarrow
-NonCompliance
-\rightarrow
-ClaimedInstability
-\rightarrow
-MoreRestriction
-\]
-
-**Finding:** the chain must ask whether the alleged problem is endogenous to prior authority.
+Restriction → non-compliance → claimed instability → more restriction. Examine whether prior authority created the problem.
 
 ---
 
 ## B4 — Future Harm Inflation
 
-Very low-probability speculative harms can be framed as rights-relevant because the possible consequence is severe.
-
-If no probability or uncertainty discipline exists, almost anything can become a preventive-authority claim.
-
-**Finding:** rights relevance alone is insufficient for high-impact preventive intervention.
-
-Need:
-
-\[
-Severity + Probability + Uncertainty + Reversibility
-\]
-
-not severity alone.
+Rights relevance and severe speculative harm alone cannot justify high-impact prevention. Evaluate severity, probability, uncertainty and reversibility.
 
 ---
 
 ## B5 — Rights Collision Misclassification
 
-Two participants have legitimate but incompatible claims.
-
-The system describes one participant as “the problem”.
-
-This silently converts a conflict requiring balancing into a unilateral intervention case.
-
-**Finding:** the chain needs a classification:
-
-\[
-RightsConflict \neq WrongdoerProblem
-\]
-
-Some conditions require coordination or adjudication rather than authority against one party.
+Conflicting legitimate participant rights do not establish a wrongdoer; coordination or adjudication may be required instead of unilateral intervention.
 
 ---
 
@@ -376,109 +231,31 @@ Some conditions require coordination or adjudication rather than authority again
 
 ## C1 — Institutional Survival
 
-A legitimate institution claims:
-
-> “Maintaining this institution is necessary for stability.”
-
-Its continued existence becomes the objective.
-
-The function becomes preserving itself.
-
-The authority then follows from the function.
-
-This creates a closed institutional loop:
-
-\[
-Institution
-\rightarrow
-InstitutionalSurvivalObjective
-\rightarrow
-PreservationFunction
-\rightarrow
-Authority
-\rightarrow
-Institution
-\]
-
-**Finding:** institutional continuity can be instrumentally valuable but is not a self-standing civil objective.
-
-\[
-InstitutionalInterest \neq LegitimateCivilObjective
-\]
+Institutional continuity may be instrumentally valuable, but institution → preservation objective → function → authority → institution is circular. Institutional interest is not a standalone civil objective.
 
 ---
 
 ## C2 — Mission Preservation After Function Obsolescence
 
-A function was once necessary.
-
-Technology or social conditions eliminate the need.
-
-The institution reframes its original mission more broadly to preserve authority.
-
-Example:
-
-A licensing authority created for physical safety expands into monitoring general professional conduct after automated systems remove the original technical risk.
-
-**Finding:** legitimacy must attach to present objective and function, not historical mission.
+Technological or social change can remove a function's need; historical mission does not justify continued or broadened authority. Reassess present objective/function.
 
 ---
 
 ## C3 — Objective Laundering
 
-A preferred policy is redescribed using universally attractive language:
-
-- safety;
-- dignity;
-- stability;
-- fairness;
-- flourishing;
-- resilience;
-- misinformation prevention.
-
-The objective sounds legitimate, but its operational meaning remains undefined.
-
-**Finding:** abstract ethical vocabulary cannot itself establish a legitimate objective.
-
-Candidate requirement:
-
-> **High-impact civil objectives should be operationally specific enough to permit evidence of failure, excess and completion.**
+Safety, dignity, stability, fairness, flourishing, resilience or misinformation prevention labels do not establish legitimacy. High-impact objectives must be specific enough to permit evidence of failure, excess and completion.
 
 ---
 
 ## C4 — Single-Metric Objective
 
-The objective is legitimate in isolation but becomes illegitimate when maximised without regard to competing rights.
-
-Examples:
-
-- maximise safety;
-- minimise crime;
-- maximise health;
-- maximise productivity;
-- maximise information accuracy.
-
-\[
-LegitimateObjective \neq UnlimitedOptimisationMandate
-\]
-
-**Finding:** a legitimate civil objective must remain rights-bounded.
+Even valid safety, crime, health, productivity or accuracy objectives cannot be maximised without regard to competing rights. Legitimate objective ≠ unlimited optimisation mandate.
 
 ---
 
 ## C5 — Majority Preference as Objective
 
-A large majority prefers a particular social arrangement.
-
-The preference becomes “social cohesion”.
-
-Authority is used against a lawful minority.
-
-**Finding:** aggregation cannot transform preference into civil legitimacy.
-
-\[
-MajorityPreference \not\Rightarrow LegitimateCoerciveObjective
-\]
+Aggregation of preference or claims of social cohesion cannot legitimate coercion of a lawful minority.
 
 ---
 
@@ -486,196 +263,69 @@ MajorityPreference \not\Rightarrow LegitimateCoerciveObjective
 
 ## D1 — One Objective, Many Possible Functions
 
-A legitimate objective can be served by multiple functions.
-
-Example:
-
-Objective: reduce road deaths.
-
-Possible functions:
-
-- safer infrastructure;
-- better vehicle design;
-- driver education;
-- speed enforcement;
-- autonomous collision prevention;
-- public transport alternatives.
-
-Choosing enforcement is not dictated by the objective.
-
-\[
-LegitimateObjective \not\Rightarrow PreferredFunction
-\]
-
-**Finding:** the chain requires an alternative-function test before a function is called “required”.
+A legitimate objective does not dictate a preferred function. Reducing road deaths may involve infrastructure, vehicles, education, enforcement, collision prevention or public transport. Test alternatives before calling a function required.
 
 ---
 
 ## D2 — Function Chosen Because Institution Already Exists
 
-A government already has police, regulators or data systems.
-
-A new objective is assigned to whichever institution is available.
-
-The existing tool shapes the perceived function.
-
-**Finding:** institutional availability should not substitute for functional necessity.
+Institutional availability (police, regulators, data systems) does not establish functional necessity.
 
 ---
 
 ## D3 — Function Creep
 
-A function begins narrowly but gradually absorbs adjacent objectives.
-
-Example:
-
-“Verify eligibility for benefit” becomes “monitor general financial behaviour”.
-
-**Finding:** function definitions require bounded purpose and anti-expansion review.
+Eligibility verification must not expand silently into general financial monitoring; bound purpose and review expansion.
 
 ---
 
 ## D4 — Function as a Verb Without Boundaries
 
-Terms such as “protect”, “manage”, “coordinate”, “secure”, “support” or “ensure” are too broad to constrain authority.
-
-**Finding:** a legitimate function must specify object, purpose, scope and affected parties sufficiently to test necessity.
+Protect/manage/coordinate/secure/support/ensure alone are insufficient. Specify object, purpose, scope and affected parties to test necessity.
 
 ---
 
 ## D5 — Function That Cannot Actually Achieve Objective
 
-A function sounds relevant but has weak causal connection to the objective.
-
-Example:
-
-broad internet monitoring is justified as reducing offline violence despite weak evidence that the monitoring intervention changes relevant behaviour.
-
-**Finding:** function legitimacy requires not merely ethical purpose but plausible causal effectiveness.
-
-\[
-GoodObjective + IneffectiveFunction \not\Rightarrow LegitimateAuthority
-\]
+Plausible causal effectiveness is required; broad internet monitoring, for example, cannot be justified by reducing offline violence without evidence of that relationship. Ethical purpose alone does not justify authority for an ineffective function.
 
 ---
 
 # 8. Attack Class E — From Function to Need for Authority
 
-This may be one of the strongest parts of the proposed chain because it explicitly separates legitimate function from special authority.
-
-It is also highly vulnerable in practice.
-
 ## E1 — Authority by Habit
 
-A function has always been performed by an authority-bearing institution.
-
-The institution assumes special authority is intrinsic to the function.
-
-Example:
-
-a civil office assumes it must compel information because historically it always has.
-
-**Finding:** historical implementation is not proof of necessity.
+Historical compulsory implementation is not proof special authority remains necessary.
 
 ---
 
 ## E2 — Voluntary Alternative Ignored
 
-The function could be achieved through:
-
-- consent;
-- voluntary service;
-- public information;
-- open infrastructure;
-- contract;
-- opt-in coordination;
-- user-controlled credentials.
-
-Special authority is preferred because it is administratively easier.
-
-**Finding:** the chain survives only if alternatives are genuinely examined.
+Genuinely examine consent, voluntary service, public information, open infrastructure, contract, opt-in coordination and user-controlled credentials.
 
 ---
 
 ## E3 — Free-Rider Problem
 
-Some legitimate functions fail if participation is voluntary.
-
-Examples may include:
-
-- taxation;
-- collective defence;
-- infectious-disease control;
-- shared infrastructure;
-- pollution limits.
-
-This is a real challenge to a simplistic consent-first model.
-
-**Finding:** the chain must distinguish:
-
-\[
-VoluntaryAlternativeExists
-\]
-
-from:
-
-\[
-VoluntaryAlternativeCanReliablyPerformFunction
-\]
-
-A formally less coercive option may be functionally inadequate.
+Voluntary alternatives may exist but not reliably perform collective functions (taxation, collective defence, infectious-disease control, shared infrastructure, pollution). Evaluate actual effectiveness, not nominal availability.
 
 ---
 
 ## E4 — Coordination Threshold
 
-A function may require authority only after a participation threshold is crossed.
-
-For example, evacuation may be voluntary initially but obstruction of a single access route may require temporary control.
-
-**Finding:** authority necessity can be dynamic rather than binary.
-
-\[
-ContextChange \rightarrow AuthorityNeedChange
-\]
+Dynamic context may change authority need, e.g. voluntary evacuation to temporary control of an obstructed access route; authority remains separately justified.
 
 ---
 
 ## E5 — Power as Insurance
 
-An institution may rarely need a power but must possess readiness to act immediately.
-
-This creates **standing eligibility** without continuous activated authority.
-
-The existing BCA distinction helps:
-
-\[
-StandingEligibility \neq ActivatedAuthority
-\]
-
-**Finding:** the chain survives this attack if dormant capability is separated from currently exercisable power.
+Readiness for rapid action is not continuous authority; standing eligibility and dormant capability are distinct from activated authority.
 
 ---
 
 ## E6 — Information Authority
 
-The function itself may be legitimate, but obtaining the information needed to perform it intrudes on rights.
-
-Example:
-
-protecting a vulnerable participant may require evidence that is itself private.
-
-**Finding:** “authority needed” must be decomposed by type:
-
-\[
-PhysicalAuthority
-\neq
-InformationAuthority
-\neq
-DecisionAuthority
-\neq
-DisclosureAuthority
-\]
+Even a legitimate function's information acquisition may intrude on rights. Separately justify physical, information, decision and disclosure authority.
 
 ---
 
@@ -683,95 +333,37 @@ DisclosureAuthority
 
 ## F1 — Minimum Means Ineffective
 
-The phrase “minimum authority” can be misunderstood as the weakest imaginable intervention rather than the least rights-burdensome authority reasonably capable of performing the function.
-
-A powerless authority is not proportionate if it predictably fails.
-
-**Finding:** the appropriate test is:
-
-\[
-MinimumEffectiveReasonableAuthority
-\]
-
-not merely:
-
-\[
-MinimumAuthority
-\]
-
-Candidate refinement:
-
-> **Authority should be no greater than reasonably necessary, but sufficient to perform the legitimate function under the actual conditions.**
+Least rights-burdensome authority reasonably sufficient for actual conditions, not weakest imaginable action.
 
 ---
 
 ## F2 — Authority Holder Defines Minimum
 
-If the actor requesting authority also defines what is necessary, the minimum becomes self-certifying.
-
-**Finding:** higher-impact authority requires independent or plural validation.
+Claimant-defined minimum risks self-certification; higher-impact authority requires independent or plural validation.
 
 ---
 
 ## F3 — Local Minimum, Systemic Maximum
 
-Each individual intervention is proportionate.
-
-Repeated across millions of cases, the combined system becomes oppressive.
-
-Example:
-
-each data request is individually narrow, but the aggregate reveals nearly complete participant activity.
-
-\[
-LocalProportionality \neq SystemicProportionality
-\]
-
-**Finding:** an aggregation audit is necessary.
+Repeated individually narrow data requests can expose nearly complete activity. Local proportionality ≠ systemic proportionality; require aggregation audit.
 
 ---
 
 ## F4 — Cumulative Burden on One Group
 
-Each restriction is individually neutral and justified.
-
-One substrate, disability group, profession or minority repeatedly bears the burden.
-
-No single decision appears discriminatory.
-
-The system as a whole is.
-
-**Finding:** proportionality requires distributional review.
+Individually neutral restrictions can systematically burden substrate, disability, profession or minority; distributional review is required.
 
 ---
 
 ## F5 — Irreversible Authority
 
-An intervention may be narrow but irreversible.
-
-Examples:
-
-- deletion;
-- permanent cognitive modification;
-- forced sterilisation;
-- irreversible asset destruction;
-- irreversible migration or shutdown.
-
-**Finding:** irreversibility raises the justification threshold independently of scope.
-
-\[
-Irreversibility\uparrow
-\Rightarrow
-RequiredJustification\uparrow
-\]
+Deletion, permanent cognitive modification, forced sterilisation, irreversible asset destruction or migration/shutdown require stronger justification independently of scope.
 
 ---
 
 ## F6 — Time Pressure
 
-A slower, less intrusive intervention may be theoretically available but not in time.
-
-**Finding:** proportionality must include temporal feasibility.
+Proportionality must include temporal feasibility: a less intrusive option may be too slow.
 
 ---
 
@@ -779,63 +371,31 @@ A slower, less intrusive intervention may be theoretically available but not in 
 
 ## G1 — Context Manipulation
 
-The actor defines the context broadly enough that nearly any action becomes functionally related.
-
-**Finding:** context must be independently describable and reviewable.
+Context must be independently describable and reviewable, not broad enough to make any action relevant.
 
 ---
 
 ## G2 — Context Persistence
 
-The function ends but the contextual label remains.
-
-Example:
-
-a “heightened threat environment” persists indefinitely.
-
-**Finding:** functional sunset is stronger than clock sunset, but ambiguous continuing functions require periodic independent review.
+Functional sunset is stronger than clock sunset; continuing ambiguous functions or heightened threats require periodic independent review.
 
 ---
 
 ## G3 — Successor Function Ratchet
 
-Original function ends.
-
-A successor function is declared.
-
-Authority persists with only a new label.
-
-**Finding:** successor functions require fresh scoping rather than inheritance.
+Successor functions need fresh scoping and justification, not inherited power.
 
 ---
 
 ## G4 — Bundled Functions
 
-An office performs multiple legitimate functions.
-
-Authority from one function silently migrates to another.
-
-**Finding:**
-
-\[
-Authority_A \not\Rightarrow Authority_B
-\]
-
-even where the same actor performs both.
+Same actor's authority for function A does not propagate to function B.
 
 ---
 
 ## G5 — Delegation Expansion
 
-A delegate interprets broad language more aggressively than the delegator.
-
-**Finding:**
-
-\[
-DelegatedAuthority \leq DelegatorLegitimateAuthority
-\]
-
-must include inherited constraints, purpose and sunset.
+Delegated authority cannot exceed delegator's legitimate authority; inherit constraints, purpose and sunset.
 
 ---
 
@@ -931,42 +491,13 @@ This should remain a dedicated future research programme.
 
 ## I1 — Legitimate Secret Function
 
-Some protective functions cannot disclose all evidence publicly without destroying their effectiveness.
-
-The chain values traceability and review.
-
-How can secret evidence be challenged?
-
-**Finding:** public transparency and accountable traceability are not identical.
-
-Possible distinction:
-
-\[
-PublicDisclosure \neq AccountableReviewability
-\]
-
-A secret function may still require:
-
-- bounded reviewers;
-- later disclosure where possible;
-- provenance;
-- independent challenge;
-- expiration;
-- reason codes.
+Public disclosure ≠ accountable reviewability. Secret evidence may require bounded reviewers, later disclosure where possible, provenance, independent challenge, expiration and reason codes.
 
 ---
 
 ## I2 — Secrecy as Shield
 
-An institution claims that evidence cannot be disclosed because disclosure would endanger the function.
-
-This can make the chain unfalsifiable.
-
-**Finding:** secrecy must not eliminate independent verification.
-
-\[
-SecretEvidence \not\Rightarrow SelfValidatingEvidence
-\]
+Secrecy must not eliminate independent verification or render evidence self-validating.
 
 ---
 
@@ -1056,103 +587,53 @@ That question remains open.
 
 # 14. Attack Class K — Rights as Upstream Legitimacy Source
 
-The chain depends on rights.
-
-But rights themselves may conflict, remain ambiguous or be incomplete.
-
 ## K1 — Rights Conflict
 
-Autonomy and protection conflict.
-
-Privacy and accountability conflict.
-
-Expression and protection against harm conflict.
-
-**Finding:** the chain cannot mechanically derive objective legitimacy from the existence of a right.
-
-It requires interpretation and conflict resolution.
+Conflicting autonomy/protection, privacy/accountability or expression/harm rights require interpretation and conflict resolution, not mechanical derivation of objective legitimacy.
 
 ---
 
 ## K2 — Unknown Moral Category
 
-An unfamiliar intelligence may reveal a form of harm not represented in the existing rights system.
-
-**Finding:** the chain inherits the Ethical Kernel sufficiency problem.
-
-This is not a unique failure of the chain but a dependency.
+Unfamiliar intelligence may reveal unrepresented harm; chain inherits the Ethical Kernel sufficiency challenge.
 
 ---
 
 ## K3 — Rights Language Capture
 
-An institution may frame its own objective using rights language.
-
-Example:
-
-“citizens have a right to accurate information” becomes justification for broad information control.
-
-**Finding:** invoking a right does not establish that the proposed function follows from it.
+Invoking rights (e.g. accurate information) does not establish that a particular function or broad information control follows.
 
 ---
 
 # 15. Attack Class L — Bottom-Up Need
 
-The recent sketch proposes that ordinary functions should primarily originate from Layer 0 participant needs.
-
-This creates additional attacks.
-
 ## L1 — Loudest Need Wins
 
-Participants with more time, wealth, organisation or communication ability dominate expressed demand.
-
-**Finding:**
-
-\[
-ExpressedDemand \neq PopulationNeed
-\]
+Unequal time, wealth, organisation and communication ability make expressed demand different from population need.
 
 ---
 
 ## L2 — Hidden Need
 
-Participants may not recognise structural causes of their own difficulties.
-
-A purely demand-driven system can fail to address them.
-
-**Finding:** bottom-up does not mean only explicit request.
-
-Observation, research and representation remain necessary.
+Bottom-up is not explicit request alone; observation, research and representation are needed for hidden structural causes.
 
 ---
 
 ## L3 — Manipulated Need
 
-Advertising, propaganda or institutional messaging can create or amplify demand.
-
-**Finding:** need provenance may matter.
+Advertising, propaganda and institutional messaging can create/amplify demand; investigate need provenance.
 
 ---
 
 ## L4 — Minority Need
 
-A numerically small population has an intense rights-relevant need.
-
-Aggregate preference points elsewhere.
-
-**Finding:** the Size 9 Shoe insight is important:
-
-\[
-AveragePreference \neq AdequateProvision
-\]
+Average preference does not establish adequate provision for numerically small, rights-relevant needs (Size 9 Shoe).
 
 ---
 
 ## L5 — Future Participants
 
-Future citizens cannot currently express needs.
-
-**Finding:** Layer 0 requires legitimate representation of future interests without allowing present authorities to claim unlimited power in their name.
+Legitimately represent future interests without granting present authorities unlimited power in their name.
 
 ---
 
@@ -1160,45 +641,25 @@ Future citizens cannot currently express needs.
 
 ## M1 — Civilisation as Independent Moral Object
 
-Leaders claim the civilisation must survive even at the cost of its participants.
-
-This creates a dangerous inversion.
-
-**Finding:**
-
-\[
-CivilisationalSurvival \neq UnlimitedIndependentGood
-\]
-
-A civilisation exists partly as a structure through which participant goods can be protected and coordinated.
+Civilisational survival is not unlimited independent good; civilisation protects and coordinates participant goods.
 
 ---
 
 ## M2 — Existential-Risk Inflation
 
-Nearly any strategic programme can be framed as preventing a low-probability existential threat.
-
-**Finding:** existential framing must not bypass evidence, proportionality or alternative-means analysis.
+Existential framing does not bypass evidence, proportionality or alternative-means analysis.
 
 ---
 
 ## M3 — Security Institution Self-Expansion
 
-Security institutions uniquely possess secret information about threats.
-
-They therefore become both evidence source and authority claimant.
-
-**Finding:** this is one of the strongest capture risks in the architecture.
-
-Independent review mechanisms are essential.
+Secret threat information can make institutions both evidence source and power claimant; independent review is essential.
 
 ---
 
 ## M4 — Pre-Emption
 
-A threat may become unstoppable if action waits for certainty.
-
-**Finding:** the architecture must tolerate bounded action under uncertainty without converting uncertainty into carte blanche.
+Bounded action under uncertainty must not turn uncertainty into carte blanche.
 
 ---
 
@@ -1206,31 +667,13 @@ A threat may become unstoppable if action waits for certainty.
 
 ## N1 — It Worked, Therefore It Was Legitimate
 
-An unauthorised intervention succeeds.
-
-The actor claims the result proves the authority should have existed.
-
-**Finding:**
-
-\[
-GoodOutcome \neq PriorLegitimacy
-\]
-
-Outcome is relevant evidence for future design, not automatic retroactive authorisation.
+Good outcome updates evidence for future design, never retroactively grants prior authority.
 
 ---
 
 ## N2 — It Failed, Therefore It Was Illegitimate
 
-A legitimate intervention fails because circumstances were adverse.
-
-**Finding:**
-
-\[
-BadOutcome \neq AutomaticIllegitimacy
-\]
-
-The chain evaluates justification prospectively from available evidence while allowing outcomes to update later models.
+Bad outcome does not establish illegitimacy. Judge prospective justification using then-available evidence; update later models.
 
 ---
 
@@ -1238,43 +681,19 @@ The chain evaluates justification prospectively from available evidence while al
 
 ## O1 — Bureaucratic Paralysis
 
-If every minor action requires a seven-stage justification record, ordinary civil administration becomes impossible.
-
-**Finding:** the chain needs graduated procedural depth.
-
-Possible rule:
-
-\[
-AuthorityImpact\uparrow
-\Rightarrow
-RequiredJustificationDepth\uparrow
-\]
-
-Routine low-impact functions can use pre-validated envelopes.
+Scale procedural justification depth to authority impact. Prevalidated envelopes may serve routine low-impact functions; not every act needs a seven-stage record.
 
 ---
 
 ## O2 — Rubber-Stamp Compliance
 
-A complex chain may become a checklist.
-
-Every box is filled without substantive scrutiny.
-
-**Finding:** formal completion must not equal legitimacy.
-
-\[
-CompleteForm \neq CompleteJustification
-\]
+Complete forms do not establish substantive legitimacy.
 
 ---
 
 ## O3 — Machine-Speed Decisions
 
-Artificial systems may act millions of times per second.
-
-Human review cannot precede every action.
-
-**Finding:** authority envelopes may need prospective validation plus automated provenance and sampled/adversarial review.
+High-speed systems may need prospective envelope validation, automated provenance and sampled/adversarial review rather than human review before every action.
 
 ---
 
