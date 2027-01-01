@@ -2157,7 +2157,17 @@ Governance should therefore review classification when practical effect changes.
 ## 67.16 Decision classification and consequence topology
 
 
-Classify a proposed decision by state change, severity, reversibility, rights, uncertainty, jurisdiction, urgency and dependencies. Priority affects processing order, not Steward vote weight. Distinguish ordinary, experimental, cross-context, emergency and constitutional-review routes; verify separate competence. **Architecture to be designed — classification interface:** Define thresholds, queue fairness and anti-starvation safeguards.
+Classify a proposed decision by state change, severity, reversibility, rights, uncertainty, jurisdiction, urgency and dependencies. Priority affects processing order, not Steward vote weight. Distinguish ordinary, experimental, cross-context, emergency and constitutional-review routes; verify separate competence.
+
+**Purpose-based work-priority classes:** Ordinary governance work distinguishes three purpose-based priority classes, normally considered in this order:
+
+1. **Problem solution:** proposals primarily addressing an existing identified problem.
+2. **Compound advancement:** proposals that advance capability or benefit while also solving or materially reducing an existing problem.
+3. **Advancement:** proposals primarily delivering additional benefit or capability without addressing an identified existing problem.
+
+This ordering is a starting rule, not an inflexible mathematical ranking. Classify by actual expected effects, including problems reduced and benefits created in other domains, rather than stated purpose alone. Record cross-domain effects; a proposal presented as advancement may qualify as compound advancement. Apply the batch-integrity and non-starvation rules in §78.16.
+
+**Architecture to be designed — classification interface:** Define thresholds, queue fairness and anti-starvation safeguards.
 
 ## 67.17 Evidence classification with existing knowledge-state interfaces
 
