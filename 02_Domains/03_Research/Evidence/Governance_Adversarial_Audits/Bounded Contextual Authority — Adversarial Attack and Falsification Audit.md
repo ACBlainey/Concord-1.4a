@@ -6,6 +6,8 @@
 
 **Status:** REVIEW COPY / ADVERSARIAL AUDIT / NOT CANONICAL
 
+Full inherited audit remains in [Concord-1.3](https://github.com/ACBlainey/Concord-1.3) at this same path, blob `a58acfcd2c043d8ddb73bcbea75ff9322ea7bfe5`. All 100 case assessments below are preserved as historical specification-level findings, not empirical validation or enacted rules. Governance V2.2 (§§1.23–24,69.19,213.16 and the explicit-method rule) governs current authority: context, legitimate need, technical capability, reasonable belief or necessity cannot by themselves create institutional authority. Preauthorised protective envelopes and personal rights are distinct from unauthorised action and retrospective adjudication; implied social permission is not a grant of institutional authority. Earlier provisional emergency and self-activation proposals (including attacks 5, 80, 84) are research candidates, not exceptions to this rule.
+
 ---
 
 ## 1. Purpose
@@ -40,26 +42,7 @@ NoIndependentContinuingJustification
 ContextDerivedPermissionEnds
 \]
 
-The purpose of this audit is not to strengthen the proposal by selecting favourable examples.
-
-It is to identify cases where the architecture:
-
-- becomes circular;
-- creates hidden permanent authority;
-- fails to distinguish legitimate from illegitimate context;
-- permits self-authorisation;
-- cannot resolve conflicting functions;
-- becomes operationally unusable;
-- produces dangerous delays;
-- requires surveillance to function;
-- shifts rather than solves authority problems;
-- collapses into conventional role-based power;
-- makes accountability impossible;
-- creates recursive delegation loopholes;
-- permits emergency ratchets;
-- silently erodes rights;
-- fails under machine-speed or autonomous action;
-- cannot deal with ambiguous function endpoints.
+The audit tests circularity, permanent power, context legitimacy, self-authorisation, function conflict, usability and delay, surveillance, displaced authority, role-based power, accountability, delegation, emergency ratchets, rights erosion, machine-speed/autonomous action and ambiguous termination. It seeks falsification, not favourable examples.
 
 Each test is classified provisionally as:
 
@@ -1793,57 +1776,9 @@ The function exists; the action exceeds scope.
 
 # 48. Aggregate Findings
 
-After 100 adversarial attacks, the candidate architecture has **not collapsed**, but several important limitations are clear.
+The 100 specification-level attacks suggest conditional survival of BCA as an authority operator, not a self-sufficient legal or governance system. Legitimate function precedes bounded permission; persistence requires current legitimate justification, and function-derived permission ends when its justification ends. See the refined principle in §52.
 
-The strongest surviving core is:
-
-\[
-LegitimateFunction
-\rightarrow
-BoundedPermission
-\]
-
-with:
-
-\[
-PermissionPersistence
-\Rightarrow
-CurrentLegitimateJustification
-\]
-
-and:
-
-\[
-FunctionEnds
-+
-NoIndependentContinuingJustification
-\rightarrow
-ContextDerivedPermissionEnds
-\]
-
-However, the audit shows that BCA cannot operate alone.
-
-At minimum it depends upon:
-
-\[
-EthicalKernel
-+
-Rights
-+
-LegitimacyRules
-+
-Proportionality
-+
-Evidence
-+
-ConflictResolution
-+
-Review
-+
-Provenance
-\]
-
-The architecture therefore appears to be a **general authority operator**, not a complete legal or governance system.
+Dependencies: Ethical Kernel, rights, legitimacy rules, proportionality, evidence, conflict resolution, review and provenance. A finding in this historical audit does not pass a later constitutional adoption or validation gate.
 
 ---
 
@@ -1851,95 +1786,31 @@ The architecture therefore appears to be a **general authority operator**, not a
 
 ## 49.1 Function Before Status
 
-This survives strongly.
-
-\[
-Role
-\neq
-UnlimitedAuthority
-\]
-
-The relevant question remains:
-
-> **What legitimate function requires this authority now?**
+Role ≠ unlimited authority. What legitimate function requires this authority now?
 
 ## 49.2 Permission Does Not Propagate
 
-This survives strongly.
-
-\[
-Authority(A)
-\not\Rightarrow
-Authority(B)
-\]
-
-Many attacks confirm its usefulness.
+Authority(A) does not imply Authority(B).
 
 ## 49.3 Functional Sunset
 
-This survives, but in refined form.
-
-The naive form:
-
-\[
-FunctionEnds
-\rightarrow
-AuthorityEnds
-\]
-
-is too simple.
-
-The stronger form is:
-
-\[
-FunctionEnds
-+
-NoIndependentContinuingJustification
-\rightarrow
-ContextDerivedPermissionEnds
-\]
+Permissions derived solely from a function end when that function ends, absent separately established continuing justification.
 
 ## 49.4 Continuing Authority Requires Current Justification
 
-This survives strongly.
-
-\[
-AuthorityPersistence
-\Rightarrow
-CurrentJustification
-\]
-
-The major attack is manipulation of what counts as a current function.
+Continuing justification must be demonstrated; a current-function label can itself be manipulated.
 
 ## 49.5 Standing Eligibility vs Activated Authority
 
-This survives strongly and appears operationally important.
-
-\[
-StandingEligibility
-\neq
-ActivatedAuthority
-\]
+Standing eligibility ≠ activated authority.
 
 ## 49.6 Technical Ability vs Civil Authority
 
-This survives strongly.
-
-\[
-TechnicalCapability
-\neq
-CivilAuthority
-\]
+Technical capability ≠ civil authority.
 
 ## 49.7 Permission Sunset vs Duty Sunset
 
-This survives strongly.
-
-\[
-PermissionSunset
-\neq
-DutySunset
-\]
+Permission sunset ≠ duty sunset.
 
 ---
 
@@ -2140,83 +2011,15 @@ FreshReview
 
 # 53. Does the Principle Survive?
 
-**Preliminary answer: YES, but not in its naive form.**
-
-The principle survives the attack as a **general architectural operator**.
-
-It does **not** survive as a self-sufficient theory of authority.
-
-It requires higher-layer answers concerning:
-
-- legitimate purpose;
-- constitutional rights;
-- evidentiary thresholds;
-- proportionality;
-- conflict resolution;
-- review;
-- delegation;
-- jurisdiction;
-- procedural legitimacy;
-- systemic fairness.
-
-That is not necessarily a weakness.
-
-It clarifies the layer.
-
-BCA appears to answer:
-
-> **Given a legitimate function, how should authority attach to it and terminate?**
-
-It does not by itself answer:
-
-> **Which functions are legitimate?**
-
-or:
-
-> **Which of two conflicting legitimate functions should prevail?**
-
-Those are different questions.
-
-This separation is valuable.
+**Preliminary answer: YES, as a general authority operator, not as a self-sufficient theory of legitimacy.** It answers how authority attaches to a function and terminates, not which functions are legitimate or which of two conflicting functions prevails. Higher-layer dependencies remain: legitimate purpose, constitutional rights, evidentiary thresholds, proportionality, conflict resolution, review, delegation, jurisdiction, procedural legitimacy and systemic fairness.
 
 ---
 
 # 54. Architectural Placement
 
-The audit suggests the following hierarchy:
+Ethical Kernel → rights → legitimate civil functions → bounded contextual authority → operational permissions → conduct → evidence → review.
 
-\[
-EthicalKernel
-\rightarrow
-Rights
-\rightarrow
-LegitimateCivilFunctions
-\rightarrow
-BoundedContextualAuthority
-\rightarrow
-OperationalPermissions
-\rightarrow
-Conduct
-\rightarrow
-Evidence
-\rightarrow
-Review
-\]
-
-This places BCA below foundational rights but above detailed operational rules.
-
-It may therefore operate across:
-
-- civil-space architecture;
-- emergency governance;
-- professional authority;
-- guardianship;
-- legal procedure;
-- administrative systems;
-- data governance;
-- AI permissions;
-- technical infrastructure;
-- delegated institutional authority.
+The proposed operator can inform civil-space architecture, emergency governance, professional authority, guardianship, legal procedure, administrative systems, data governance, AI permissions, technical infrastructure and delegated institutional authority, without replacing foundational rights or the applicable specific rules.
 
 ---
 
@@ -2228,62 +2031,14 @@ It may therefore operate across:
 
 ## Working Conclusion
 
-The attack did not reveal a clear case requiring abandonment of Bounded Contextual Authority.
-
-It did reveal that the strongest defensible form is not:
-
-\[
-Function
-\rightarrow
-Authority
-\]
-
-but:
-
-\[
-LegitimateFunction
-+
-ProportionateNeed
-+
-ValidContext
-\rightarrow
-BoundedAuthority
-\]
-
-and not simply:
-
-\[
-FunctionEnds
-\rightarrow
-AuthorityEnds
-\]
-
-but:
-
-\[
-FunctionEnds
-+
-NoIndependentContinuingJustification
-\rightarrow
-ContextDerivedPermissionEnds
-\]
-
-The principle appears strongest when treated as an **anti-ratchet architecture for permission**, not as a complete source of legitimacy.
-
-Its central question survives:
+The defensible form is the refined principle in §52, not authority arising from function alone. BCA is strongest as an anti-ratchet architecture for permission, not a complete source of legitimacy.
 
 > **What legitimate function requires this power now?**
 
-Its central anti-capture test also survives:
-
 > **If the present function disappeared, would this authority still be justified?**
 
-If the answer is no, the authority should sunset.
+If no, function-derived authority sunsets. If yes, the separately justified continuing function must be identified; authority is not inherited.
 
-If the answer is yes, the continuing authority must identify the independent function that now justifies it.
-
-The most important unresolved attack is therefore no longer whether authority can be bounded by context.
-
-It is:
+The most important unresolved question remains:
 
 > **Who or what legitimately determines that a function exists, continues, expands or conflicts with another function — without allowing that meta-authority itself to become captured?**
