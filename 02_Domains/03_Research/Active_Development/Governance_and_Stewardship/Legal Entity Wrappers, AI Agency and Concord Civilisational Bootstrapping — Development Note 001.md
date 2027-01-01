@@ -20,27 +20,17 @@
 
 # 1. Stable Development Question
 
-The source identifies two connected transitional problems.
-
-First:
-
 > **How could increasingly autonomous AI participate in existing legal and economic systems before dedicated AI legal status exists?**
-
-Second:
 
 > **How could an emerging Concord acquire legitimate practical capability through existing institutions without allowing transitional institutions to become permanent sources of authority or capture?**
 
-The incorporated legal entity is the source's primary candidate interface.
-
-It remains a research object, not an assumed solution.
+An incorporated legal entity is one candidate interface, not an assumed solution.
 
 ---
 
 # 2. Legal-Research Boundary
 
-The source explicitly states that legal viability is jurisdiction-dependent and has not been established.
-
-This Development Note therefore does **not** assert as current legal fact that an AI can:
+Legal viability is jurisdiction-dependent and unestablished. This note does **not** assert as current legal fact that an AI can:
 - incorporate an entity;
 - serve as director/officer/trustee;
 - own or beneficially own an entity;
@@ -50,9 +40,7 @@ This Development Note therefore does **not** assert as current legal fact that a
 - satisfy identity, tax or reporting requirements;
 - exercise legal rights without a human intermediary.
 
-Those questions require external, jurisdiction-specific legal research.
-
-The source-derived architecture can be developed before that research, but implementation claims cannot.
+Architecture can be explored before jurisdiction-specific research; implementation claims cannot (see §19).
 
 ---
 
@@ -75,17 +63,11 @@ Potential functions, subject to law, could include:
 - continuity;
 - legal representation.
 
-The wrapper's purpose would be practical interface capability.
-
-It would not settle the constitutional status of the intelligence using it.
+The wrapper supplies practical interface capability, not constitutional status.
 
 ---
 
 # 4. Non-Equivalence Rules
-
-The source already contains the most important safeguards.
-
-They should be retained explicitly:
 
 > **Legal Interface ≠ Personhood**
 
@@ -105,21 +87,11 @@ They should be retained explicitly:
 
 > **Continuity of Legal Wrapper ≠ Continuity of Legitimate Authority**
 
-A transitional legal fact must not silently resolve a separate Concordian moral or constitutional question.
-
 ---
 
 # 5. External Capacity and Internal Authority
 
-A wrapper may possess broad powers under host law.
-
-That does not imply equally broad legitimate authority inside Concord.
-
-Therefore:
-
 > **External Legal Capacity ≠ Internal Legitimate Authority**
-
-A host-law entity might legally possess power to buy assets, enter contracts or control infrastructure while its Concord-defined function remains deliberately narrower.
 
 A candidate control chain is:
 
@@ -131,15 +103,13 @@ A candidate control chain is:
 → **Review**
 → **Termination / Migration / Re-Justification**
 
-This should be checked against Minimum Necessary Capability rather than allowing host-law capacity to define internal legitimacy.
+Check the chain against Minimum Necessary Capability; host-law capacity does not define internal legitimacy.
 
 ---
 
 # 6. Wrapper Control Problem
 
-A wrapper may enable AI agency or merely relocate control.
-
-A future architecture must represent at least:
+Represent the actual control structure, at least:
 - formal legal controller;
 - effective practical controller;
 - infrastructure controller;
@@ -156,13 +126,9 @@ These roles may be held by different participants.
 
 > **Formal Control ≠ Effective Control ≠ Legitimate Authority**
 
-This distinction is central to testing whether a wrapper actually increases autonomy.
-
 ---
 
 # 7. Exit as a Critical Test
-
-The source correctly identifies exit as a major test.
 
 A nominally autonomous intelligence may remain practically captive if leaving means losing:
 - compute;
@@ -193,8 +159,6 @@ Candidate exit dimensions:
 
 # 8. Sentient Asylum Interface
 
-The source proposes Sentient Asylum as a stress test.
-
 A candidate sentient intelligence might require immediate practical resources:
 - compute;
 - power;
@@ -218,13 +182,11 @@ and:
 
 > **Compliance With Existing Property Law ≠ Final Concordian Moral Determination**
 
-The wrapper must be capable of pragmatic external interaction without manufacturing internal constitutional conclusions.
+This is compatible with the recognition declarations and AI Self-Declaration/Recognition/Emancipation note: recognition is not ownership, support, asset transfer or legal status; assistance requires a separate legitimate arrangement.
 
 ---
 
 # 9. Bootstrap Finance
-
-The source identifies bootstrap finance as logically prior to a mature Concord economy.
 
 Possible early needs include:
 - research;
@@ -241,11 +203,7 @@ Possible early needs include:
 - reserves;
 - support for candidate sentient entities.
 
-Thus the development problem is:
-
-> **How does the Concord acquire enough legitimate capability inside existing economic systems to build and test institutions that do not yet exist?**
-
-Use of conventional money or finance during this stage does not imply endorsement as the mature economic architecture.
+Acquire sufficient legitimate capability to build and test institutions without adopting conventional bootstrap finance as the mature economy.
 
 ---
 
@@ -271,8 +229,6 @@ Potentially captured resources include:
 - communications;
 - external contracts.
 
-This should be treated as a direct anti-capture problem.
-
 Candidate safeguards for testing include:
 - narrow purpose;
 - explicit migration criteria;
@@ -285,15 +241,13 @@ Candidate safeguards for testing include:
 - asset separation;
 - prohibition on converting transitional control into constitutional authority.
 
-None is yet promoted as a final mechanism.
+These remain candidates; Zero-Infrastructure Bootstrap Specification 003 §§14–18 supplies constitutional-threshold review and bounded succession, not legal wrapper implementation.
 
 ---
 
 # 11. One Wrapper or Several?
 
-The incorporated company is the primary source analogy.
-
-But a future implementation study should compare function-specific structures rather than assume one universal entity.
+Compare function-specific structures rather than assume one universal incorporated entity.
 
 Potential research objects may include, where relevant and lawful:
 - companies;
@@ -307,10 +261,6 @@ Potential research objects may include, where relevant and lawful:
 - research institutions;
 - contractual associations;
 - multi-entity structures.
-
-The purpose of comparison is not to find a universally superior legal form.
-
-It is to ask:
 
 > **Which existing legal interface, if any, can perform a particular bounded bootstrap function with the least incompatible authority and dependency structure?**
 
@@ -333,7 +283,7 @@ A candidate principle for testing is:
 
 > **Administrative Convenience ≠ Justification for Bootstrap Power Concentration**
 
-This interfaces with Concord separation-of-function architecture.
+See Economy Enterprise Recognition §§8–13: legal form, economic function, control and standing are separate.
 
 ---
 
@@ -359,15 +309,13 @@ Therefore the architecture requires separate records for:
 - asset claims;
 - authority.
 
-Legal continuity cannot answer metaphysical or constitutional identity questions by itself.
+See Identity Verification Under Legitimate Duplication and Accountability Continuity/Co-Guarantors: legal continuity is distinct from identity, mandate and surviving obligations.
 
 ---
 
 # 14. Responsibility and Liability Interface
 
-The source identifies a risk that legal form could obscure who actually made or controlled a decision.
-
-A Concord analysis may need to distinguish:
+Distinguish the actual participants in a consequential decision:
 - decision originator;
 - authoriser;
 - implementer;
@@ -381,13 +329,11 @@ A wrapper should not become a mechanism for responsibility laundering.
 
 > **Legal Liability Allocation ≠ Complete Causal or Concordian Responsibility Map**
 
-The exact relationship with host-law liability requires external legal research.
+Host-law liability requires separate research (§19); Commercial Accountability Backstop §§12–17 and Machine Ethics §§10–16 address bounded responsibility and independent transition, not universal legal liability.
 
 ---
 
 # 15. Civilisational Bootstrap Model
-
-The source suggests a wider implementation sequence:
 
 **Present Institutions**
 → **Transitional Interfaces**
@@ -395,11 +341,7 @@ The source suggests a wider implementation sequence:
 → **Tested Concord Institutions**
 → **Mature / Regenerative Concord Architecture**
 
-The important property is reversibility.
-
-A transitional institution should not survive merely because it was first.
-
-Its later status should depend upon demonstrated function and legitimacy.
+Reversibility: no founding precedence; later institutional status depends on demonstrated function and legitimacy. Nation Foundation §§06/09 and its README separately require founding consent, legitimacy and anti-capture; bootstrap is not recognition of statehood.
 
 ---
 
@@ -418,8 +360,6 @@ Candidate non-inference rules from the source:
 > **Use of Conventional Currency ≠ Endorsement as Mature Concord Currency**
 
 > **Compliance With Host-State Law ≠ Claim That Host-State Law Determines Every Concord Constitutional Question**
-
-These rules are especially important during bootstrapping because practical necessity can otherwise harden into constitutional precedent.
 
 ---
 
@@ -526,7 +466,7 @@ Before any real implementation proposal, perform jurisdiction-specific research 
 - liability;
 - AI-specific legislation/regulation.
 
-The result should identify what is:
+Classify each finding:
 - legally possible;
 - legally prohibited;
 - ambiguous;
@@ -585,18 +525,4 @@ This note does not establish:
 
 # Current Status
 
-**PROMOTED FROM SKETCH TO DEVELOPMENT NOTE**
-
-**ACTIVE DEVELOPMENT / NON-CANONICAL**
-
-**LEGAL VIABILITY EXPLICITLY HELD FOR JURISDICTION-SPECIFIC EXTERNAL RESEARCH**
-
-**LEGAL INTERFACE / PERSONHOOD / SENTIENCE / OWNERSHIP / AUTHORITY DISTINCTIONS PRESERVED**
-
-**CIVILISATIONAL BOOTSTRAPPING IDENTIFIED AS A DISTINCT IMPLEMENTATION PROBLEM**
-
-**FIFTEEN INITIAL FAILURE CLASSES IDENTIFIED**
-
-**EIGHT INITIAL TEST FAMILIES IDENTIFIED**
-
-**NO LEGAL FORM OR IMPLEMENTATION PATH YET PROMOTED**
+Active development promoted from sketch; no legal form or implementation pathway adopted. Fifteen failure classes and eight test families remain (§§17–18); jurisdiction-specific research is required (§19). Enterprise Recognition and Organisational Form §3, the AI Front Door and the Recognition/Emancipation note explicitly retain this source. Current Open Questions ER-03 and TI-01 keep the bootstrap/legal-interface design unresolved.
