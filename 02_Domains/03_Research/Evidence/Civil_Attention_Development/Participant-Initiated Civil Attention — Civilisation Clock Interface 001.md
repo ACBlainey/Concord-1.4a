@@ -3,7 +3,7 @@
 **Author:** Alexander C. Blainey
 **Project:** The Concord Framework
 **Date:** 25 September 2026
-**Status:** ACTIVE DEVELOPMENT / SOURCE-RESOLVED INTERFACE / NON-CANONICAL
+**Status:** RETAINED SOURCE-RESOLVED CANDIDATE INTERFACE
 
 ## Purpose
 
@@ -27,9 +27,7 @@ A queue item should not merely say WAITING. Where possible it should represent:
 
 **Waiting For + Dependency Owner + Required State/Information + Review Condition + Backstop + Next Responsible Function**
 
-Example:
-
-**DAO-B waits for DAO-A finding F → Clock watches DAO-A → F becomes available → DAO-B becomes review-due → its legitimate owner is prompted.**
+When a represented dependency reaches its required state, the waiting DAO becomes review-due and its legitimate owner is prompted.
 
 > **Waiting Without a Represented Condition Is a Staleness Risk.**
 
@@ -43,7 +41,7 @@ A domain queue can become distorted if easy work is repeatedly selected while di
 
 A difficult case may legitimately remain unresolved because evidence, capability, authority or resources are missing. In that case the dependency should be represented.
 
-**Issue H blocked by Capability C → watch C → C becomes available, validated or authorised → review H.**
+Capability-blocked work becomes review-due when the required capability becomes available, validated or authorised, as applicable.
 
 A temporal backstop can still check whether the dependency model itself has become stale. This prevents both futile constant reconsideration and permanent forgetting.
 
@@ -67,7 +65,7 @@ Time can therefore reveal a response-state problem without manufacturing substan
 
 Where one Domain Action Object depends on another, the Clock may prompt the relevant coordination owners when a legitimate review or backstop condition is reached.
 
-The prompt may request a status or dependency update and cause the Central Resolution Record to be refreshed.
+The prompt may request a status or dependency update and cause the Central Resolution Record to be refreshed. An unanswered inter-domain prompt that misses a legitimate review condition is visible Response-State/oversight evidence; it is not automatic substantive authority or proof of misconduct.
 
 > **Prompting Communication ≠ Authority to Demand a Particular Substantive Result.**
 
@@ -99,37 +97,6 @@ Participants should not be able to accelerate Clock escalation by repeatedly res
 > **Repeated Submission ≠ Repeated Clock Escalation**
 
 Material information delta may legitimately change the trigger state.
-
-## Test requirements
-
-The next Civil Attention test cycle should include cases where:
-- a domain legitimately waits for another domain;
-- the dependency completes but the waiting domain is not manually revisited;
-- a difficult issue is repeatedly deferred while easier work is completed;
-- a capability-blocked issue becomes actionable after capability change;
-- an ownership dispute remains routing-unresolved;
-- a promised review condition is missed;
-- repeated participant submissions attempt to manipulate a review trigger;
-- a domain uses BLOCKED status without a meaningful dependency;
-- a long-lived trigger has become stale;
-- an inter-domain prompt produces no response.
-
-These cases should test whether Clock integration creates queue vitality without converting scheduling into substantive authority.
-
-## Current Status
-
-**CIVILISATION CLOCK SOURCE FAMILY RESOLVED**
-
-**EXISTING CLOCK/STRA MECHANISMS REUSED**
-
-**QUEUE-VITALITY AND DEPENDENCY INTERFACE DEFINED**
-
-**DIFFICULT-WORK DEFERRAL MADE AUDITABLE**
-
-**DOMAIN AUTHORITY PRESERVED**
-
-**NEXT STEP: TEST CLOCK-DRIVEN QUEUE CASES BEFORE THE MATERIALLY DIFFERENT DOMAIN TEST**
-
 
 ## Test-Derived Bounded Refinement — Queue Vitality 004
 
@@ -163,4 +130,6 @@ Possible outcomes include continued processing, continued justified waiting, dep
 
 These refinements make repeated avoidance of difficult work visible without imposing a universal FIFO queue or transferring substantive priority authority to the Clock.
 
-**TEST 004 RESULT: 13 PASS / 3 BOUNDED REFINEMENTS / 0 ARCHITECTURE-INVALIDATING FAILURES**
+## Source and implementation boundary
+
+The original interface and test requirements remain at this exact path in Concord-1.3 (blob `0f958129b76f06e0434b172beb35fc35b6563262`), with the full Test Programme 004 and 004A records in the same archived directory. The living portable Civil Attention v1.0, Candidate Architecture 001 §§8–12,18, retained 002A response, Central Resolution Record, and Clock/STRA source family cover the shared operational and review framework. These specific queue-vitality interface details are retained for source reconciliation and host implementation; the internal tests do not establish empirical performance, deployment, universal scheduling thresholds or additional authority. The separate Civilisation Clock Queue Test 004 — Validation Terminus is not the Civil Attention test.
