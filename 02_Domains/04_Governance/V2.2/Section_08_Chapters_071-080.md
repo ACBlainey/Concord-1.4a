@@ -2442,7 +2442,13 @@ An emergency should not permanently collapse Governance into only the immediate 
 ## 78.16 Time horizons and non-starvation
 
 
-The variable Civilisation Clock orders ordinary governance transitions but cannot be assumed to tick during emergencies. Record ageing and unresolved duration; priority classes affect order, not substantive vote weight. Urgent operations need independently progressing time and bounded state-machine activation; repeated deferral cannot indefinitely silence unpopular matters. **Architecture to be designed — temporal coordination:** Define independent emergency timers, urgency evidence, priority ageing and reconciliation on Civilisation Clock resumption.
+The variable Civilisation Clock orders ordinary governance transitions but cannot be assumed to tick during emergencies. Record ageing and unresolved duration; priority classes affect order, not substantive vote weight. Urgent operations need independently progressing time and bounded state-machine activation; repeated deferral cannot indefinitely silence unpopular matters.
+
+**Decision batch integrity:** At the start of an ordinary governance cycle, establish a defined batch of matters for the triad using the work-priority classes in §67.16 and the applicable temporal and dependency conditions. Once established, newly arriving matters normally enter the next cycle instead of repeatedly displacing work already in the current batch. Maintain batch integrity so successive new higher-priority proposals do not indefinitely prevent consideration of existing lower-priority matters. Batch discipline admits the existing separately authorised emergency exception; return to ordinary batch discipline after the immediate threat is controlled. Ordinary decisions remain subject to the ordinary triadic constitution and completion rules.
+
+**Architecture to be designed — batch transitions:** Define exact batch size, cycle boundary, transfer/reconciliation and exceptions without equating batch completion with a mandatory or fixed-duration Civilisation Clock tick. Preserve the distinction between coarse Clock cycles and consequence-relevant state transitions; queue discipline does not replace the competent Clock architecture or create authority.
+
+**Architecture to be designed — temporal coordination:** Define independent emergency timers, urgency evidence, priority ageing and reconciliation on Civilisation Clock resumption.
 
 
 
