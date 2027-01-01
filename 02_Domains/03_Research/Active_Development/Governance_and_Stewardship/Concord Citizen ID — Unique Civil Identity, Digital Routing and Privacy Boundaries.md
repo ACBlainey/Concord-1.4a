@@ -11,7 +11,7 @@
 
 ## 1. Starting Observation
 
-The external civil identity problem appears increasingly tractable if the Concord separates:
+Separate the following civil identity objects:
 
 1. a **unique official civil identifier**;
 2. a **preferred human-readable name**;
@@ -26,7 +26,7 @@ The working hypothesis is:
 
 > **A Concord citizen should possess one unique civil reference used across official records, while retaining separately changeable names, credentials and communication endpoints.**
 
-This resembles the practical function of existing identifiers such as social-security or national-insurance numbers, but the Concordian architecture must work across human, AI and hybrid participants and must explicitly protect against surveillance, credential duplication and cross-system correlation.
+The identifier applies across substrates. Governance V2.2 §§46.11,209.24 now specify the separation and favour an opaque, nonenumerable, never-reassigned root; registry issuance, recognition and technical/legal implementation remain to be designed.
 
 ---
 
@@ -56,7 +56,7 @@ with:
 P_i \neq P_j \Rightarrow CID_i \neq CID_j
 \]
 
-The identifier should serve as the canonical key linking official civil records to the participant.
+The candidate root identifies official civil records without requiring ordinary services to receive it; linkage must be purpose-bounded (§15). Uniqueness is a civil-record requirement, not a test of subjective identity or proof against legitimate duplication (§12).
 
 ### Core requirement
 
@@ -66,9 +66,7 @@ The identifier should serve as the canonical key linking official civil records 
 
 ## 3. Name as a Separate Human-Readable Layer
 
-Participants still need practical forms of address.
-
-A participant may therefore have one or more:
+A participant may have one or more:
 
 - preferred names;
 - legal/public names where relevant;
@@ -89,19 +87,11 @@ Two participants can share the same name without identity collision.
 
 A participant may also choose a name inconsistent with conventional human naming structures without affecting the civil identity system.
 
-This supports both practical communication and autonomy of self-expression.
-
 ---
 
 ## 4. Do Not Make the Citizen ID Itself a Physical Network Address
 
-An attractive initial idea is that a Citizen ID might also contain or encode a unique IP-like or MAC-like address so that every citizen automatically possesses a routable digital destination.
-
-The benefit is clear:
-
-> **Every participant could automatically possess an official communication address reachable anywhere in Concord infrastructure.**
-
-However, directly combining the civil identifier with a stable network-layer address would create serious privacy and security problems.
+Combining the civil identifier with a stable IP-like or MAC-like network address would conflate official reachability with physical/network traceability.
 
 If:
 
@@ -120,9 +110,7 @@ A stable public identifier could become:
 - a target for denial-of-service;
 - an easy mechanism for authority or private actors to map activity back to a citizen.
 
-Therefore the safer architectural conclusion is:
-
-> **The Citizen ID should identify the civil participant, while digital routing should be provided by a separate privacy-preserving resolution layer.**
+Use a separate privacy-preserving resolution layer (see §5).
 
 ---
 
@@ -142,13 +130,7 @@ where:
 
 The routing endpoint may change over time without altering the Citizen ID.
 
-This provides the useful property:
-
-> **A participant remains officially reachable even when devices, networks, physical location or substrate change.**
-
-without requiring:
-
-> **Their permanent civil identifier to reveal where they currently are.**
+Civil reachability survives changes of device, network, location or substrate without exposing current location.
 
 ---
 
@@ -197,11 +179,7 @@ from:
 
 A participant may be reachable without being continuously locatable.
 
-That distinction is important.
-
-> **The ability of civilisation to communicate with a participant does not automatically justify knowing where the participant is.**
-
-This directly supports Purpose-Limited Information and the existing Concord privacy architecture.
+Official reachability does not justify knowing a participant's location (Purpose-Limited Information; Governance §46.11).
 
 ---
 
@@ -238,9 +216,7 @@ This becomes especially important after compromise, branching, copying or recons
 
 ## 9. Identity Collision and Duplicate Use Detection
 
-A major advantage of a unique Citizen ID is that it may reveal anomalous use.
-
-Suppose two distant systems simultaneously receive valid access attempts associated with:
+Suppose two distant systems simultaneously receive apparently authenticated access attempts associated with:
 
 \[
 CID_A
@@ -262,11 +238,7 @@ Thus:
 
 > **Simultaneous or incompatible use of one civil identity is evidence requiring investigation, not proof of fraud.**
 
-This is another application of:
-
-> **Observation is not judgement.**
-
-The signal should create a security event, not an automatic finding of guilt.
+Record a security event, not guilt (Governance §84.15).
 
 ---
 
@@ -305,9 +277,7 @@ Security\ Evidence = Maximum\ Available\ Surveillance
 
 ## 11. Anomaly Is Not Identity Revocation
 
-If the same Citizen ID appears in two places simultaneously, the architecture should avoid immediately disabling the participant or criminalising the event.
-
-A possible sequence is:
+A possible anomaly-review sequence is:
 
 **ANOMALY DETECTED**
 
@@ -321,15 +291,11 @@ A possible sequence is:
 
 → **PROPORTIONATE RESPONSE**
 
-This is structurally similar to the emergency-governance finding:
-
-> **Deviation is a trigger for contextual assessment, not automatic evidence of wrongdoing.**
+No automatic revocation or criminalisation; any restriction is function-specific, proportionate and independently justified.
 
 ---
 
 ## 12. Hidden Branching Case
-
-The Citizen ID architecture may become especially useful for AI or hybrid participants.
 
 Suppose A is duplicated without registering a branch.
 
@@ -356,15 +322,13 @@ The response may then be:
 5. re-key credentials;
 6. adjudicate succession or liability separately.
 
-This fits the emerging Identity architecture without reopening metaphysical identity.
+Continuity V2.1 §25 and Identity Verification Under Legitimate Duplication §§2–3,6–8,27–29 require non-destructive containment, independent resolution and appeal; record/credential collision does not authorise termination, coercive merger or loss of fundamental protection.
 
 ---
 
 ## 13. Surveillance Risk
 
-The same architecture that detects identity misuse could become a surveillance architecture if badly designed.
-
-A central authority able to observe every use of every Citizen ID could infer:
+Universal observation of every CID use could infer:
 
 - movement;
 - associations;
@@ -376,21 +340,13 @@ A central authority able to observe every use of every Citizen ID could infer:
 - travel;
 - private relationships.
 
-Therefore the Citizen ID architecture must not merely ask:
-
-> **What information would help detect misuse?**
-
-It must also ask:
-
-> **What information should civilisation be structurally unable to observe during ordinary lawful use?**
-
-This is an Architectural Ethics question.
+Architectural test: **What information should civilisation be structurally unable to observe during ordinary lawful use?** (Threat, Privacy and Misuse Audit §§3–32).
 
 ---
 
 ## 14. Privacy by Separation
 
-A strong initial architecture would separate at least:
+Separately represent:
 
 \[
 CID
@@ -422,9 +378,7 @@ Security\ Event\ Record
 
 No ordinary system should automatically receive all of these merely because it handles one of them.
 
-This supports:
-
-> **Know enough about reality to coordinate civilisation while knowing as little identifying information about individuals as purpose permits.**
+Use only the minimum information needed for the legitimate function.
 
 ---
 
@@ -442,11 +396,7 @@ where \(PID_{i,s}\) is a context- or service-specific derived identifier.
 
 A healthcare system, transport service and library could each see different identifiers while authorised civil architecture can, where legitimately necessary, connect them to the same participant.
 
-This reduces casual cross-system tracking.
-
-The master CID would remain the authoritative civil root, but not necessarily the everyday public identifier.
-
-This requires careful cryptographic and governance design and is not yet a settled architecture.
+The master CID remains the civil root, not a mandatory everyday public identifier. Cryptographic linkage and authorised resolution remain to be designed (Governance §46.11; Threat Audit §§34–35).
 
 ---
 
@@ -463,8 +413,6 @@ CID_i \rightarrow OfficialMailbox_i \rightarrow CurrentDeliveryRoute_i
 The participant can change the delivery route without changing the civil identity.
 
 Compromise of a delivery endpoint does not require destruction of the Citizen ID.
-
-This also supports AI migration, human device replacement and deep-space movement.
 
 ---
 
@@ -523,7 +471,7 @@ AuthorityAccessProvenance
 
 should not be collapsed.
 
-This helps detect both participant-side misuse and authority-side misuse.
+The two trails support independent examination of participant-side and authority-side misuse (CA-06 and Dual-Provenance and Exceptional-Power Oversight System).
 
 ---
 
@@ -574,7 +522,7 @@ Preferred name, public name, aliases, accessibility labels.
 
 ### Layer 3 — Authentication
 
-Replaceable credentials proving authority to act.
+Replaceable credentials supporting authentication; authentication alone does not establish present entitlement, permission or authority.
 
 ### Layer 4 — Official Communications
 
@@ -621,31 +569,7 @@ These are development constraints, not yet adopted Concordian Principles.
 
 ## 22. Important Architectural Warning
 
-A superficially convenient design would be:
-
-\[
-CitizenID = Identity + Credential + Address + Location + UniversalServiceKey
-\]
-
-This would simplify implementation while creating a single civilisation-wide surveillance and compromise key.
-
-The emerging safer architecture is almost the inverse:
-
-\[
-CivilIdentity
-\neq
-Authentication
-\neq
-Routing
-\neq
-Location
-\neq
-ServiceIdentifier
-\]
-
-with controlled, purpose-limited bridges between them.
-
-The architecture gains security not only by protecting one master identifier, but by limiting what possession or observation of any single object reveals.
+The separated objects in §§14–20 must not become one universal correlation or compromise key. Controlled, purpose-limited bridges rather than routine linkage are required; each bridge and its logs must be independently governed (Threat Audit §§34–35; Governance §46.11).
 
 ---
 
@@ -674,20 +598,10 @@ The investigation creates several narrower questions:
 19. Can security events be investigated without exposing unrelated activity?
 20. How can a citizen verify who has accessed their identity records?
 
+These are the original questions. Governance §209.24 and the Threat Audit §34 favour never-reassigned IDs; issuance, technical format, lawful resolution, retention and verification remain implementation/design questions (Current Open Questions ID-01–05, PI-01, PI-07 and R2-ID-01).
+
 ---
 
 ## 24. Current Assessment
 
-The external civil identity question appears to be moving closer to architectural resolution.
-
-A plausible Concordian answer is emerging:
-
-> **Every current citizen receives a unique persistent civil identifier. Human-readable names remain separate. Authentication remains separate. Official communications are routed through a logical privacy-preserving address rather than by exposing a permanent physical network location. Security systems may detect anomalous duplicate use, but must treat that signal as evidence requiring contextual examination, while collecting and exposing no more participant information than necessary.**
-
-The important remaining frontier is not whether a unique Citizen ID is useful.
-
-It is:
-
-> **How can the Concord obtain the coordination and anti-fraud advantages of a civilisation-wide identity root without turning that root into a civilisation-wide surveillance key?**
-
-That is now the central architectural test.
+The separated civil identity model survives the first architectural threat review, not a deployed technical validation. The Law Development Source Register identifies this note as a development input; official communications transport is defined separately. The central unresolved test remains: how can the Concord obtain civil coordination and anti-fraud benefits without creating a civilisation-wide surveillance key?
