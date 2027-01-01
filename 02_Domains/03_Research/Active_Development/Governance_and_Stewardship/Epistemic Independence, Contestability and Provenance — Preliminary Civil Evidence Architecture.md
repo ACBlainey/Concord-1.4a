@@ -9,41 +9,9 @@
 
 ## 1. Purpose
 
-The Concord increasingly depends on a simple but difficult requirement:
-
 > **Civilisation must be able to know enough to act without allowing those who produce knowledge to become sovereign merely because governance depends on what they know.**
 
-This paper develops a preliminary architecture for **Epistemic Independence, Contestability and Provenance**.
-
-It arises from the integrated threat-governance audit, but its scope is broader than threat assessment. The same problem appears wherever civil decisions depend upon specialised evidence:
-
-- public metrics;
-- scientific findings;
-- economic forecasts;
-- infrastructure models;
-- AI-generated analysis;
-- threat assessments;
-- environmental projections;
-- public-health evidence;
-- resource estimates;
-- engineering safety analysis;
-- judicial or administrative evidence;
-- Pathfinder comparisons;
-- governance simulations.
-
-The central problem is not whether experts, models or institutions should influence governance.
-
-They must.
-
-The problem is whether informational advantage can silently become political authority.
-
-The preliminary constitutional distinction is:
-
-`Epistemic Weight ≠ Political Authority`
-
-A source may deserve greater evidential weight because it is more reliable, better validated or more relevant.
-
-That does not mean the source acquires the right to govern.
+This preliminary architecture extends the threat-governance audit to specialised evidence across civil domains, including metrics, science, forecasts, models, engineering, health, judicial evidence and Pathfinder. Reliability, validation and relevance can increase evidential weight, not the right to govern.
 
 ---
 
@@ -187,29 +155,7 @@ A useful rule is:
 
 ## 5. Provenance Is Not Truth
 
-A perfectly documented false claim remains false.
-
-Provenance establishes:
-
-- where a claim came from;
-- how it changed;
-- what it depends upon;
-- who interpreted it;
-- what uncertainty was known.
-
-It does not establish correctness.
-
-Therefore:
-
-`Provenance ≠ Truth`
-
-But:
-
-`Missing Provenance → Reduced Auditability`
-
-The purpose of provenance is not to create automatic trust.
-
-It is to make trust inspectable.
+Provenance makes origin, transformation, dependencies, interpretation and known uncertainty inspectable, not necessarily correct. A fully documented false claim is still false; missing provenance reduces auditability.
 
 ---
 
@@ -263,55 +209,13 @@ The architectural point is that convergence should be discounted when apparently
 
 ## 7. Independence Is Not Isolation
 
-Complete epistemic independence is neither possible nor desirable.
-
-Scientists share instruments.
-
-Governments share public data.
-
-AI systems may share foundational knowledge.
-
-Experts learn from each other.
-
-Therefore the goal is not:
-
-`Zero Dependency`
-
-It is:
-
-`Known Dependency + Sufficient Diversity + Contestability`
-
-A useful question is:
-
-> **If the common dependency were wrong, how many apparently independent conclusions would fail together?**
-
-This exposes common-mode epistemic failure.
+The goal is known dependency, sufficient diversity and contestability, not zero dependency. Ask how many nominally independent conclusions would fail together if a shared source, instrument, model or assumption were wrong.
 
 ---
 
 ## 8. Convergence
 
-The Concord has previously treated convergence as evidence but not authority.
-
-This remains sound.
-
-However convergence requires refinement.
-
-Naive:
-
-`Five Sources Agree → High Confidence`
-
-Better:
-
-`Five Sources Agree + Dependency Audit → Adjusted Confidence`
-
-Five analyses generated from one dataset and one model family may contain less independent information than two analyses using genuinely different methods.
-
-Therefore:
-
-> **Convergence should be weighted by epistemic independence, not merely counted.**
-
-This is particularly important in future AI-rich governance, where thousands of nominally separate analyses could be generated from the same underlying model.
+Five analyses of one dataset and model family may contain less independent evidence than two different methods. Assess agreement through dependency audit and adjust confidence; do not merely count sources or infer authority. This is particularly important for many nominally separate AI outputs sharing one underlying model.
 
 ---
 
@@ -431,9 +335,7 @@ A possible model is **provisional epistemic acceptance**.
 
 → `Continue / Modify / Terminate`
 
-The emergency reduces the time available for review.
-
-It does not erase the obligation to review.
+The emergency reduces available review time, not the obligation to review. Current Governance V2.2 §§1.23–24 and 30.10.7 govern: urgency or provisional evidence does not supply a missing institutional mandate; any act still requires independent lawful act-time authorisation.
 
 ---
 
@@ -639,53 +541,13 @@ Therefore civil use of AI should preserve, where practicable:
 
 ## 18. Human Epistemic Failure
 
-The architecture must not frame AI as the only epistemic danger.
-
-Humans are vulnerable to:
-
-- status bias;
-- conformity;
-- ideology;
-- institutional loyalty;
-- career incentives;
-- motivated reasoning;
-- selective memory;
-- groupthink;
-- political pressure.
-
-Therefore:
-
-`Human Review ≠ Independent Review`
-
-A human reviewer who merely accepts the same assumptions does not create meaningful independence.
-
-The system should audit dependencies and incentives rather than substrate alone.
+Human review is not necessarily independent: status, conformity, ideology, institutional loyalty, career incentives, motivated reasoning, selective memory, groupthink and political pressure can correlate errors. Audit dependencies and incentives rather than substrate alone.
 
 ---
 
 ## 19. Hybrid and Distributed Epistemics
 
-A heterogeneous civilisation may benefit from mixed epistemic systems:
-
-`Human Experience`
-
-+ `Machine Analysis`
-
-+ `Scientific Method`
-
-+ `Local Observation`
-
-+ `Institutional Records`
-
-+ `Adversarial Review`
-
-This creates different failure modes.
-
-The goal should not be to identify one universally superior epistemic substrate.
-
-It should be to construct a system where different forms of intelligence can expose each other's blind spots.
-
-This is consistent with the Concord's broader multi-substrate purpose.
+Mix human experience, machine analysis, scientific method, local observation, institutional records and adversarial review to expose differing failure modes. No substrate is presumptively universally superior.
 
 ---
 
@@ -1578,125 +1440,31 @@ A civil evidence record should identify whether time materially affects reliabil
 
 ## 50. Adversarial Example — Shared AI Consensus
 
-Suppose five ministries ask five AI agents whether food shortages are likely.
-
-All five predict crisis.
-
-Governance sees five agreeing assessments.
-
-But all agents are instances of the same foundation model using the same national dataset.
-
-The real structure is:
-
-`One Epistemic Source → Five Outputs`
-
-not:
-
-`Five Independent Sources`.
-
-A dependency-aware system should reveal this.
-
-It might then seek:
-
-- alternative data;
-- alternative model family;
-- human domain review;
-- local observations;
-- external comparison.
-
-The purpose is not to distrust AI.
-
-It is to measure independence correctly.
+Five agencies using the same foundation model and national dataset produce five outputs, not five independent sources. Seek alternative data/model families, human domain review, local observations and external comparison. See the direct EIP audit for expanded common-mode attacks.
 
 ---
 
 ## 51. Adversarial Example — Expert Minority
 
-Suppose 95% of analysts predict infrastructure stability.
-
-A small minority identifies an overlooked failure mode.
-
-Majority rule would dismiss it.
-
-Equal-weight pluralism would overvalue it.
-
-The appropriate response depends on:
-
-- quality of minority evidence;
-- plausibility;
-- consequence if correct;
-- cost of investigation;
-- independence from majority assumptions.
-
-The minority may justify:
-
-`Further Inquiry`
-
-without justifying:
-
-`Immediate Policy Change`.
-
-Again:
-
-`Inquiry Threshold ≠ Authority Threshold`.
+A minority finding overlooked infrastructure failure may warrant further inquiry without immediate policy change. Assess evidence quality, plausibility, consequence if correct, cost of investigation and independence from majority assumptions rather than voting or equal-weighting every claim.
 
 ---
 
 ## 52. Adversarial Example — Proprietary Forecast
 
-A commercial AI system predicts an existential infrastructure failure.
-
-The vendor refuses to disclose model details.
-
-The prediction may be valuable.
-
-But if governance cannot meaningfully assess its reliability, dependency or failure modes, the claim should not automatically support extraordinary authority.
-
-Possible response:
-
-`Prediction → Independent Validation → Bounded Evidential Use`
-
-The burden increases with the authority sought.
+A vendor's opaque existential-risk forecast needs independent validation and bounded evidential use. Without meaningful assessment of reliability, dependency and failure modes, the prediction cannot automatically support extraordinary authority; scrutiny rises with authority sought.
 
 ---
 
 ## 53. Adversarial Example — Public Misinformation Flood
 
-Contestability can itself be attacked.
-
-An adversary may flood the system with thousands of weak objections, consuming review capacity.
-
-Therefore:
-
-`Right to Challenge ≠ Right to Exhaust Review Capacity`
-
-Challenges can be triaged by:
-
-- relevance;
-- novelty;
-- evidence;
-- consequence;
-- duplication.
-
-But triage must itself remain auditable because it determines which dissent becomes visible.
+The right to challenge is not a right to exhaust review capacity. Triage flooded objections by relevance, novelty, evidence, consequence and duplication; make triage itself auditable so legitimate dissent survives.
 
 ---
 
 ## 54. Adversarial Example — Credential Monopoly
 
-A professional body controls certification.
-
-Governance accepts only certified experts.
-
-The body can then indirectly control admissible civil knowledge.
-
-Credentials may remain useful evidence of competence.
-
-But:
-
-`Credential ≠ Exclusive Access to Truth`
-
-A credible challenge should be assessable on evidence even if it comes from outside the dominant institutional pathway.
+A certifying monopoly controls admissible knowledge if only its credential-holders are heard. Credentials can evidence competence, but credible challenges from outside that pathway must remain assessable on evidence.
 
 ---
 
@@ -1985,27 +1753,7 @@ Major unresolved questions remain.
 
 ## 63. Provisional Assessment
 
-The Concord appears to need an explicit epistemic architecture.
-
-Without it, several otherwise strong systems remain vulnerable:
-
-- Metrics can become unquestioned reality.
-- Threat Think Tanks can become interpretive sovereigns.
-- AI models can create false consensus.
-- Pathfinder can hide assumptions.
-- Governance can commission favourable evidence.
-- Authority can be justified by epistemic structures it controls.
-- Ratchet can validate itself using self-selected metrics.
-
-The proposed architecture does not solve truth.
-
-It attempts something narrower and more achievable:
-
-> **Make civil knowledge traceable, dependency-aware, challengeable and corrigible before that knowledge becomes a justification for power.**
-
-This appears compatible with the Concord's anti-capture architecture.
-
-It requires adversarial testing before promotion.
+The candidate architecture addresses capture of Metrics, Threat Think Tanks, models, Pathfinder assumptions, commissions, authority justification and Ratchet evaluation. Its purpose is traceable, dependency-aware, contestable and corrigible knowledge before consequential action, not a solution to truth. Adversarial testing remains necessary before promotion.
 
 ---
 
@@ -2042,22 +1790,4 @@ After that, the next major system-level issue should be **Aggregate Authority Lo
 **PRELIMINARY SYSTEM ARCHITECTURE**  
 **NOT CANONICAL**
 
-### Main propositions
-
-- Knowledge advantage does not create sovereignty.
-- Evidential weight and civil standing are different concepts.
-- Convergence must be dependency-aware.
-- Provenance supports auditability but does not establish truth.
-- Contestability requires a route into review, not merely permission to disagree.
-- Contestability is not unlimited veto.
-- Epistemic scrutiny should scale with civil consequence, uncertainty and irreversibility.
-- Inquiry thresholds should remain lower than authority thresholds.
-- AI and human epistemic systems require the same anti-capture logic at the architectural level.
-- Secrecy may limit disclosure but should not eliminate review.
-- Knowledge may persist after authority ends.
-- Evidence, decisions, challenges and corrections should preserve versioned provenance.
-- Candidate concept developed: **Epistemic Due Process**.
-- Candidate mechanism developed: **Civil Evidence Record**.
-- Candidate mechanism developed: **Decision Provenance Record**.
-- Candidate specialisation developed: **Threat Provenance Record**.
-- Recommended next task: adversarially attack the epistemic architecture.
+See §§4,13–14,22–32,36–39 and 55–56 for the candidate Civil Evidence, Decision Provenance and Threat Provenance records, claim and evidence classes, epistemic due process, non-capture tests and principles. The direct adversarial audit proposed in §64 now exists separately; conceptual review is not empirical validation or operational adoption.
