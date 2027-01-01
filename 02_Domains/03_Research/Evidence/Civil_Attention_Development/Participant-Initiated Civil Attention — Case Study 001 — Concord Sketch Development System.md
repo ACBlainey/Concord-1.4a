@@ -5,85 +5,14 @@
 **Project:** The Concord Framework  
 **Date:** 25 September 2026  
 **Document Type:** Development Case Study / Governance and Stewardship  
-**Status:** ACTIVE DEVELOPMENT / INTERNAL WORKING CASE / NON-CANONICAL  
+**Status:** RETAINED SKETCH-SYSTEM INTERFACE AND CANDIDATE METHOD  
 **Parent:** *Participant-Initiated Civil Attention, Problem Reporting and Petition Architecture — Development Note 001*
 
----
+The original case study is preserved in Concord-1.3 at this exact path (blob `8ed408218b7492bd4ff4ac2ac8ed9d37cf1d4bfe`). The later Case Studies 001A and 001B preserve the specific residuals, five-case regression and justified eight-rule return package; the protected live Sketch_Ideas README gives the working route. Civil Attention V1.2 uses the graduated portable module v1.0, not a second competing core. The research workflow is a functional analogue, not a ready-made civil portal or evidence of empirical civil deployment.
 
-# 1. Purpose
+# 1–3. Scope and intake boundary
 
-The Concord already contains a functioning bottom-up developmental intake system in `08_Active_Development/00_SKETCH_IDEAS/`.
-
-That system was built for research and architectural development rather than civil administration.
-
-Nevertheless, it performs a structurally similar function:
-
-> **A participant notices something → the observation is preserved → it is separated from authority → it is developed → routed → tested where possible → integrated if justified → retained as provenance.**
-
-This makes the Sketch Development System a useful first internal case study for the developing Participant-Initiated Civil Attention architecture.
-
-The purpose of this case is not to assume that a research-development workflow can simply be copied into civilisation-wide governance.
-
-It is to determine:
-
-1. which functions already work;
-2. which functions generalise;
-3. which functions are Concord-research-specific;
-4. which failure modes become visible through actual use;
-5. which improvements discovered in the civil-attention programme should be back-propagated into the live Sketch Development System.
-
-The relationship is therefore deliberately recursive:
-
-> **Existing Sketch System → Extract General Civil-Attention Functions → Develop/Test → Identify Improvements → Back-Propagate Justified Improvements → Observe → Refine**
-
----
-
-# 2. Source Boundary
-
-This case study is grounded in:
-- `00_SKETCH_IDEAS/README.md`;
-- the current Civil Attention Development Note;
-- the Civil Submission and Receipt work;
-- the observed promotion/decomposition/archive workflow used in the current repository.
-
-It does not treat every informal development practice as established merely because it occurred.
-
-Where a function is inferred from repeated workflow rather than explicitly specified, that distinction should remain visible.
-
----
-
-# 3. Existing Sketch Intake Function
-
-The Sketch README defines the folder as an earliest-stage development space.
-
-A sketch may begin as:
-- observation;
-- question;
-- analogy;
-- thought experiment;
-- possible failure mode;
-- connection between systems;
-- speculative hypothesis;
-- operational suggestion;
-- possible test;
-- unresolved contradiction.
-
-Its primary rule is:
-
-> **Preserve first. Resolve later.**
-
-This is already close to a general civil-attention requirement.
-
-A participant should not have to know:
-- the final solution;
-- the correct authority;
-- the correct evidential classification;
-- the appropriate constitutional layer;
-- whether anyone else agrees;
-
-before an observation can enter legitimate attention.
-
----
+Preserve first; resolve later. The participant need not know the final solution, correct authority, evidential classification, constitutional layer or whether others agree. Distinguish practice inferred from repeated workflow from explicit specification. The recursive method extracts functions from the existing sketch system, tests the generalisation, and returns only justified improvements to the source workflow.
 
 # 4. Existing Sketch Pipeline
 
@@ -118,22 +47,7 @@ This is important because it prevents the intake stage from prejudging the corre
 
 # 5. Mapping to the Civil-Attention Architecture
 
-The current Civil Attention Development Note proposes:
-
-**Participant Trigger**
-→ **Receipt**
-→ **Preservation**
-→ **Mechanism Classification**
-→ **Functional/Jurisdictional Routing**
-→ **Epistemic State**
-→ **Priority / Consequence Review**
-→ **Legitimate Examination**
-→ **Disposition**
-→ **Feedback**
-→ **Appeal / Escalation Where Applicable**
-→ **Outcome Observation / Learning**
-
-The sketch system can be mapped provisionally:
+This is a provisional mapping of the original sketch workflow, not a claim of identical systems or a new civil authority. Current operational intake and feedback are specified in the live module.
 
 | Civil-attention function | Sketch-system analogue |
 |---|---|
@@ -149,80 +63,6 @@ The sketch system can be mapped provisionally:
 | Feedback | development records, portfolio audits and status reports |
 | Appeal / Reclassification | not yet formalised as a distinct sketch mechanism |
 | Outcome Observation / Learning | portfolio reassessment and back-propagation |
-
-This mapping is sufficiently strong to justify using the sketch system as a case study.
-
-It is not strong enough to claim that the two systems are identical.
-
----
-
-# 6. What the Sketch System Already Demonstrates
-
-## 6.1 Low-threshold intake has value
-
-An idea can be preserved before it is mature enough to justify a Development Note.
-
-This reduces the risk that useful observations disappear merely because the observer cannot yet prove or formalise them.
-
-## 6.2 Preservation and endorsement can be separated
-
-The explicit status:
-
-> **SKETCH / UNTESTED / NON-CANONICAL**
-
-allows preservation without authority.
-
-Civil attention needs an equivalent separation:
-
-> **Received ≠ Verified ≠ Accepted ≠ Authorised**
-
-## 6.3 Classification can change
-
-Recent portfolio work has shown sketches can become:
-- Development Notes;
-- experiments;
-- test cases;
-- synthesis projects;
-- source-owned elsewhere;
-- decomposed residuals;
-- archived provenance.
-
-This supports the Civil Attention Development Note's requirement that classification must not permanently trap a matter.
-
-## 6.4 Provenance survives promotion
-
-The graduated-sketch archive preserves the origin after substantive ownership moves elsewhere.
-
-That suggests a general civil rule:
-
-> **Routing Should Transfer Responsibility Without Erasing Origin**
-
-## 6.5 One submission may contain several different problems
-
-The consolidated civilisational-boundary sketch required decomposition into:
-- already-owned work;
-- residual research questions;
-- test concepts;
-- speculative work.
-
-Therefore:
-
-> **One Submission ≠ One Required Disposition**
-
-Civil intake should support splitting while preserving the common origin.
-
-## 6.6 Later development can change the status of earlier intake
-
-The Dynamic Status and Back-Propagation section of the Sketch README explicitly recognises that later evidence may:
-- answer;
-- overtake;
-- reformulate;
-- unblock;
-- or reroute earlier sketches.
-
-Civil attention may need the same property.
-
-A submission closed today may become relevant again if the evidence or architecture changes.
 
 ---
 
@@ -281,65 +121,9 @@ Therefore the sketch system is a **functional analogue**, not a ready-made civil
 
 ---
 
-# 8. First Generalised Functional Model
+# 8–9. Generalised processing and source object
 
-The case study suggests a more explicit general sequence:
-
-**NOTICE**
-→ **CAPTURE**
-→ **PRESERVE**
-→ **ACKNOWLEDGE**
-→ **CLASSIFY PROVISIONALLY**
-→ **ROUTE**
-→ **EXAMINE**
-→ **RECLASSIFY / SPLIT / MERGE IF NEEDED**
-→ **DISPOSE**
-→ **EXPLAIN**
-→ **REVIEW / ESCALATE WHERE JUSTIFIED**
-→ **OBSERVE OUTCOME**
-→ **LEARN**
-→ **REOPEN IF MATERIAL CONDITIONS CHANGE**
-
-This adds three useful features to the earlier abstract architecture:
-
-1. **classification is explicitly provisional**;
-2. **split/merge/reclassification is an ordinary processing function**;
-3. **reopening after changed conditions is explicit**.
-
-These are candidate improvements, not yet canonical requirements.
-
----
-
-# 9. Submission Object Versus Development Object
-
-The sketch workflow exposes a useful distinction.
-
-An original intake object should not necessarily become the working development object.
-
-For example:
-
-**Original Sketch S**
-→ **Development Note D**
-→ **Test T**
-→ **Architecture A**
-
-S remains the provenance object.
-
-D, T and A are later work products.
-
-Generalising:
-
-> **Submission Object ≠ Investigation Object ≠ Decision Object ≠ Implementation Object**
-
-This separation can prevent later editing from rewriting what the participant originally submitted.
-
-Candidate rule:
-
-> **Preserve the original intake object; create linked downstream objects for later processing.**
-
-This aligns naturally with the Civil Submission and Receipt architecture.
-
----
+The portable module specifies notice/intake, original preservation, receipt, provisional classification, routing, examination, split/merge, disposition, feedback, legitimate review and reopening. Outcome observation and learning can inform subsequent source revision. Original submission and downstream working objects remain separate; later processing must not rewrite the original.
 
 # 10. Parent–Child Provenance
 
@@ -438,31 +222,9 @@ No final vocabulary is established here.
 
 ---
 
-# 13. Feedback as a Processing Function
+# 13. Feedback
 
-The sketch workflow works partly because the development state remains visible.
-
-A civil system should not merely provide a receipt.
-
-It should provide enough status information to distinguish:
-- processing;
-- legitimate delay;
-- transfer;
-- investigation;
-- disposition;
-- closure.
-
-This reinforces the parent Development Note:
-
-> **Receipt Alone Can Become Feedback Theatre**
-
-A useful feedback object may eventually contain:
-
-**Current State + Reason + Responsible Function + Last Material Action + Next Review Condition**
-
-subject to privacy/security constraints.
-
----
+The five-field feedback representation is supplied by the portable module v1.0 and Central Resolution schema. A receipt alone is not adequate status feedback; protect information legitimately while retaining meaningful state, reason, responsible function, last material action and next review condition.
 
 # 14. Reopening
 
@@ -489,90 +251,9 @@ Reopening criteria require future development to prevent endless relitigation.
 
 ---
 
-# 15. Candidate Back-Propagation Improvements to the Sketch System
+# 15–16. Candidate refinements and historical cases
 
-The civil-attention comparison immediately exposes several possible improvements to the existing development system.
-
-These should not be implemented merely because they sound useful.
-
-They should be tested against the actual development workflow.
-
-### BP-01 — Explicit Intake Identifier
-Each sketch could have a stable identifier independent of filename/location.
-
-Potential benefit: provenance survives rename, split and archive.
-
-### BP-02 — Explicit Parent/Child Links
-Split sketches and promoted Development Notes could record their source object and descendants consistently.
-
-### BP-03 — Provisional Classification Record
-A sketch's current classification could include reason/date rather than status alone.
-
-### BP-04 — Explicit Disposition Record
-When promoted, split, merged, overtaken or closed, record why and where substantive ownership moved.
-
-Recent archive work already approximates this.
-
-### BP-05 — Reopening Rule
-Define when an archived/closed sketch can legitimately return to active development.
-
-### BP-06 — Submission/Working-Object Separation
-Preserve original rough source where materially important while allowing later formalisation to proceed separately.
-
-### BP-07 — Reviewability of Classification
-Allow a portfolio audit or later source evidence to challenge an earlier route.
-
-This already happens in practice but could become explicit.
-
-### BP-08 — Processing-State Visibility
-A compact register could show current owner/status for live sketches without requiring full-file inspection.
-
-These are **candidate back-propagation deltas**, not approved changes.
-
----
-
-# 16. First Test Programme
-
-The case study should now test the generalised functions against real completed sketch histories.
-
-Select several contrasting cases:
-
-### Case A — Straight Promotion
-A sketch that became a Development Note with little decomposition.
-
-### Case B — Split / Decomposition
-The consolidated Civilisational Autonomy / Intelligence / Stewardship / Harm / Identity / Recursive Learning sketch.
-
-### Case C — Reroute to Existing Architecture
-Galaxy Quest Dilemma → adversarial test case / EVA.
-
-### Case D — Multiple Evidentiary Objects
-Unified Paths Comparative Ethics Book + Religion-as-Transmission hypothesis.
-
-### Case E — Back-Propagation
-Back-Propagation sketch → repeated practice → BPM v1.0.
-
-For each case reconstruct:
-
-**Original Trigger**
-→ **Capture**
-→ **Initial Classification**
-→ **Development**
-→ **Reclassification**
-→ **Disposition**
-→ **Provenance Survival**
-→ **Feedback**
-→ **Learning / Back-Propagation**
-
-Then ask:
-- what information was missing?
-- where was manual memory required?
-- where could provenance have been lost?
-- what classification could have suppressed the idea?
-- what general civil-attention requirement follows?
-- would the proposed improvement have helped or created burden?
-
----
+The first eight candidate deltas and five proposed historical cases are archived in the original. Case Study 001A preserves BP-09/10 and deferred implementation conditions; Case Study 001B §§2–12 records the regression and final eight-rule package, including the scale/failure gate for deferred features. No mandatory formal identifiers, confidence scores, central registers, premature classification or formal reopening procedures are adopted for sketch intake.
 
 # 17. Evaluation Rule
 
@@ -619,34 +300,3 @@ If repeated use demonstrates a need for a formal general method, that can be dev
 Do not create another methodology prematurely.
 
 ---
-
-# 19. Immediate Next Step
-
-Run the five completed sketch histories in Section 16 through the mapping.
-
-The objective is not yet to redesign the civil-attention architecture.
-
-The objective is to discover where the current working system:
-- already contains a robust generalisable mechanism;
-- relies on undocumented human/AI judgement;
-- loses information;
-- lacks reviewability;
-- or creates avoidable friction.
-
-That evidence should determine the first bounded revision to the parent Civil Attention Development Note and, where justified, the first back-propagated improvement to the Sketch Development System.
-
----
-
-# Current Status
-
-**CASE STUDY 001 OPEN**
-
-**EXISTING SKETCH SYSTEM MAPPED TO CIVIL-ATTENTION FUNCTIONS**
-
-**EIGHT CANDIDATE BACK-PROPAGATION DELTAS IDENTIFIED**
-
-**FIVE CONTRASTING HISTORICAL CASES SELECTED**
-
-**NO BACK-PROPAGATION CHANGE YET AUTHORISED**
-
-**NEXT ACTION: HISTORICAL CASE RECONSTRUCTION AND COMPARATIVE FAILURE ANALYSIS**
