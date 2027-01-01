@@ -4,46 +4,16 @@
 **Author:** Alexander C. Blainey
 **Project:** The Concord Framework
 **Date:** 25 September 2026
-**Status:** CANDIDATE ARCHITECTURE / ACTIVE DEVELOPMENT / NON-CANONICAL
+**Status:** RETAINED CANDIDATE INTERFACE SPECIFICATION
 **Parent:** *Participant-Initiated Civil Attention, Problem Reporting and Petition Architecture — Development Note 001*
 
-## 1. Purpose
+## 1. Purpose and source boundary
 
-The preceding development and test cycles support freezing a candidate system architecture for cross-domain testing.
-
-The intended civil interface is a **single participant-facing intake system** capable of routing one submission to one or several relevant Concord domains while preserving one coherent civil record of what happened.
-
-Participants should not need to understand Concord's internal organisational topology in order to report a problem, offer a suggestion or initiate a petition.
-
-> **One Civil Front Door; Many Legitimate Functional Owners.**
-
-The front door is not itself the universal investigator, decision-maker or remedy provider.
-
-Its role is to preserve the civil attention chain across domain boundaries.
+The graduated Civil Attention module v1.0 and live V1.2 domain integration own the common intake architecture. This retained source specification preserves detailed candidate interface requirements and unresolved host mappings, not a second core or a deployed-system claim. The full frozen specification and Test Programme 003 remain at their original paths in Concord-1.3 (specification blob `6cd0e7e689168cd178ee673db8fdf8859e2c14c8`).
 
 ## 2. Core Architecture
 
-**Participant**
-→ **Common Civil Attention Intake**
-→ **Receipt / Original Submission Preservation**
-→ **Provisional Classification**
-→ **Issue Matching / Issue Object**
-→ **Multi-Domain Resolution**
-→ **Domain Action Object(s)**
-→ **Domain-Specific Examination / Action**
-→ **Domain Status / Disposition Return**
-→ **Central Resolution Record**
-→ **Participant Feedback / Reviewability**
-
-One Issue Object may produce:
-
-**Issue A**
-→ **Governance Action A1**
-→ **Judiciary Action A2**
-→ **Safeguarding Action A3**
-→ **Infrastructure Action A4**
-
-without requiring the participant to make four separate submissions.
+One civil front door preserves original submissions and connects one or more Issue Objects to one or more legitimate functional owners through linked Domain Action Objects (DAOs) and mandatory bounded return. The participant need not know the organisation or resubmit separately to each domain. The front door is not a universal investigator, decision-maker or remedy provider. See Civil Attention module v1.0 Core Architecture and Civil Attention V1.2 README.
 
 ## 3. Common Architecture, Domain-Specific Action
 
@@ -69,38 +39,15 @@ This resembles the broader Concord principle of standardised interfaces with con
 
 ## 4. Domain Action Objects
 
-Routing should create linked **Domain Action Objects** rather than copying the original submission into disconnected systems.
-
-Conceptually:
-
-**Issue Object I-001**
-→ **DAO-GOV-001**
-→ **DAO-JUD-001**
-→ **DAO-OVS-001**
-
-Each Domain Action Object retains a link to the parent Issue Object and returns status/disposition information to it.
-
-A Domain Action Object may itself create legitimate internal investigative, decision or implementation objects according to that domain's architecture.
+Routing creates linked DAOs with parent Issue ID and return path, not disconnected copies of the original submission. A DAO may itself create legitimate internal investigative, decision or implementation objects under the owning domain's architecture.
 
 > **Routing Creates Responsibility; It Must Not Break Traceability.**
 
 ## 5. Multi-Domain Routing
 
-One issue may legitimately require multiple domains.
-
-Routing therefore cannot assume:
-
-**One Submission → One Department**
-
-Instead:
-
 **One Submission → One Issue or Several Issues → One or Several Functional Owners**
 
-Each route should record why it exists.
-
-Where ownership is uncertain, the system should resolve responsibility rather than requiring the participant to identify the correct destination.
-
-> **Participant Knowledge of the Problem ≠ Participant Knowledge of the Civil Machine.**
+Record the reason for each route. Resolve uncertain responsibility without requiring the participant to identify the correct destination. There is no fixed maximum number of legitimate owners.
 
 ## 6. Central Resolution Record
 
@@ -192,15 +139,7 @@ A domain saying “our part is complete” must not automatically close the pare
 
 ## 10. Participant Feedback
 
-The participant-facing system should provide an intelligible status without exposing protected information or requiring knowledge of internal structures.
-
-A useful feedback representation remains:
-
-**Current State + Reason + Responsible Function(s) + Last Material Action + Next Review Condition**
-
-Where several domains are involved, the system may summarise the overall state while preserving route-level detail where legitimately visible.
-
-The participant should not need to chase each domain independently merely to discover whether the civil system has acted.
+Use the portable module's five-field feedback record and Central Resolution schema; summarise the overall state while preserving legitimately visible route-level detail and protected-information boundaries. Participants should not have to chase individual domains for status.
 
 ## 11. Auditability
 
@@ -304,59 +243,15 @@ Protected investigative, personal, security, judicial or other restricted inform
 
 > **Auditable Status ≠ Universal Data Access.**
 
-## 16. Failure Modes for Cross-Domain Testing
+## 16. Cross-Domain Test Coverage
 
-The frozen candidate architecture should now be tested against at least:
-
-1. wrong initial domain;
-2. two legitimate domains;
-3. five legitimate domains;
-4. no domain accepts responsibility;
-5. two domains each claim the other owns the issue;
-6. domain silently stops processing;
-7. domain completes its action but issue persists;
-8. one domain resolves while another remains active;
-9. protected domain cannot disclose substantive details;
-10. domain discovers a second issue;
-11. domain evidence changes original priority;
-12. participant challenges a domain classification;
-13. repeated transfer loop;
-14. central oversight attempts to overrule substantive domain judgment;
-15. domain attempts to close parent issue unilaterally;
-16. parent issue appears resolved but implementation fails later.
+The original sixteen frozen cases and their test result are archived with Test Programme 003. Their controls remain in §§3–15 and 18 below, the portable module, Clock Interface and retained 002A: incorrect routes, many owners, missing/disputed ownership, stalled/partial work, protected evidence, additional issues, material evidence and priority changes, classification challenge, transfer loops, oversight boundary, parent closure and later implementation failure/reopening.
 
 ## 17. Candidate Structural Principle
 
-The current architecture can be summarised as:
-
 > **Centralise Intake, Provenance, Routing Visibility, Resolution Status and Feedback; Distribute Legitimate Domain-Specific Examination, Decision and Action.**
 
-This is the candidate architecture to be tested next.
-
-## Current Status
-
-**CANDIDATE ARCHITECTURE FROZEN FOR CROSS-DOMAIN TESTING**
-
-**SINGLE CIVIL FRONT DOOR DEFINED**
-
-**MULTI-DOMAIN ACTION OBJECT MODEL DEFINED**
-
-**MANDATORY RETURN PATH DEFINED**
-
-**CENTRAL RESOLUTION RECORD DEFINED**
-
-**RESOLUTION OVERSIGHT BOUNDED FROM DOMAIN JUDGMENT**
-
-**PARTICIPANT FEEDBACK LOOP PRESERVED**
-
-**NEXT STEP: CROSS-DOMAIN ADVERSARIAL TEST OF THE FROZEN SPECIFICATION**
-
-
----
-
 # 18. Bounded Revision After Cross-Domain Test 003
-
-Test Programme 003 did not invalidate the frozen architecture. Four cases exposed bounded additions required for responsibility and dependency handling.
 
 ## 18.1 Responsibility Resolution State
 
@@ -441,4 +336,4 @@ Overall Issue resolution should consider:
 
 It must not be reduced to a mechanical rule that all child actions are marked closed.
 
-**Revision Status:** BOUNDED REVISION AFTER TEST 003 / CANDIDATE ARCHITECTURE REMAINS NON-CANONICAL
+These specific requirements remain candidate interface details for source reconciliation. No new substantive authority, universal loop threshold, empirical validation or deployment is established.
