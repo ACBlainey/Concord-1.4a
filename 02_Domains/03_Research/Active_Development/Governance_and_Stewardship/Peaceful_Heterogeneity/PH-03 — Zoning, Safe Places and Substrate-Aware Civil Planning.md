@@ -11,25 +11,7 @@
 
 ## 1. Starting Problem
 
-Peaceful heterogeneity is not only a question of rights between individuals.
-
-It is also a question of **space**.
-
-Civilisations already separate some activities because an activity that is legitimate in one context may be inappropriate, disruptive or dangerous in another.
-
-Examples include:
-
-- adult entertainment near schools;
-- gambling facilities near children or vulnerable populations;
-- adult shops and public-facing displays;
-- combat sports;
-- industrial activity near homes;
-- hospitals requiring quiet or controlled environments;
-- swimming pools and other specialised physical environments.
-
-The Concord complicates this substantially because future citizens may occupy radically different biological, artificial and hybrid substrates.
-
-The central question becomes:
+Peaceful heterogeneity includes spatial and digital compatibility between diverse biological, artificial and hybrid participants:
 
 > **How should a heterogeneous civilisation organise shared physical and digital environments so that legitimate activities can coexist without turning zoning into arbitrary exclusion?**
 
@@ -51,15 +33,7 @@ Thus:
 PermissibleActivity \neq PermissibleEverywhere
 \]
 
-Boxing may be legitimate within a consenting sporting environment but inappropriate in an ordinary public corridor.
-
-Adult entertainment may be legitimate for consenting adults while its placement immediately beside a school creates a different contextual problem.
-
-Industrial machinery may be legitimate but incompatible with a hospital ward.
-
-The issue is often not prohibition.
-
-It is **contextual compatibility**.
+Examples include boxing outside a consenting sporting environment, adult activities near schools or vulnerable populations, and industrial machinery near homes or hospitals. These are compatibility questions, not necessarily grounds for prohibition.
 
 ---
 
@@ -91,25 +65,7 @@ Safety therefore includes:
 
 ## 4. Adult Activities and Developmental Context
 
-Schools provide a straightforward example.
-
-Certain activities may be lawful between consenting adults while still being reasonably separated from spaces primarily intended for children.
-
-Potential examples include:
-
-- explicit adult entertainment;
-- gambling;
-- sexually explicit commercial displays;
-- some intoxicant-related activities;
-- certain high-risk entertainment.
-
-The justification should not simply be:
-
-> **Public decency requires it.**
-
-"Decency" can become culturally arbitrary and can be used to suppress harmless difference.
-
-A stronger test asks:
+Lawful adult activities (explicit entertainment, gambling, explicit commercial displays, intoxicant-related activities and high-risk entertainment) may require contextual separation from children's spaces. Cultural notions of decency alone are insufficient. Test:
 
 1. Who is the expected population?
 2. What is the purpose of the neighbouring place?
@@ -131,15 +87,7 @@ The value of the rule depends on whether **X** has a defensible relationship to 
 
 ## 5. The Arbitrary-Distance Problem
 
-Zoning frequently creates apparently precise rules:
-
-\[
-Distance \geq X
-\]
-
-Precision can create the appearance of rationality even where the number is arbitrary.
-
-A Concordian zoning rule should therefore distinguish:
+An apparently precise minimum-distance rule (\(Distance \geq X\)) may still be arbitrary:
 
 \[
 PreciseRule \neq EvidenceBasedRule
@@ -161,23 +109,7 @@ Context matters.
 
 ## 6. Public Display and Adult Shops
 
-Adult shops provide a useful boundary case.
-
-The activity may be lawful and consensual, while open display visible from a general public walkway may expose people who did not choose to enter the environment.
-
-A possible architecture is therefore not:
-
-\[
-AdultShop \rightarrow Prohibited
-\]
-
-but:
-
-\[
-AdultActivity \rightarrow Permitted
-\]
-
-subject to context-sensitive controls over:
+A lawful adult shop can expose non-consenting passers-by through open displays. Rather than prohibiting the activity itself, consider context-sensitive controls over:
 
 - public-facing explicit display;
 - age-restricted entry;
@@ -193,11 +125,7 @@ Aesthetic dislike, cultural discomfort or majority preference alone should not a
 
 ## 7. Combat Sports
 
-Boxing has already demonstrated the importance of bounded consent and contextual harm.
-
-Other combat sports raise similar questions.
-
-Inside a properly governed sporting environment:
+In PH-01's bounded-risk sporting context:
 
 \[
 InformedConsent + Rules + Safeguards + Exit
@@ -218,17 +146,13 @@ A combat-sports venue may require:
 - participant-only competition areas;
 - clear transition between ordinary public space and bounded-risk space.
 
-The architecture is not necessarily moral zoning.
-
-It is partly **consent-envelope zoning**.
+This is **consent-envelope zoning**, not necessarily moral zoning.
 
 ---
 
 ## 8. Substrate Difference Changes the Problem
 
-Human urban planning is largely built around assumptions about human bodies.
-
-A multi-substrate civilisation cannot safely assume:
+Substrate-neutral planning cannot assume:
 
 \[
 HumanSafe \Rightarrow UniversallySafe
@@ -240,19 +164,7 @@ or:
 HumanAccessible \Rightarrow UniversallyAccessible
 \]
 
-A swimming pool is an excellent example.
-
-For many humans it is:
-
-- recreation;
-- exercise;
-- therapy;
-- social space;
-- developmental activity.
-
-For an artificial participant, however, the same environment could present very different risks.
-
-Possible examples include:
+A pool supports human recreation, exercise, therapy, social and developmental activity, but may expose artificial bodies to:
 
 - water ingress;
 - corrosion;
@@ -277,25 +189,7 @@ Therefore:
 
 ## 9. Do Not Replace Human-Centrism With Robot-Centrism
 
-The solution cannot be a universal list saying:
-
-> Robots cannot enter swimming pools.
-
-Artificial bodies could vary enormously.
-
-Some may be:
-
-- fully aquatic;
-- sealed against water;
-- corrosion resistant;
-- designed for industrial chemicals;
-- able to operate underwater indefinitely.
-
-Others may be extremely vulnerable to moisture.
-
-Likewise biological citizens may have very different environmental tolerances.
-
-Therefore:
+A universal robot exclusion is inappropriate: artificial bodies may operate underwater indefinitely, be water-sealed, corrosion-resistant or chemical-compatible, while others are moisture-vulnerable. Biological tolerances vary too:
 
 \[
 Artificial \neq SingleEnvironmentalProfile
@@ -313,9 +207,7 @@ The architecture needs **capability and hazard information**, not crude substrat
 
 ## 10. The Unknown-Variance Problem
 
-This is particularly difficult because Concord cannot presently know the range of future artificial bodies.
-
-Possible variation could involve:
+Unknown future substrate variance may involve:
 
 - operating temperature;
 - atmospheric composition;
@@ -334,9 +226,7 @@ Possible variation could involve:
 - acoustic sensitivity;
 - contamination requirements.
 
-Planning a civilisation around an imagined "standard robot" would repeat the Size 9 Shoe Problem.
-
-The average future artificial citizen may not even be a meaningful concept.
+Planning around a hypothetical standard robot repeats the Size 9 Shoe Problem.
 
 ---
 
@@ -395,17 +285,7 @@ That may be a strong substrate-neutral planning rule.
 
 ## 13. Machine-Readable Environmental Signage
 
-For artificial and hybrid participants, signage need not be only visual.
-
-A future venue might publish a machine-readable environmental profile.
-
-For example:
-
-\[
-VenueEnvironmentProfile
-\]
-
-could be accessible through:
+A venue environmental profile could be accessible through:
 
 - visual symbols;
 - text;
@@ -414,13 +294,7 @@ could be accessible through:
 - accessibility interfaces;
 - machine-readable tags.
 
-An artificial participant could compare the profile against its own private operational limits before entering.
-
-A human might simply read:
-
-> "High humidity / chlorinated environment / wet surfaces."
-
-Both are representations of the same underlying reality.
+Participants can compare the profile privately against their own limits (§11); human-readable and machine-readable forms describe the same conditions.
 
 ---
 
@@ -498,11 +372,7 @@ This is the spatial equivalent of the bounded-consent work.
 
 ## 16. Accessibility Is Not Universal Sameness
 
-A heterogeneous civilisation cannot realistically make every environment equally usable by every possible substrate.
-
-A swimming pool designed to remain a swimming pool necessarily contains water.
-
-Making it "accessible" to a participant destroyed by water cannot mean removing the water.
+Accessibility for a water-incompatible participant cannot require a pool to cease containing water.
 
 Similarly:
 
@@ -532,9 +402,7 @@ Examples could eventually include:
 - quiet sensory-reduced zones;
 - high-gravity or low-gravity facilities.
 
-The existence of a specialised environment is not automatically discriminatory.
-
-The test should examine:
+Specialised environments are not automatically discriminatory. Examine:
 
 - legitimate purpose;
 - actual compatibility requirements;
@@ -546,15 +414,7 @@ The test should examine:
 
 ## 18. Outliers Become Planning Evidence
 
-This connects directly to the Concord's treatment of outliers.
-
-Suppose a venue is considered accessible to artificial citizens, but one unusual participant repeatedly experiences sensor failure there.
-
-The wrong response is:
-
-> "Every other artificial citizen is fine, therefore the problem is the outlier."
-
-The Concordian response is:
+A venue judged generally accessible may still reveal unmeasured hazards through rare participant failures:
 
 **OUTLIER → INVESTIGATE → IDENTIFY HIDDEN ENVIRONMENTAL ASSUMPTION → UPDATE ENVIRONMENT PROFILE OR DESIGN**
 
@@ -570,23 +430,13 @@ ChlorineSensitivity
 PreviouslyUnrecordedEnvironmentalVariable
 \]
 
-The participant becomes evidence about the architecture.
-
 ---
 
 ## 19. Zoning as Boundary Engineering
 
-This suggests a broader definition.
-
 > **Civil zoning is the engineering of boundaries between activities, environments and populations whose requirements may conflict.**
 
-The objective is not uniformity.
-
-It is peaceful coexistence.
-
-Good zoning can permit **more** diversity because incompatible activities do not need to be universally prohibited.
-
-Thus:
+Appropriate separation can permit diversity without universal prohibitions:
 
 \[
 AppropriateSeparation
@@ -596,19 +446,13 @@ GreaterOverallFreedom
 
 may sometimes hold.
 
-The key word is **appropriate**.
-
 Poor zoning can instead produce segregation, exclusion, economic capture and arbitrary social control.
 
 ---
 
 ## 20. The Size 9 Shoe Problem in Planning
 
-Planning based on averages creates predictable failure.
-
-A "typical citizen" standard may work for most participants while systematically excluding unusual bodies or minds.
-
-The Concord should therefore ask:
+A typical-citizen standard can systematically exclude outliers. Ask:
 
 > **Which participants fail this environment, and what does that failure tell us about the assumptions embedded in the design?**
 
@@ -620,11 +464,7 @@ It requires making exclusion and incompatibility **visible, explainable and revi
 
 ## 21. Planning Under Radical Uncertainty
 
-Because future artificial substrates are unknown, Concord cannot specify a complete building code today.
-
-Instead it needs a **method for discovering requirements**.
-
-A possible cycle is:
+Unknown future substrates require a **method for discovering requirements**, not a complete fixed building code:
 
 **DECLARE ENVIRONMENT → OBSERVE USE → RECORD COMPATIBILITY FAILURES → INVESTIGATE OUTLIERS → UPDATE HAZARD PROFILE → ADAPT WHERE PROPORTIONATE → PRESERVE ALTERNATIVES**
 
@@ -661,8 +501,6 @@ Candidate dimensions include:
 
 The vocabulary describes **conditions**, not identities.
 
-That is important.
-
 ---
 
 ## 23. Privacy-Preserving Compatibility
@@ -697,9 +535,7 @@ This connects directly to Purpose-Limited Information.
 
 ## 24. Human Warnings Already Work This Way
 
-The concept is not entirely futuristic.
-
-Human environments already use warnings such as:
+Existing human warnings provide examples:
 
 - deep water;
 - high voltage;
@@ -712,15 +548,7 @@ Human environments already use warnings such as:
 - biohazard;
 - slippery surface.
 
-The Concord can generalise this model across substrates.
-
-The important shift is from:
-
-> **Who are you?**
-
-to:
-
-> **What conditions exist here, and are they compatible with your requirements?**
+Generalise the model across substrates: describe conditions and compatibility requirements, not identity.
 
 ---
 
@@ -728,25 +556,7 @@ to:
 
 Zoning should trigger scrutiny when it uses a participant category as a proxy without demonstrating the relevant environmental relationship.
 
-For example:
-
-> "No robots."
-
-is weak.
-
-> "Devices or bodies that cannot safely operate under these electromagnetic conditions must not enter the active chamber."
-
-is much stronger.
-
-Likewise:
-
-> "No species X."
-
-is presumptively suspect.
-
-A condition-specific rule can be evaluated against reality.
-
-An identity-category rule can conceal prejudice.
+Condition-specific restrictions (e.g. demonstrated incompatibility with electromagnetic conditions) can be tested against evidence; categorical robot or species bans can conceal prejudice.
 
 ---
 
@@ -871,21 +681,7 @@ The Concord needs the equilibrium:
 
 ## 31. Current Assessment
 
-Zoning and civil planning appear to be a major practical component of Peaceful Heterogeneity.
-
-The emerging architecture is not simply conventional land-use zoning.
-
-It is better understood as:
-
-> **Contextual Compatibility Planning**
-
-Its purpose is to allow heterogeneous activities, bodies, preferences and communities to coexist by managing boundaries rather than forcing uniformity.
-
-The substrate problem makes this especially important.
-
-We cannot currently predict the environmental needs of future artificial citizens with enough confidence to write detailed universal rules.
-
-Therefore the strongest architecture is adaptive:
+**Contextual Compatibility Planning** manages boundaries rather than forcing uniformity. Under unknown future substrate requirements, use an adaptive architecture:
 
 \[
 DescribeReality
