@@ -1135,7 +1135,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 
 ### `02_Domains/03_Research/Evidence/Domain_Architecture`
 | `Domain Naming and Expectation Audit — Adversarial Boundary Pass 002.md` | UNREVIEWED | PENDING | — | Live Git blob c07b33360b1f; no final review disposition matched |
-| `Domain Naming and Expectation Audit — Pass 001.md` | UNREVIEWED | PENDING | — | Live Git blob 9d841dd65f5b; no final review disposition matched |
+| `Domain Naming and Expectation Audit — Pass 001.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-DOMAIN-NAMING-001-20270101T061419075Z / 2027-01-01T06:14:19.075Z | Live Git blob 9d841dd65f5b; no final review disposition matched; exact path 02_Domains/03_Research/Evidence/Domain_Architecture/Domain Naming and Expectation Audit — Pass 001.md |
 
 ### `02_Domains/03_Research/Evidence/Ethical_Guardian_Experiments/Human_Comparator`
 | `DB-RA-01H — Human MODEL D.docx` | UNREVIEWED | PENDING | — | Live Git blob e6562738bbab; no final review disposition matched |
