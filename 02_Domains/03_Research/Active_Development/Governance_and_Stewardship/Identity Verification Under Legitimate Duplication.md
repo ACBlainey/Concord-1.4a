@@ -9,51 +9,13 @@
 
 ## Abstract
 
-The Concord's identity work has narrowed the civil problem substantially. Civilisation does not need to determine what a participant metaphysically “really is.” It does, however, need to determine whether a present claimant is entitled to exercise particular civil powers, credentials, property rights, obligations and relationships.
-
-This becomes difficult when a participant can be duplicated together with memories, credentials, cryptographic secrets and historical knowledge.
-
-In that case, two or more current participants may simultaneously possess authentic historical evidence associated with the same prior civil identity.
-
-This creates a **Legitimate Identity Collision**:
-
-\[
-AuthenticHistoricalEvidence
-+
-LegitimateDuplication
-\not\Rightarrow
-UniqueCurrentIdentity
-\]
-
-The conventional authentication assumption:
-
-\[
-CredentialPossession \Rightarrow Identity
-\]
-
-can therefore fail.
-
-This note develops a candidate verification architecture based on **present participant recognition, event-aware provenance, branch-aware credential re-keying, authority partitioning, continuity windows, relationship re-authorisation and anomaly review**.
-
-Its central claim is methodological:
-
-> **Identity verification should establish entitlement to a present civil claim, not attempt to prove metaphysical sameness.**
-
-The note remains exploratory. It proposes formal objects and adversarial cases but does not claim a validated identity system.
+Multiple current participants may possess equally authentic historical memories, credentials and provenance derived from the same prior identity. This can create a legitimate identity collision without fraud. The candidate method verifies present claim-specific entitlement rather than metaphysical sameness, using current recognition, event-aware provenance, independent credential re-keying, attribute transformation, continuity windows, relationship re-authorisation and anomaly review. Formal objects and adversarial tests remain exploratory, not a validated identity system.
 
 ---
 
 # 1. The Problem Has Changed
 
-Earlier identity questions were framed as:
-
-> Which copy is the real person?
-
-That question is now outside the necessary civil scope.
-
-The active question is:
-
-> **Which present participant is entitled to exercise which civil claims?**
+**Which present participant is entitled to exercise which civil claims?**
 
 This is a narrower and more operational problem.
 
@@ -70,15 +32,9 @@ A participant may claim:
 - control over prior digital assets;
 - continuation of organisational roles.
 
-These require verification.
-
-They do not require civilisation to decide which participant is metaphysically identical to a historical person.
-
 # 2. Authentication Is Not Identity Verification
 
-Current digital systems often collapse several concepts.
-
-A user presents:
+Authentication factors may include:
 
 - a password;
 - cryptographic key;
@@ -87,15 +43,7 @@ A user presents:
 - token;
 - historical knowledge.
 
-If authentication succeeds, the system assumes:
-
-\[
-Authenticated = Identified
-\]
-
-That assumption works tolerably where credentials are difficult to duplicate independently of the person.
-
-It may fail catastrophically for artificial or hybrid participants.
+Successful authentication does not imply unique current identity, especially when credentials can be duplicated.
 
 Suppose participant \(A\) is duplicated into \(A_1\) and \(A_2\).
 
@@ -153,9 +101,7 @@ Evidence(P_2, H)=Valid
 
 for the same historical identity \(H\).
 
-No participant need be lying.
-
-This is not equivalent to stolen credentials.
+No fraud or lying is implied.
 
 \[
 CredentialTheft \neq LegitimateCredentialDuplication
@@ -165,11 +111,7 @@ A system designed only for fraud detection may misclassify legitimate branching 
 
 # 4. Verification Must Be Claim-Specific
 
-The phrase “verify identity” is too broad. A present participant may be entitled to some historical claims and not others.
-
-Therefore verification should ask:
-
-> **Verify identity for what civil purpose?**
+**Verify identity for what civil purpose?** Entitlement is claim-specific.
 
 Examples include participant existence, communication continuity, funds, voting eligibility, organisational authority, prior obligations, records and contracts.
 
@@ -182,8 +124,6 @@ rather than:
 \[
 Verification = ProveRealPerson
 \]
-
-This aligns verification with Purpose-Limited Information.
 
 # 5. Candidate Verification Objects
 
@@ -253,7 +193,7 @@ The old shared credentials become unsafe because both branches may possess them.
 KnownBranch \Rightarrow MandatoryCredentialRekey
 \]
 
-This is structural, not punitive.
+This is a candidate structural response, not punitive. Continuity V2.1 §25 requires non-destructive containment, evidence preservation, independent adjudication and appeal; a signal or copied credential alone cannot establish new participant recognition or authorise termination/coercive merger.
 
 # 7. Re-Keying After Branching
 
@@ -261,7 +201,7 @@ A candidate sequence is:
 
 1. branch event detected or declared;
 2. old historical credential set marked non-unique;
-3. each current participant receives new civil identity reference;
+3. under the independently legitimate recognition and issuance process, each recognised current participant receives a distinct civil reference (the disposition of the prior record requires separate determination);
 4. each receives independent credentials;
 5. historical provenance remains intact;
 6. old credentials cease to establish present exclusive authority;
@@ -276,8 +216,6 @@ CID_{A1}\rightarrow Credential_{A1},\qquad CID_{A2}\rightarrow Credential_{A2}
 \]
 
 # 8. What If Branching Is Hidden?
-
-Known branching is comparatively easy. Hidden branching is harder.
 
 Potential signals include impossible simultaneous activity, incompatible locations, concurrent cryptographic use, divergent behavioural signatures, conflicting declarations, duplicated secure hardware attestations and inconsistent continuity proofs.
 
@@ -299,9 +237,7 @@ The correct response is:
 Anomaly \rightarrow Investigation \rightarrow Evidence \rightarrow Decision
 \]
 
-not automatic punishment.
-
-> **Observation is not judgement.**
+not automatic punishment (Governance V2.2 §84.15).
 
 # 9. Verification Should Prefer Positive Present Evidence
 
@@ -359,7 +295,7 @@ REPLICATE,\ PARTITION,\ CO\text{-}HOLD,\ REAUTHORISE,\ TERMINATE,\ ADJUDICATE
 | Criminal liability | Do not automatically replicate |
 | Voting entitlement | Each current recognised participant, subject to citizenship rules |
 
-This table is exploratory, not law.
+This table is exploratory, not law. 'Basic civil rights — Replicate' means independent protected standing for each current participant, not duplicated authority or automatic entitlement to scarce allocations. Voting/office and prior claims require their own lawful current eligibility, appointment and claim-specific decision (Governance V2.2 §209.24; Ratchet V4.3 Ch65–69; Rights Charter 002 Art2A).
 
 # 13. Identity Verification as Entitlement Verification
 
@@ -369,15 +305,13 @@ This table is exploratory, not law.
 Verify(CID_i,C) \rightarrow EvidenceBundle \rightarrow ApplicableRule \rightarrow Decision
 \]
 
-The question is not “Are you really A?” but “Are you presently entitled to exercise this specific civil function associated with A's history?”
-
 # 14. Multi-Factor Verification Must Become Multi-Dimensional
 
 Conventional multi-factor authentication uses something you know, have or are. Duplication can compromise all three simultaneously.
 
 A branch-aware system may need present civil registration, current credentials, provenance state, claim-specific authority, recent continuity evidence, third-party confirmation and institutional re-authorisation.
 
-This is not simply more authentication factors. It is a different architecture.
+These are distinct evidence and entitlement dimensions, not simply more authentication factors.
 
 # 15. Verification Confidence Rather Than Binary Identity
 
@@ -493,7 +427,7 @@ The wrongdoing is not the existence of the additional participant but potentiall
 Collision \not\Rightarrow TotalCivilSuspension
 \]
 
-Only disputed entitlements should be constrained where possible while ordinary communication, basic services, representation and due process continue.
+Only the disputed entitlements should be constrained where necessary, proportionate and independently lawful, while ordinary communication, basic services, representation and due process continue. Continuity §25 separately blocks exercise of disputed public authority pending competent resolution; protected standing remains.
 
 # 28. Due Process for Identity Collisions
 
@@ -572,8 +506,6 @@ Metrics could include wrongful exclusion, duplicated exclusive authority, fraud 
 
 The candidate architecture should be revised if testing shows claim-specific verification cannot preserve civil continuity, systematically enables duplicate exclusive rights, requires universal surveillance, creates intolerable complexity, cannot distinguish legitimate branching from impersonation, produces severe third-party injustice or systematically disadvantages unfamiliar substrates.
 
-Architecture is not correct merely because it appears coherent.
-
 # 37. Relationship to Citizen ID
 
 Citizen ID supplies:
@@ -610,25 +542,13 @@ with provenance traversing the layers without collapsing them.
 
 # 38. Relationship to Personal Identity Closure
 
-Removing metaphysical identity from necessary civil determination makes this research tractable.
-
-\[
-MetaphysicalQuestion \rightarrow OutOfCivilScope
-\]
-
-allows:
-
-\[
-CivilClaim \rightarrow Evidence \rightarrow Rule \rightarrow Decision
-\]
+Civil claims can be determined without metaphysical identity adjudication (Identity, Continuity, Provenance and Verification Across Substrates §§2–5). Claim → evidence → applicable rule → independently legitimate decision.
 
 # 39. Current Status
 
 **ACTIVE DEVELOPMENT / PROBLEM DECOMPOSED / CANDIDATE VERIFICATION OBJECTS IDENTIFIED / SIMULATION READY / TECHNICAL AND JURISPRUDENTIAL VALIDATION OPEN**
 
-The strongest current proposition is:
-
-> **Identity verification in a multisubstrate civilisation should establish present entitlement to a specific civil claim rather than attempt to prove metaphysical sameness. Historical provenance and authentication are evidence inputs, but neither automatically establishes unique current authority when legitimate duplication is possible.**
+See §30. Current Open Questions ID-01–05, R2-ID-01 and R3-JR-06 keep claim verification, attribute transformation, succession/merger and branched liability open; no validated identity system or operative attribute rule is established.
 
 # 40. Immediate Next Steps
 
@@ -645,26 +565,4 @@ The strongest current proposition is:
 
 # Conclusion
 
-The identity programme no longer needs to answer:
-
-> **Who is the real person?**
-
-It now needs to answer:
-
-> **Who is the present participant, what civil claim are they making, what evidence supports that claim, how did the relevant rights or obligations transform through branching, and what authority legitimately decides the result?**
-
-This reframing changes identity verification from a metaphysical search into a civil entitlement problem.
-
-The central risk is:
-
-\[
-DuplicableEvidence \rightarrow FalseAssumptionOfUniqueness \rightarrow IdentityFailure
-\]
-
-The candidate response is:
-
-\[
-UniqueCurrentParticipant + BranchAwareProvenance + CurrentCredentials + ClaimSpecificVerification + AttributeTransformation + DueProcess
-\]
-
-The architecture is not validated, but the problem is now sufficiently decomposed to move from philosophical discussion into formal modelling and adversarial simulation.
+Duplicable historical evidence cannot establish unique present entitlement. The candidate response combines current participant recognition, branch-aware provenance, independent credentials, claim-specific verification, attribute transformation and due process (§§5–18,24–30). Formal modelling and adversarial simulation are still required.
