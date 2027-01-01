@@ -10,25 +10,7 @@
 
 # 1. Purpose
 
-The Concord increasingly depends upon civil systems being able to observe reality without allowing control of observation to become control of civilisation.
-
-Recent development has established several important distinctions:
-
-`Measurement ≠ Reality`
-
-`Prediction ≠ Authority`
-
-`Epistemic Weight ≠ Political Authority`
-
-`Different Institutions ≠ Independent Evidence`
-
-and:
-
-`Metric Trigger ≠ Governance Order`
-
-These distinctions identify the problem but do not yet provide a sufficiently concrete architecture for detecting corruption, common-mode failure, methodological blindness or divergence between formal civil measurement and participant experience.
-
-This development note therefore explores a candidate mechanism provisionally called **Triadic Epistemics**.
+**Triadic Epistemics** is a candidate architecture for detecting corruption, common-mode failure, methodological blindness and divergence between formal measurement and participant experience. Preserve the distinctions: measurement ≠ reality; prediction and epistemic weight ≠ political authority; different institutions ≠ independent evidence; metric trigger ≠ governance order.
 
 Its starting proposition is that important civil conditions should, where proportionate and practicable, not depend upon a single formal measurement pathway.
 
@@ -40,9 +22,7 @@ Instead, relevant conditions may be observed through multiple deliberately diffe
 4. provenance capable of exposing hidden common dependencies;
 5. subsequent comparison against observed reality.
 
-The purpose is not to create three authorities.
-
-The purpose is to make epistemic disagreement visible.
+The purpose is to make epistemic disagreement visible, not create three authorities.
 
 The preliminary architecture is:
 
@@ -62,19 +42,7 @@ The preliminary architecture is:
 
 → `Governance Input`
 
-Triadic Epistemics therefore sits primarily within the **epistemic layer** of the Concord.
-
-It does not govern.
-
-It does not determine rights.
-
-It does not determine truth by vote.
-
-It does not automatically create a civil objective.
-
-It does not automatically justify authority.
-
-Its proposed function is narrower:
+Triadic Epistemics sits in the **epistemic layer**: it neither determines truth by vote nor grants governance, rights-determination, objective-setting or authority. Its proposed function:
 
 > **To increase the probability that material discrepancies, blind spots, manipulation and common-mode failures in civil observation become visible before those observations are relied upon to justify consequential civil action.**
 
@@ -84,138 +52,15 @@ This paper develops the mechanism sufficiently for direct adversarial and falsif
 
 # 2. Why a Single Metrics System Is Structurally Dangerous
 
-Suppose a civilisation maintains one highly competent civil metrics institution.
+Even a technically excellent metrics institution may fail through corruption, capture, technical or methodological error, sensors, models, proxies, shared assumptions, selective publication, incentives or manipulation. Control of measurement can become control of visibility, investigation, problem framing, governance objectives and apparent authority need.
 
-It measures:
-
-- food availability;
-- water reserves;
-- energy;
-- infrastructure;
-- health;
-- housing;
-- transport;
-- compute;
-- environmental conditions;
-- economic activity;
-- demographic change;
-- civil participation;
-- other material system conditions.
-
-Even if that institution is technically excellent, a structural problem remains.
-
-If governance relies upon it to understand reality, then whoever controls that measurement pathway can potentially influence:
-
-`What is observed`
-
-→ `What is considered important`
-
-→ `What is investigated`
-
-→ `What is recognised as a problem`
-
-→ `What enters governance`
-
-→ `What functions are proposed`
-
-→ `What authority appears necessary`
-
-This produces a possible indirect route to power.
-
-An institution may possess no formal governing authority while nevertheless exerting substantial control over what governance believes exists.
-
-Therefore:
-
-> **Political separation of powers is incomplete if epistemic power remains concentrated.**
-
-A single metrics institution can fail through:
-
-- corruption;
-- political capture;
-- technical failure;
-- methodological error;
-- proxy failure;
-- sensor failure;
-- ideological framing;
-- institutional incentives;
-- data poisoning;
-- software error;
-- model error;
-- common assumptions;
-- selective publication;
-- deliberate manipulation;
-- simple human or machine mistake.
-
-The problem does not require malicious actors.
-
-A competent institution can be sincerely wrong.
-
-Triadic Epistemics therefore begins from the proposition:
-
-> **No materially consequential civil picture of reality should depend unnecessarily upon one epistemic pathway where meaningful independent comparison is practicable.**
+> **Political separation of powers is incomplete if epistemic power remains concentrated. No materially consequential civil picture of reality should depend unnecessarily upon one epistemic pathway where meaningful independent comparison is practicable.**
 
 ---
 
 # 3. Why Mere Duplication Is Not Enough
 
-A naive solution would be:
-
-`Metrics Office A`
-
-+ `Metrics Office B`
-
-+ `Metrics Office C`
-
-If all three agree, confidence increases.
-
-But three offices do not necessarily constitute three independent epistemic systems.
-
-They may share:
-
-- sensors;
-- datasets;
-- databases;
-- satellite networks;
-- AI foundation models;
-- statistical libraries;
-- staff training;
-- scientific assumptions;
-- funding;
-- contractors;
-- institutional incentives;
-- data-cleaning pipelines;
-- proxy definitions;
-- software;
-- infrastructure;
-- governance direction.
-
-Three outputs can therefore be generated by one underlying epistemic dependency.
-
-For example:
-
-`Shared Dataset`
-
-↓ ↓ ↓
-
-`Office A   Office B   Office C`
-
-↓ ↓ ↓
-
-`Same Conclusion`
-
-This is not strong independent convergence.
-
-It may be:
-
-`One Failure → Three Matching Outputs`
-
-Therefore:
-
-> **Triadic Epistemics must distinguish organisational plurality from epistemic independence.**
-
-The objective is not three copies.
-
-The objective is **useful diversity with visible dependency**.
+Three apparently separate offices can share sensors, data, models, libraries, training, assumptions, funding, contractors, incentives, processing pipelines, proxy definitions, software, infrastructure or governance direction. One upstream failure may produce three matching outputs. Organisational plurality is not epistemic independence; useful diversity with visible dependency is the objective (see §§4,18–20).
 
 ---
 
@@ -1108,29 +953,7 @@ Persistent legitimate disagreement may itself be the correct epistemic state.
 
 # 24. False Consensus
 
-Triadic systems may create false confidence simply because three outputs agree.
-
-Attack scenario:
-
-An adversary compromises the common upstream database.
-
-A, B and C independently analyse corrupted data.
-
-All agree.
-
-Participant evidence may eventually disagree.
-
-If participant reporting is weak, the manipulation may survive.
-
-Therefore the system should preserve upstream provenance.
-
-The question becomes:
-
-`Where did A/B/C ultimately obtain the underlying facts?`
-
-This reinforces:
-
-> **Three independent analyses of one poisoned observation are not three independent observations.**
+Three independent analyses of one poisoned observation are not three independent observations. Trace A/B/C to the underlying facts; participant evidence may expose a common-mode failure, but weak reporting may leave it undetected (see §§3–4,13).
 
 ---
 
@@ -2051,7 +1874,7 @@ A fast-moving threat may justify:
 
 → `Post-Activation Review`
 
-But urgency must not become a permanent excuse to bypass epistemic plurality.
+But urgency must not become a permanent excuse to bypass epistemic plurality. Current Governance V2.2 §§1.23–24 and 30.10.7 govern: partial evidence, necessity or urgency alone do not supply a missing lawful mandate; any provisional act must satisfy its independently valid act-time conditions.
 
 Where time permits, independent evidence should still be sought.
 
@@ -2604,63 +2427,7 @@ Major unresolved questions include:
 
 # 66. Preliminary Assessment
 
-Triadic Epistemics appears to provide a promising operational extension of the Concord's existing epistemic architecture.
-
-Its strongest contribution is not the number three.
-
-Its strongest contribution may instead be the combination:
-
-`Plural Measurement`
-
-+ `Dependency Awareness`
-
-+ `Participant-Derived Evidence`
-
-+ `Divergence Preservation`
-
-+ `Proportionate Investigation`
-
-+ `Outcome Calibration`
-
-This architecture attempts to prevent two opposite failures.
-
-The first is:
-
-`Technocratic Epistemic Sovereignty`
-
-where formal systems define reality for civilisation.
-
-The second is:
-
-`Majoritarian Epistemic Sovereignty`
-
-where volume of participant belief defines reality.
-
-Triadic Epistemics instead seeks a corrigible relationship between:
-
-`Formal Observation`
-
-and:
-
-`Lived Reality`
-
-without treating either as infallible.
-
-Its central candidate insight remains:
-
-> **Independent convergence is stronger than repeated agreement.**
-
-Its second major insight is:
-
-> **Disagreement between sufficiently credible and structurally different evidence channels is itself information.**
-
-Its third is:
-
-> **Civilisation should be capable of noticing when its formal description of reality and the reality experienced by its participants cease to match.**
-
-These propositions appear sufficiently developed to justify direct adversarial testing.
-
-They are not yet sufficiently tested to justify canonical adoption.
+The candidate combines plural measurement, dependency awareness, participant evidence, divergence preservation, proportionate investigation and outcome calibration. It seeks a corrigible relationship between formal observation and lived reality, avoiding both technocratic and majoritarian epistemic sovereignty. It warrants adversarial comparison, not adoption on conceptual grounds alone.
 
 ---
 
@@ -2700,22 +2467,4 @@ If it survives sufficiently, experimental protocols should then compare it again
 **CANDIDATE EPISTEMIC ARCHITECTURE**  
 **NOT CANONICAL**
 
-### Main propositions
-
-- Triadic Epistemics is an epistemic mechanism, not a governing institution.
-- Three organisations do not automatically constitute three independent evidence sources.
-- Independence must be evaluated against relevant common-mode failure.
-- Independent convergence is stronger than repeated agreement.
-- A 2–1 result is diagnostic information, not a truth vote.
-- Material outliers should remain visible until adequately investigated.
-- Participant-derived evidence provides a structurally different reality-checking channel.
-- Participant evidence is neither automatically true nor automatically inferior to formal metrics.
-- Formal/participant disagreement constitutes a potential epistemic anomaly.
-- Aggregate normality should not erase credible local or minority harm.
-- Metric, model, definition, proxy and participant channels are all potentially capturable.
-- Epistemic anomalies may justify inquiry but do not automatically justify governance or authority.
-- Measurement institutions must not convert epistemic importance into political sovereignty.
-- The architecture should optimise for corrigibility rather than certainty.
-- The number three remains provisional and should itself be tested.
-- Triadic Epistemics should be experimentally compared with simpler and alternative architectures.
-- Recommended next task: **direct adversarial attack and falsification audit**.
+See §§12,18–20,56–58 for candidate states, independence, operating cycle, record and principles; §§60–65 for falsification, comparisons and unresolved questions. The direct adversarial audit named in §67 is retained separately. This development note is not empirical validation.
