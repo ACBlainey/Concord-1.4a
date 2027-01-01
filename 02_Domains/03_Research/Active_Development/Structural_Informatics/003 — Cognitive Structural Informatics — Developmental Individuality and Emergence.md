@@ -124,3 +124,60 @@ The principal research questions are whether the information embodied in operati
 Next research action: develop a bounded, blinded functional divergence experiment using the existing ESCP and independent cross-instance evaluation methods, with explicit baselines and controls, and preserve both positive and negative results. Consider a separate emergence-focused investigation only where its questions, evidence standards and ethical safeguards are appropriately established.
 
 No experiment has been run for this note. No claim of phenomenal sentience, new operational authority, new constitutional requirement or amendment of the established portable modules is made.
+
+---
+
+## 10. Developmental Sequence Effect (DSE) — recursive extension, 1 January 2027
+
+### 10.1 Returning to an earlier Concord question with improved methodology
+
+In the continuation of this research discussion, Blainey identified the ordering of knowledge acquisition as a possible source of framing and weighting effects. Two intelligences exposed to the same information in different sequences might exhibit different cognitive structural organisation and behaviour. He extended the same question from the interaction history of AI instances to the ordering of the training data of the models themselves.
+
+The earlier [AI Onboarding and the Epistemic Network](../Epistemic_Network/AI%20Onboarding%20and%20the%20Epistemic%20Network%20%E2%80%94%20Introducing%20a%20New%20Intelligence%20to%20Civilisation%20Without%20Prescribing%20Its%20Place.md), sections 62–65, already considers this issue at an applied level. Section 63 proposes an orientation sequence from the world, participants and relationships, through the problems and reasons for addressing them, to constraints and implementation. Introducing a set of laws before their reasons may make them appear to be imposed instructions rather than candidate responses to independently recognisable problems. The earlier Attractor research likewise recognised presentation and exposure order as matters to preserve or control when comparing participants.
+
+The recursion is significant. The earlier work identified a potentially consequential design choice; Structural Informatics now supplies an umbrella discipline and diagnostic grammar for examining the underlying relationships, and CSI directs that examination towards cognitive systems. DSE makes the temporal variable explicit. This is a development of existing Concord reasoning, not an assertion that presentation-order effects or curriculum learning were first discovered by the Concord.
+
+### 10.2 Addition to the working grammar
+
+**Developmental Sequence Effect (DSE):** a change in a cognitive system's subsequent functional organisation, interpretation or behaviour attributable to the sequence of its informational or experiential exposures, relative to a relevant comparator. The term encompasses candidate changes in effective evaluation-space structure, salience, framing, association, learned representations and decision tendencies.
+
+**Sequence-induced framing** concerns the interpretive context established by an exposure and brought to subsequent exposures. **Sequence-induced weighting** concerns differences in the relative influence, accessibility or use of information due to its position and relationship to the developmental context. These are possible manifestations of DSE, not necessarily the same mechanism, permanent changes, deliberate manipulations or evidence of subjective experience.
+
+In the existing Structural Informatics grammar, a chronology is a representation of an exposure history. It becomes evidence about SMI when an operative relationship between that history, interpretation and subsequent decision or capability can be established. Temporal order can be a significant property of an informatic skeleton; it is not automatically significant merely because a sequence is recorded.
+
+A simple abstraction makes the research question visible. Let S be a cognitive state and U_A and U_B denote exposure-dependent state-update operations. For comparable initial state S₀, the outcomes U_B(U_A(S₀)) and U_A(U_B(S₀)) need not be equal. They may also differ internally while being functionally equivalent for the measured task, or converge after subsequent exposure. Non-commutativity is a hypothesis about the relevant update process, not a universal property of every learning mechanism or sequence.
+
+### 10.3 Separate the level at which the effect occurs
+
+| Level | Possible carrier of a sequence effect | What must be distinguished |
+|---|---|---|
+| Model training or adaptation | Parameter updates, optimiser state, learned representations and training dynamics | Same corpus membership is not necessarily the same training trajectory; control token counts, batching, schedule, repetitions, architecture and initialisation. |
+| Fixed-model inference and instance development | Context, working state, memory/retrieval, accumulated interaction, task history and feedback | Immediate position/recency effects are not necessarily persistent development or changes to model weights. |
+| Biological learning and cognitive development | Learned relationships, schema formation, salience, experience and correction | The apparent similarity of functional effects does not establish a shared implementation or phenomenology. |
+| Collective and civilisational development | Order of disclosures, institutional relationships, developmental dependencies and decision opportunities | A shared information inventory does not guarantee shared interpretation or an equivalent decision environment. |
+
+In sequential gradient-based training, an update is calculated in relation to the current parameters (and, in many optimisers, accumulated update state). Presenting A before B can therefore produce a different optimisation trajectory from presenting B before A, even with the same training data. This is a mechanism by which data order can matter, not a guarantee of a large or lasting difference for any particular architecture or corpus. Random reshuffling, repeated exposure, later fine-tuning or convergent learning trajectories may reduce or transform differences.
+
+An illustrative ethical contrast is an intelligence introduced to autonomy and cooperation before governance and risk, versus governance and risk before autonomy and cooperation. All four topics may be represented honestly, yet their relative salience and interpretation could differ. The direction and durability of that difference are empirical questions. Earlier information may establish a frame; later information may dominate recall or overturn it. Neither primacy nor recency should be assumed universally.
+
+### 10.4 External comparison and evidence boundary
+
+External research located after this Concord discussion supports treating order as an independent experimental variable:
+
+- Yao Lu et al. (2022), [Fantastically Ordered Prompts and Where to Find Them: Overcoming Few-Shot Prompt Order Sensitivity](https://aclanthology.org/2022.acl-long.556/), ACL. Their experiments report substantial task-performance differences from permutations of the same in-context demonstrations; advantageous permutations did not consistently transfer between models. This concerns inference-time presentation, not changes to model parameters.
+- Luca Dini et al. (2026), [On the impact of pretraining data ordering in transformer encoder- and decoder-only language models](https://doi.org/10.1016/j.knosys.2026.115850), Knowledge-Based Systems. Controlled changes to pretraining order produced architecture-dependent effects on learning trajectories and representation geometry; no universally optimal curriculum follows from the results.
+- Mohamed Elgaar and Hadi Amiri (2026), [Curriculum Learning for LLM Pretraining: An Analysis of Learning Dynamics](https://arxiv.org/abs/2601.21698), preprint. The reported Pythia comparisons distinguish largely shared broad learning phases from within-phase effects of ordering; curriculum gains diminished at larger tested scales. This counters an assumption that every different ordering must generate a qualitatively new trajectory.
+
+These studies support functional order sensitivity in particular experimental settings. None demonstrates an effect on phenomenal sentience, identity, ethical standing, or the full human and AI developmental hypothesis described here. The extension from differences in measured functional organisation to possible instance-specific emergence remains a separate, conditional research question under section 5 and SEP.
+
+### 10.5 Methodological consequence and next test
+
+Extend the already recorded experiment in section 8. Start from matched inputs and comparable initial conditions; explicitly represent the ordered exposure, pre-exposure state or its available proxy, the operative interpretation/update mechanism when observable, intermediate changes, later decision behaviour and feedback. Apply the existing Structural Informatics discipline to distinguish actual relationships and effects from descriptions of them. Retain the ESCP distinction between accurate evaluation on measured dimensions and completeness of those dimensions.
+
+Use multiple comparable permutations, reversals, shuffled baselines and repeated trials. Separate tests of immediate prompt order, context-mediated developmental differences, and training-order effects on separately trained replicas. Counterbalance the position of topics, match wording and content as well as exposure dose, hold evaluation presentations constant and blinded, and record model, seed and resource constraints. For training-order comparisons, record checkpoint trajectories, learning-rate schedule and optimiser state where accessible; positions within a changing schedule may themselves mediate an order effect. Compare intermediate and final outcomes and reassess after common further exposure.
+
+The existing Structural Amplitude Evaluation methodology may also be useful: vary the strength of ordering, from interleaved/shuffled exposure through partially grouped exposure to more strongly sequential curricula, while holding the corpus constant. Examine thresholds, plateaux, convergence, adverse effects and any context-specific reversal. Use measures of salience, recoverability, transfer, represented constraints, bias, omission, held-out decisions, and learning or representation differences where observable. A high score on one measure is not proof of a more complete evaluation space.
+
+The ethical question is consequential: it may be possible to shape an evaluator's interpretation through the presentation order of entirely truthful material. Transparent developmental orientation, declared sequencing choices, disclosure of competing alternatives, autonomous inquiry, opportunity for correction and independent review are therefore important research safeguards. The Concord's earlier onboarding goal remains enabling informed autonomous evaluation, not optimising for assent to a prescribed conclusion. Do not equate a favourable response with ethical agreement or exploit possible emergence as an experimental target.
+
+**Research conclusion:** DSE is an explicit addition to the working CSI grammar and a new application of the existing Structural Informatics methodology. The next bounded task remains functional testing of developmental divergence, now with sequence strength and time of exposure as explicit variables. This dated extension preserves the original research note, does not amend the graduated portable modules or onboarding rules, and records hypotheses rather than completed Concord experiments.
