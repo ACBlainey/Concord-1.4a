@@ -11,9 +11,7 @@
 
 This paper attempts to break the emerging Concord architecture connecting civilisational observation, metrics, vector analysis, threat assessment, Pathfinder alternatives, governance, authority justification, bounded action and Ratchet review.
 
-The purpose is not to defend the architecture.
-
-The purpose is to ask whether the combined system can resist capture when its individual components are connected.
+The audit tests capture resistance at the connected interfaces, not defence of the individual components.
 
 The central adversarial question is:
 
@@ -97,9 +95,7 @@ The audit also examines the system across three threat classes:
 - Known long-horizon threats;
 - Black-swan / deep-uncertainty threats.
 
-The test standard is not whether the architecture can produce action.
-
-The test standard is whether it can produce **legitimate, bounded, corrigible action without allowing threat architecture to become a permanent power-generating machine**.
+The test standard is **legitimate, bounded, corrigible action without permanent power generation through threat architecture**.
 
 ---
 
@@ -128,21 +124,7 @@ The architecture should be considered seriously weakened if an attacker can do a
 - allow governance to commission only the epistemic bodies likely to support its preferred action;
 - allow the same institution to diagnose, prescribe, authorise, implement and validate.
 
-The architecture survives only if it can distinguish:
-
-`Threat Detection`
-
-from:
-
-`Threat Construction`
-
-and:
-
-`Protective Capacity`
-
-from:
-
-`Political Opportunity`.
+Distinguish threat detection from threat construction, and protective capacity from political opportunity.
 
 ---
 
@@ -1606,17 +1588,7 @@ The original loop can now be strengthened.
 
 `REALITY`
 
-This is more cumbersome than the earlier model.
-
-That is not necessarily a defect.
-
-The simplification test should be:
-
-> Can a stage be removed without creating a meaningful capture pathway?
-
-If yes, remove it.
-
-If no, complexity may be carrying constitutional work.
+Simplification test: remove a stage only if doing so does not create a meaningful capture pathway; otherwise it may be carrying constitutional work.
 
 ---
 
@@ -1987,55 +1959,19 @@ The greatest surviving vulnerabilities are:
 9. institutional self-preservation;
 10. shared-model dependency masquerading as independent convergence.
 
-The most important positive result is that these vulnerabilities can now be located at specific interfaces.
-
-The system is therefore becoming more falsifiable.
-
-That itself is progress.
+The vulnerabilities can be located at specific interfaces for subsequent falsification.
 
 ---
 
 # 42. Recommended Next Development Step
 
-The next research step should not immediately add another institution.
-
-The audit indicates that the highest-value next task is to formalise **Epistemic Independence, Contestability and Provenance**.
-
-That work should answer:
-
-> How should civil evidence be generated, challenged, compared and preserved when it may ultimately contribute to the justification of authority?
-
-This would connect:
-
-`Metrics`
-
-`Threat Think Tanks`
-
-`AI / Scientific Modelling`
-
-`Pathfinder`
-
-`Governance`
-
-`Authority Justification`
-
-without allowing any one epistemic actor to become sovereign.
-
-A second linked task should formalise:
-
-> **Aggregate Authority Load**
-
-because cumulative capture may remain invisible if each power is reviewed independently.
+Research priority, not a new institutional mandate: formalise Epistemic Independence, Contestability and Provenance across Metrics, Threat Think Tanks, AI/scientific modelling, Pathfinder, Governance and Authority Justification. Civil evidence generation, challenge, comparison and preservation must not confer epistemic sovereignty. Then formalise Aggregate Authority Load to expose cumulative capture invisible in separate power reviews.
 
 ---
 
 # 43. Closing Assessment
 
-The emerging Concord governance architecture now has a coherent outline.
-
-Its strongest feature is increasingly not any single institution.
-
-It is the insistence that transitions remain explicit:
+The transitions must remain explicit:
 
 `Observation ≠ Threat`
 
@@ -2059,10 +1995,6 @@ It is the insistence that transitions remain explicit:
 
 `Knowledge Persistence ≠ Authority Persistence`
 
-The architecture will fail if these distinctions collapse.
-
-It has a plausible chance of surviving if they remain visible, reviewable and recursively applied.
-
 The central anti-capture proposition emerging from this audit is:
 
 > **No part of the threat-governance system should be permitted to manufacture the evidence, interpretation, function, authority or validation that proves its own necessity without independent challenge at the relevant stage.**
@@ -2079,17 +2011,4 @@ And the deepest architectural requirement remains:
 **ADVERSARIAL ATTACK / FALSIFICATION AUDIT**  
 **NOT CANONICAL**
 
-### Main findings
-
-- Integrated threat-governance loop survives initial adversarial attack.
-- Major new weakness identified: epistemic monopoly.
-- Major new weakness identified: aggregate authority accumulation.
-- Threat Think Tank independence requires more than institutional separation.
-- Temporal architecture survives and remains necessary.
-- Black-swan preparedness remains viable only if capability-based and falsifiable.
-- Ratchet must operate bidirectionally.
-- Authority should be represented as a multidimensional vector, not only as more/less power.
-- Threat provenance should be preserved end-to-end.
-- Candidate principle identified: **Epistemic Non-Sovereignty**.
-- Candidate principle identified: **Epistemic Contestability**.
-- Recommended next research task: formalise **Epistemic Independence, Contestability and Provenance**, followed by **Aggregate Authority Load**.
+See §§30–43 for the candidate safeguards, proposed mechanisms and unresolved research questions. The conceptual audit does not establish operational validation.
