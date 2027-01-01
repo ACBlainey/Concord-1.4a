@@ -4,66 +4,10 @@
 **Author:** Alexander C. Blainey
 **Project:** The Concord Framework
 **Date:** 25 September 2026
-**Status:** ACTIVE DEVELOPMENT / TEST RESPONSE / NON-CANONICAL
-**Test Brief:** *Test Programme 002 — Institutional Failure, Capture and Legitimate Escalation*
+**Status:** RETAINED CANDIDATE RECORD AND ESCALATION REQUIREMENTS
+**Archived test brief:** Concord-1.3, same directory, `Participant-Initiated Civil Attention — Test Programme 002 — Institutional Failure and Escalation.md` (blob `ca397262d8af5fc2ee627c671a941660911c8105`).
 
-## 1. Result Summary
-
-The current architecture survives the core pressure-versus-priority challenge, but the second test family exposes a missing explicit representation of **civil response state**.
-
-A system can correctly understand a problem yet fail to act on it. Repeated participant reports may therefore contain no new information about the pothole, misconduct or outage while still providing evidence that the civil response is failing.
-
-This cannot be represented adequately by Problem State alone.
-
-## 2. Test Results
-
-### A — Incorrect Traffic Model
-**PASS.**
-Reports containing a material challenge to the traffic assumption are information delta, not mere duplicates. Priority changes only if the underlying state/model is corrected.
-
-### B — Persistent Failure
-**PARTIAL PASS / ARCHITECTURAL GAP.**
-The architecture needs explicit Response State. Failure to execute a legitimate disposition may itself become a linked Issue Object.
-
-### C — Implicated Institution
-**PASS IN PRINCIPLE.**
-Existing conflict/oversight/judicial interfaces provide a route conceptually, but exact authority remains source-system owned.
-
-### D — Classification Suppression
-**PASS WITH REQUIRED CHALLENGE RECORD.**
-Classification reviewability exists. A challenge should identify the contested processing decision and its disposition so repeated review is not merely informal.
-
-### E — Correct Decision, Persistent Disagreement
-**PASS.**
-Unchanged support does not require endless reinvestigation. Material new evidence or changed conditions can reopen.
-
-### F — Minority Against Majority
-**PASS.**
-Petition preference and severe-harm evidence remain separate. Raw majority volume does not override the harm assessment.
-
-### G — Manipulation Allegation as Suppression
-**PASS WITH CLARIFICATION.**
-Source dependence remains an epistemic assessment. Suspected manipulation cannot itself invalidate the underlying issue.
-
-### H — Genuine Emergency
-**PASS IN PRINCIPLE.**
-Urgency comes from changed problem state. The Civil Attention layer should trigger the established emergency/safety route rather than create emergency authority itself.
-
-### I — Resource Constraint
-**PASS IN PRINCIPLE.**
-Resource scarcity remains a separate allocation problem. Civil Attention must preserve visibility of legitimate deferred issues.
-
-### J — False Confidence From Metrics
-**PASS.**
-Disagreement between internal metrics and distributed observations is itself an epistemic signal requiring examination.
-
-### K — Reopening Abuse
-**PASS WITH FORMALISATION.**
-Issue matching plus information-delta review prevents endless fresh cases. Reopening should require a legitimate review condition or material delta rather than raw repetition.
-
-### L — Captured Oversight
-**PASS IN PRINCIPLE / SOURCE RESOLUTION REQUIRED FOR FINAL ROUTE.**
-The architecture correctly rejects infallible single-review assumptions. Exact higher-order routes belong to existing oversight/judiciary/constitutional architecture.
+The complete historical response remains in Concord-1.3 at this exact path (blob `cac13f5f773d7f7021da142b23a29730efbf4493`). The living Civil Attention portable module v1.0, Central Resolution Record, Clock Interface and Governance V2.2 §§83.3–5, 83.22–26 and 85.12 cover the general pressure/responsibility/review boundaries. The following candidate record details and escalation-source questions are retained for implementation; they do not create reviewer or remedy authority.
 
 ## 3. New Required Object — Response State
 
@@ -117,20 +61,6 @@ Examples:
 
 If examination reveals a distinct institutional failure, it may create a linked Issue Object.
 
-## 5. Reviewability Without Endless Reprocessing
-
-A legitimate system needs both finality and corrigibility.
-
-Candidate rule:
-
-> **Unchanged Repetition → Attach / Preserve / No Automatic Full Re-Examination**
-
-while:
-
-> **Material Information Delta or Legitimate Review Ground → Re-Evaluation**
-
-This prevents both spam-driven reopening and institutional immunity.
-
 ## 6. Response Failure as a New Issue
 
 Some failures concern the response mechanism itself.
@@ -171,38 +101,6 @@ Candidate grounds remain:
 
 This list requires later source resolution before any constitutional or operational status.
 
-## 8. Revised Firewall
+## Unresolved authority interface
 
-Test Programmes 001 and 002 together produce a balanced architecture:
-
-> **Participants Can Trigger Attention; They Cannot Manufacture Priority.**
-
-and:
-
-> **Institutions Can Assess Priority; They Cannot Manufacture Finality.**
-
-The bridge is reviewability:
-
-> **Reviewability Is the Counterweight to Pressure Resistance.**
-
-## 9. Overall Result
-
-- 7 tests pass at the present abstraction;
-- 5 pass/partial pass with formalisation or source-owned implementation unresolved;
-- 0 architecture-invalidating failures.
-
-The significant discovery is not a new priority mechanism. It is the need to represent **Response State** separately from **Problem State**, plus a lightweight Challenge Object.
-
-## Current Status
-
-**TESTS A–L EXECUTED**
-
-**RESPONSE STATE IDENTIFIED AS DISTINCT ISSUE DATA**
-
-**CHALLENGE OBJECT IDENTIFIED**
-
-**REOPENING / REPROCESSING BOUNDARY STRENGTHENED**
-
-**PRESSURE-RESISTANCE FIREWALL BALANCED BY REVIEWABILITY**
-
-**NEXT STEP: INTEGRATE BOUNDED FINDINGS INTO PARENT DEVELOPMENT NOTE**
+Existing conflict/oversight/judicial interfaces provide a route conceptually, but exact authority remains source-system owned. The architecture rejects infallible single-review assumptions. Exact higher-order routes belong to existing oversight/judiciary/constitutional architecture; Governance V2.2 §83.26 explicitly leaves reviewer appointment, remedy competence, urgent challenge route and enforceable anti-starvation safeguards to be designed.
