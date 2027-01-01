@@ -10,111 +10,19 @@
 
 # 1. Purpose
 
-The Concord's recent work on authority has produced an important distinction:
-
 > **Top-down threat knowledge is not the same thing as top-down moral authority.**
 
-That distinction suggests a practical system architecture.
-
-Ordinary civil functions should primarily arise from the actual needs and rights of participants.
-
-However, civilisation-level threats may be visible first through:
-
-- aggregate Metrics;
-- directional trends;
-- resource trajectories;
-- infrastructure indicators;
-- cross-domain deterioration;
-- predictive modelling;
-- external intelligence;
-- scientific observation;
-- system-level correlations invisible at individual scale.
-
-The existence of such information does not itself justify governance action.
-
-Instead, it may justify **investigation**.
-
-This paper therefore develops a preliminary architecture in which civilisational Metrics and Ratchet-style vector analysis can trigger temporary or standing **Threat Think Tanks** whose function is to investigate possible future threats and report findings to Governance.
-
-The proposed flow is:
+Aggregate metrics, directions, resource trajectories, infrastructure and cross-domain indicators, modelling, external intelligence and scientific observation may reveal threats before individual participants experience them. The candidate architecture connects:
 
 `Civil Metrics → Direction Vector → Trigger → Threat Think Tank → Investigation → Findings → Governance Consideration → Authority Justification Chain → Bounded Action`
 
-The central safeguard is:
-
-> **A metric or vector may trigger inquiry. It does not automatically trigger authority.**
-
-Thus:
-
-`Prediction ≠ Authority`
-
-and:
-
-`Metric Trigger ≠ Governance Order`
-
-The system separates:
-
-1. **observation**;
-2. **prediction**;
-3. **investigation**;
-4. **threat assessment**;
-5. **governance judgement**;
-6. **authority justification**;
-7. **action**.
-
-This separation appears necessary if the Concord is to become anticipatory without becoming technocratic.
+Separate observation, prediction, inquiry, assessment, governance judgement, authority justification and action. A vector may justify inquiry, never independently confer authority.
 
 ---
 
 # 2. Existing Architectural Pieces
 
-The required parts already exist in partial form.
-
-The Metrics architecture treats civilisation as a multidimensional system and explicitly warns that measurement is not reality. Metrics are intended to identify emerging trends, anomalies, trade-offs and areas requiring investigation rather than to dictate governance directly.
-
-Ratchet vector development adds:
-
-`Current State A → New State B`
-
-from which a direction and magnitude can be inferred.
-
-The trajectory can then be projected:
-
-`A → B → C → D → ... → N`
-
-where future states are hypothetical.
-
-If a projected trajectory approaches a danger region, Ratchet architecture can:
-
-- reduce the amplitude of further movement;
-- pause;
-- redirect;
-- or commission Pathfinder investigation.
-
-The Predictive System-Steering architecture similarly provides:
-
-`Aggregate Reality → Metrics → Trajectory → Plausible Future Demand → Layer −0 Alternatives → Compare → Adapt → Measure → Revise`
-
-and already identifies domains including:
-
-- food;
-- water;
-- oxygen;
-- energy;
-- compute;
-- bandwidth;
-- cooling;
-- memory;
-- housing;
-- transport;
-- healthcare;
-- emergency supplies.
-
-The missing layer is therefore not prediction itself.
-
-The missing layer is:
-
-> **How does a concerning civilisational vector become a legitimate, bounded research question, and how can validated findings enter Governance without prediction itself becoming authority?**
+Metrics describe, not dictate. Ratchet vector analysis derives direction and magnitude from state A→B, projects hypothetical trajectories and may recommend braking, pausing, redirecting or Pathfinder inquiry near a danger region. Predictive System-Steering connects aggregate reality, metrics, trajectory, plausible future demands, Layer −0 alternatives, comparison, adaptation and review across civil resources and infrastructure. The missing bridge is a legitimate bounded research question and a route for validated findings into governance without prediction becoming authority.
 
 ---
 
@@ -433,27 +341,7 @@ Governance must still justify what action is required.
 
 # 9. Layer 4 — Threat Think Tanks
 
-The Threat Think Tank is the key translation layer between Metrics and Governance.
-
-Its job is not to govern.
-
-Its job is to investigate.
-
-A useful formulation is:
-
-> **Threat Think Tanks are temporary or standing research bodies authorised to investigate specified possible civilisational threats and report evidence, uncertainty, scenarios and candidate responses.**
-
-Their output is epistemic.
-
-Not executive.
-
-Therefore:
-
-`Think Tank Finding ≠ Governance Decision`
-
-and:
-
-`Expertise ≠ Authority`
+Threat Think Tanks are proposed temporary or standing research bodies authorised to investigate specified possible civilisational threats and report evidence, uncertainty, scenarios and candidate responses. Their output is epistemic, not executive (see §§10–15,29–33).
 
 ---
 
@@ -856,23 +744,7 @@ This is important for avoiding:
 
 # 19. Metrics Should Trigger Questions Before Solutions
 
-A useful general design rule is:
-
-> **Metrics should trigger questions before they trigger solutions.**
-
-For example:
-
-Bad architecture:
-
-`Food Metric ↓ → Mandatory Rationing`
-
-Better architecture:
-
-`Food Metric ↓ → Why? → Investigation → Scenario Analysis → Alternatives → Governance`
-
-This follows the Concordian methodology:
-
-`Observation → Analysis → Hidden Assumption → Better Question → Revised Model`
+A falling metric should lead to investigation of cause, hidden assumptions and scenario alternatives rather than automatic selection of a response. See §3 and the Blaineyan Reasoning sequence of observation, analysis, improved question and revised model.
 
 ---
 
@@ -998,7 +870,7 @@ When an unexpected event actually occurs:
 
 The rapid cell should not need to know the entire event before acting.
 
-But its authority should remain bounded by immediate protective necessity.
+Any action must remain within an independently lawful protective mandate, bounded by immediate functional need. Current Governance V2.2 §§1.23–24 and 30.10.7 govern: threat characterisation, urgency or necessity alone do not confer authority.
 
 ---
 
@@ -1037,7 +909,7 @@ If yes:
 ↓  
 `Confirm / Expand / Redirect / Contract / Terminate`
 
-This integrates the emergency branch developed in the Authority Justification audit.
+Historical candidate flow from the Authority Justification audit: the protective-permission transition requires an independently valid explicit authorising mechanism under current Governance V2.2 §§1.23–24 and 30.10.7. Preliminary evidence and severe time-critical need do not themselves supply a missing institutional mandate; each expansion requires its own lawful basis.
 
 ---
 
@@ -1604,71 +1476,17 @@ This closes the loop without allowing Metrics to govern directly.
 
 # 26. Governance, Ratchet and Metrics as Different Functions
 
-The current architecture becomes clearer if these systems are explicitly separated.
-
-## Metrics
-
-**Role:** observe civilisation.
-
-Question:
-
-> What is happening?
-
-## Vector / Ratchet Analysis
-
-**Role:** identify direction and possible future states.
-
-Question:
-
-> Where might this be heading?
-
-## Threat Think Tank
-
-**Role:** investigate whether projected danger is credible and what alternatives exist.
-
-Question:
-
-> Is there actually a problem, how serious is it, and what do we know?
-
-## Governance
-
-**Role:** determine legitimate collective response.
-
-Question:
-
-> What should civilisation legitimately do?
-
-## Authority Architecture
-
-**Role:** constrain powers used to perform the response.
-
-Question:
-
-> What authority is actually necessary, proportionate and bounded?
-
-This separation may be one of the most important architectural clarifications.
+- Metrics: observe current conditions.
+- Vector/Ratchet analysis: identify direction and plausible futures.
+- Threat Think Tank: assess threat credibility, uncertainty and alternatives.
+- Governance: determine legitimate collective response.
+- Authority architecture: bound separately justified necessary, proportionate powers.
 
 ---
 
 # 27. Prediction Does Not Grant Authority
 
-CP-03 already captures this principle.
-
-The new architecture gives it an operational form:
-
-`Prediction → Inquiry`
-
-possibly:
-
-`Validated Prediction → Governance Attention`
-
-but never automatically:
-
-`Prediction → Authority`
-
-A high-confidence projection can strengthen evidence for a legitimate function.
-
-It cannot independently establish that function or authority.
+CP-03: prediction may justify inquiry or, once validated, governance attention. Even high-confidence projections do not independently establish legitimate function or authority.
 
 ---
 
@@ -1799,31 +1617,7 @@ Standing eligibility does not imply permanent expansion.
 
 # 32. Avoiding a Technocratic State
 
-This architecture could easily become technocratic if:
-
-- Metrics become unquestionable;
-- Think Tanks become elite policy-makers;
-- Governance merely ratifies expert recommendations;
-- model uncertainty disappears from public presentation;
-- participant experience is subordinated to aggregate projections.
-
-Therefore the system requires:
-
-`Expert Knowledge + Participant Reality + Governance Legitimacy`
-
-rather than:
-
-`Expert Knowledge → Rule`
-
-A Think Tank can say:
-
-> Food shortage is likely.
-
-It should not automatically be able to say:
-
-> Therefore citizen X must consume Y.
-
-That second statement crosses several architectural layers.
+Preserve participant reality and visible uncertainty alongside expert knowledge; do not allow unquestionable metrics, elite policy-setting or ceremonial governance ratification. A threat finding is not an executive order.
 
 ---
 
@@ -1879,33 +1673,7 @@ This sequence may be worth preserving explicitly because each transition is a po
 
 # 38. Relationship to Bottom-Up Functional Need
 
-This architecture resolves part of the apparent tension.
-
-Top-down threat assessment is not necessarily a competing source of legitimacy.
-
-It is an **information-discovery pathway**.
-
-The architecture becomes:
-
-### Ordinary Route
-
-`Participant Need → Civil Problem → Function`
-
-### Predictive Protective Route
-
-`Metrics / Vector → Threat Inquiry → Confirmed Participant-Relevant Risk → Civil Problem → Function`
-
-Both eventually return to participant goods and rights.
-
-Therefore:
-
-`Different Evidence Origin`
-
-does not require:
-
-`Different Moral Origin`
-
-This may be the cleanest reconciliation yet.
+Ordinary route: participant need → civil problem → function. Predictive protective route: metrics/vector → threat inquiry → confirmed participant-relevant risk → civil problem → function. Both require the same rights-based legitimacy chain; information origin is not moral origin.
 
 ---
 
@@ -1992,29 +1760,7 @@ There is one legitimacy pathway with multiple legitimate sources of evidence.
 
 # 41. Why This Matters
 
-The phrase “top-down protective function” risks implying that a higher institutional layer possesses a separate kind of legitimacy.
-
-The present refinement suggests something more precise:
-
-> **Threat recognition may be top-down. Functional legitimacy remains common.**
-
-This produces:
-
-`Top-Down Threat Recognition`
-
-but not:
-
-`Top-Down Function Legitimacy`
-
-The function still has to answer:
-
-- Which participant goods are threatened?
-- Which rights are implicated?
-- What civil objective is legitimate?
-- What function is actually required?
-- What authority does the function require?
-
-That appears substantially more resistant to capture.
+Threat recognition may be system-level; functional legitimacy remains common. Identify threatened participant goods/rights, legitimate objective, required function and separately justified authority; no institutional tier has independent moral legitimacy from its threat knowledge.
 
 ---
 
@@ -2068,31 +1814,7 @@ A strong first scenario would be the food-supply example because it is comparati
 
 # 44. Preliminary Conclusion
 
-The user's proposed structure appears to resolve a major ambiguity in the developing bottom-up/top-down model.
-
-The higher-level system does not need an independent moral route to authority.
-
-Instead, it can function as a civilisational **early-warning and investigation layer**.
-
-Metrics observe.
-
-Vectors reveal direction.
-
-Triggers commission inquiry.
-
-Think Tanks investigate.
-
-Pathfinders explore alternatives.
-
-Governance determines legitimate response.
-
-The Authority Justification Chain determines whether power is actually required.
-
-Ratchet monitors the resulting trajectory.
-
-Metrics then measure what actually happens.
-
-The resulting loop is:
+The candidate provides an early-warning and investigation layer, with prediction and authority separated. The resulting loop is:
 
 `REALITY`
 
@@ -2152,17 +1874,4 @@ That may be the key architectural bridge between Metrics, Ratchet, Threat Think 
 
 ## Preliminary Status
 
-**METRICS-TO-THREAT-INQUIRY BRIDGE ROUGHED OUT**  
-**VECTORAL TRIGGER IDENTIFIED AS INQUIRY TRIGGER, NOT AUTHORITY TRIGGER**  
-**THREAT THINK TANK IDENTIFIED AS EPISTEMIC FUNCTION, NOT GOVERNANCE FUNCTION**  
-**VECTOR-TRIGGERED AND GENERAL POSSIBLE-THREAT THINK TANKS DISTINGUISHED**  
-**BLACK-SWAN PREPAREDNESS SEPARATED FROM BLACK-SWAN PREDICTION**  
-**KNOWN LONG-HORIZON THREATS SEPARATED FROM PRESENT EMERGENCY CONDITIONS**  
-**SEVERITY, CONFIDENCE, TIME-TO-HARM, LEAD TIME AND CURRENT ACTION VALUE SEPARATED**  
-**AVAILABLE TIME MARGIN IDENTIFIED AS TEMPORAL GOVERNANCE VARIABLE**  
-**LONG-HORIZON THREAT REGISTER IDENTIFIED AS CANDIDATE MEMORY / REASSESSMENT MECHANISM**  
-**RED-GIANT CASE IDENTIFIED AS STANDING TEMPORAL ANTI-CAPTURE FALSIFICATION TEST**  
-**PATHFINDER ROLE DISTINGUISHED FROM THREAT-DIAGNOSIS ROLE**  
-**COMMON LEGITIMACY CHAIN RETAINED**  
-**TOP-DOWN THREAT RECOGNITION DOES NOT CREATE TOP-DOWN MORAL AUTHORITY**  
-**NOT CANONICAL**
+**REVIEW COPY / PRELIMINARY SYSTEM ARCHITECTURE / NOT CANONICAL**. See §§7–8,14,22–24K,29–39 for trigger, threat assessment, temporal, governance and lifecycle specifications. The reviewed integrated threat-governance audit expands these safeguards; neither conceptual architecture nor audit establishes operational validation.
