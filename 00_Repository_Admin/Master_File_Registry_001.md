@@ -1147,7 +1147,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 ### `02_Domains/03_Research/Evidence/Governance_Adversarial_Audits`
 | `Authority Justification Chain — Direct Adversarial Attack and Falsification Audit.md` | UNREVIEWED | PENDING | — | Live Git blob d75cca4be509; no final review disposition matched |
 | `Bounded Contextual Authority — Adversarial Attack and Falsification Audit.md` | UNREVIEWED | PENDING | — | Live Git blob a58acfcd2c04; no final review disposition matched |
-| `Concord Citizen ID — Threat, Privacy and Misuse Audit.md` | UNREVIEWED | PENDING | — | Live Git blob 542d0143c52f; no final review disposition matched |
+| `Concord Citizen ID — Threat, Privacy and Misuse Audit.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-CITIZEN-ID-AUDIT-20270101T084625950Z / 2027-01-01T08:46:25.950Z | Exact path: 02_Domains/03_Research/Evidence/Governance_Adversarial_Audits/Concord Citizen ID — Threat, Privacy and Misuse Audit.md; inherited identity audit, exact archive 542d0143c52feda416cf1967f61c6bf50b03f16d; compare actual privacy and identity architecture, preserve unique controls. |
 | `Epistemic Independence, Contestability and Provenance — Direct Adversarial Attack and Falsification Audit.md` | UNREVIEWED | PENDING | — | Live Git blob 8a5b007650f8; no final review disposition matched |
 | `Integrated Threat-Governance Loop — Adversarial Attack and Falsification Audit.md` | UNREVIEWED | PENDING | — | Live Git blob 9ef9823d434d; no final review disposition matched |
 | `Triadic Epistemics — Direct Adversarial Attack and Falsification Audit.md` | UNREVIEWED | PENDING | — | Live Git blob f43a47cb50ee; no final review disposition matched |
