@@ -47,7 +47,7 @@ Routing creates linked DAOs with parent Issue ID and return path, not disconnect
 
 **One Submission → One Issue or Several Issues → One or Several Functional Owners**
 
-Record the reason for each route. Resolve uncertain responsibility without requiring the participant to identify the correct destination. There is no fixed maximum number of legitimate owners.
+Record the reason for each route. Resolve uncertain responsibility without requiring the participant to identify the correct destination. No universal numerical maximum is specified here.
 
 ## 6. Central Resolution Record
 
