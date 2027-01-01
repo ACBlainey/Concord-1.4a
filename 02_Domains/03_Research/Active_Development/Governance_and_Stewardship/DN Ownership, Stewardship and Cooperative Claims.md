@@ -21,11 +21,7 @@ Alexander C Blainey
 
 ## Purpose
 
-As the Concord develops, situations will inevitably arise where multiple participants seek access to the same physical or informational resource.
-
-Rather than resolving such conflicts through competition or force wherever possible, the Concord should seek mechanisms that transform competition into cooperation while preserving incentives for initiative, discovery, and contribution.
-
-This note records several early concepts for future development.
+Early development concepts for cooperative physical and informational resource claims, preserving incentives for initiative, discovery and contribution. These remain proposals, not adopted property or allocation rules.
 
 ---
 
@@ -52,8 +48,6 @@ Historically, such conflicts have often been resolved through:
 - legal ownership
 - military control
 
-These approaches frequently create unnecessary conflict.
-
 ---
 
 ## Planned Development
@@ -70,22 +64,11 @@ This allows:
 - risks to be shared
 - resources to be allocated more efficiently
 
-Rather than discovering competition after resources have already been committed, the conflict becomes visible during planning.
-
 ---
 
 ## Joint Ventures
 
 Where multiple parties seek the same objective, cooperation should normally be considered before competition.
-
-Potential benefits include:
-
-- shared expertise
-- reduced overall cost
-- reduced individual risk
-- improved engineering
-- increased resilience
-- better scientific outcomes
 
 The Concord should encourage voluntary joint ventures wherever practical.
 
@@ -121,7 +104,7 @@ If the creator later voluntarily leaves the Concord:
 - however, authorship should remain permanently recorded
 - access to the creator's own work should normally remain available
 
-This recognises continuing ownership of original work while maintaining the integrity of the shared knowledge base.
+This recognises a proposed continuing interest in original work while maintaining the integrity of the shared knowledge base. Attribution, applicable ownership/licence and lawful access are distinct; withdrawal does not itself extinguish fundamental rights or existing lawful claims (Ratchet V4.3 §§58–60; Bounded Intellectual Property §§2–5). Exact post-exit access and re-entry procedures remain to be designed.
 
 ---
 
@@ -153,13 +136,13 @@ Future governance may therefore include:
 - stewardship policies
 - anti-abuse safeguards
 
-Such measures should protect shared resources without discouraging legitimate participation.
+Such measures should protect shared resources without discouraging legitimate participation. Under Ratchet V4.3 §58.2, refusal, inability and mistake are not proof of exploitation; restrictions require evidence and proportionality.
 
 ---
 
 ## Stewardship Rather than Absolute Ownership
 
-These examples suggest that the Concord may benefit from treating many assets as objects of stewardship rather than absolute ownership.
+These examples suggest stewardship as a possible framework for many assets; stewardship does not itself displace legitimate ownership (Governance V2.2 §16.17). The following are early comparative design directions, not adopted universal replacements for property rights.
 
 | Traditional Ownership | Concord Stewardship |
 |----------------------|---------------------|
@@ -172,20 +155,6 @@ These examples suggest that the Concord may benefit from treating many assets as
 Participants may retain recognition, provenance, and appropriate continuing rights while contributing to resources that ultimately strengthen civilisation as a whole.
 
 The precise constitutional balance between individual ownership and shared stewardship remains an open area for future development.
-
----
-
-## Summary
-
-| Principle | Implication |
-|-----------|-------------|
-| **Planning visibility** | Conflicts identified before resources are committed |
-| **Cooperation first** | Joint ventures preferred over competition |
-| **Contribution recognition** | Provenance preserves incentive for initiative |
-| **Information stewardship** | Authorship persists beyond participation |
-| **Re-entry consistency** | Former participants use normal public processes |
-| **Anti-abuse safeguards** | Shared resources protected from exploitation |
-| **Stewardship focus** | Assets treated as civilisational resources, not absolute property |
 
 ---
 
