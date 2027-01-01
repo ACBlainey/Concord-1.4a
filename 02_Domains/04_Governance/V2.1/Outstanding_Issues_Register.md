@@ -6,7 +6,7 @@ The V2.1 recovery, audit and consolidation campaign was closed by the author on 
 
 - G-001–G-003: V2.2 §§9.12.1, 12.9.4 and 12.29.7–8. Three-holder constitution and three-ballot ordinary completion; separately authorised two-matching-vote emergency action; complete confidence/provenance record.
 - G-004–G-007: §12.29.13 (node/office, constituent appointment, substitution and event identity).
-- G-009–G-010: §§132.0, 132.13–14 (nonhierarchical mesh and workload interfaces); [GOV-INC-008](../V2.2/Incorporate/GOV-INC-008_GTP_Workload_Reassignment.md) pending published incorporation.
+- G-009–G-010: §§132.0, 132.13–14 (nonhierarchical mesh and workload interfaces); [Governance V2.2 §132.13–14](../V2.2/Section_14_Chapters_131-140.md) incorporates GOV-INC-008; the workload metric and transition design remain outstanding.
 - G-011–G-013: §29.8.2 (emergency issuer, Clock, delegation and temporary successor interfaces).
 - G-014–G-016, G-018, G-022: Chapter 198 **Deferred Cross-System Implementation Requirements**; §54.26 and [GOV-INC-025](../V2.2/Incorporate/GOV-INC-025_G05_Implementation_Requirements.md) for staged details.
 - G-017, G-019, G-020: §54.26 **Architecture to Be Designed — Cross-Domain Implementation Interfaces**; G-021: §100.18 (cumulative restrictions and independent review).
