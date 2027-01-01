@@ -22,7 +22,7 @@ Preparation and incorporation are separate stages. Later workers transfer the ma
 |---|---|---|
 | [Recursive triadic composition](V2.2/Section_02_Chapters_011-020.md) | V2.2 Section 02, Chapter 12, §12.9.3b | Incorporated into the published section; recursive topology and safeguards remain to be designed. |
 | [Workload-driven GTP reassignment](V2.2/Section_14_Chapters_131-140.md) | V2.2 Section 14, Chapter 132 §§132.13–132.14 | Incorporated into the published section; reviewable automation, workload metrics and transition design remain to be specified. |
-| [Work-priority and batch integrity (staged)](V2.2/Incorporate/GOV-INC-010_Work_Priority_and_Batch_Integrity.md) | V2.2 Section 07 §67.16 and Section 08 §78.16 | Original V1 priority classes and ordinary decision-batch discipline recovered; staged for later incorporation. |
+| Work-priority and batch integrity | [V2.2 Section 07 §67.16](V2.2/Section_07_Chapters_061-070.md) and [Section 08 §78.16](V2.2/Section_08_Chapters_071-080.md) | Incorporated: V1 priority classes and ordinary decision-batch discipline; exact batch scheduling and transition design remain open. |
 
 The remaining staging files contain exact placement instructions and are to be incorporated into the published operational sections. Incorporation of a design requirement does not implement the mechanism.
 
