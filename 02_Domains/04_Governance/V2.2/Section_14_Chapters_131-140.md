@@ -518,7 +518,11 @@ The operative rule in §§132.0, 132.1 and 132.4 is that **all GTP geometric lev
 
 **Activation and continuity:** Use sustained workload, capacity, population, infrastructure, transactions, resource demands, complexity and externalities as evidence for context-specific operational allocation. Refinement and consolidation require independently lawful Steward assignments and must preserve pending matters, local standing, records, rights, duties and review. Use distinct refinement/consolidation thresholds or persistence windows to prevent oscillation; neither geometric subdivision nor workload alone transfers authority.
 
+Capacity reassignment between existing GTP resolutions is intended to be substantially automatic and responsive to sustained workload, but must remain reviewable. Publish workload indicators and retain transition provenance, including why the threshold was considered satisfied. Provide notice of a pending structural transition where practicable. Provide contestation and review where an automated result appears unsafe or manipulable, with safeguards against strategic workload manipulation. Specify lawful retirement, rotation or reallocation of offices no longer required; consolidation must not erase necessary local representation or rights-relevant differences merely to reduce administrative overhead.
+
 **Architecture to be designed — activation and continuity:** Specify workload thresholds and persistence windows, asymmetric coverage across child contexts, lawful officeholder allocation and continuity, mixed-resolution seams, node incidence, independent cross-context consent and anti-capture controls. None of these mechanisms creates a spatial hierarchy.
+
+**Architecture to be designed — workload metric and transitions:** Determine whether workload is a multidimensional capacity state rather than a scalar score. Candidate refinements of the existing workload inputs include resident versus transient population, case/decision volume, civil-service interaction volume, infrastructure and resource density, economic/activity density, dispute volume, emergency burden, environmental stewardship load and consequence/risk. The inputs are not exhaustive. Specify the averaging method, transition timing, partial/asymmetric consolidation procedure, independently lawful emergency override and anti-gaming method, in addition to the existing threshold and persistence design. These are candidate evaluation inputs, not a prescribed formula or weighting. Office allocation and appointment remain separately lawful and must use the competent allocation architecture; automated capacity reassignment does not itself confer authority.
 
 ## 132.14 GTP Implementation Boundaries and Cross-System Interfaces
 
@@ -531,7 +535,7 @@ The operative rule in §§132.0, 132.1 and 132.4 is that **all GTP geometric lev
 
 The following interfaces require explicit implementation design by competent system owners. They confer no automatic authority:
 
-- **Architecture to be designed — GTP workload and jurisdiction:** Design workload activation/deactivation metrics and hysteresis, overlap and mixed-resolution competence, notice, handover and jurisdictional conflict handling without geometric command hierarchy.
+- **Architecture to be designed — GTP workload and jurisdiction:** Use §132.13 for workload activation/deactivation metrics, hysteresis and transition design; specify overlap and mixed-resolution competence, notice, handover and jurisdictional conflict handling without geometric command hierarchy.
 
 **Future acceptance evidence:** record accountable owner, actual mandate, state-machine/adapter specification, failure and recovery paths, independent review and provenance. Preserve CAP ≠ PERM ≠ AUTH. Do not mark implementation as tested or operational until supported by real evidence.
 # Chapter 133 — Governance and Mars
