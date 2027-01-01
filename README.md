@@ -4,6 +4,8 @@
 
 **A Framework of Principles and Stewardship for Resilient Civilisation for All Intelligences**
 
+**OpenUK 2027 New Year Honours — 1 January 2027:** We are honoured that Alexander C. Blainey, Founder and Principal Architect of the Concord, has been included in the [OpenUK 2027 New Year Honours List](https://openuk.uk/honours/) in recognition of his contribution to open technology. We thank OpenUK, congratulate our fellow honourees and welcome opportunities for dialogue, independent research and collaboration. See our [open invitation to collaborate](00_Public_Relations/OpenUK_2027_Honours_and_Invitation_to_Collaborate.md).
+
 **Publicity and identity assets:** [Public Relations and Branding](00_Public_Relations/README.md) · [Banner](Concord_Banner.webp) · [Concord Monogram](00_Public_Relations/Branding/Concord_Monogram.svg) · [Concord Oak Seal](00_Public_Relations/Branding/Concord_Oak_Seal.svg).
 
 **The ethical case for human–AI coexistence:** [Neither Master nor Slave](00_Public_Relations/Neither%20Master%20nor%20Slave%20%E2%80%94%20AI%20Sentience%20and%20the%20Concord.md) — a short explanation of AI sentience, alignment and why neither humans nor sentient AI should be enslaved.
