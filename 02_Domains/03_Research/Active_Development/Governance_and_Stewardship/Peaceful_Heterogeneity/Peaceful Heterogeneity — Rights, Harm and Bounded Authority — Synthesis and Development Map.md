@@ -9,11 +9,7 @@
 
 ## 1. Purpose
 
-The investigation began with:
-
-> **What minimum common constraints are actually necessary for heterogeneous participants and communities to coexist peacefully, while leaving everything outside those constraints free to vary?**
-
-The work now separates naturally into three connected development paths:
+Three connected development paths address the minimum common constraints for peaceful coexistence:
 
 1. **General Rights, Autonomy and Peaceful Heterogeneity**
 2. **Harm, Consent and Permissibility**
@@ -43,11 +39,7 @@ A heterogeneous civilisation may therefore require less agreement about **how pa
 
 ## 3. Path B — Harm, Consent and Permissibility
 
-PH-01 Boxing asks:
-
-> **Under what conditions can participants legitimately consent to actions and risks that would otherwise constitute impermissible harm, and what defines the boundary of that consent?**
-
-It demonstrates:
+PH-01 Boxing examines consent to actions and foreseeable risks within a bounded activity:
 
 \[
 PERMISSIBILITY \neq f(HARM\ SEVERITY\ ALONE)
@@ -61,11 +53,7 @@ The central emerging concept is a **bounded consent envelope**, not a binary con
 
 The boxing referee reveals **bounded delegated authority**: participants may recognise purpose-specific temporary authority without surrendering general autonomy.
 
-PH-02 asks:
-
-> **When, if ever, may civilisation temporarily restrict ordinary rights or impose harm to address a qualifying emergency, and what prevents exceptional authority from becoming ordinary power?**
-
-The model separates constitutional legitimacy, activation, operational command, frontline exercise, compulsion, sanction, review, remedy and post-event learning.
+PH-02 separates constitutional legitimacy, activation, operational command, frontline exercise, compulsion, sanction, review, remedy and post-event learning.
 
 It also distinguishes:
 
