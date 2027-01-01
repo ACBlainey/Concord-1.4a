@@ -21,7 +21,7 @@ Alexanader C Blainey
 
 ## Context
 
-This note documents an extended discussion on the application of vector-based reasoning to the Ratchet architecture, predictive governance metrics, and the prevention of incremental drift.
+Candidate Ratchet / predictive-metrics method (CRL 1, conceptual): project the direction and magnitude of governance changes to reveal incremental drift and danger thresholds. The current brake and release authority is specified by Governance V2.2 §§9.24–25, not conferred by projection or this note.
 
 ---
 
@@ -101,69 +101,19 @@ At each projected state, the system evaluates:
 
 ## The Brake Mechanism
 
-If a future problem is highlighted that is not apparent in current implementation evaluation, we can proactively trigger a brake mechanism.
-
-### Example Brake Sequence
-
-| Step | Amplitude | Action |
-|------|-----------|--------|
-| Implementation 1 | 1.00 | No problem detected |
-| Projection shows danger | — | Brake engaged |
-| Implementation 2 | 0.75 | Constrained step |
-| Implementation 3 | 0.50 | Further constrained |
-| Implementation 4 | 0.25 | Minimal movement |
-| Implementation 5 | 0.00 | Full stop |
-
-The braking system stays in effect and can even apply **full brake** to stop short of triggering the identified problem if necessary.
+Illustrative amplitude sequence: 1.00 → predicted danger → 0.75 → 0.50 → 0.25 → 0.00 (full stop). This is not a universal numerical schedule. Governance V2.2 §§9.24.1–6 specify optionality, proportionality, record, review and release/falsification conditions.
 
 ---
 
 ## The Think-Tank/Pathfinder Architecture
 
-Meanwhile, we could have a standalone "think tank" type planning system that works on solutions to these problems.
-
-When they find a solution that addresses the problem or sufficiently mitigates it, we can release the brake either partially or fully.
-
-It may be possible to deliberately steer the vector in a new, safer direction. This would be dependent on the problem-solving think tank also generating alternate proposals.
-
-### Architecture
-
-```
-Main System                     Think Tank / Pathfinder
-     │                                  │
-     │        ┌─────────────────────────┘
-     │        │
-     ▼        ▼
-Current State ───► Problem Identification
-     │                │
-     ▼                ▼
-Projected Danger ───► Solution Search
-     │                │
-     ▼                ▼
-Brake Applied    Alternative Trajectories
-     │                │
-     └────────┬────────┘
-              ▼
-        Brake Release
-              │
-              ▼
-      Safer Implementation
-```
+While the main trajectory is braked, a separate analytical process searches mitigations and alternate trajectories. Governance V2.2 §§9.25.1–6 supplies the problem-solving, independent evaluation and lawful partial/full brake-release process; a solution proposal does not itself authorise implementation or release.
 
 ---
 
 ## Addressing Stagnation Concerns
 
-This system may create stagnation until solutions are found either for one domain or cross-domain.
-
-**But stagnation in safe territory may be much more preferable to trying to force our way through problems simply for the sake of trying to make progress.**
-
-The system distinguishes between:
-
-- **Stagnation as failure** — inability to progress
-- **Stagnation as safety** — deliberate preservation of a safe state while searching for a solution
-
-This is a crucial distinction.
+Distinguish inability to progress from deliberate safe stagnation while searching for a solution (Metrics Full, Part Two §8; Governance §§9.24–25). A pause must remain reviewable rather than permanent by inertia.
 
 ---
 
@@ -220,19 +170,6 @@ The framework allows the system to distinguish between:
 
 ---
 
-## Benefits of This Approach
-
-| Benefit | Description |
-|---------|-------------|
-| **Proactive risk detection** | Problems identified before they occur |
-| **Granular control** | Brake can be partial, not just on/off |
-| **Parallel exploration** | Pathfinders search for solutions while main system remains safe |
-| **Learning from failure** | Failed experiments become valuable information |
-| **Trajectory correction** | Ability to steer in new directions |
-| **Transitional danger management** | Can navigate through temporary danger zones |
-
----
-
 ## The Challenge of Formalisation
 
 There are several things we should deliberately **not** decide yet:
@@ -259,38 +196,7 @@ And then:
 
 ## Proposed Classification
 
-| Attribute | Value |
-|-----------|-------|
-| **Status** | Development Note |
-| **Primary Domain** | Ratchet / Predictive Metrics |
-| **Cross-References** | 7 METRICS, 5 GOVERNANCE, 14 Blaineyan Reasoning, 9 Constitutional Emergency |
-| **Readiness Level** | CRL 1 (Conceptual) |
-| **Next Steps** | Formalisation; research on vector representation; experimentation with pathfinder architecture |
-
----
-
-## Related Components
-
-This concept is expected to integrate with:
-
-- **8 RATCHET** — Primary location
-- **7 METRICS SYSTEM V1** — Predictive metrics and threshold detection
-- **5 GOVERNANCE V1** — Controlled implementation and braking
-- **14 Blaineyan Reasoning** — High-speculation recursive projection
-- **9 Constitutional Emergency V1** — Potentially relevant if projected danger reaches constitutional significance
-
----
-
-## Key Principles
-
-1. **Identify the change vector** — Direction and magnitude of movement
-2. **Project continued movement** — Model where the system is heading
-3. **Identify danger thresholds** — Find where problems emerge
-4. **Apply variable braking** — Reduce amplitude proportionally
-5. **Explore alternatives in parallel** — Pathfinders search for safer routes
-6. **Learn from failure** — Failed experiments become information
-7. **Release brake when solution found** — Progress resumes safely
-8. **A safe stagnation can be preferable to unsafe progress**
+Development note, Ratchet/predictive metrics, CRL 1. Formalisation and experimental evaluation remain open. Current sources: Governance V2.2 §§9.24–25, Metrics Full Part One §10 and Part Two §8, Ratchet V4.3 §§161.1,163.1, CA-05 §§6.6–7/15, Civilisational Threat Detection §§2,6–7,17–18 and Current Open Questions EP-13/14, R2-RT-02, R2-DR-04. The experiment programme requires lawful bounded trials and evidence gates, not enactment of projected trajectories.
 
 ---
 
