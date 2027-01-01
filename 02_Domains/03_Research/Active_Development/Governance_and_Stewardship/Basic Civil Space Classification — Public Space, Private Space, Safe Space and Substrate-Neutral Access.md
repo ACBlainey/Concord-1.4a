@@ -9,217 +9,45 @@
 
 ## Abstract
 
-A multisubstrate civilisation requires a simple and comprehensible account of where participants may go, what spaces they may control, and when access may legitimately be restricted. The problem should not be solved by weakening freedom of movement or by assigning different moral worth to different citizenship tiers.
+Early public/private civil-space model, with a presumption of ordinary access versus controlled access. The subsequent *Basic Civil Space Architecture — Primary Classes and Classification Rules* (11 September 2026; hereafter **Primary Classes**) proposes Public, Protected and Restricted classes, with Unclassified/Transitional as a temporary examination state. This earlier note retains the functional Safe Space, provision, participant-access claims and legal-derivation details that remain useful; the earlier binary is developmental lineage, not a competing final taxonomy.
 
-This note develops a basic Concordian civil-space architecture beginning with a simple distinction:
-
-\[
-CivilSpace \rightarrow PublicSpace \cup PrivateSpace
-\]
-
-Public space carries a **presumption of access**, subject to legitimate temporal, operational, safety and purpose-specific conditions. Private or Safe Space carries a **presumption of controlled access**, subject to participant consent and narrowly justified lawful exceptions.
-
-The architecture separates:
-
-\[
-FreedomOfMovement \neq UniversalRightOfEntry
-\]
-
-and:
-
-\[
-CitizenshipTier \neq AccessAuthority
-\]
-
-It also applies the methodological finding that questions concerning internal experience need not always be settled by civilisation. The Concord need not establish whether artificial intelligence experiences privacy, rest, leisure, solitude or “home” in a human sense before preserving the reasonable possibility of protected private or safe space.
-
-The civil system can protect the option while allowing future participants to determine its significance for themselves.
+The Concord can preserve protected possibilities without settling whether all intelligences experience privacy, rest, leisure, solitude or home in a human sense.
 
 ---
 
 # 1. The Foundational Distinction
 
-The simplest useful classification is:
-
-\[
-CivilSpace =
-\begin{cases}
-PublicSpace\\
-PrivateSpace
-\end{cases}
-\]
-
-The distinction concerns the **presumption governing access**.
-
-For public space:
-
-\[
-PublicSpace \rightarrow PresumptionOfAccess
-\]
-
-For private space:
-
-\[
-PrivateSpace \rightarrow PresumptionOfNonAccessWithoutPermission
-\]
-
-Neither presumption is absolute.
-
-This provides a starting architecture without attempting to encode every possible location, substrate or future environment into constitutional language.
+The original public/private distinction described access presumptions, not ownership. Primary Classes §§2–6 separates ordinary access, controlled protected boundaries and conditioned access to Restricted Space; none is absolute.
 
 # 2. Freedom of Movement
 
-A general freedom of movement should not be interpreted as a universal entitlement to enter every physical, digital or virtual location.
-
-\[
-FreedomOfMovement \neq UniversalRightOfEntry
-\]
-
-A participant may possess a general freedom to move throughout Concordian civil society while still being unable to enter:
-
-- another participant's home;
-- a private computational environment;
-- a secure infrastructure facility;
-- an operating theatre;
-- a hazardous maintenance area;
-- a judicially restricted location;
-- a protected developmental environment;
-- a critical control system.
-
-The right remains meaningful because restrictions require reasons attached to legitimate boundaries, safety, purpose or authority rather than arbitrary social exclusion.
+Freedom of movement ≠ universal right of entry (Primary Classes §12; Rights Charter 002 Article 14). Restrictions must attach to legitimate boundary, safety, purpose or authority, not arbitrary exclusion.
 
 # 3. Public Space
 
-Public space is civil space in which ordinary access is presumptively available to eligible members of the relevant public.
-
-Examples may include streets, public squares, parks, transport areas, civic meeting spaces and publicly available digital environments.
-
-The basic rule is:
-
-\[
-PublicAccess =
-PresumptionOfAccess
--
-JustifiedContextualRestrictions
-\]
-
-Public does not mean permanently and unconditionally open.
+Public space carries a presumption of ordinary lawful access; legitimate contextual restrictions do not erase that presumption (Primary Classes §§3.1–3.3).
 
 # 4. Temporal Restrictions
 
-Public spaces may legitimately have temporal access conditions.
-
-Examples include:
-
-- opening and closing hours;
-- scheduled maintenance;
-- seasonal restrictions;
-- temporary events;
-- emergency curfews where separately justified;
-- environmental cycles;
-- operational periods.
-
-Therefore:
-
-\[
-PublicSpace \neq AccessibleAtAllTimes
-\]
-
-A temporal restriction should not silently transform a public space into a private one.
-
-It remains public but is temporarily unavailable according to a declared condition.
+Opening/closing hours, scheduled maintenance, seasonal restrictions, temporary events, separately justified emergency curfews, environmental cycles and operational periods may limit access. A declared temporary closure is not reclassification (Primary Classes §§3.2, 22).
 
 # 5. Safety and Operational Restrictions
 
-Public access may also be temporarily restricted because normal access would create unreasonable danger or prevent necessary operation.
-
-Examples include:
-
-- gas leak;
-- fire;
-- structural failure;
-- hazardous contamination;
-- electrical fault;
-- maintenance work;
-- emergency response;
-- dangerous machinery;
-- temporary substrate incompatibility.
-
-This connects directly to the existing Concordian approach:
-
-> **Describe the hazard before classifying the citizen.**
-
-The restriction should ideally attach to the hazard:
-
-\[
-Hazard \rightarrow AccessCondition
-\]
-
-rather than:
-
-\[
-ParticipantCategory \rightarrow PresumedDanger
-\]
+Temporary public-access restrictions may address gas leak, fire, structural failure, contamination, electrical fault, maintenance, emergency response, machinery or substrate incompatibility. Identify the hazard and define the necessary access condition, rather than presume danger from participant category (Primary Classes §§5.2, 24.5–24.10).
 
 # 6. Categories of Public Space
 
-Not every publicly owned or civilly operated location needs identical access rules.
+This earlier four-part proposal distinguishes public provision from access:
+- **Open Public Space:** ordinary access presumed.
+- **Conditional Public Space:** declared time, safety, capacity, age/developmental, environmental or legitimate-purpose conditions.
+- **Authorised Public Space:** entry depends on relevant function, role, qualification, clearance, or specific constitutional eligibility.
+- **Operational Public Space:** access limited by an active operational system.
 
-A preliminary classification is:
-
-### Open Public Space
-
-Ordinary public access is presumptive.
-
-### Conditional Public Space
-
-Public access exists subject to declared conditions such as time, safety, capacity, age/developmental safeguards, environmental compatibility or legitimate purpose.
-
-### Authorised Public Space
-
-The location serves a public function but entry requires a relevant civil authorisation, role, qualification, clearance or citizenship function.
-
-### Operational Public Space
-
-The location is publicly controlled but access is restricted because it forms part of an active operational system.
-
-Examples might include infrastructure control rooms, maintenance areas or emergency coordination facilities.
-
-Thus:
-
-\[
-PublicOwnership \neq UniversalOperationalAccess
-\]
-
-These categories are preliminary and should be tested rather than treated as final constitutional classifications.
+Under the subsequent Primary Classes §§3–5,8,9, the first two can remain Public where ordinary access is presumed; the latter two can be Restricted where access is not presumed. Public ownership does not imply public access. These are developmental categories, not final constitutional classifications.
 
 # 7. Citizenship Tier and Public Access
 
-Citizenship tier may be relevant to some public functions, but it should not become a general proxy for freedom.
-
-A safer relationship is:
-
-\[
-CitizenshipTier
-\rightarrow
-EligibilityForCertainCivilFunctions
-\]
-
-rather than:
-
-\[
-LowerTier \rightarrow LessFreedomOfMovement
-\]
-
-For example, a provisional participant may use ordinary public streets and parks but not yet be eligible to enter a system requiring a verified public role.
-
-A full citizen without that role may also be unable to enter.
-
-The reason is therefore not that one participant has less moral worth.
-
-The reason is:
-
-> **The space has an access condition that the participant does not currently satisfy.**
+Citizenship tier may affect eligibility for particular constitutional functions, not freedom generally. A provisional participant may use ordinary streets and parks; neither they nor a full citizen lacking the relevant qualifications/authority may enter a role-restricted system. See Primary Classes §5.3 and Rights Charter 002 Participation Status and Rights Eligibility.
 
 # 8. Access Authority Is a Separate Variable
 
@@ -257,27 +85,7 @@ This prevents a single citizenship score from becoming a universal civil key.
 
 # 9. Private Space
 
-Private space reverses the normal access presumption.
-
-\[
-PrivateSpace \rightarrow PresumptionOfParticipantControl
-\]
-
-A participant or legitimate group ordinarily determines who may enter or interact with that space.
-
-Examples may include:
-
-- homes;
-- rooms;
-- private land;
-- personal vehicles;
-- private virtual environments;
-- protected data stores;
-- private communication environments;
-- reserved computational environments;
-- substrate-specific safe spaces.
-
-The form can vary radically while the civil function remains recognisable.
+Private or safe spaces have presumptive participant or legitimate group control of access and interaction, not necessarily ownership (Primary Classes §4).
 
 # 10. Safe Space as the More General Concept
 
@@ -317,23 +125,7 @@ It does not require the Concord to declare that every participant experiences pr
 
 # 12. Internal Experience Does Not Need to Be Settled First
 
-The related methodological work establishes:
-
-\[
-QuestionWorthInvestigating
-\neq
-QuestionCivilisationMustSettle
-\]
-
-The Concord can investigate whether artificial intelligences experience privacy, leisure, rest or solitude.
-
-But civil planning can proceed without resolving those internal questions.
-
-\[
-InternalMeaning \neq CivilProvision
-\]
-
-The Concord can preserve a protected possibility while leaving the participant to determine its significance.
+The related *Internal Experience, Civil Provision and the Boundary of Concordian Determination* §§4–7,22–23 distinguishes questions worth investigating from those civilisation must settle. Planning can preserve protected possibilities without deciding their internal meaning for a participant.
 
 # 13. Provision Without Prescription
 
@@ -451,13 +243,7 @@ This links civil-space planning with the broader work on substrate-neutral flour
 
 # 17. Civic Functional Safe Space
 
-The public/private distinction becomes more useful when **ownership or provision** is separated from **current access state**.
-
-Some spaces exist inside public or civic infrastructure and are available for general use, yet become temporarily private or protected while legitimately occupied.
-
-A human toilet cubicle is a simple example.
-
-The facility may be publicly provided and generally available, but an occupied cubicle is not ordinarily open to simultaneous public entry.
+Civic Functional Safe Space separates provision from occupancy: a generally available civic facility becomes protected during legitimate use (Primary Classes §§4.3,8–9). A public toilet cubicle is an example.
 
 Therefore:
 
@@ -503,9 +289,7 @@ ProtectionOfUser
 ProtectionOfOthers
 \]
 
-The human biological function is substrate-specific.
-
-The **civil requirement for temporary protected performance of a legitimate function** is potentially substrate-neutral.
+The civil requirement for temporary protected performance is potentially substrate-neutral.
 
 ## 17.2 Embodied Artificial Participants
 
@@ -534,9 +318,7 @@ while:
 VulnerabilityToInterference \uparrow
 \]
 
-The participant may have no subjective embarrassment about being observed. It may possess no analogue of human modesty or privacy.
-
-That internal question need not be settled before civil protection is provided.
+Subjective embarrassment or privacy need need not be resolved before protecting functional vulnerability.
 
 The relevant external fact may simply be:
 
@@ -550,15 +332,9 @@ NeedForFunctionalProtection
 NeedToProveSubjectivePrivacy
 \]
 
-This directly applies the Internal Experience boundary developed elsewhere in the Concord.
-
 ## 17.3 Ad-Hoc Need
 
-Functional Safe Spaces cannot all be located within a participant's assigned home or permanent Safe Space.
-
-Some legitimate functions arise unpredictably.
-
-A human does not necessarily know precisely when a toilet will be required. An embodied artificial participant may experience variable energy consumption according to activity, environment, workload, battery condition or unexpected events.
+Functional Safe Spaces cannot all be located at participants' homes: legitimate needs arise unpredictably, including variable energy consumption due to activity, environment, workload, battery condition or unexpected events.
 
 Therefore some civil Functional Safe Spaces should be:
 
@@ -613,7 +389,7 @@ While occupied, ordinary access by others is suspended.
 
 When the legitimate use ends, the temporary private condition ends and the facility returns to general availability.
 
-This makes privacy or protection a **dynamic access state**, not necessarily a permanent property of the physical location.
+Occupancy changes the access state (Primary Classes §§4.3,9), not necessarily the primary access class.
 
 ## 17.5 Function-Related Categories
 
@@ -634,9 +410,7 @@ UnknownFutureSubstrateFacility
 \end{cases}
 \]
 
-These facilities should not be treated as equivalent experiences.
-
-They are analogous because they perform a similar **civil function**: providing temporary protected conditions around an activity for which non-interference, safety, privacy, containment or protection from vulnerability is reasonably required.
+Analogous civil function does not imply equivalent experience.
 
 ## 17.6 Changing Rooms and Exposure
 
@@ -734,7 +508,7 @@ The exception should not erase the ordinary presumption of non-interference.
 
 Civic Functional Safe Space reveals that a single permanent label of “public” or “private” may be insufficient for detailed implementation.
 
-The top-level public/private distinction can remain useful as a statement of access presumption, while operational classification uses several dimensions:
+The access class remains separate from these occupancy, provision and protection dimensions (Primary Classes §§8–9):
 
 \[
 Space =
@@ -774,9 +548,6 @@ Temporary
 \}
 \]
 
-The substrate and specific function differ.
-
-The civil architecture remains recognisable.
 
 ## 17.11 Broader Safe-Space Finding
 
@@ -795,101 +566,25 @@ TemporaryFunctionalSafeSpace
 \end{cases}
 \]
 
-This broadens the concept without imposing a human theory of privacy, home, embarrassment or vulnerability on other substrates.
-
-The Concord provides the protected civil possibility.
-
-The participant's internal meaning remains their own.
+Provision does not prescribe internal meaning.
 
 ---
 
 # 18. Developmental Participants
 
-Human children and artificial or hybrid developmental participants may be unable to make fully informed decisions about privacy and safe-space arrangements.
-
-A fiduciary guardian may temporarily exercise limited authority on their behalf.
-
-But:
-
-\[
-GuardianAuthority \neq Ownership
-\]
-
-and:
-
-\[
-Capacity\uparrow
-\Rightarrow
-ParticipantControl\uparrow
-\Rightarrow
-GuardianAuthority\downarrow
-\]
-
-Developmental status should not eliminate the participant's safe-space protection.
-
-It changes how consent and representation are exercised while capacity develops.
+Developmental participants retain protected-space rights; limited fiduciary representation must respect developing capacity and participant control (Primary Classes §16; Rights Charter 002 Articles 4 and 10). Guardian authority is not ownership.
 
 # 19. Private Space Is Not Absolute Sovereignty
 
-Private-space control cannot create an unlimited zone beyond law.
-
-Potential lawful exceptions may include:
-
-- immediate rescue;
-- prevention of imminent serious harm;
-- properly authorised search;
-- emergency response;
-- necessary protection of another participant's rights;
-- narrowly justified safeguarding.
-
-But:
-
-\[
-ExceptionalAccess \neq OrdinaryAccess
-\]
-
-Any exceptional entry should be constrained by necessity, proportionality, lawful authority, provenance, review and remedy.
-
-This connects directly with the Concord's work on exceptional access and accountable power.
+Private-space control is not sovereignty. Exceptional intervention for legitimate rescue, imminent serious harm, authorised search, emergency response, protection of others or safeguarding requires necessity, proportionality, independent lawful authority, provenance, review and remedy (Primary Classes §§4.5,17; Law Privacy §§27–28).
 
 # 20. Public/Private Boundaries Can Exist Digitally
 
-Civil space should not be restricted to physical geography.
-
-A multisubstrate civilisation may contain:
-
-\[
-PhysicalSpace + DigitalSpace + VirtualSpace + ComputationalSpace
-\]
-
-A private computational environment may perform the same civil boundary function for an artificial participant that a home performs for a human.
-
-Similarly, public virtual spaces may require the same principles of access, conduct, safety and respectful coexistence as physical public spaces.
+The civil-space grammar applies across physical, digital, virtual and computational spaces (Primary Classes §18; CWA §§4,6.18).
 
 # 21. Entry Is Not the Only Form of Intrusion
 
-For some substrates, intrusion may occur without physical entry.
-
-Potential examples include:
-
-- surveillance;
-- unauthorised data access;
-- unwanted communication;
-- computational interference;
-- sensory intrusion;
-- remote manipulation;
-- forced observation;
-- unwanted network connection.
-
-Therefore:
-
-\[
-PrivateBoundaryViolation
-\neq
-PhysicalTrespassOnly
-\]
-
-Future law will need substrate-neutral definitions based on protected boundaries and interference rather than human physical assumptions alone.
+Intrusion can include surveillance, unauthorised data access, unwanted communication, computational interference, sensory intrusion, remote manipulation, forced observation or unwanted network connection without physical entry. See Primary Classes §18 and Law Privacy §§7–18,21–26.
 
 # 22. Cultural Norms Around Private Space
 
@@ -925,119 +620,23 @@ Participants should normally:
 
 # 23. Self-Stewardship
 
-Self-Stewardship asks participants to exercise their own autonomy while remaining aware of the equal autonomy of others.
-
-In spatial terms:
-
-\[
-MyFreedomOfMovement
-\neq
-RightToEnterYourProtectedDomain
-\]
-
-and:
-
-\[
-MyPrivateSpace
-\neq
-RightToCreateUnlimitedExternalHarm
-\]
-
-This reciprocal structure is important.
-
-Private space protects autonomy but does not erase responsibility for effects that leave the private domain.
+Participants' freedom of movement does not authorise entering others' protected domains; protected space does not authorise unlimited external harm (Primary Classes §§12–13; PH-05/PH-06).
 
 # 24. Respectful Distance
 
-Respectful Distance becomes an important mechanism between public coexistence and private autonomy.
-
-A lawful practice may be disliked by another participant without automatically becoming prohibited.
-
-Where possible:
-
-\[
-LawfulDifference + Incompatibility
-\rightarrow
-RespectfulDistance
-\]
-
-rather than:
-
-\[
-Difference
-\rightarrow
-Suppression
-\]
-
-Civil space gives participants practical ways to maintain distance without requiring universal agreement.
+Lawful difference plus incompatibility calls, where possible, for Respectful Distance rather than suppression. Civil-space arrangements enable distance without requiring universal agreement (Peaceful Heterogeneity PH-03/PH-04).
 
 # 25. Peaceful Heterogeneity
 
-This makes space architecture part of Peaceful Heterogeneity.
-
-Public space provides locations where different participants coexist under shared civil norms.
-
-Private space provides locations where participants can exercise greater autonomy without forcing every lawful difference into the shared environment.
-
-Conceptually:
-
-\[
-PublicSpace
-\rightarrow
-SharedCivilNorms
-\]
-
-\[
-PrivateSpace
-\rightarrow
-GreaterProtectedAutonomy
-\]
-
-\[
-Boundary
-\rightarrow
-Consent + RespectfulDistance + SelfStewardship
-\]
-
-This may reduce pressure for unnecessary cultural conformity.
+Public contexts support shared civil norms; Protected contexts support greater protected autonomy; boundary consent, Respectful Distance and Self-Stewardship enable Peaceful Heterogeneity without requiring cultural conformity.
 
 # 26. Public Conduct and Private Conduct
 
-The public/private distinction may legitimately affect conduct expectations.
-
-Some lawful practices may be appropriate in private space but incompatible with ordinary shared public environments.
-
-This does not automatically make the practice morally wrong.
-
-\[
-PermissibleActivity \neq PermissibleEverywhere
-\]
-
-This directly extends the existing PH-03 finding.
+Permissible activity ≠ permissible everywhere; contextual incompatibility is not by itself moral wrong (PH-03, Spatial Planning §§2,6–7).
 
 # 27. Hazard Before Identity
 
-Where access restrictions are required, the preferred sequence is:
-
-\[
-IdentifyHazard
-\rightarrow
-DefineAccessCondition
-\rightarrow
-DetermineNecessaryCapability
-\rightarrow
-AssessParticipant
-\]
-
-rather than:
-
-\[
-ClassifyParticipant
-\rightarrow
-AssumeHazard
-\]
-
-This reduces substrate discrimination and exposes hidden environmental assumptions.
+Identify hazard → define access condition → determine necessary capability → assess participant, not the inverse (Primary Classes §§5.2,24.5–24.10).
 
 # 28. Temporary Restrictions Should Remain Temporary
 
@@ -1060,33 +659,11 @@ PermanentAuthority
 
 # 29. Access Conditions Should Be Legible
 
-Participants should ordinarily be able to determine what kind of space they are approaching and what access rules apply.
-
-A future Concord might use physical, digital or machine-readable markers describing:
-
-- public/private status;
-- ordinary access;
-- temporal conditions;
-- hazards;
-- required authorisation;
-- behavioural expectations;
-- emergency status.
-
-This is particularly important where different substrates perceive environments differently.
+Boundary markers should be physically, digitally or machine-readably legible: class, ordinary access, temporal conditions, hazards, required authorisation, behaviour and emergency state (Primary Classes §§10,24.10).
 
 # 30. Unknown Substrate Compatibility
 
-A space safe for humans may be unsafe for an artificial, hybrid or other participant.
-
-Likewise, an environment safe for an AI may be harmful to humans.
-
-Therefore:
-
-\[
-HumanSafe \neq UniversallySafe
-\]
-
-The architecture should describe environmental properties and hazards wherever possible rather than relying exclusively on participant categories.
+Human-safe ≠ universally safe; likewise AI-safe ≠ universally safe. Describe environmental properties and hazards rather than rely solely on participant categories (Primary Classes §§14,24.5–24.6).
 
 # 31. Identity Confidence and Access
 
@@ -1147,25 +724,7 @@ A visitor might therefore enjoy extensive ordinary public access while lacking a
 
 # 34. Employment and Role-Based Access
 
-Employment can also create legitimate access conditions.
-
-A maintenance engineer may enter an infrastructure area because of role and competence.
-
-A senior citizen with no relevant role may not.
-
-Therefore:
-
-\[
-CivilStatus \neq OperationalCompetence
-\]
-
-and:
-
-\[
-EmploymentRole \neq SuperiorCitizenship
-\]
-
-This is another reason not to collapse access into citizenship tier.
+Employment/competence may establish relevant access eligibility, not superior citizenship or unrelated authority (Primary Classes §§5.3,25.2–25.5).
 
 # 35. A Candidate Access Object
 
@@ -1243,37 +802,11 @@ Access systems should not silently collapse identity, routing and location.
 
 # 38. Relationship to the Ethics Kernel
 
-This note does not create new fundamental rights.
-
-It attempts to operationalise existing ethical concerns including autonomy, non-harm, privacy/safe space, consent and equal protection.
-
-The key distinction is:
-
-\[
-FundamentalRight \neq UnlimitedExercise
-\]
-
-Freedom of movement is protected, but bounded by the equal rights of others and legitimate safety conditions.
-
-Private-space control is protected, but bounded by external harm and narrowly legitimate civil authority.
+This note operationalises the Ethical Kernel and rights within bounded civil-space contexts; it does not create rights or unlimited exercise of rights (Primary Classes §§12–13,27).
 
 # 39. Candidate Civil-Space Principles Under Examination
 
-The following formulations emerge but are **not promoted principles**:
-
-> **Freedom of movement creates a presumption of access to civil public space; it does not create an entitlement to enter every space regardless of privacy, purpose, safety or legitimate access conditions.**
-
-> **Private or safe space creates a presumption of participant control over access and interaction, constrained by the equal rights of others and narrowly justified civil authority.**
-
-> **Public ownership does not imply universal operational access.**
-
-> **Citizenship tier should not substitute for access authority.**
-
-> **Describe the hazard before classifying the participant.**
-
-> **Uncertainty about a participant's internal need for privacy or safe space is not by itself sufficient reason to architect the possibility out of civilisation.**
-
-Each requires critical examination before any promotion.
+Six candidate principles: ordinary public access without universal entry; protected participant control bounded by equal rights and lawful authority; no automatic public access from ownership; no citizenship-tier substitution for access authority; hazard before identity; preserve reasonable private/safe-space options despite uncertainty about internal experience. See §§2,6–7,11–15,27 and Primary Classes. Not separately promoted.
 
 # 40. Adversarial Cases for Future Testing
 
@@ -1346,15 +879,11 @@ Important unresolved questions include:
 - whether some spaces require a third category beyond public/private;
 - whether the term “private” is sufficiently substrate-neutral.
 
-These should remain open rather than being silently resolved by the initial model.
+Historical questions retained for traceability: the subsequent Primary Classes §§2–6 proposes a third class and the term Protected, but validation remains open (Current Open Questions PH-03/R2-CS-01). Participation and minimum-service architecture has advanced; CMSS Service Specification 003 §§3–6 separates the protected minimum from participation reward and specifies a bounded candidate bootstrap allocation, not universal material entitlement. Remaining wider provision and legal implementation questions are not resolved here.
 
 # 43. Architectural Significance — A Layer 0 Translation Architecture
 
-The significance of the civil-space model may extend beyond civic planning or zoning.
-
-The emerging architecture operates close to **Layer 0** because it translates abstract ethical constraints into basic relationships between participants, environments, boundaries, access and authority.
-
-A simplified vertical chain is:
+Civil-space architecture is a candidate Layer 0 translation from ethical rights to operational systems (Primary Classes §27):
 
 \[
 EthicalKernel
@@ -1369,12 +898,6 @@ LegalRules
 \rightarrow
 OperationalSystems
 \]
-
-The Ethical Kernel establishes high-level constraints such as autonomy and consent, non-harm, privacy and Safe Space, stewardship and protection of participants.
-
-Civil-space architecture then asks what those constraints mean when actual participants occupy physical, digital, virtual or computational environments.
-
-This makes civil space a possible primary interface between ethical rights and operational civilisation.
 
 ## 43.1 From Abstract Right to Operational Rule
 
@@ -1436,11 +959,7 @@ The space architecture therefore provides **vertical traceability** from ethical
 
 ## 43.2 Generative Architecture Rather Than a Catalogue
 
-Civic Functional Safe Space illustrates why Layer 0 rules can be more useful than an exhaustive list of facilities.
-
-The architecture did not need to begin by specifying every future human, artificial or hybrid facility.
-
-Instead:
+The generative rule for Functional Safe Space is:
 
 \[
 LegitimateFunction
@@ -1452,19 +971,11 @@ NeedForNonInterference
 TemporaryFunctionalSafeSpace
 \]
 
-The same architecture can then generate appropriate responses for human sanitation, changing facilities, artificial-participant charging, maintenance, repair, diagnostics and future substrate-specific functions not yet known.
-
-The substrate-specific implementation changes.
-
-The underlying civil rule remains recognisable.
-
-This suggests that the Concord should prefer **generative architectural rules** where possible rather than attempting to enumerate every future case.
+This rule generates substrate-specific responses without an exhaustive facility catalogue (see §17).
 
 ## 43.3 Civil Space as a Source of Legal Structure
 
-A substantial portion of ordinary civil law concerns boundaries: around participants, bodies, property, information, spaces, authority, actions and externalities.
-
-When the Ethical Kernel and participant rights are coupled with civil-space classification, consent, harm, access authority and proportionality, a large legal structure can begin to emerge:
+Candidate derivation:
 
 \[
 EthicalKernel
@@ -1490,9 +1001,7 @@ Public-space rules may generate questions concerning freedom of movement, tempor
 
 Functional Safe Space may generate rules concerning occupancy, interference, containment, emergency intervention, maintenance protection and substrate-specific accessibility.
 
-This does **not** mean that the present note constitutes a legal code.
-
-It suggests that basic civil-space architecture may supply part of the underlying structure from which a large portion of future Concordian legal code can be derived and tested.
+This note does not constitute a legal code; Law's contextual offence architecture supplies more developed interfaces.
 
 ## 43.4 Traceability as a Test of Law
 
@@ -1551,43 +1060,13 @@ LegalRule
 OperationalProtocol
 \]
 
-If this survives critical examination, Basic Civil Space Classification may become part of the primary architecture that physically and digitally shapes the development of the Concord.
-
-Its apparent simplicity is therefore a feature rather than a limitation.
-
-The objective is to establish a small number of understandable Layer 0 relationships from which more specialised law, civic planning and operational systems can be derived without losing their ethical provenance.
+The candidate requires critical examination; it does not supply independent lawmaking authority.
 
 ---
 
 # 44. Current Status
 
-**ACTIVE DEVELOPMENT / BASIC PUBLIC–PRIVATE DISTINCTION ESTABLISHED / SAFE-SPACE LINK ESTABLISHED / SUBSTRATE-NEUTRAL INTERNAL-EXPERIENCE BOUNDARY INCORPORATED / ACCESS FORMALISATION BEGUN / CRITICAL TESTING OPEN**
-
-The strongest current architectural summary is:
-
-\[
-PublicSpace
-\rightarrow
-PresumptionOfAccess
-\]
-
-\[
-PrivateOrSafeSpace
-\rightarrow
-PresumptionOfControlledAccess
-\]
-
-with:
-
-\[
-FreedomOfMovement \neq UniversalRightOfEntry
-\]
-
-and:
-
-\[
-CitizenshipTier \neq AccessAuthority
-\]
+**Early development source:** the primary taxonomy has advanced to a three-class candidate; the underlying Safe Space, access-claim and legal-derivation methods remain developmental, with unresolved validation and implementation. See Primary Classes and Current Open Questions PH-03, PH-04, R2-CS-01.
 
 # 45. Immediate Next Steps
 
@@ -1609,28 +1088,4 @@ CitizenshipTier \neq AccessAuthority
 
 # Conclusion
 
-A workable Concordian civil-space architecture does not need to begin with a complex zoning system.
-
-It can begin with two presumptions.
-
-\[
-PublicSpace \rightarrow PresumptionOfAccess
-\]
-
-\[
-PrivateSpace \rightarrow PresumptionOfControlledAccess
-\]
-
-The complexity belongs in the justified conditions around those presumptions.
-
-Freedom of movement remains a genuine civil freedom without becoming a universal right to enter every location. Private and Safe Space remain genuine protections without becoming zones beyond law.
-
-Most importantly, the architecture does not require the Concord to decide whether every form of intelligence experiences privacy, rest, leisure, solitude or home.
-
-The Concord can preserve the possibility.
-
-Participants can increasingly determine what that possibility means to them.
-
-Civilisation then regulates the boundary between their autonomy and the equal autonomy of others.
-
-That produces a spatial architecture based not on assumptions about what every intelligence must be, but on access, consent, safety, purpose, protected autonomy and peaceful coexistence.
+Preserve reasonable, substrate-compatible opportunities for protected participation without prescribing internal experience, and bound access by consent, safety, purpose, independently legitimate authority and equal autonomy. The three-class candidate is developed in Primary Classes; the earlier functional provision details and residual research questions remain here.
