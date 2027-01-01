@@ -9,6 +9,8 @@
 
 ---
 
+Full inherited audit narrative remains at the same path in [Concord-1.3](https://github.com/ACBlainey/Concord-1.3), blob `542d0143c52feda416cf1967f61c6bf50b03f16d`. The retained threat conditions, safeguards and candidate requirements are not an implementation or validation claim.
+
 ## 1. Audit Objective
 
 The proposed Citizen ID architecture has attractive benefits:
@@ -70,191 +72,49 @@ The root claim is:
 
 ## 3. Threat 1 — Universal Cross-System Correlation
 
-### Failure mode
-
-Every public or private service receives the master Citizen ID.
-
-Even if no service sees precise location, the common identifier allows records from transport, healthcare, finance, education, communication and political participation to be joined.
-
-The result is effectively a civilisation-wide behavioural key.
-
-### Audit result
-
-**FAIL if master CID is routinely exposed.**
-
-### Required safeguard
-
-Ordinary services should use context-specific or pairwise identifiers where practical.
-
-\[
-CID_i \rightarrow PID_{i,s}
-\]
-
-The ability to connect those identifiers back to the civil root should require a legitimate, purpose-specific bridge rather than ordinary database access.
+**FAIL if master CID is routinely exposed.** A common identifier across transport, healthcare, finance, education, communications and political participation enables a civilisation-wide behavioural key. Ordinary services should use context-specific or pairwise identifiers where practical. Linking those identifiers to the civil root requires a legitimate purpose-specific bridge, not ordinary database access.
 
 ---
 
 ## 4. Threat 2 — Citizen ID Becomes a Credential
 
-### Failure mode
-
-Institutions gradually treat knowledge of the Citizen ID as proof of authority because it is convenient.
-
-A leaked CID then becomes sufficient to impersonate a participant.
-
-### Audit result
-
-**UNACCEPTABLE.**
-
-### Required invariant
-
-\[
-CID \neq Credential
-\]
-
-and:
-
-\[
-Knowledge(CID) \not\Rightarrow Authentication
-\]
-
-A Citizen ID should be safe enough to appear on records without functioning as a secret.
+**UNACCEPTABLE.** Knowledge of a CID must never authenticate or authorise a participant. CID ≠ credential; knowledge(CID) does not imply authentication. The ID should be safe enough to appear on records without functioning as a secret.
 
 ---
 
 ## 5. Threat 3 — Permanent Network Addressing
 
-### Failure mode
-
-The Citizen ID directly contains, resolves publicly to, or is algorithmically related to a stable physical network address.
-
-Observers can then correlate network activity to civil identity.
-
-### Audit result
-
-**FAIL.**
-
-### Required invariant
-
-\[
-CID \not\Rightarrow PhysicalNetworkEndpoint
-\]
-
-Official reachability must use an indirect logical routing layer.
+**FAIL.** The CID must not contain, publicly resolve to or be algorithmically related to a stable physical network endpoint. Official reachability uses indirect logical routing.
 
 ---
 
 ## 6. Threat 4 — Resolver as Central Surveillance Point
 
-### Failure mode
-
-Even if the CID is separated from the network endpoint, one central resolver sees every sender, recipient, lookup, time and route.
-
-The architecture has merely moved surveillance from the identifier into the resolver.
-
-### Audit result
-
-**MAJOR ARCHITECTURAL RISK.**
-
-### Required direction
-
-The resolver should reveal no more than required for delivery.
-
-Potential approaches for later technical study include:
-
-- distributed resolution;
-- capability-based delivery;
-- blind or privacy-preserving relays;
-- participant-controlled forwarding;
-- separation of lookup from delivery;
-- minimised or short-lived routing logs.
-
-The Concord should not prematurely select a cryptographic mechanism before technical evaluation.
+**MAJOR ARCHITECTURAL RISK.** A resolver observing all senders, recipients, lookups, times and routes merely relocates surveillance. Reveal only what delivery requires. Technical candidates: distributed resolution; capability-based delivery; blind/privacy-preserving relays; participant-controlled forwarding; separation of lookup from delivery; minimised or short-lived routing logs. No cryptographic mechanism selected before evaluation.
 
 ---
 
 ## 7. Threat 5 — Official Mailbox Becomes a Mandatory Presence Beacon
 
-### Failure mode
-
-Citizens are required to maintain continuous live connectivity so government can reach them instantly.
-
-Offline behaviour or failure to acknowledge messages becomes suspicious.
-
-### Audit result
-
-**FAIL unless bounded.**
-
-### Required principle
-
-> **Civil reachability does not require continuous presence.**
-
-The official mailbox should support store-and-forward communication, delayed delivery, intermittent connectivity and deep-space latency.
+**FAIL unless bounded.** Civil reachability does not require continuous presence; offline behaviour or non-acknowledgement must not become inherently suspicious. Use store-and-forward, delayed delivery, intermittent connectivity and deep-space latency.
 
 ---
 
 ## 8. Threat 6 — Delivery Receipts Become Location Evidence
 
-### Failure mode
-
-A system records when and where an official message is delivered or read.
-
-That metadata becomes a hidden movement history.
-
-### Audit result
-
-**RISKY.**
-
-### Required separation
-
-Proof that a notice was made available should be distinguishable from detailed endpoint telemetry.
-
-Where acknowledgement is legally necessary, retain the minimum evidence necessary to establish receipt or response.
+**RISKY.** Separate proof of notice availability from endpoint telemetry. When acknowledgement is legally necessary, retain only the minimum receipt/response evidence; do not create a movement history.
 
 ---
 
 ## 9. Threat 7 — Duplicate-Use Detection Requires Mass Tracking
 
-### Failure mode
-
-To detect two simultaneous accesses, the system stores complete location histories and device telemetry for every citizen.
-
-### Audit result
-
-**DISPROPORTIONATE.**
-
-The security objective is anomaly detection, not universal retrospective surveillance.
-
-### Required design direction
-
-Detect incompatible sessions using minimal security evidence such as:
-
-- timestamps;
-- credential/session identifiers;
-- cryptographic challenge history;
-- coarse network incompatibility where necessary.
-
-Escalate to more detailed data only after a justified anomaly.
+**DISPROPORTIONATE.** Detect incompatible sessions using minimal security evidence: timestamps, credential/session identifiers, cryptographic challenge history and coarse network incompatibility where necessary. Detailed data escalation requires a justified anomaly; no routine location histories or full telemetry.
 
 ---
 
 ## 10. Threat 8 — False Positive Becomes Automatic Punishment
 
-### Failure mode
-
-A participant uses multiple devices, delegated agents, distributed AI processes or high-latency networks and triggers a duplicate-identity signal.
-
-The system automatically freezes their accounts, flags them as fraudulent or starts enforcement.
-
-### Audit result
-
-**FAIL.**
-
-### Required rule
-
-> **Identity anomaly is evidence, not judgement.**
-
-Sequence:
+**FAIL.** Multiple devices, delegated agents, distributed AI processes or high-latency networks may trigger a signal. Identity anomaly is evidence, not judgement; no automatic account freeze, fraud flag or enforcement based solely on the signal.
 
 **DETECT → PRESERVE MINIMAL EVIDENCE → CONTEXTUALISE → REAUTHENTICATE IF NECESSARY → CLASSIFY → RESPOND PROPORTIONATELY**
 
@@ -262,77 +122,24 @@ Sequence:
 
 ## 11. Threat 9 — Hidden AI Branching Misclassified as Fraud
 
-### Failure mode
-
-An AI participant is accidentally or deliberately duplicated.
-
-Two genuine current participants then present valid historical credentials.
-
-The system interprets one as an impostor and destroys or suppresses it.
-
-### Audit result
-
-**CRITICAL CROSS-SUBSTRATE FAILURE.**
-
-### Required safeguard
-
-Duplicate-use resolution must include the possibility:
-
-> **The one-participant assumption may have failed.**
-
-The system should investigate participant multiplicity before presuming impersonation.
+**CRITICAL CROSS-SUBSTRATE FAILURE.** Duplication can yield two genuine participants presenting valid historical credentials. The one-participant assumption may have failed; investigate multiplicity before presuming impersonation or destroying/suppressing a branch.
 
 ---
 
 ## 12. Threat 10 — Fraudster Exploits the Branching Safeguard
 
-### Failure mode
-
-An impersonator claims:
-
-> "I am not a fraud; I am an unregistered branch."
-
-This could be used to delay security action indefinitely.
-
-### Audit result
-
-**REAL ADVERSARIAL RISK.**
-
-### Required distinction
-
-Protection from premature judgement does not mean unlimited access while status is unresolved.
-
-High-impact permissions can be temporarily constrained while:
-
-- participant existence is examined;
-- provenance is tested;
-- credentials are re-established;
-- contested transactions are preserved.
-
-This is analogous to bounded interim protection rather than punitive presumption.
+**REAL ADVERSARIAL RISK.** A claim of unregistered branching cannot give unlimited access or delay action indefinitely. High-impact permissions may be temporarily constrained under legitimate bounded interim protection, not punitive presumption, while participant existence is examined, provenance tested, credentials re-established and contested transactions preserved.
 
 ---
 
 ## 13. Threat 11 — Authority Uses Fraud Detection to Track Political Opponents
 
-### Failure mode
-
-An authority requests identity-security telemetry under the pretext of fraud investigation but actually maps dissidents, journalists, opposition groups or private associations.
-
-### Audit result
-
-**CRITICAL GOVERNANCE RISK.**
-
-### Required architecture
-
-Security-data access must itself create provenance:
+**CRITICAL GOVERNANCE RISK.** Identity-security access may be misused to map dissidents, journalists, opposition groups or private associations. Security-data access must itself create independently reviewable provenance:
 
 \[
 AuthorityAccessEvent =
 \{Who,What,Purpose,Authority,Time,Scope,Outcome\}
 \]
-
-and should be independently reviewable.
 
 Where disclosure would not defeat a legitimate investigation, the participant should ultimately be able to see that their identity record was accessed.
 
@@ -340,390 +147,115 @@ Where disclosure would not defeat a legitimate investigation, the participant sh
 
 ## 14. Threat 12 — Secret Permanent Exceptional Access
 
-### Failure mode
-
-Emergency or judicial access mechanisms become permanent technical backdoors available to routine administration.
-
-### Audit result
-
-**FAIL.**
-
-### Required connection
-
-This falls directly under:
-
-**EXCEPTIONAL ACCESS MUST REMAIN EXCEPTIONAL**
-
-and:
-
-\[
-QualifyingConditionEnds \Rightarrow ExceptionalAccessEnds
-\]
-
-Access capability, use and continuation should all be auditable separately.
+**FAIL.** Emergency or judicial access must not become a routine permanent technical backdoor. Qualifying condition ends ⇒ exceptional access ends. Separately audit capability, use and continuation.
 
 ---
 
 ## 15. Threat 13 — Location Is Stored “Just in Case”
 
-### Failure mode
-
-Systems retain precise historical location because it might later help investigate identity misuse.
-
-### Audit result
-
-**FAIL UNDER PURPOSE-LIMITED INFORMATION.**
-
-### Required rule
-
-> **Potential future usefulness is not sufficient purpose for indefinite collection.**
-
-Retention must be justified by an actual defined security or civil need.
+**FAIL UNDER PURPOSE-LIMITED INFORMATION.** Potential future usefulness does not justify indefinite collection; retention requires a defined actual security or civil need.
 
 ---
 
 ## 16. Threat 14 — Private-Sector Identity Brokerage
 
-### Failure mode
-
-Commercial systems purchase or infer links between pairwise identifiers and reconstruct the master identity graph.
-
-### Audit result
-
-**MAJOR RISK EVEN WITHOUT STATE ABUSE.**
-
-Privacy protection cannot focus only on government.
-
-### Required direction
-
-- minimise common identifiers;
-- limit unnecessary disclosure;
-- restrict re-identification where appropriate;
-- avoid global public lookup of the master CID;
-- make unauthorised cross-context correlation technically difficult, not merely prohibited on paper.
+**MAJOR RISK EVEN WITHOUT STATE ABUSE.** Private purchase/inference of links can reconstruct identity graphs. Minimise common identifiers and unnecessary disclosure; restrict re-identification where appropriate; avoid global public CID lookup; make unauthorised cross-context correlation technically difficult, not merely prohibited.
 
 ---
 
 ## 17. Threat 15 — Compromise of the Master Identity Registry
 
-### Failure mode
-
-A central registry is breached.
-
-If it contains identifiers, credentials, routing, location, service history and provenance together, the breach exposes nearly the entire civil life of participants.
-
-### Audit result
-
-**CATASTROPHIC SINGLE-POINT FAILURE.**
-
-### Required architecture
-
-The root identity registry should contain only what is needed to perform root identity functions.
-
-Other functions should be separated.
-
-> **Do not protect a civilisation-wide universal dossier. Avoid creating one.**
+**CATASTROPHIC SINGLE-POINT FAILURE.** Separate credentials, routing, location, service history and provenance from a minimal root identity registry. Do not protect a civilisation-wide universal dossier; avoid creating one.
 
 ---
 
 ## 18. Threat 16 — Insider Abuse
 
-### Failure mode
-
-An authorised administrator queries a former partner, celebrity, rival, colleague or political opponent.
-
-### Audit result
-
-**HIGHLY PLAUSIBLE HUMAN GOVERNANCE FAILURE.**
-
-### Required safeguards
-
-- least privilege;
-- query provenance;
-- separation of duties;
-- anomaly detection for authority queries;
-- meaningful sanctions;
-- participant-access transparency where appropriate;
-- independent audit.
-
-This is an application of:
-
-> **Observable Power Requires Compensating Oversight.**
+**HIGHLY PLAUSIBLE HUMAN GOVERNANCE FAILURE.** Personal or political targeting by administrators requires least privilege, query provenance, separation of duties, authority-query anomaly detection, meaningful sanctions, participant-access transparency where appropriate and independent audit. Observable power requires compensating oversight.
 
 ---
 
 ## 19. Threat 17 — AI Authority Performs Mass Correlation Automatically
 
-### Failure mode
-
-No human official abuses the system, but an administrative AI correlates identity data at scale because its objective function rewards fraud reduction or risk prediction.
-
-### Audit result
-
-**ARCHITECTURAL FAILURE EVEN WITHOUT MALICE.**
-
-The issue is not merely who operates the system.
-
-The system should be unable to perform unnecessary correlations by default.
-
-This strengthens the Architectural Ethics requirement:
-
-> **Do not rely solely on benevolent operators. Reduce the harmful capability of the ordinary architecture.**
+**ARCHITECTURAL FAILURE EVEN WITHOUT MALICE.** Fraud-reduction or risk-prediction objectives can drive unnecessary mass correlation. Ordinary architecture should make such correlation unavailable by default; do not rely solely on benevolent operators.
 
 ---
 
 ## 20. Threat 18 — Identity Score Emerges
 
-### Failure mode
-
-Identity anomalies, authentication failures, travel patterns and service interactions are aggregated into a general “trustworthiness” or citizen risk score.
-
-### Audit result
-
-**STRONGLY INCOMPATIBLE WITH CURRENT CONCORD DIRECTION.**
-
-Security evidence gathered for one purpose should not silently become a general social-ranking mechanism.
-
-\[
-Purpose_A \not\Rightarrow Purpose_B
-\]
-
-without separate legitimacy.
+**STRONGLY INCOMPATIBLE WITH CURRENT CONCORD DIRECTION.** Identity anomalies, authentication failures, travel and service interactions must not silently become general citizen risk or trustworthiness scores. Purpose A does not imply purpose B without separate legitimacy.
 
 ---
 
 ## 21. Threat 19 — Identifier Encodes Personal Attributes
 
-### Failure mode
-
-A structured Citizen ID includes birth location, species/substrate, citizenship class, age, sex, legal status or regional code.
-
-The identifier itself leaks information and may become a discrimination mechanism.
-
-### Audit result
-
-**STRONG ARGUMENT FOR OPAQUE IDENTIFIERS.**
-
-A persistent ID should probably reveal as little semantic information as possible.
-
-This suggests a development preference for:
-
-> **opaque, non-semantic, sufficiently large unique identifiers**
-
-rather than identity codes whose characters expose participant attributes.
-
-Final technical choice remains open.
+**STRONG ARGUMENT FOR OPAQUE IDENTIFIERS.** Attribute leakage can enable discrimination. Do not encode birth location, substrate/species, citizenship class, age, sex, legal status or region. Prefer opaque, non-semantic, sufficiently large unique identifiers; final technical choice open.
 
 ---
 
 ## 22. Threat 20 — Predictable Identifier Enumeration
 
-### Failure mode
-
-Identifiers are sequential.
-
-An attacker can enumerate all citizens or infer population counts, registration order or organisational structure.
-
-### Audit result
-
-**AVOIDABLE SECURITY WEAKNESS.**
-
-The identifier space should resist trivial enumeration.
+**AVOIDABLE SECURITY WEAKNESS.** Resist trivial enumeration that exposes citizen lists, counts, registration order or organisational structure.
 
 ---
 
 ## 23. Threat 21 — Identifier Reuse
 
-### Failure mode
-
-A deceased or terminated participant's CID is later assigned to someone else.
-
-Historical records become ambiguous and old credentials or communications may be misrouted.
-
-### Audit result
-
-**STRONG PRESUMPTION AGAINST REUSE.**
-
-Candidate rule:
-
-> **Once issued, a Citizen ID is never reassigned to another participant.**
-
-It may become inactive, archived or successor-linked, but not recycled.
+**STRONG PRESUMPTION AGAINST REUSE.** Reassignment after death/termination makes records ambiguous and may misroute old credentials and communications. Candidate rule: once issued, a CID is never reassigned; it may become inactive, archived or successor-linked, not recycled.
 
 ---
 
 ## 24. Threat 22 — Public Citizen Directory Becomes a Targeting Database
 
-### Failure mode
-
-Anyone can resolve every Citizen ID to a name or routing endpoint.
-
-### Audit result
-
-**UNNECESSARY EXPOSURE.**
-
-Civil uniqueness does not imply universal public discoverability.
-
-Different participants may legitimately choose different levels of public discoverability.
-
-Official systems can possess authoritative resolution without requiring a global public directory.
+**UNNECESSARY EXPOSURE.** Civil uniqueness does not imply public discoverability. Participants may legitimately choose different discoverability levels; authoritative resolution need not mean universal name/endpoint lookup.
 
 ---
 
 ## 25. Threat 23 — Loss of Credentials Becomes Loss of Civil Existence
 
-### Failure mode
-
-A participant loses authentication keys and can no longer prove access to the CID.
-
-The system effectively treats them as no longer existing.
-
-### Audit result
-
-**FAIL.**
-
-This reinforces:
-
-\[
-CivilIdentity \neq Authentication
-\]
-
-Credential recovery or re-establishment must be possible without treating the underlying Citizen ID as destroyed.
-
-Identity recovery, however, is itself a major unsolved verification problem.
+**FAIL.** Civil identity ≠ authentication. Lost credentials must be recoverable/re-established without destroying or replacing civil identity; verification of identity recovery remains a major unsolved problem.
 
 ---
 
 ## 26. Threat 24 — Coercive Identity Recovery
 
-### Failure mode
-
-Recovery is made so difficult that participants must submit extensive location history, biometrics or private social data.
-
-### Audit result
-
-**RISK OF PRIVACY-BY-EXCLUSION.**
-
-Recovery must balance anti-fraud security with accessibility and proportionality.
-
-This should be tested against:
-
-- humans with memory impairment;
-- AI migrations;
-- damaged hybrids;
-- participants with lost devices;
-- remote or deep-space participants;
-- newly branched participants.
+**RISK OF PRIVACY-BY-EXCLUSION.** Do not require disproportionate location history, biometrics or private social data. Balance anti-fraud security, accessibility and proportionality; test humans with memory impairment, AI migrations, damaged hybrids, lost devices, remote/deep-space participants and newly branched participants.
 
 ---
 
 ## 27. Threat 25 — Citizen ID Becomes Mandatory for All Social Life
 
-### Failure mode
-
-Every private interaction requires presentation of official civil identity.
-
-Anonymous or pseudonymous participation becomes impossible.
-
-### Audit result
-
-**AUTONOMY AND PRIVACY FAILURE.**
-
-The existence of an authoritative civil identity should not imply:
-
-> **Every action must be attributable to it in ordinary social life.**
-
-The Concord should preserve legitimate pseudonymity and anonymity where compatible with the rights of others and the context.
+**AUTONOMY AND PRIVACY FAILURE.** Authoritative civil identity does not imply every ordinary social action must be attributable to it. Preserve legitimate anonymity and pseudonymity where compatible with context and others' rights.
 
 ---
 
 ## 28. Threat 26 — Private Anonymous Harm
 
-### Counter-risk
-
-Strong privacy can also be exploited for fraud, harassment or rights violations.
-
-### Audit result
-
-The architecture must distinguish:
-
-**PUBLIC ANONYMITY / PSEUDONYMITY**
-
-from:
-
-**ABSENCE OF ACCOUNTABILITY UNDER LEGITIMATE PROCESS**
-
-A participant may interact pseudonymously while an appropriately bounded legal process may, in serious cases, establish the accountable civil participant.
-
-That bridge must not be available casually.
+**COUNTER-RISK.** Distinguish public anonymity/pseudonymity from absence of accountability under legitimate process. Fraud, harassment and rights violations may justify an appropriately bounded legal process to establish the accountable participant in serious cases; the bridge must not be casually accessible.
 
 ---
 
 ## 29. Threat 27 — Deep-Space Routing Reveals Mission Location
 
-### Failure mode
-
-A deep-space AI or human participant's official mailbox routing metadata reveals the current location of a mission, vessel or settlement.
-
-### Audit result
-
-**IMPORTANT FUTURE SECURITY CASE.**
-
-Logical reachability must not automatically expose route topology or physical endpoint.
-
-This strengthens the need to treat routing information as separate sensitive infrastructure.
+**IMPORTANT FUTURE SECURITY CASE.** Logical reachability must not expose mission/vessel/settlement location, route topology or physical endpoint. Routing information is separate sensitive infrastructure.
 
 ---
 
 ## 30. Threat 28 — Government Cannot Reach Citizen During Emergency
 
-### Counter-risk
-
-Overly private routing may make legitimate emergency communication impossible.
-
-### Audit result
-
-Privacy cannot mean unusable civil infrastructure.
-
-The goal is:
-
-\[
-Reachability \land Privacy
-\]
-
-not one at the total expense of the other.
-
-Store-and-forward official communication, participant-controlled delivery and bounded exceptional mechanisms may provide a workable balance.
+**COUNTER-RISK.** Preserve reachability AND privacy. Store-and-forward official communication, participant-controlled delivery and bounded exceptional mechanisms are candidate ways of making legitimate emergency communication possible.
 
 ---
 
 ## 31. Threat 29 — Too Many Privacy Layers Make Fraud Resolution Impossible
 
-### Counter-risk
-
-If no system can connect anything to anything, legitimate investigation becomes impossible.
-
-### Audit result
-
-The architecture requires **controlled bridges**, not absolute isolation.
-
-The key distinction is:
-
-> **Linkability when legitimately required is different from universal linkability by default.**
+**COUNTER-RISK.** Controlled bridges are needed for legitimate investigation, not absolute isolation. Linkability when legitimately required is different from universal linkability by default.
 
 ---
 
 ## 32. Threat 30 — Oversight Logs Become a Second Surveillance Database
 
-### Failure mode
-
-Authority-access provenance records themselves contain enough detail to reconstruct sensitive participant activity.
-
-### Audit result
-
-Even oversight must obey data minimisation.
-
-The audit log should prove that power was used without unnecessarily reproducing all underlying private data.
+**RISK.** Authority-access provenance also requires data minimisation. Logs should prove that power was used without reproducing underlying private data or reconstructing sensitive participant activity.
 
 ---
 
