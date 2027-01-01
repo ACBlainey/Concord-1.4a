@@ -307,20 +307,22 @@ Possible later applications include emergency response, medical proxies, fiducia
 
 ## 21. Provisional Findings
 
-1. Emergency does not itself create authority.
-2. Explicit civic consent can help legitimise defined classes of temporary authority.
-3. Consent to an authority envelope is not consent to every exercise.
-4. Legitimacy, activation and exercise must be separately reviewable.
-5. Authority to direct does not automatically imply authority to compel.
-6. Authority to compel does not automatically justify criminalisation.
-7. Contextual deviation should not automatically be treated as wrongdoing.
-8. Participant contradiction can provide reality-correcting evidence.
-9. Urgency may justify decision compression, not unlimited authority.
-10. Greater intrusion requires stronger evidence, necessity, proportionality and oversight.
-11. Exceptional authority should sunset with its qualifying condition.
-12. Review and remedy are structural parts of legitimate emergency governance.
-13. Authority should flow downward within constitutional bounds while reality-correcting information can flow upward.
-14. Operations should seek the least intrusive effective response reasonably available.
+The fourteen candidate findings are specified in the foregoing sections:
+
+1. No emergency-created authority (§2).
+2. Explicit class-bounded civic consent (§3).
+3. Envelope consent ≠ consent to each exercise (§5).
+4. Separate legitimacy, activation and exercise review (§5).
+5. Direction does not imply compulsion (§7).
+6. Compulsion does not imply criminalisation (§8).
+7. Deviation is not automatically wrongdoing (§§9–12).
+8. Participant contradiction as evidence (§13).
+9. Bounded urgent decision compression (§14).
+10. Minimum necessary authority and escalating safeguards (§15).
+11. Qualifying-condition sunset (§17).
+12. Review and remedy (§§18–19).
+13. Bounded downward authority, upward corrective information (§16).
+14. Least intrusive effective response (§12).
 
 These remain development hypotheses and operational candidates.
 
