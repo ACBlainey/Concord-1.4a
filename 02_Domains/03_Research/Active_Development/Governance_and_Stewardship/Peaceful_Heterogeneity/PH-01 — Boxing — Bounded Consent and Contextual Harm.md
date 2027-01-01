@@ -13,19 +13,13 @@
 
 ## 2. Boxing as the Starting Case
 
-A and B voluntarily enter a boxing match. A punches B; pain and physical harm occur. B hits A harder and cuts A's eyebrow, potentially creating permanent scar tissue. Such harm remains within the recognised activity.
-
-Now A deliberately kicks B's knee and tears a collateral ligament. The injury may be less severe than injuries possible from lawful punches, yet the action lies outside the rules and agreed form of participation. Depending on circumstances and applicable law, it may move beyond a sporting violation toward assault.
-
-Now instead suppose A delivers an exceptionally powerful but otherwise lawful punch. B becomes unconscious, suffers catastrophic brain injury and later dies. The outcome is vastly more severe, but severity alone does not make a compliant action equivalent to the prohibited knee kick.
+A voluntary boxing match may involve compliant strikes causing pain, injury or lasting harm. A prohibited action may cause a lesser injury but fall outside the rules and agreed participation, potentially constituting assault depending on circumstances and applicable law. Conversely, catastrophic injury or death following a compliant strike does not, by severity alone, establish the same ethical or legal classification as prohibited conduct.
 
 Therefore:
 
 \[
 PERMISSIBILITY \neq f(HARM\ SEVERITY\ ALONE)
 \]
-
-A lesser harm may be impermissible while a greater harm may arise from permissible conduct.
 
 ## 3. Agreed Operating Envelope
 
