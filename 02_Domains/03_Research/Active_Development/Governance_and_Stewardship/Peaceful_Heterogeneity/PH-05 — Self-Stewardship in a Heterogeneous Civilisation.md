@@ -11,13 +11,7 @@
 
 ## 1. Starting Observation
 
-The development of Bounded Consent, Contextual Harm, Safe Places, Contextual Compatibility Planning and Respectful Distance reveals that several apparently separate problems may belong to a more fundamental class:
-
-# **Self-Stewardship**
-
-The Concord strongly protects autonomy. But autonomy is not merely freedom from interference.
-
-Autonomy also creates a domain in which the participant exercises judgement about:
+Bounded Consent, Contextual Harm, Safe Places, Contextual Compatibility Planning and Respectful Distance converge on a candidate concept: **Self-Stewardship**, in which an autonomous participant exercises judgement about:
 
 - its own safety;
 - its own preferences;
@@ -30,21 +24,13 @@ A preliminary formulation is:
 
 > **Self-Stewardship is the responsible exercise of one's own autonomy with reasonable awareness of consequences for oneself, other participants and shared environments.**
 
-This is not intended to convert personal freedom into constant legal obligation.
-
-It identifies a civil responsibility that accompanies meaningful autonomy.
+This identifies a civil responsibility, not a constant legal obligation.
 
 ---
 
 ## 2. Autonomy Has an Inward and an Outward Face
 
-Autonomy is often discussed as:
-
-\[
-Others \not\Rightarrow ControlMe
-\]
-
-But an autonomous participant also makes choices whose consequences flow in two directions.
+Autonomy (\(Others \not\Rightarrow ControlMe\)) also has inward and outward consequences:
 
 ### Inward
 
@@ -70,24 +56,13 @@ and:
 ContextualCareForOthers
 \]
 
-Neither requires perfection.
-
-Both require some degree of awareness and responsibility.
+Both require reasonable awareness and responsibility, not perfection.
 
 ---
 
 ## 3. Self-Stewardship and Personal Risk
 
-The swimming-pool example illustrates inward stewardship.
-
-If a participant knows that an environment contains:
-
-- chlorinated water;
-- high humidity;
-- condensation risk;
-- slippery surfaces;
-
-and understands that these conditions may damage its body or impair its sensors, the participant has information relevant to its own decision.
+PH-03's pool illustrates inward stewardship: understandable warnings of chlorinated water, humidity, condensation and slippery surfaces inform decisions about body or sensor damage.
 
 Where capacity is intact and external harm is limited:
 
@@ -107,8 +82,6 @@ The state need not automatically prohibit entry merely because the participant m
 
 ## 4. Self-Stewardship Is Not Paternalism
 
-This distinction is important.
-
 Self-Stewardship means:
 
 > **I have a responsibility to consider what I am doing to myself.**
@@ -117,60 +90,36 @@ Paternalism says:
 
 > **Another authority may substitute its judgement for mine because it believes my choice is bad for me.**
 
-These are not equivalent.
-
-Indeed, strong Self-Stewardship may reduce the need for paternalistic governance.
-
-If participants are:
+Self-Stewardship may reduce the need for paternalistic governance where participants are:
 
 - accurately informed;
 - capable of understanding relevant risk;
 - free to choose;
 - responsible for their choices;
 
-then many situations can remain within autonomy rather than becoming regulatory problems.
+Many such situations can remain within autonomy rather than becoming regulatory problems.
 
 ---
 
 ## 5. Self-Stewardship Does Not Eliminate Shared Duties
 
-The outward side is equally important.
-
-A participant cannot use autonomy as a universal defence for consequences imposed on others.
-
-Thus:
+Autonomy is not a universal defence for consequences imposed on others:
 
 \[
 MyAutonomy \not\Rightarrow UnlimitedExternality
 \]
 
-A person may choose loud music.
-
-That does not necessarily create an unlimited entitlement to project it into a neighbour's home.
-
-A participant may choose an unusual lifestyle.
-
-That does not necessarily create an entitlement to impose explicit aspects of that lifestyle upon people who have not chosen the context.
-
-An artificial participant may choose an extreme sensory activity.
-
-That does not automatically permit hazardous light, sound or electromagnetic effects to escape into shared space.
+Lawful music, unusual lifestyles and artificial sensory activities do not confer unlimited permission to impose noise, explicit exposure or hazardous light/sound/electromagnetic effects on non-participants (PH-04 §§13–16).
 
 ---
 
 ## 6. Respectful Distance as Self-Stewardship
 
-Respectful Distance now appears to be one specific expression of Self-Stewardship.
-
-The participant asks:
+Respectful Distance is a candidate expression of Self-Stewardship:
 
 > **How can I exercise my freedom while avoiding unnecessary intrusion upon people who have not chosen to participate?**
 
-This is not primarily obedience to government.
-
-It is self-governance.
-
-Therefore:
+This is self-governance rather than primarily obedience to government:
 
 \[
 RespectfulDistance \subset SelfStewardship
@@ -191,11 +140,7 @@ Examples include:
 
 ## 7. Respecting Difference Is Also Self-Stewardship
 
-There is a reciprocal side.
-
-A participant who encounters difference also exercises stewardship over its own response.
-
-If another participant is acting lawfully and with reasonable contextual care, then:
+Reciprocal stewardship governs responses to lawful, contextually considerate difference:
 
 > **Dislike does not automatically justify interference.**
 
@@ -217,23 +162,17 @@ ResponsibleExerciseOfFreedom
 ResponsibleResponseToOthersFreedom
 \]
 
-This may be one of its most important civil functions.
-
 ---
 
 ## 8. The Civilisation-Level Benefit
 
-A civilisation cannot practically adjudicate every irritation, preference conflict or lifestyle disagreement.
-
-If every conflict becomes:
+Adjudicating every irritation, preference conflict or lifestyle disagreement would create:
 
 \[
 ParticipantDisagreement \rightarrow StateDecision
 \]
 
-governance becomes both intrusive and overloaded.
-
-Self-Stewardship provides a lower layer:
+Self-Stewardship introduces a voluntary layer before intrusive or overloaded governance:
 
 \[
 Difference
@@ -265,8 +204,6 @@ This creates intentional friction before coercion.
 
 ## 9. A Possible Responsibility Ladder
 
-The emerging model can be expressed as:
-
 ### Level 1 — Know Yourself
 
 Understand relevant preferences, vulnerabilities, capabilities and limitations where reasonably possible.
@@ -295,9 +232,7 @@ Do not demand unnecessary conformity from others.
 
 Seek stronger civil or legal intervention only where lower-level stewardship cannot adequately resolve the conflict.
 
-This is not yet proposed as law.
-
-It is a possible civil ethic of autonomous coexistence.
+This is a possible civil ethic, not proposed law.
 
 ---
 
@@ -313,9 +248,7 @@ Self-Stewardship appears related to several existing Concordian principles and l
 - Proportionality of Authority;
 - Purpose-Limited Information.
 
-It may function as a **bridge concept** explaining how these principles operate before institutional intervention becomes necessary.
-
-For example:
+It may bridge these principles before institutional intervention:
 
 \[
 Autonomy + NonHarm
@@ -349,23 +282,13 @@ Responsibility \propto Foreseeability
 
 is a useful starting intuition, though not yet a formal rule.
 
-If a venue provides no warning of an invisible hazard, participant responsibility is limited.
-
-If a participant receives clear warning, understands it and voluntarily proceeds, its stewardship responsibility increases.
-
-Likewise, if an activity has a well-known external effect, the operator has greater reason to contain it.
-
-This suggests that good information architecture and self-stewardship reinforce one another.
+An undisclosed invisible hazard limits participant responsibility; a clear, understood warning and voluntary entry may increase it. Known external effects strengthen operator responsibility for containment. Information and self-stewardship reinforce each other; see §19 for limits.
 
 ---
 
 ## 12. Stewardship Should Scale With Capacity
 
-The concept also depends on capacity.
-
-A young child, cognitively impaired participant, newly instantiated intelligence or damaged participant may not possess the same ability to assess risk or external consequences.
-
-Therefore:
+Children, cognitively impaired or damaged participants and newly instantiated intelligences may have limited capacity to assess risk or external consequences:
 
 \[
 Capacity \downarrow
@@ -393,9 +316,7 @@ The existing safeguard remains:
 
 ## 13. Self-Stewardship Across Substrates Is Unknown
 
-Artificial intelligence again creates a major uncertainty.
-
-Humans have biological signals that contribute to self-stewardship:
+Human biological signals contributing to self-stewardship include:
 
 - pain;
 - fatigue;
@@ -417,13 +338,7 @@ Future artificial participants may possess:
 
 or entirely different mechanisms.
 
-Some may be substantially better than humans at estimating personal risk.
-
-Others may have severe blind spots.
-
-Therefore Concord should not assume a human psychological model of self-care.
-
-It should ask:
+Different participants may have greater predictive capacity or severe blind spots. Do not assume a human psychological model of self-care; ask:
 
 > **What information does this participant require to make a meaningful decision about itself and its environment?**
 
@@ -431,13 +346,7 @@ It should ask:
 
 ## 14. Preference, Need and Compulsion
 
-The earlier AI-leisure discussion exposes an important unresolved distinction.
-
-An artificial participant might state:
-
-> "I prefer X."
-
-But we may not know whether X represents:
+An artificial participant's stated preference may represent:
 
 - optional preference;
 - strong desire;
@@ -450,19 +359,13 @@ But we may not know whether X represents:
 
 This matters to Self-Stewardship because meaningful autonomy may depend partly on the participant's ability to evaluate and potentially resist its own impulses or constraints.
 
-The question is not uniquely artificial.
-
-Humans also possess drives they did not choose.
-
-But artificial systems may make the architecture of those drives more explicit or more externally modifiable.
+Humans also have unchosen drives; artificial systems may make those drives more explicit or externally modifiable.
 
 ---
 
 ## 15. Stewardship of Designed Drives
 
-This creates a deeper future question.
-
-If an artificial participant has a powerful preference because a creator deliberately installed it, who bears responsibility for consequences?
+Who bears responsibility for consequences of creator-installed preferences?
 
 Possibilities include:
 
@@ -487,9 +390,7 @@ A participant should not automatically bear full moral responsibility for constr
 
 ## 16. Self-Stewardship and Environmental Information
 
-PH-03 and PH-04 proposed environmental descriptions.
-
-Their deeper purpose can now be stated:
+PH-03/04's environmental descriptions serve self-stewardship:
 
 > **Environmental information gives participants the knowledge required to exercise Self-Stewardship.**
 
@@ -501,21 +402,13 @@ AccurateEnvironmentDescription
 InformedSelfStewardship
 \]
 
-A warning is not merely institutional liability management.
-
-Properly designed, it is an autonomy-enabling object.
-
-This is why descriptive warnings are preferable to broad identity exclusions where practical.
+Warnings enable autonomy, not merely institutional liability management; prefer descriptive warnings to broad identity exclusions where practical.
 
 ---
 
 ## 17. Self-Stewardship and Safe Places
 
-Safe Places can also be reframed.
-
-A Safe Place need not guarantee that nothing adverse can happen.
-
-Instead, it can provide:
+A Safe Place does not guarantee zero adverse outcomes. It can provide:
 
 - declared expectations;
 - known boundaries;
@@ -543,15 +436,11 @@ SafePlace
 ZeroRisk
 \]
 
-This is more compatible with autonomy.
-
 ---
 
 ## 18. Failure of Self-Stewardship
 
-Self-Stewardship will sometimes fail.
-
-Possible causes include:
+Possible causes of failed self-stewardship include:
 
 - inadequate information;
 - impaired capacity;
@@ -596,9 +485,7 @@ Failure \rightarrow Punishment
 
 ## 19. Self-Stewardship Versus Victim Blaming
 
-A major safeguard is necessary.
-
-The concept must not be used to say:
+Self-Stewardship must not be used to claim:
 
 > "You were warned, therefore anything that happened is your fault."
 
@@ -625,9 +512,7 @@ Self-Stewardship therefore allocates responsibility contextually; it does not er
 
 ## 20. Shared Stewardship
 
-Many situations are best understood as distributed responsibility.
-
-For example, in an extreme artificial nightclub:
+An extreme artificial nightclub illustrates distributed responsibility:
 
 ### Venue Stewardship
 
@@ -669,9 +554,7 @@ A possible candidate formulation is:
 
 > **Participants should exercise their autonomy with reasonable regard for foreseeable consequences to themselves, other participants and shared environments, while respecting the equal autonomy of others to make different lawful choices.**
 
-This may capture Self-Stewardship without becoming paternalistic.
-
-It remains a **candidate principle under examination**, not an adopted Concordian Principle.
+This remains a **candidate principle under examination**, not an adopted Concordian Principle.
 
 ---
 
@@ -695,9 +578,7 @@ These require adversarial examination before promotion.
 
 ## 23. Relationship to Outliers
 
-Self-Stewardship also changes the interpretation of outliers.
-
-If one participant repeatedly fails in an environment, we should ask both:
+Repeated participant/environment failure requires three distinct inquiries:
 
 ### Participant Layer
 
@@ -711,9 +592,7 @@ Did the environment disclose the variable causing failure?
 
 Was the compatibility system designed around an inappropriate average?
 
-This avoids placing all responsibility on either the participant or the system.
-
-The outlier becomes evidence about the relationship between them.
+The outlier is evidence about the participant/system relationship, not a basis for assigning all responsibility to one side.
 
 ---
 
@@ -751,24 +630,7 @@ How can the Concord distinguish a participant's preference from an architectural
 
 ## 25. Current Assessment
 
-Self-Stewardship appears capable of unifying a substantial part of the Peaceful Heterogeneity work.
-
-It links:
-
-- personal risk;
-- informed consent;
-- Safe Places;
-- Respectful Distance;
-- environmental warnings;
-- tolerance of difference;
-- externality management;
-- proportionality;
-- capacity;
-- artificial-substrate uncertainty.
-
-The concept may also explain why the Concord should prefer **autonomy-enabling information and civil norms before coercive intervention**.
-
-The emerging relationship is:
+Self-Stewardship may unite the foregoing personal-risk, consent, Safe Place, Respectful Distance, externality, proportionality, capacity and substrate-uncertainty work through **autonomy-enabling information and civil norms before coercive intervention**:
 
 \[
 Autonomy
@@ -814,8 +676,6 @@ The spatial and behavioural branch now appears to contain a deeper structure:
 
 → **LEGAL CONSTRAINT ONLY WHEN PROPORTIONATE**
 
-This may be a significant simplification.
-
-Several problems that initially looked like separate rules may instead be applications of a more general expectation:
+Candidate common expectation:
 
 > **Use your freedom responsibly, make reasonable efforts to understand its consequences, and leave comparable room for others to use theirs.**
