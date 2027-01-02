@@ -1096,7 +1096,11 @@ To support the fiduciary reframing, the Concord proposes a structural reform:
 
 This body operates independently of prosecution and defence. Its function is not to advocate. Its function is to gather and preserve evidence.
 
+**V2.1 operational reconciliation (applies throughout this restored paper, including the conclusion):** Section 04 §§63.2–3, 65.2–3 and 67.2 control the meaning of “all available evidence” and “full disclosure”. The independent judicial evidentiary function receives and preserves the reconstructable whole evidential state and enables common, contestable access to legitimately accessible evidence, within recorded limits. Civil Security remains the general investigator; deeper judicial evidence access needs a separately established, minimum-necessary authority envelope. Neither completeness nor automatic raw or protected consultation disclosure is guaranteed. The original fiduciary hierarchy and common-evidence principle are retained.
+
 ### **4.2 How It Works**
+
+**Operational qualification:** Independent evidence custody is not a parallel general investigative mandate. Common disclosure may use authorised functionally equivalent representation with provenance, recorded restrictions and meaningful contestability (§63.2); protected consultation is not automatically case evidence (§§65.2–3).
 
 1.  
 
@@ -1120,6 +1124,8 @@ This body operates independently of prosecution and defence. Its function is not
 8.  
 
 ### **4.3 Why It Works**
+
+**Operational qualification:** The architecture reduces opportunities for concealment rather than guaranteeing its impossibility. Both fiduciaries may challenge omissions, classifications, restrictions and provenance; unknown completeness is possible and must be represented (§63.3). Both the adequacy of the evidential state and its interpretation may be contested (§67.2).
 
 The single evidentiary body eliminates the incentive to conceal evidence.
 
@@ -1199,15 +1205,21 @@ The reframing integrates with the existing judiciary papers:
 
 ### **5.3 The Single Evidentiary Body in the Constitutional Architecture**
 
+**Operational qualification:** The independent function receives, verifies, preserves and makes legitimately accessible common evidence available. Neither its existence nor its audit warrants universal completeness, raw disclosure or authority beyond the separately established scope (§§63.2–3, 65.2–3).
+
 The single evidentiary body becomes a constitutional institution. It operates independently of prosecution and defence. Its function is to gather, preserve, and disseminate evidence. Its existence ensures full disclosure as a constitutional principle.
 
 ## **6. Practical Implementation**
 
 ### **6.1 The Evidentiary Body**
 
+**Operational qualification:** Steward competence in evidence gathering does not grant a general investigative mandate. Common outputs are made available subject to authorised access, recorded limits, protected consultation and meaningful contestability.
+
 The evidentiary body would be composed of constitutional stewards with expertise in evidence gathering, preservation, and analysis. It would operate independently of prosecution and defence. Its outputs would be made available to both parties.
 
 ### **6.2 Full Disclosure Protocols**
+
+**Operational qualification:** Clear protocols must provide common legitimately accessible evidence or authorised functionally equivalent representation and record the reasons and effects of restriction. Lawful privacy, security, CIBB and protected consultation boundaries are not displaced by the disclosure principle; independently reviewable restrictions and unresolved contestability defects must be handled explicitly (§§63.2–3, 65.2–3).
 
 Clear protocols would ensure that all evidence is disseminated to both parties. Exceptions would be rare and subject to constitutional review. The presumption is always in favour of full disclosure.
 
@@ -1247,6 +1259,8 @@ The single evidentiary body must be protected from manipulation. Safeguards incl
 - 
 
 ### **7.2 Ensuring Full Disclosure**
+
+**Operational qualification:** Prevent deliberate suppression of legitimate common evidence while preserving lawful restrictions and protected communications. Neither a challenge nor uncertainty confers search or disclosure authority. An unresolved contestability defect requires explicit procedural review, not silent one-sided reliance (§§63.2–3, 65.2–3).
 
 Protocols must ensure that no evidence is concealed. The presumption is always in favour of full disclosure. Exceptions are rare and subject to constitutional review.
 
