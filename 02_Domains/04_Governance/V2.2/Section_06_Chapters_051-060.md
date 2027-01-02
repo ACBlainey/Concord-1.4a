@@ -1536,6 +1536,8 @@ Stage 088 demonstrates that BTA continuity duties (081), succession records (082
 7. **Dispute and revocation:** contested, superseded or revoked attestations require a fresh owner review; previously issued evidence is preserved for Historical, subject to privacy wrappers.
 8. **Emergency separation:** a temporary protective mandate cannot be treated as successor acceptance or permanent custody. Expiry creates audit and follow-up duties, not implicit reassignment.
 
+**Governance record lifecycle:** Apply the established Concord-wide allocation of records: working/live records remain with the active system domain responsible for their current function; non-live records transfer to Historical for long-term custody. A completed Governance decision record can become non-live while separately owned implementation, review, remedy or consequences remain live. Conversely, completion of one act does not make a record non-live if it still serves an active function. The competent owner determines the record's lifecycle state; preserve linked live references and independently applicable protections without creating duplicate unrestricted masters. Use Historical's existing HCM-1 custody modes (TRANSFER, DUAL_CUSTODY, REFERENCE_PRESERVATION) and HI-1 handoff interface for justified transitional or exceptional configurations. These modes do not override the default allocation of live/non-live custody.
+
 **Negative invariants**
 - **CAP ≠ PERM ≠ AUTH.** Reconciliation verifies consistency; it cannot create mandate.
 - **GTP is a spatial mesh.** No governance hierarchy or custody inheritance from finer/coarser spatial resolution.
@@ -1752,6 +1754,8 @@ The expanded decision architecture can be summarised:
 A proposed reconciliation event names the competent source owners. Each owner independently accepts or rejects the event after authenticating the sender, checking scope and source revision, and preserving provenance. Duplicate identical acknowledgements are idempotent; conflicting or replayed acknowledgements are held for review. All required acknowledgements permit only a **projection-consensus report**, never automatic custody assignment, discharge of duties, or constitutional authority.
 
 Stage 090 intentionally uses externally asserted booleans for authentication and scope. It **does not implement cryptographic signatures**, durable storage, a secure transport, real atomic transactions or owner-service integration. The journal's owner list is supplied by the caller; it is not an authoritative owner registry.
+
+**Architecture to be designed — authoritative owner-set resolution:** Establish how the competent authoritative owner identities and complete required acknowledgement set are independently established for the actual objects and domain context. A caller-supplied owner list is not authoritative. Specify the owner/source-of-truth mapping and its validation at the reconciliation boundary; do not treat a journal of caller-selected acknowledgements as independently verified multi-owner agreement. See Chapter 198 G-018 for the owner-adapter design boundary.
 
 
 
