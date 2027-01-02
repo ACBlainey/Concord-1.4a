@@ -4,4 +4,4 @@ The protocol, negative invariants and implementation requirements are incorporat
 
 ## Remaining integration boundary
 
-Resolve the constitutional owner and applicable operational interfaces for this custody protocol alongside `G05 — Bounded Governance, Continuity and Recovery Integration 001.md`. Reconciliation is not a deployed authority service; the outstanding owner and attestation requirements in §54.26 remain applicable.
+Resolve the constitutional owner and applicable operational interfaces for this custody protocol through the published [§54.26 custody and owner-interface requirements](../../V2.2/Section_06_Chapters_051-060.md#custody-reconciliation--independent-owner-projections). Reconciliation is not a deployed authority service; the outstanding owner and attestation requirements in §54.26 remain applicable.
