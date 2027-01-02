@@ -12,7 +12,7 @@ Distinguish settled architecture from interfaces still to be designed. Missing d
 
 - [Sections](Sections/): surviving V2.1 sectional sources. Their numbering follows the 215-chapter source; current operative chapters are in V2.2.
 - [Completed](Completed/): retained recovered sources; the folder name is historical workflow metadata, not proof of incorporation.
-- [G05 integration source](Completed/G05%20%E2%80%94%20Bounded%20Governance%2C%20Continuity%20and%20Recovery%20Integration%20001.md): retained stage/interface map; remaining implementation requirements are [staged](../V2.2/Incorporate/GOV-INC-025_G05_Implementation_Requirements.md).
+- [G05 integration source, archived](https://github.com/ACBlainey/Concord-1.3/blob/main/02_Domains/04_Governance/V2.1/Completed/G05%20%E2%80%94%20Bounded%20Governance,%20Continuity%20and%20Recovery%20Integration%20001.md): historical stage/interface map; living requirements are incorporated at [V2.2 §§54.26 and 57.20](../V2.2/Section_06_Chapters_051-060.md), with implementation and validation still outstanding.
 - [Validation source index](Validation/README.md): retained fixtures and source dependencies; tests do not establish deployed owner-system integration.
 - [Closed issues reference](Outstanding_Issues_Register.md): current issue-family navigation and archival links, with [staged residuals](../V2.2/Incorporate/GOV-INC-054_Custody_Owner_and_Appointment_Residuals.md); not an instruction to reopen the completed campaign.
 - [Archived V2 source](https://github.com/ACBlainey/Concord-1.3/blob/ba5742d71fa786b80ea5456acf9cd388603abab2/02_Domains/04_Governance/Governance%20V2%20Canonical.md): source comparison, not a competing operational master.
