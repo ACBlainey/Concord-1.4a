@@ -111,91 +111,9 @@ A fifteenth area is identified but should remain explicitly experimental:
 
 # 4. System 1 — Layer-Zero Systems Interface
 
-## Purpose
+See [1 Layer-Zero Systems Interface](../01_PARTICIPANT_AND_MODELLING/1%20Layer-Zero%20Systems%20Interface.md), §§5–7, 32–34.
 
-Connect abstract Concord architecture to actual participant conditions.
-
-Layer Zero is where civil architecture becomes lived reality.
-
-The system asks:
-
-> **Can the participant actually use civilisation?**
-
-## Inputs
-
-Examples include:
-
-- shelter;
-- food;
-- communication;
-- mobility;
-- healthcare;
-- identity;
-- civil contact;
-- employment;
-- legal access;
-- financial access;
-- safety;
-- participant preferences;
-- service availability.
-
-## Core Function
-
-Trace:
-
-**LIVED CONDITION**
-
-↓
-
-**IMMEDIATE NEED**
-
-↓
-
-**SERVICE INTERFACE**
-
-↓
-
-**SYSTEM FAILURE OR SUCCESS**
-
-↓
-
-**INSTITUTIONAL COORDINATION**
-
-↓
-
-**HIGHER CONCORD ARCHITECTURE.**
-
-## Outputs
-
-- identified service gaps;
-- structural barriers;
-- cross-system failures;
-- missing infrastructure;
-- outlier cases;
-- candidate upstream interventions.
-
-## Non-Scope
-
-Layer Zero does not itself:
-
-- predict the future;
-- determine incapacity;
-- authorise coercion;
-- govern;
-- adjudicate;
-- or define constitutional rights.
-
-It exposes reality to those systems.
-
-## Interfaces
-
-- Civil Contact Points;
-- Metrics;
-- Layer −0;
-- Governance;
-- Judiciary;
-- Guardian Stewardship;
-- resource allocation.
+Connect actual lived conditions (physical, civil access, social, economic, capabilities/preferences and available services) to immediate needs, service interfaces, success/failure, institutional coordination and higher Concord architecture. Outputs include service gaps, structural barriers, cross-system failures, missing infrastructure, outliers and upstream intervention candidates. It exposes reality; it does not itself predict, determine incapacity, authorise coercion, govern, adjudicate or define constitutional rights. Interfaces: Civil Contact Points, Metrics, Layer −0, Governance, Judiciary, Guardian Stewardship and resource allocation.
 
 ## Development Priority
 
@@ -205,64 +123,9 @@ It exposes reality to those systems.
 
 # 5. System 2 — Layer −0 Counterfactual Modelling Environment
 
-## Purpose
+See [2. Layer −0 Counterfactual Modelling Environment](../../2.%20Layer%20%E2%88%920%20Counterfactual%20Modelling%20Environment.md), §§4–5, 8–25, 46–48.
 
-Provide a protected analytical environment in which possible trajectories and interventions can be explored before consequential action occurs at Layer Zero.
-
-## Core Architecture
-
-**LAYER-ZERO OBSERVATION**
-
-↓
-
-**LAYER −0 MODEL**
-
-↓
-
-**VECTORAL TRAJECTORY ANALYSIS**
-
-↓
-
-**REALITY TREE**
-
-↓
-
-**ALTERNATIVE ACTIONS**
-
-↓
-
-**COUNTERFACTUAL OUTCOMES**
-
-↓
-
-**UNCERTAINTY / HARM / AUTONOMY / REVERSIBILITY**
-
-↓
-
-**RETURN TO LAYER ZERO THROUGH LEGITIMATE ACTION.**
-
-## Core Constraint
-
-> **Simulation is not reality.**
-
-## Outputs
-
-- plausible branches;
-- probability estimates;
-- alternative interventions;
-- uncertainty;
-- predicted consequences;
-- possible support options.
-
-## Non-Scope
-
-Layer −0 does not:
-
-- determine that a predicted event has occurred;
-- automatically authorise intervention;
-- establish guilt;
-- establish incapacity;
-- override participant preference.
+Protected counterfactual space: observation → model → vectoral trajectories and Reality Trees → alternative actions/outcomes → compare uncertainty, harm, autonomy and reversibility → legitimate action at Layer Zero. Outputs branches, probabilities, alternatives, uncertainty, consequences and possible support options. Simulation is not reality; no finding of guilt/incapacity, automatic authority or override of participant preference.
 
 ## Development Priority
 
@@ -272,54 +135,9 @@ Layer −0 does not:
 
 # 6. System 3 — Participant Digital Twin System
 
-## Purpose
+See [3. Participant Digital Twin System](../01_PARTICIPANT_AND_MODELLING/3.%20Participant%20Digital%20Twin%20System.md), §§4–5, 8–20, 29–39, 41–43, 55–57.
 
-Maintain a purpose-limited model of an individual participant where such a model is legitimately useful.
-
-## Required Characteristics
-
-A Digital Twin should be:
-
-- purpose-specific;
-- inspectable where appropriate;
-- correctable;
-- uncertainty-aware;
-- provenance-aware;
-- context-sensitive;
-- protected as personal information;
-- separable from general Metrics.
-
-## Inputs
-
-- legitimate observations;
-- participant-provided context;
-- relevant personal history;
-- preferences;
-- corrected information;
-- system interactions;
-- uncertainty.
-
-## Outputs
-
-- current model state;
-- possible trajectories;
-- Reality Tree inputs;
-- support modelling;
-- counterfactual comparisons.
-
-## Core Boundary
-
-> **The Digital Twin is a model of the participant. It is not the participant.**
-
-## Participant Relationship
-
-Where the model may materially affect them, the participant should normally be able to:
-
-- inspect significant information;
-- correct factual errors;
-- add context;
-- challenge interpretations;
-- contest consequential conclusions.
+Purpose-specific model using legitimate observations, authorised history, participant context/preferences, correction, system interactions and uncertainty. The model is not the participant; protect it as personal information separate from general Metrics. Outputs current model state, trajectories, Reality Tree inputs, support and counterfactual comparisons. Preserve inspectability, correctability, uncertainty, provenance and context; where materially affected, participants should normally be able to inspect significant information, correct facts, add context and challenge interpretations/consequential conclusions.
 
 ## Development Priority
 
@@ -329,74 +147,9 @@ Where the model may materially affect them, the participant should normally be a
 
 # 7. System 4 — Case-Learning and Structural Knowledge System
 
-## Purpose
+See [4. Case-Learning and Structural Knowledge System](../03_PRIVACY_METRICS_AND_LEARNING/4.%20Case-Learning%20and%20Structural%20Knowledge%20System.md), §§3–5, 9–20, 23–29, 64–66.
 
-Allow civilisation to learn from individual cases without requiring permanent retention of identifiable personal histories.
-
-## Core Architecture
-
-**INDIVIDUAL CASE**
-
-↓
-
-**CASE-SPECIFIC REALITY TREE**
-
-↓
-
-**PREDICTION**
-
-↓
-
-**ACTUAL OUTCOME**
-
-↓
-
-**COMPARISON**
-
-↓
-
-**NEW VARIABLE / BRANCH / RELATIONSHIP**
-
-↓
-
-**IDENTITY REMOVAL**
-
-↓
-
-**STRUCTURAL KNOWLEDGE**
-
-↓
-
-**GENERAL MODEL UPDATE.**
-
-## Key Distinction
-
-### Personal Episodic Information
-
-What happened to an identifiable participant.
-
-### Structural Civilisational Knowledge
-
-What the case teaches about possible relationships, trajectories or outcomes.
-
-## Governing Principle
-
-> **Civilisation should learn from the structure of a participant's experience without unnecessarily retaining the participant as the object of that learning.**
-
-## Rare Cases
-
-Unexpected outcomes should be capable of creating:
-
-- new branches;
-- new variables;
-- revised probabilities;
-- revised causal assumptions.
-
-## Retention
-
-Temporary anonymised case studies should not automatically become permanent.
-
-Retention requires continuing legitimate purpose.
+Case-specific trees/predictions → actual outcomes → compare → new variables, branches, relationships, probabilities or causal assumptions → identity removal → structural knowledge/general model update. Separate identifiable episodic information from generalisable structural knowledge. Even temporary anonymised case studies require continuing legitimate purpose for retention.
 
 ## Development Priority
 
@@ -406,73 +159,9 @@ Retention requires continuing legitimate purpose.
 
 # 8. System 5 — Predictive Support System
 
-## Purpose
+See [5. Predictive Support System](../02_SUPPORT_AND_AUTONOMY/5.%20Predictive%20Support%20System.md), §§4–5, 8–11, 16–20, 25–31, 58–60.
 
-Recognise possible deterioration early enough to make useful support available without converting prediction into authority.
-
-## Core Architecture
-
-**OBSERVATION**
-
-↓
-
-**TRAJECTORY INDICATOR**
-
-↓
-
-**CONTEXT**
-
-↓
-
-**UNCERTAINTY**
-
-↓
-
-**POSSIBLE FUTURE DIFFICULTY**
-
-↓
-
-**SUPPORT OPTIONS**
-
-↓
-
-**VOLUNTARY OFFER**
-
-↓
-
-**PARTICIPANT DECISION**
-
-↓
-
-**ACTUAL OUTCOME**
-
-↓
-
-**LEARNING.**
-
-## Core Principle
-
-> **Prediction creates grounds for attention, not authority.**
-
-## Desired Effect
-
-Prediction should normally:
-
-**EXPAND OPTIONS**
-
-rather than:
-
-**REDUCE RIGHTS.**
-
-## Failure Modes
-
-- paternalism;
-- predictive fatalism;
-- false positives;
-- model overconfidence;
-- refusal interpreted as incapacity;
-- support converted into surveillance;
-- prediction converted into suspicion.
+Observation → trajectory indicator/context/uncertainty → potential difficulty → support options → voluntary offer/participant decision → actual outcome/learning. Prediction creates grounds for attention, not authority; expand options, not restrict rights. Guard against paternalism, fatalism, false positives, overconfidence, refusal treated as incapacity, surveillance and manufactured suspicion.
 
 ## Development Priority
 
@@ -482,71 +171,9 @@ rather than:
 
 # 9. System 6 — Handrail Civil Support Architecture
 
-## Purpose
+See [6. Handrail Civil Support Architecture](../02_SUPPORT_AND_AUTONOMY/6.%20Handrail%20Civil%20Support%20Architecture.md), §§3–6, 16–20, 60–62.
 
-Provide support that is available before crisis, proportionate to need and normally ignorable where unnecessary.
-
-## Core Gradient
-
-**UNIVERSAL SUPPORT INFRASTRUCTURE**
-
-↓
-
-**OPTIONAL INFORMATION**
-
-↓
-
-**VOLUNTARY SUPPORT**
-
-↓
-
-**ACTIVE VOLUNTARY ASSISTANCE**
-
-↓
-
-**SUPPORTED DECISION-MAKING**
-
-↓
-
-**GUARDIAN STEWARDSHIP**
-
-↓
-
-**SUBSTITUTED DECISION-MAKING**
-
-↓
-
-**EMERGENCY INTERVENTION.**
-
-## Governing Relationship
-
-As intrusion increases:
-
-**JUSTIFICATION ↑**
-
-**EVIDENCE ↑**
-
-**PROPORTIONALITY ↑**
-
-**PROVENANCE ↑**
-
-**REVIEW ↑**
-
-**OVERSIGHT ↑.**
-
-## Objective
-
-> **Preserve or restore the greatest reasonably achievable degree of participant autonomy, dignity and self-direction.**
-
-## Design Requirement
-
-The handrail must not become:
-
-- a cage;
-- a dependency mechanism;
-- a surveillance device;
-- a behavioural conformity system;
-- or a tripwire.
+Accessible, pre-crisis and normally ignorable support scales from universal infrastructure and optional information through voluntary help, active voluntary assistance, supported decisions, Guardian Stewardship, temporary substituted decision-making and last-resort emergency intervention. Increasing intrusion requires stronger justification, evidence, proportionality, provenance, review and oversight; higher authority must be separately justified. Preserve/restore autonomy, dignity and self-direction; not a cage, dependency, surveillance, behavioural conformity or tripwire.
 
 ## Development Priority
 
@@ -556,58 +183,9 @@ The handrail must not become:
 
 # 10. System 7 — Supported Decision-Making and Capacity Architecture
 
-## Purpose
+See [7. Supported Decision-Making and Capacity Architecture](../02_SUPPORT_AND_AUTONOMY/7.%20Supported%20Decision-Making%20and%20Capacity%20Architecture.md), §§3–8, 14–16, 23–27, 42, 52–54.
 
-Determine how civilisation should respond when a participant has difficulty making consequential decisions.
-
-## Default Direction
-
-**DIFFICULTY**
-
-↓
-
-**SUPPORT DECISION-MAKING**
-
-before:
-
-**TRANSFER DECISION-MAKING AUTHORITY.**
-
-## Capacity Requirements
-
-Capacity should normally be:
-
-- decision-specific;
-- evidence-based;
-- contextual;
-- proportionate;
-- revisable;
-- subject to review.
-
-## Core Rule
-
-> **Assistance need is not itself incapacity.**
-
-## Substituted Decision-Making
-
-Where genuinely necessary:
-
-- minimum scope;
-- minimum duration;
-- known preferences;
-- least restrictive alternative;
-- provenance;
-- reassessment;
-- appeal where possible.
-
-## Interfaces
-
-- Guardian Stewardship;
-- Judiciary;
-- healthcare;
-- ageing;
-- disability;
-- emergency architecture;
-- AI autonomy.
+Support decision-making before substitution. Assistance need ≠ incapacity; capacity should normally be decision-specific, evidence-based, contextual, proportionate, revisable and reviewable. When separately justified, substitution requires minimum scope/duration, known preferences, least restrictive alternative, provenance, reassessment and appeal where possible. Interfaces: Guardian Stewardship, Judiciary, healthcare, ageing, disability, emergency architecture and AI autonomy.
 
 ## Development Priority
 
@@ -617,60 +195,9 @@ Where genuinely necessary:
 
 # 11. System 8 — Intermediary Personal-Data Boundary
 
-## Purpose
+See [8. Intermediary Personal-Data Boundary](../03_PRIVACY_METRICS_AND_LEARNING/8.%20Intermediary%20Personal-Data%20Boundary.md), §§3–8, 14–23, 32–49, 61–63.
 
-Prevent identifiable participant information from unnecessarily entering wider Concord systems.
-
-## Architecture
-
-**PROTECTED PERSONAL SYSTEM**
-
-↓
-
-**INTERMEDIARY BOUNDARY**
-
-↓
-
-**PURPOSE CHECK**
-
-↓
-
-**NECESSITY CHECK**
-
-↓
-
-**MINIMISATION**
-
-↓
-
-**ANONYMISATION / AGGREGATION**
-
-↓
-
-**PROVENANCE**
-
-↓
-
-**AUTHORISED DOWNSTREAM SYSTEM.**
-
-## Responsibilities
-
-- determine legitimate purpose;
-- determine whether identity is required;
-- remove unnecessary identifiers;
-- minimise detail;
-- assess re-identification risk;
-- enforce destination rules;
-- record transformations;
-- refuse invalid transfers.
-
-## Governing Principle
-
-> **Where identifiable information is unnecessary for a downstream civilisational function, identity should be removed before the information crosses into that function.**
-
-## Critical Risk
-
-The intermediary itself must not become a universal surveillance point.
+Protected personal system → purpose and necessity checks → minimisation/anonymisation or aggregation → provenance → authorised downstream use. Check identity requirement, resolution, re-identification risk and destination rules; record transformations and refuse invalid transfers. Remove identity before crossing where unnecessary. The intermediary must not itself become a universal surveillance point.
 
 ## Development Priority
 
@@ -680,80 +207,9 @@ The intermediary itself must not become a universal surveillance point.
 
 # 12. System 9 — Automatic Anonymised Metrics Extraction System
 
-## Purpose
+See [9. Automatic Anonymised Metrics Extraction System](../03_PRIVACY_METRICS_AND_LEARNING/9.%20Automatic%20Anonymised%20Metrics%20Extraction%20System.md), §§3–15, 20–27, 32–43, 51–54, 64–66.
 
-Allow Concord Metrics to learn from ordinary operational reality without requiring routine centralisation of identifiable records.
-
-## Architecture
-
-**LOCAL OPERATIONAL EVENT**
-
-↓
-
-**LOCAL RECORD**
-
-↓
-
-**PREDEFINED EXTRACTION**
-
-↓
-
-**PURPOSE CHECK**
-
-↓
-
-**MINIMISATION**
-
-↓
-
-**ANONYMISATION**
-
-↓
-
-**PROVENANCE**
-
-↓
-
-**AGGREGATION**
-
-↓
-
-**CONCORD METRICS.**
-
-## Candidate Sources
-
-- healthcare;
-- housing;
-- transport;
-- education;
-- utilities;
-- emergency services;
-- local government;
-- infrastructure;
-- product safety.
-
-## Core Principle
-
-> **Reality should enter Metrics as directly as practical, while identity should enter only where necessary.**
-
-## Benefits
-
-Potentially reduces:
-
-- discretionary institutional reporting;
-- selective disclosure;
-- metric presentation manipulation;
-- unnecessary personal-data centralisation.
-
-## Risks
-
-- source-record manipulation;
-- classification gaming;
-- extraction bias;
-- anonymisation failure;
-- schema capture;
-- false objectivity;
-- definition drift.
+Local operational event/record → predefined extraction, purpose check, minimisation/anonymisation, provenance and aggregation → Metrics. Candidate sources include healthcare, housing, transport, education, utilities, emergency services, local government, infrastructure and product safety. Reduce discretionary/selective reporting, presentation manipulation and unnecessary centralisation. Guard against source manipulation, classification gaming, extraction bias, anonymisation failure, schema capture, false objectivity and definition drift.
 
 ## Development Priority
 
@@ -763,69 +219,9 @@ Potentially reduces:
 
 # 13. System 10 — Metrics Reliability, Correction and Meta-Metrics System
 
-## Purpose
+See [10. Metrics Reliability, Correction and Meta-Metrics System](../03_PRIVACY_METRICS_AND_LEARNING/10.%20Metrics%20Reliability%2C%20Correction%20and%20Meta-Metrics%20System.md), §§3–16, 30–38, 47–49, 74–76.
 
-Prevent Concord Metrics from becoming a self-certifying representation of reality.
-
-## Information Status
-
-Metrics may preserve states such as:
-
-- INITIAL;
-- SUSPECTED;
-- PROVISIONAL;
-- CONFIRMED;
-- REVISED;
-- REJECTED;
-- UNKNOWN;
-- DISPUTED.
-
-## Correction Architecture
-
-**SOURCE**
-
-↓
-
-**METRIC**
-
-↓
-
-**PARTICIPANT / SYSTEM CHALLENGE**
-
-↓
-
-**SOURCE REVIEW**
-
-↓
-
-**CORRECTION**
-
-↓
-
-**PROVENANCE**
-
-↓
-
-**DOWNSTREAM RECOMPUTATION.**
-
-## Meta-Metrics
-
-Measure:
-
-- correction frequency;
-- dispute frequency;
-- upheld disputes;
-- false positives;
-- false negatives;
-- source disagreement;
-- missing data;
-- classification changes;
-- prediction error;
-- definition changes.
-
-## Core Principle
-
-> **Metrics should measure the reliability of their own measurements.**
+Metrics must not be self-certifying: source → Metric → participant/system challenge → source review/correction → provenance → downstream recomputation. Candidate information states in this register: INITIAL, SUSPECTED, PROVISIONAL, CONFIRMED, REVISED, REJECTED, UNKNOWN, DISPUTED; exact vocabulary remains open (source §8). Meta-Metrics: correction/dispute frequency, upheld disputes, false positives/negatives, source disagreement, missing data, classification changes, prediction error and definition changes.
 
 ## Development Priority
 
@@ -835,54 +231,9 @@ Measure:
 
 # 14. System 11 — System-Steering and Predictive Resource Allocation
 
-## Purpose
+See [11. System-Steering and Predictive Resource Allocation System](../04_SYSTEM_STEERING/11.%20System-Steering%20and%20Predictive%20Resource%20Allocation%20System.md), §§3–4, 18, 61, 73–75.
 
-Use aggregate civil knowledge to improve systems and prepare resources without unnecessarily targeting individuals.
-
-## Architecture
-
-**AGGREGATE METRICS**
-
-↓
-
-**PATTERN**
-
-↓
-
-**REALITY TREE**
-
-↓
-
-**FUTURE DEMAND MODEL**
-
-↓
-
-**RESOURCE / INFRASTRUCTURE OPTIONS**
-
-↓
-
-**SYSTEM-LEVEL RESPONSE**
-
-↓
-
-**OUTCOME**
-
-↓
-
-**MEASUREMENT.**
-
-## Examples
-
-- forecast hospital demand;
-- expand housing capacity;
-- alter transport infrastructure;
-- detect product-safety patterns;
-- improve local services;
-- prepare emergency resources.
-
-## Governing Principle
-
-> **Where a legitimate civil objective can reasonably be achieved at system level, unnecessary individual observation or targeting should be avoided.**
+Aggregate Metrics/patterns → Reality Trees and future demand → resource/infrastructure options → legitimate system-level response → outcome/measurement. Examples include hospital demand, housing, transport, product safety, local services and emergency resources. Prefer system-level solutions where sufficient to avoid unnecessary individual observation or targeting.
 
 ## Development Priority
 
@@ -892,51 +243,9 @@ Use aggregate civil knowledge to improve systems and prepare resources without u
 
 # 15. System 12 — Support-to-Investigation Firewall
 
-## Purpose
+See [12. Support-to-Investigation Firewall](../05_EXCEPTIONAL_ACCESS_AND_OVERSIGHT/12.%20Support-to-Investigation%20Firewall.md), §§3–6, 12–24, 28–43, 77–79.
 
-Prevent information generated to help participants from silently becoming information used to suspect them.
-
-## Core Principle
-
-> **Support is not suspicion.**
-
-## Protected Examples
-
-- addiction treatment;
-- homelessness assistance;
-- mental-health support;
-- employment assistance;
-- financial hardship;
-- Civil Contact Point use.
-
-## Architecture
-
-**SUPPORT DATA**
-
-→ **SUPPORT PURPOSE**
-
-and not automatically:
-
-**SUPPORT DATA**
-
-→ **CRIMINAL-RISK MODEL**
-
-→ **INVESTIGATIVE ATTENTION.**
-
-## Cross-Boundary Access
-
-If information must cross from support into investigation, it requires:
-
-- a separate legitimate purpose;
-- independent authority where required;
-- necessity;
-- proportionality;
-- minimum data;
-- provenance.
-
-## Governing Metaphor
-
-> **The handrail must not become a tripwire.**
+Support is not suspicion; the handrail must not become a tripwire. Protect addiction, homelessness, mental-health, employment and financial hardship assistance and Civil Contact Point use from routine repurposing into criminal-risk or investigative signals. Exceptional crossings require separate legitimate purpose, independent authority where required, necessity, proportionality, minimum data and provenance.
 
 ## Development Priority
 
@@ -946,62 +255,9 @@ If information must cross from support into investigation, it requires:
 
 # 16. System 13 — Exceptional Identifiable Access System
 
-## Purpose
+See [13. Exceptional Identifiable Access System](../05_EXCEPTIONAL_ACCESS_AND_OVERSIGHT/13.%20Exceptional%20Identifiable%20Access%20System.md), §§3–18, 37–58, 76–85.
 
-Permit identifiable personal information to be accessed where a specific legitimate case genuinely requires it, without creating a general privacy exemption.
-
-## Architecture
-
-**SPECIFIC CASE**
-
-↓
-
-**DEFINED PURPOSE**
-
-↓
-
-**JUSTIFICATION**
-
-↓
-
-**NECESSITY**
-
-↓
-
-**PROPORTIONALITY**
-
-↓
-
-**AUTHORITY**
-
-↓
-
-**MINIMUM NECESSARY IDENTIFIABLE DATA**
-
-↓
-
-**PURPOSE-LIMITED USE**
-
-↓
-
-**PROVENANCE**
-
-↓
-
-**EXPIRY / REVIEW / RETENTION / DELETION.**
-
-## Core Principle
-
-> **Exceptional access to identifiable personal data must be specific, justified, authorised, proportionate, purpose-limited and provenance-recorded.**
-
-## Non-Scope
-
-Exceptional access does not mean:
-
-- general law-enforcement access;
-- general government access;
-- routine Metrics access;
-- unrestricted cross-database search.
+Specific case → defined purpose/justification/necessity/proportionality → independently lawful authority → minimum identifiable data → purpose-limited use and provenance → expiry/review/retention/deletion. Not general law enforcement, government, routine Metrics access or unrestricted cross-database search.
 
 ## Development Priority
 
@@ -1011,66 +267,9 @@ Exceptional access does not mean:
 
 # 17. System 14 — Dual-Provenance and Exceptional-Power Oversight
 
-## Purpose
+See [14. Dual-Provenance and Exceptional-Power Oversight System](../05_EXCEPTIONAL_ACCESS_AND_OVERSIGHT/14.%20Dual-Provenance%20and%20Exceptional-Power%20Oversight%20System.md), §§3–8, 10–30, 39–40, 104–106.
 
-Make exceptional public power observable while protecting the identity of the participant subject to that power.
-
-## Architecture
-
-### Internal Provenance
-
-Contains identity where operationally necessary.
-
-### External Oversight Provenance
-
-Contains:
-
-- anonymous/pseudonymous case ID;
-- authority type;
-- justification category;
-- access scope;
-- duration;
-- approvals;
-- procedural events;
-- retention;
-- closure;
-- audit events.
-
-### Controlled Identity Bridge
-
-Links the two only through separately authorised access.
-
-## Core Principle
-
-> **The exercise of public power should be highly observable even where the person subject to that power must remain private.**
-
-## Recursive Oversight
-
-Access by an auditor to the identity bridge should itself generate provenance.
-
-Thus:
-
-**WATCHER**
-
-is also:
-
-**WATCHED.**
-
-## General Relationship
-
-**AUTHORITY ↑**
-
-→ **JUSTIFICATION ↑**
-
-→ **PROVENANCE ↑**
-
-→ **OVERSIGHT ↑.**
-
-Likewise:
-
-**SECRECY ↑**
-
-→ **INDEPENDENT OVERSIGHT ↑.**
+Restricted operational provenance contains necessary identity; independent oversight provenance contains pseudonymous/anonymous case identifier, authority, justification category, scope, duration, approvals, procedure, retention, closure and audit. Controlled bridge requires separately authorised access; auditor access itself creates provenance. More authority requires stronger justification, provenance and oversight; greater secrecy requires stronger independent oversight. Public power remains observable without unnecessary identity exposure.
 
 ## Development Priority
 
