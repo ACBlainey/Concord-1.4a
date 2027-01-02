@@ -24,7 +24,7 @@ Preparation and incorporation are separate stages. Later workers transfer the ma
 | [Workload-driven GTP reassignment](V2.2/Section_14_Chapters_131-140.md) | V2.2 Section 14, Chapter 132 §§132.13–132.14 | Incorporated into the published section; reviewable automation, workload metrics and transition design remain to be specified. |
 | Work-priority and batch integrity | [V2.2 Section 07 §67.16](V2.2/Section_07_Chapters_061-070.md) and [Section 08 §78.16](V2.2/Section_08_Chapters_071-080.md) | Incorporated: V1 priority classes and ordinary decision-batch discipline; exact batch scheduling and transition design remain open. |
 
-The remaining staging files contain exact placement instructions and are to be incorporated into the published operational sections. Incorporation of a design requirement does not implement the mechanism.
+**Staged incorporation complete (2 January 2027):** all 27 prepared Governance staging files have been incorporated into the published V2.2 sections. The incorporation register preserves exact source and placement evidence; four separate owner referrals remain with their respective portable-module/BVC candidate owners. Incorporation of a design requirement does not implement the mechanism, and the deferred comprehensive audit remains a separate workstream.
 
 ## Shared stewardship interface
 
