@@ -346,7 +346,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `README.md` | KEEP | COMPLETED | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-05 | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/05_Citizenship_and_Membership/README.md`; retained unchanged 603 bytes; same-path Concord-1.3/live d50e2c0be3ab7363c6ada6c6940a6d18c88d2f16; import-only 04cad9db3e478106906175204afc8f46d19b5785; claim a7c5a848f630588ac4c8d4da729d6994fe914087. Citizenship/membership scope: personhood not citizenship, multiple citizenship, noncitizen residents, temporary presence, rights floors, obligations and exclusion prevention; participation not citizenship. Unresolved founding interface. Concise functional active research scope, not duplicated developmental exposition. No source mutation or validation claim. |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/06_Transition_From_Voluntary_Community_to_Polity`
-| `README.md` | UNREVIEWED | PENDING | — | Live Git blob d9285f8b38ac; no final review disposition matched |
+| `README.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-06 / 2027-01-02T05:17:47.429Z | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/06_Transition_From_Voluntary_Community_to_Polity/README.md`; source d9285f8b38ac4a40f2a2c9988077ca54fe0e2623; sequential active research outline review |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/07_Independence_Statehood_and_Recognition`
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob 74bf47604b73; no final review disposition matched |
