@@ -349,7 +349,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `README.md` | KEEP | COMPLETED | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-06 | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/06_Transition_From_Voluntary_Community_to_Polity/README.md`; retained unchanged 630 bytes; same-path Concord-1.3/live d9285f8b38ac4a40f2a2c9988077ca54fe0e2623; import-only 04cad9db3e478106906175204afc8f46d19b5785; claim 327c9ced240a666fa7abe79438cb8b3f275c8c48. Voluntary community-to-polity threshold: consent before change of authority, infrastructure/jurisdiction distinction, temporary institutions, refusal and exit. FQ-04/TI-01 still open. Concise functional active research scope, not duplicated developmental exposition. No source mutation or validation claim. |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/07_Independence_Statehood_and_Recognition`
-| `README.md` | UNREVIEWED | PENDING | — | Live Git blob 74bf47604b73; no final review disposition matched |
+| `README.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-07 / 2027-01-02T05:17:58.452Z | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/07_Independence_Statehood_and_Recognition/README.md`; source 74bf47604b73b77dda11ddb08b87c68a773d3d6e; sequential active research outline review |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/08_External_Relations_and_Wrappers`
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob 24224821f8ca; no final review disposition matched |
