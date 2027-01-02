@@ -1682,7 +1682,7 @@ The lowest capable legitimate decision field is selected by consequences, compet
 
 ## 149.17 Interregional conference and independent mandates
 
-Neighbouring GTP regions may confer to share information without merging jurisdictions. Voluntary contributions remain within each owner's mandate; binding common action requires separately established shared competence. Neither attendance nor majority preference can bind an independent nonparticipant. See Integrations 051–052 and 123.
+Neighbouring GTP regions may confer to share information without merging jurisdictions. Voluntary contributions remain within each owner's mandate; binding common action requires separately established shared competence. Neither attendance nor majority preference can bind an independent nonparticipant. See [§132.0b](Section_14_Chapters_131-140.md#1320b-shared-competence-as-a-bounded-mesh-mandate) and [§132.5](Section_14_Chapters_131-140.md#1325-mesh-coordination-and-legitimate-shared-decisions); historical provenance: Concord-1.3 [Integration 051](https://github.com/ACBlainey/Concord-1.3/blob/main/02_Domains/04_Governance/V2.1/Completed/G04_Shared_Competence_Nonhierarchical_GTP_Mesh_Candidate_051.md) and [Integration 052](https://github.com/ACBlainey/Concord-1.3/blob/main/02_Domains/04_Governance/V2.1/Completed/G04_Shared_Competence_Lifecycle_and_Consent_Boundaries_052.md). See also Integration 123.
 
 # Chapter 150 — Governance and Central Coordination
 
