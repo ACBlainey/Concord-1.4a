@@ -711,7 +711,7 @@ The Judiciary should adjudicate such conflicts rather than assuming property is 
 
 # Chapter 465 — Judiciary ↔ Resource Stewardship
 
-Resource Stewardship remains an intentionally incomplete area of Concord architecture.
+Resource Stewardship institutional design remains incomplete, but Law's developed candidate *Commons and Ecological Integrity — Shared Resource Stewardship and Future Opportunity Base Offence Architecture 001*, §§4–9, 12–21, 42–46 and 56–60, now defines a distinct protected interest in continuing shared ecological/resource function and fair future opportunity. Absence of an individually identified victim does not eliminate the protected interest; standing and representation confer neither ownership nor allocation authority. Current permission or use does not own future availability. Apply only lawfully adopted constraints and remedies; exact institutions, allocation, guardian/standing procedures, cross-jurisdiction effects and sector implementation remain to be finalised by responsible domains.
 
 The Judiciary may eventually review:
 
@@ -1174,6 +1174,8 @@ When it does, provenance should identify:
 - and receiving interpretation.
 
 Evidence created for one purpose may not be reliable for another.
+
+For protected cross-system evidence, record the legitimate question, purpose, authority/permission, evidence scope, minimum necessary extraction and any transformation, bounded output and access provenance. A bounded query that leaves source material protected is not a replication event. Where consequential copies or derivatives are created, preserve enough lineage and correction state to identify them if the source changes; correcting the original does not automatically correct each derivative. Apply Chapter 826's correction propagation and KCS; Historical/CIBB executes authorised retrieval without inheriting the authority that justified it. Custody is not research permission.
 
 # Chapter 498 — Cross-System Metric Transfer
 
