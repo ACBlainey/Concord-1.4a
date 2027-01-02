@@ -8,7 +8,7 @@ The V2.1 recovery, audit and consolidation campaign was closed by the author on 
 - G-004–G-007: §12.29.13 (node/office, constituent appointment, substitution and event identity).
 - G-009–G-010: §§132.0, 132.13–14 (nonhierarchical mesh and workload interfaces); [Governance V2.2 §132.13–14](../V2.2/Section_14_Chapters_131-140.md) incorporates GOV-INC-008; the workload metric and transition design remain outstanding.
 - G-011–G-013: §29.8.2 (emergency issuer, Clock, delegation and temporary successor interfaces).
-- G-014–G-016, G-018, G-022: Chapter 198 **Deferred Cross-System Implementation Requirements**; §54.26 and [GOV-INC-025](../V2.2/Incorporate/GOV-INC-025_G05_Implementation_Requirements.md) for staged details.
+- G-014–G-016, G-018, G-022: Chapter 198 **Deferred Cross-System Implementation Requirements**; [§54.26 and §57.20](../V2.2/Section_06_Chapters_051-060.md) for incorporated G05 implementation design requirements (GOV-INC-025); implementation and validation remain outstanding.
 - G-017, G-019, G-020: §54.26 **Architecture to Be Designed — Cross-Domain Implementation Interfaces**; G-021: §100.18 (cumulative restrictions and independent review).
 - G-008, G-023–G-027: the dated audit is closed. The separate deferred whole-Governance audit and source-comparison controls are in the [V2.2 index](../V2.2/README.md) and [incorporation register](../Governance_Incorporation_Register_001.md), not reopening V2.1 graduation.
 
