@@ -109,15 +109,12 @@ A wrapper must be capable of representing such asymmetry rather than assuming re
 
 ## 5. This Is Precisely Why the Case Is Useful
 
-A weak interoperability system works only when both parties are already cooperative.
-
-A stronger system should retain some value even when trust is low, interaction is sparse, political objectives differ, one side rejects deeper cooperation, and many domains remain closed.
-
-Therefore the Korea case allows a severe test:
+Test whether the wrapper retains value under low trust, sparse interaction, asymmetric political goals, refusal of deeper cooperation and closed domains.
 
 > **Can the wrapper remain useful when the maximum achievable interoperability is very small?**
 
-If yes, then wrapper value does not depend upon friendly relations.
+See *The Interoperability Value of Concord Civilisational Wrappers*, §§23–28, and the case-specific minimum interface (§21).
+
 
 ---
 
@@ -616,73 +613,26 @@ This prevents outdated assumptions from becoming border incidents.
 
 ## 28. The Concord Provides the Tool, Not the Operator
 
-A critical distinction is required in the wrapper architecture.
+Concord designs and publishes the architecture; participating civilisations voluntarily adopt or adapt it, agree its scope, operate it and remain responsible for their own agreements and actions. See *Concord Wrapper Non-Governance and Optional Mediation Principle*, §§2–5 and 9.
 
-The Concord can design, publish and improve a wrapper system without operating the wrapper on behalf of other civilisations.
-
-The default relationship is:
-
-**Concord designs wrapper architecture**
-
-→ **Other civilisations adopt or adapt it voluntarily**
-
-→ **Those civilisations negotiate its concrete use**
-
-→ **Those civilisations operate their own interfaces**
-
-→ **Those civilisations remain responsible for their agreements and actions**
-
-The Concord therefore functions here more like a designer of interoperable tools or protocols than an intercivilisational authority.
-
-> **Providing the tool does not imply providing the tradesperson who uses it.**
 
 ## 29. Wrapper Architecture ≠ Concord Mediation
 
-This distinction can be stated directly:
-
 > **Concord Wrapper Architecture ≠ Concord Mediation**
-
-and:
 
 > **Concord Wrapper Architecture ≠ Concord Management of Foreign Relations**
 
-A pair of non-Concord states can use Concord-designed wrapper architecture without granting the Concord authority to supervise, arbitrate or administer their relationship.
+Use does not grant Concord supervision, arbitration or administrative authority. See *Concord Wrapper Non-Governance and Optional Mediation Principle*, §§2–6.
 
-The exact utilisation of the wrapper remains a matter for the participating users.
 
 ## 30. Optional Mediation as a Future Development Path
 
-A different model is nevertheless conceivable.
+A mutually accepted non-hostile third party may be useful for message relay, interface-status verification, maintenance of agreed schemas, mutually authorised incident or fact recording, procedural facilitation or explicitly requested mediation. These are separately authorised optional services, not baseline wrapper functions. See *Concord Wrapper Non-Governance and Optional Mediation Principle*, §§6–8; case evaluation criteria remain in §57.
 
-In situations of severe hostility, the participating states might voluntarily request a trusted non-hostile third party to help operate parts of the interface.
-
-Potential future roles could include:
-
-- neutral message relay;
-- technical verification of interface status;
-- shared-schema maintenance;
-- incident logging;
-- jointly authorised fact recording;
-- procedural facilitation;
-- or formal mediation where explicitly requested.
-
-A Concord civilisation could potentially be asked to perform such a role in some future context.
-
-This could be useful precisely because a neutral third party may reduce direct distrust between opposing sides.
-
-However, this is **not** currently part of the baseline wrapper architecture.
-
-It would constitute a separate optional layer requiring its own authority, consent, neutrality, liability and anti-capture architecture.
 
 ## 31. Current Concord Foreign-Relations Posture
 
-The Concord does not presently aim to involve itself automatically in disputes between foreign civilisations that do not directly involve the Concord.
-
-That restraint is important.
-
-The existence of Concord-designed wrapper tools should not become a pretext for the Concord to insert itself into the internal or bilateral affairs of other states.
-
-Therefore:
+Concord does not automatically intervene in disputes between foreign civilisations that do not directly involve it.
 
 > **Tool Provision ≠ Standing to Intervene**
 
@@ -692,7 +642,8 @@ Therefore:
 
 > **Third-Party Utility ≠ Automatic Third-Party Jurisdiction**
 
-Any future Concord mediation or management role should require separate and explicit justification.
+See *Concord Wrapper Non-Governance and Optional Mediation Principle*, §§4–8.
+
 
 ---
 
@@ -700,19 +651,8 @@ Any future Concord mediation or management role should require separate and expl
 
 ## 32. Korea Is Perhaps the Clearest Peaceful Distance Test
 
-A wrapper should not begin by asking:
+Peaceful Distance asks how to make a divided boundary as safe and intelligible as practicable, not how to impose reconciliation. Preserve difference and necessary distance while reducing unnecessary harm. See *Intercivilisational Relations — Basic Operating Architecture 001*, §9.
 
-> **How do we reconcile North and South Korea?**
-
-That question is far beyond its authority.
-
-It asks:
-
-> **Given that they remain deeply divided, how can their boundary be made as safe and intelligible as practicable?**
-
-This is Peaceful Distance in its strongest form.
-
-> **Preserve difference. Preserve necessary distance. Make the interface trustworthy enough to reduce unnecessary harm.**
 
 ## 33. Distance Can Be a Legitimate Outcome
 
@@ -868,19 +808,8 @@ This connects directly to Layer 0:
 
 ## 40. Neither Korea Needs to Become Concordian
 
-This is perhaps the strongest test of the adoption hypothesis.
+Neither Korea needs to adopt Concord governance or the other's political system. The case tests the independent value of clearer, more predictable interaction and reduced avoidable ambiguity and escalation (*The Interoperability Value of Concord Civilisational Wrappers*, §§2–5, 26–30).
 
-North Korea would not need to become a Concord civilisation.
-
-South Korea would not need to become a Concord civilisation.
-
-Neither would need to accept the other's internal political system.
-
-The wrapper value proposition would simply be:
-
-> **Make the boundary and the surviving areas of interaction clearer, more predictable and less vulnerable to accidental escalation.**
-
-If useful, the architecture has demonstrated value independent of Concord adoption.
 
 ---
 
@@ -952,11 +881,10 @@ The wrapper should therefore model a **boundary stack** rather than a boundary l
 
 ## 47. Finding Seven — Wrapper Provision Is Distinct From Wrapper Governance
 
-The Korea case exposes another important distinction:
-
 > **Designing an interoperability architecture does not create a right to govern the relationship conducted through it.**
 
-This is central to preventing the wrapper project from becoming a covert source of Concord authority over non-Concord societies.
+See §§28–31 and *Concord Wrapper Non-Governance and Optional Mediation Principle*, §§2–9.
+
 
 ---
 
@@ -1111,13 +1039,8 @@ It begins identifying the **lower bound of wrapper functionality**.
 
 ## 56. Why a Neutral Third Party Could Sometimes Help
 
-In an extreme-hostility case, direct communication itself may be contaminated by distrust.
+A voluntarily accepted non-hostile third party might reduce direct distrust through the separately authorised services in §30. This is an optional research path, not an inherent wrapper function; see *Concord Wrapper Non-Governance and Optional Mediation Principle*, §§6–8.
 
-A voluntarily accepted non-hostile third party could potentially add value by relaying messages, verifying that a channel exists, maintaining agreed schemas, recording mutually authorised events or facilitating procedure.
-
-This is one reason Concord mediation could become a future wrapper extension.
-
-However, such a role must remain separate from the wrapper itself.
 
 ## 57. Mediation Requires Independent Justification
 
@@ -1140,11 +1063,8 @@ Thus:
 
 ## 58. Current Default
 
-The current Concord position should therefore remain:
+The parties operate their relationship. Concord does not automatically mediate, manage or supervise it. See §§28–31; §57 defines the outstanding legitimacy questions.
 
-> **The Concord designs and offers wrapper architecture. Foreign users determine how they use it. The Concord does not automatically mediate, manage or supervise their relationship.**
-
-Possible Concord mediation remains a separate future research path rather than an assumed responsibility.
 
 ---
 
@@ -1178,30 +1098,9 @@ If the same underlying wrapper grammar remains useful in both cases, that would 
 
 # 60. Final Orientation
 
-The Korean case reframes what counts as wrapper success.
-
-Success would not require the disappearance of the DMZ.
-
-It would not require reunification.
-
-It would not require ideological agreement.
-
-It would not even necessarily require friendship.
-
-At the minimum, success could mean:
-
-> **fewer ambiguous incidents, clearer responsibilities, more persistent essential communication, better protection of boundary populations, clearer crossing procedures, and greater isolation of disagreements so that one conflict does not automatically destroy every other useful interface.**
-
-This suggests a broader wrapper principle:
+Success is not reunification, ideological agreement or friendship. Assess the case-specific metrics (§48) against the existing hostile boundary, including civilian welfare, persistent essential communication, responsibility, crossing predictability and isolation of unrelated disagreements.
 
 > **The more profound the disagreement, the more important it becomes to distinguish disagreement from ambiguity.**
 
-A Concord wrapper cannot remove the first.
+A wrapper may reduce ambiguity without removing disagreement. Concord's role remains bounded by the Wrapper Non-Governance Principle.
 
-It may be able to reduce the second.
-
-And for two heavily armed hostile neighbours, that alone could be a substantial civilisational benefit.
-
-The Concord's role, however, remains bounded:
-
-> **Build the tools. Make them available. Improve them through evidence. Do not assume authority over those who choose to use them.**
