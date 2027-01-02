@@ -446,7 +446,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob 634cb79edf02; no final review disposition matched |
 
 ### `02_Domains/03_Research/Active_Development/Intercivilisational_Edge_Cases/North_and_South_Korea`
-| `North and South Korea — A Concord Civilisational Wrapper Stress Test for a Highly Hostile Non-Concord Boundary.md` | UNREVIEWED | PENDING | — | Live Git blob 409074c59780; no final review disposition matched |
+| `North and South Korea — A Concord Civilisational Wrapper Stress Test for a Highly Hostile Non-Concord Boundary.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-KOREA-WRAPPER-20270102T031434313Z / 2027-01-02T03:14:34.313Z | Exact path `02_Domains/03_Research/Active_Development/Intercivilisational_Edge_Cases/North_and_South_Korea/North and South Korea — A Concord Civilisational Wrapper Stress Test for a Highly Hostile Non-Concord Boundary.md`; source 409074c5978065caf3037e9d66f4e35348ab25bd; hostile boundary case review |
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob 8eb3d53e0c24; no final review disposition matched |
 
 ### `02_Domains/03_Research/Active_Development/Knowledge_Architecture`
