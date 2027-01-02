@@ -1353,6 +1353,8 @@ The BTA graduated contract has 28 named fields, **materially optional unless the
 
 KCS identifies downstream assumptions materially affected by an emergency owner-state change, BTA describes the consequential asynchronous crossing, and the variable Civilisational Clock schedules or wakes relevant ordinary work; none is the authority owner. When the Clock resumes, queued decisions depending on changed prerequisites require current owner revalidation, while unrelated tasks should not be needlessly blocked. Stale feedback, disputed owner states, expired grants and incomplete recovery retain their distinct states and historical references. **Architecture to be designed — host conformance:** actual BTA host-profile requirements, legacy field mappings, KCS dependency completeness and authenticated owner-state reconciliation; no assertion of deployed integration is made.
 
+For a queued ordinary action, require the competent prerequisite owner to attest the particular prerequisite subject, current state/version and applicable evidence validity window. Define authenticated transport, freshness/expiry and explicit invalidation of that queued evidence after a material owner-state change. Reuse the versioned attestation and revocation interface in §12.0h; use the existing stale-feedback withholding and authority-window rules.
+
 
 ## 28.11 Bounded preservation and restoration
 
@@ -1369,7 +1371,7 @@ The Civilisational Clock is a variable-duration dependency and scheduling archit
 
 Constitutional Emergency and relevant domain owners determine legitimate states and powers. Existing state machines and BTA coordinate asynchronous transitions, surviving duties, dependency references, unresolved states and non-propagation; they do not mint authority or force the Clock to advance. Emergency classification does not automatically activate powers or raise a GTP spatial rank. Emergency termination does not extinguish continuing review, remedy and recovery; ending a restriction does not prove restoration of the earlier physical state. At Clock resumption, any queued ordinary action must recheck current owner prerequisites and route stale or inconsistent cases through existing bounded transition and review mechanisms, not execute under obsolete evidence. Operational timestamps may later be correlated with Clock states without rewriting history.
 
-**Architecture to be designed — emergency implementation:** independent time-source resilience, declaring institutions and thresholds, extensions and sunset enforcement, degraded judicial review, and cross-system dependency reconciliation.
+**Architecture to be designed — emergency implementation:** independent time-source resilience, declaring institutions and thresholds, extensions and sunset enforcement, degraded judicial review, and cross-system dependency reconciliation. Specify degraded operational time-source failure handling and least-privilege termination. For the existing locally enforced expiry rule during communications isolation, define how loss or nonreceipt of a renewal message is distinguished from receipt and verified activation of a fresh authorisation. Nonreceipt cannot extend expiry.
 
 
 ## 28.13 Position-specific succession and mesh continuity
