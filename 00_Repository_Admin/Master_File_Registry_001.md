@@ -456,7 +456,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `DN Knowledge Sprawl Control, Temporal Review & Development Health.md` | REMOVED | COMPLETED | HK-KNOWLEDGE-20261229T011013-1 | 2026-12-29T01:11:04.330Z; retired in 88d25595a2ef5fb403ba6486533080a775168c31; exact same-path Concord-1.3 ba5742d71fa786b80ea5456acf9cd388603abab2 blob a405dfe50c3f6bf30a15265d07de51434c076b48; V1.4a initial import only; retained identical full text in `02_Domains/03_Research/Active_Development/Knowledge_Architecture/DN Knowledge Sprawl Control, Temporal Review & Development Health.md`; survivor SHA verified unchanged. 209 targeted text documents checked; no reference requires retired path, indexed search incomplete. |
 
 ### `02_Domains/03_Research/Active_Development/Layer_Zero_and_Minus_Zero`
-| `2. Layer −0 Counterfactual Modelling Environment.md` | UNREVIEWED | PENDING | — | Live Git blob f67aac28ec1b; no final review disposition matched |
+| `2. Layer −0 Counterfactual Modelling Environment.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-LAYER-MINUS-ZERO-20270102T054515920Z / 2027-01-02T05:45:15.920Z | Exact path `02_Domains/03_Research/Active_Development/Layer_Zero_and_Minus_Zero/2. Layer −0 Counterfactual Modelling Environment.md`; source f67aac28ec1b816adae998d31d84bef30a50e0a1; counterfactual modelling source review |
 
 ### `02_Domains/03_Research/Active_Development/Layer_Zero_and_Minus_Zero/Candidate_Architecture`
 | `CA-01 Participant Support and Autonomy Architecture.md` | UNREVIEWED | PENDING | — | Live Git blob 77e78d64814e; no final review disposition matched |
