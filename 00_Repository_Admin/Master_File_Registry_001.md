@@ -343,7 +343,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `README.md` | KEEP | COMPLETED | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-04 | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/04_Constitutional_Ratification/README.md`; retained unchanged 557 bytes; same-path Concord-1.3/live da3e140bcec77d1e5668f2d3e1f7ee10512409d8; import-only 04cad9db3e478106906175204afc8f46d19b5785; claim aa8f791a7251fa4aa7c9ef97294cdae2ff5d27d9. Ratification scope: constituent process, thresholds, amendment, minority protections, temporal legitimacy, transition/public comprehension and machine-readable layers; publication not ratification/authority. FQ-04 remains design. Concise functional active research scope, not duplicated developmental exposition. No source mutation or validation claim. |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/05_Citizenship_and_Membership`
-| `README.md` | UNREVIEWED | PENDING | — | Live Git blob d50e2c0be3ab; no final review disposition matched |
+| `README.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-05 / 2027-01-02T05:17:37.294Z | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/05_Citizenship_and_Membership/README.md`; source d50e2c0be3ab7363c6ada6c6940a6d18c88d2f16; sequential active research outline review |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/06_Transition_From_Voluntary_Community_to_Polity`
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob d9285f8b38ac; no final review disposition matched |
