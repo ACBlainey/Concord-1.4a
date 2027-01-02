@@ -496,7 +496,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 
 ### `02_Domains/03_Research/Active_Development/Layer_Zero_and_Minus_Zero/Source_Systems/03_PRIVACY_METRICS_AND_LEARNING`
 | `10. Metrics Reliability, Correction and Meta-Metrics System.md` | UNREVIEWED | PENDING | — | Live Git blob 6d93cae1478f; no final review disposition matched |
-| `4. Case-Learning and Structural Knowledge System.md` | UNREVIEWED | PENDING | — | Live Git blob 8607978fd238; no final review disposition matched |
+| `4. Case-Learning and Structural Knowledge System.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-CASE-LEARNING-20270102T094534593Z / 2027-01-02T09:45:34.593Z | Exact path 02_Domains/03_Research/Active_Development/Layer_Zero_and_Minus_Zero/Source_Systems/03_PRIVACY_METRICS_AND_LEARNING/4. Case-Learning and Structural Knowledge System.md; case-learning structural knowledge review; archive/live 8607978fd238e0fad250c79469796adc05bd9c4b |
 | `8. Intermediary Personal-Data Boundary.md` | UNREVIEWED | PENDING | — | Live Git blob de23dbca1b2d; no final review disposition matched |
 | `9. Automatic Anonymised Metrics Extraction System.md` | UNREVIEWED | PENDING | — | Live Git blob 888d1bd8efa7; no final review disposition matched |
 
