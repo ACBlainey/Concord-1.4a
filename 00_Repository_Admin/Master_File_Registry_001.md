@@ -441,7 +441,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob 8696d398c6f9; no final review disposition matched |
 
 ### `02_Domains/03_Research/Active_Development/Intercivilisational_Edge_Cases/Liberland_Croatia_Serbia`
-| `Liberland and the Sovereignty-Neutral Wrapper — Functional Interoperability Without Resolution of Political Status.md` | UNREVIEWED | PENDING | — | Live Git blob 9fe688bd5915; no final review disposition matched |
+| `Liberland and the Sovereignty-Neutral Wrapper — Functional Interoperability Without Resolution of Political Status.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-LIBERLAND-NEUTRAL-20270102T021637864Z / 2027-01-02T02:16:37.864Z | Exact path `02_Domains/03_Research/Active_Development/Intercivilisational_Edge_Cases/Liberland_Croatia_Serbia/Liberland and the Sovereignty-Neutral Wrapper — Functional Interoperability Without Resolution of Political Status.md`; Research; exact same-path archive/live 9fe688bd5915a805484af6e0bcadec5a2738d04f; compare sovereignty-neutral wrapper and tacit recognition safeguards. |
 | `Liberland as a Precursor Case for Emergent Polities and Multisubstrate Statehood.md` | UNREVIEWED | PENDING | — | Live Git blob e230f6bc25a0; no final review disposition matched |
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob 634cb79edf02; no final review disposition matched |
 
