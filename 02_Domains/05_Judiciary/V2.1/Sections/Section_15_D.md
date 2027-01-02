@@ -1327,7 +1327,7 @@ If no eligible replacement is available in the immediate pool, the system must a
 
 ## 1434.1 Automatic recovery and blocked-state architecture
 
-Judicial recovery consumes the existing Continuity Domain's *Continuity Protocol Companion Upgrade 001 — Operational Recovery and Verification Architecture* without allowing Continuity to decide cases or determine judicial authority. The continuity distinctions RECORDED, ACCESSIBLE, INTERPRETABLE, ACTIONABLE, RECOVERABLE and OPERATIONAL describe the case's ability to function; preserving records or identifying a replacement is not equivalent to restored judicial decision authority.
+Judicial recovery consumes the existing Continuity Domain's [Continuity V2.1 Chapter 41, §§41.1–5 — Operational recovery and verification](../../../02_Continuity/V2.1/Sections/Section_05_Chapters_041-050.md#41-continuity-services) without allowing Continuity to decide cases or determine judicial authority. The continuity distinctions RECORDED, ACCESSIBLE, INTERPRETABLE, ACTIONABLE, RECOVERABLE and OPERATIONAL describe the case's ability to function; preserving records or identifying a replacement is not equivalent to restored judicial decision authority.
 
 **Automatic restoration trigger.** Absence, recusal, incapacity, lawful suspension, credential compromise, unavailable evidence or communications, or a correlated infrastructure failure that invalidates a mandatory judicial function places the affected case in **RESTORATION REQUIRED**. The state machine blocks the affected decision gate, preserves case/vote/selection/evidence provenance, and automatically invokes the lawful recovery path. No two-person configuration is deemed a valid three-person Triad.
 
