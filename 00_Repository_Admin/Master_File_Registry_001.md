@@ -460,7 +460,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 
 ### `02_Domains/03_Research/Active_Development/Layer_Zero_and_Minus_Zero/Candidate_Architecture`
 | `CA-01 Participant Support and Autonomy Architecture.md` | UNREVIEWED | PENDING | — | Live Git blob 77e78d64814e; no final review disposition matched |
-| `CA-02 Layer −0 Predictive and Counterfactual Architecture.md` | UNREVIEWED | PENDING | — | Live Git blob d07eb7a2f49f; no final review disposition matched |
+| `CA-02 Layer −0 Predictive and Counterfactual Architecture.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-CA02-PREDICTIVE-20270102T061627889Z / 2027-01-02T06:16:27.889Z | Exact path `02_Domains/03_Research/Active_Development/Layer_Zero_and_Minus_Zero/Candidate_Architecture/CA-02 Layer −0 Predictive and Counterfactual Architecture.md`; archive/live d07eb7a2f49fc7b4905b727858d91291f12cb2a9; candidate architecture review |
 | `CA-03 Civilisational Learning and Metrics Architecture.md` | UNREVIEWED | PENDING | — | Live Git blob 3a14423887c5; no final review disposition matched |
 | `CA-04 Purpose-Limited Participant Information Architecture.md` | UNREVIEWED | PENDING | — | Live Git blob d08f28d221b9; no final review disposition matched |
 | `CA-05 Predictive System-Steering and Resource Allocation Architecture.md` | UNREVIEWED | PENDING | — | Live Git blob 6fdfeff9d911; no final review disposition matched |
