@@ -334,7 +334,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `README.md` | KEEP | COMPLETED | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-01 | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/01_Founding_Legitimacy/README.md`; retained unchanged 519 bytes; same-path Concord-1.3/live 69fae68d4e0a56a3eca7339d04dc44fd0a79f175; import-only 04cad9db3e478106906175204afc8f46d19b5785; claim 0bfbb6800f95fc6552d3163fd821332268d536df. Founding legitimacy scope: constituent power, voluntary association, founder limits, evidence; design and coherent constitution do not establish jurisdiction. FQ-04 remains design. Concise functional active research scope, not duplicated developmental exposition. No source mutation or validation claim. |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/02_Population_Constituency_and_Consent`
-| `README.md` | UNREVIEWED | PENDING | — | Live Git blob 7583f667f417; no final review disposition matched |
+| `README.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-02 / 2027-01-02T05:17:09.906Z | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/02_Population_Constituency_and_Consent/README.md`; source 7583f667f41713054773cfb9f73eded374a0c843; sequential active research outline review |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/03_Territory_Digital_Jurisdiction_and_Presence`
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob 16cdae02be62; no final review disposition matched |
