@@ -14,13 +14,7 @@
 
 The India–Pakistan relationship provides an unusually difficult historical case through which to examine Concord concepts of political forking, Peaceful Distance, separation, unresolved ideological conflict, territorial disputes, wrapper interoperability, minority protection, functional cooperation and the distinction between operational boundaries and ultimate sovereignty.
 
-The case must not be treated as proof that partition produces peace.
-
-The historical record is far more difficult.
-
-Partition itself involved catastrophic violence and mass displacement. India and Pakistan subsequently fought multiple wars, and Kashmir remains deeply disputed.
-
-Precisely because the outcome is mixed, the case may be more valuable than a simple success story.
+The historical case is mixed evidence, not proof that partition produces peace: Partition involved catastrophic violence and mass displacement; subsequent wars and unresolved territorial dispute followed.
 
 ---
 
@@ -52,29 +46,13 @@ After separation:
 ↔ **Boundary**  
 ↔ **Political System B**
 
-The disagreement does not necessarily disappear.
-
-Its topology changes.
-
-Before:
-
-> **Who controls the common system?**
-
-After:
-
-> **How do separate systems coexist?**
-
-This distinction is highly relevant to Concord forks.
+The question shifts from **who controls the common system?** to **how do separate systems coexist?** Disagreement may persist.
 
 ---
 
 ## 4. Separation Is Not Automatically Peaceful Distance
 
-The case immediately prevents a simplistic Concord doctrine.
-
-Political separation can itself produce violence, displacement, minority insecurity, disputed borders, resource disputes, military rivalry, competing historical narratives, security dilemmas and long-term hostility.
-
-Therefore:
+Political separation can itself produce violence, displacement, minority insecurity, disputed borders, resource disputes, military rivalry, competing historical narratives, security dilemmas and long-term hostility:
 
 > **Political Separation ≠ Peaceful Distance**
 
@@ -133,9 +111,7 @@ This is particularly valuable for wrapper research.
 
 The 1949 Karachi Agreement established a ceasefire line in Jammu and Kashmir as part of the suspension of hostilities. The existence of such a line did not itself resolve the ultimate political status of Jammu and Kashmir.
 
-This is extremely important to Concord wrapper architecture.
-
-It demonstrates that an operational boundary can exist without being identical to an agreed final sovereignty boundary.
+The operational boundary did not require a final sovereignty settlement.
 
 ---
 
@@ -157,9 +133,7 @@ This is structurally parallel to the Liberland insight, although the political a
 
 India and Pakistan have historically created procedures for managing border disputes and incidents despite wider disagreement.
 
-This suggests that real political systems already construct partial wrapper-like mechanisms when unresolved political relationships make continued interaction unavoidable.
-
-The Concord contribution may therefore be less about inventing the existence of interfaces and more about:
+The Concord contribution is to systematise existing partial interfaces:
 
 > **making their architecture explicit, interoperable, bounded, provenance-preserving and resistant to unintended political inference.**
 
@@ -171,9 +145,7 @@ The India–Pakistan relationship also demonstrates that specific functional agr
 
 Water sharing has provided a particularly important example through the Indus Waters Treaty, although the treaty itself has also become part of continuing political dispute.
 
-The important Concordian lesson is not that such mechanisms are invulnerable.
-
-It is that:
+The mechanisms are not invulnerable:
 
 > **Functional domains can sometimes remain partially interoperable even when the wider relationship is severely contested.**
 
@@ -219,27 +191,13 @@ and:
 
 ## 13. Similarity Does Not Mean Equivalence
 
-The comparison must not imply that Liberland and Kashmir are politically, legally, historically or morally equivalent.
-
-They are not.
-
-Their usefulness lies in structural comparison.
-
-If a common wrapper architecture can represent both without erasing their differences, that provides evidence of architectural generality.
+This is a structural comparison, not political, legal, historical or moral equivalence. Test whether one wrapper can represent both without erasing their differences.
 
 ---
 
 ## 14. Affected Populations
 
-Kashmir exposes an additional issue much more strongly than Liberland.
-
-A territorial dispute cannot be represented only as:
-
-**State A ↔ State B**
-
-because people live within the disputed space.
-
-Their identities, rights, preferences and experiences cannot automatically be reduced to the claims of surrounding governments.
+A territorial dispute is not merely **State A ↔ State B**. People within the disputed space have identities, rights, preferences and experiences not reducible to state claims.
 
 Therefore:
 
@@ -259,9 +217,7 @@ A wrapper must not make local populations epistemically invisible.
 
 Depending on context, relevant perspectives may include governments, regional authorities, local communities, minorities, displaced populations, cross-border families, economic actors and other affected participants.
 
-The wrapper need not convert every participant into a sovereign negotiating party.
-
-But it should avoid pretending that state claims exhaust the relevant reality.
+Affected standing does not make every participant a sovereign negotiating party; state claims do not exhaust the relevant reality.
 
 ---
 
@@ -295,13 +251,11 @@ They should not be collapsed.
 
 One participant may regard an operational line as the practical manifestation of an accepted territorial reality while another regards it as a temporary or practical arrangement without prejudice to an unresolved claim.
 
-Both may continue to use the same interface.
-
-Therefore:
+Both may continue using the same interface:
 
 > **Shared Operational Practice ≠ Shared Political Interpretation**
 
-This is the same universal architecture exposed by Liberland.
+Compare Liberland, *Sovereignty-Neutral Wrapper*, §§9–12.
 
 ---
 
@@ -353,24 +307,7 @@ This is an essential adversarial safeguard.
 
 ## 21. Peaceful Distance as Conflict Topology
 
-The India–Pakistan case suggests that Peaceful Distance should perhaps be understood partly as a change in conflict topology.
-
-Instead of:
-
-**One Political System**  
-→ **Multiple Groups Competing for Control of the Same Authority**
-
-a fork can create:
-
-**Political System A**  
-↔ **Interface**  
-↔ **Political System B**
-
-This may reduce the domains in which the parties must exercise shared authority.
-
-That can reduce one class of conflict.
-
-But it can create another: boundary conflict, territorial claims, resource competition and security dilemmas.
+The fork topology (§3) may reduce the domains requiring shared authority and thus one class of conflict, while creating boundary conflict, territorial claims, resource competition and security dilemmas.
 
 Therefore the benefit of separation depends heavily upon the quality of the resulting interface.
 
@@ -401,11 +338,7 @@ This could preserve shared ancestry without demanding permanent political unifor
 
 ## 23. Forking Must Not Become an Easy Escape
 
-The India–Pakistan case also warns against romanticising separation.
-
-Forking can impose enormous costs.
-
-Therefore a Concord fork architecture would eventually need to consider consent, affected minorities, territorial allocation, infrastructure, common resources, citizenship, migration, property, environmental systems, security, shared debt or obligations, digital populations, records, cultural sites, movement and externalities.
+A Concord fork can impose enormous costs. The architecture must consider consent, affected minorities, territorial allocation, infrastructure, common resources, citizenship, migration, property, environmental systems, security, shared debt or obligations, digital populations, records, cultural sites, movement and externalities.
 
 Political separation is a major constitutional event.
 
@@ -441,17 +374,13 @@ Therefore:
 
 > **Political Independence ≠ Functional Independence**
 
-This is a central lesson for Concord forks.
-
-A civilisation may split politically while remaining deeply interconnected physically, economically, environmentally or digitally.
+Post-fork physical, economic, environmental and digital interdependence remains.
 
 ---
 
 ## 26. The Wrapper After the Fork
 
-A successful political fork therefore requires an interface architecture.
-
-The wrapper becomes the mechanism through which:
+A political fork requires an interface capable of replacing:
 
 **Shared Government**
 
@@ -462,8 +391,6 @@ can be replaced by:
 without requiring:
 
 **Separate Government + Total Disconnection**
-
-This may be one of the most important uses of wrapper architecture.
 
 ---
 
@@ -573,33 +500,11 @@ The current case suggests:
 
 ## 34. Conclusion
 
-India, Pakistan and Kashmir provide a particularly demanding test of Concordian Peaceful Distance.
-
-The history prevents easy conclusions.
-
-Political separation did not erase conflict.
-
-It changed its form.
-
-Some disputes became interstate rather than internal.
-
-Some functional relationships persisted despite profound disagreement.
-
-Some territorial questions remained unresolved.
-
-This is exactly why the case matters.
-
-The Concord should not ask merely:
-
-> **Did separation create peace?**
-
-It should ask:
+Evaluate the quality of post-fork interfaces, not simply whether separation created peace:
 
 > **Which conflicts were reduced, which were transformed, which were intensified, which dependencies remained, which interfaces succeeded, which failed, and what architecture would have been required to make peaceful separation more robust?**
 
-The broader lesson is therefore not that societies should divide when they disagree.
-
-It is:
+This is not a recommendation to divide whenever societies disagree:
 
 > **When political communities can no longer sustainably share the same governing structure, separation does not end the need for civil architecture. It changes the architecture required.**
 
