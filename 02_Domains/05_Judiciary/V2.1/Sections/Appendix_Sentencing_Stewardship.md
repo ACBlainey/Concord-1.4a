@@ -105,6 +105,8 @@ Mitigating factors may include:
 
 **Cooperation** — Has the offender cooperated with the judicial process? Have they provided information that assisted justice?
 
+The cooperation factor must not treat exercise of lawful testimonial silence as non-cooperation, an admission or inculpatory weight. See Section 04 §69.2 for the source-derived testimonial protection and open compelled-evidence doctrine; any wider consequence assessment must be separately derived.
+
 - 
 - 
 
