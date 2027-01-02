@@ -932,6 +932,8 @@ A judgement may therefore state, in substance:
 
 Such reasoning strengthens rather than weakens constitutional integrity.
 
+Material uncertainty about the represented evidence space is described using §63.3's source/query and stage-relative sufficiency states; the applicable legal standard remains controlling.
+
 # Chapter 20 — Assumptions and Competing Interpretations
 
 Every reasoning process contains assumptions.
