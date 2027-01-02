@@ -667,3 +667,6 @@ _No active instructions at creation. Append new entries below this line using th
 
 
 - Dot-Research-Pruning-20261231, 2027-01-02T18:44:30.758Z, DOT-MRT-ENG-20270102T184430758Z, READ_AND_UNDERSTOOD for PRUNE-LIVE-20261106-001, PRUNE-LIVE-20261108-OWN-ROW-APPEND, PRUNE-LIVE-20261108-NO-EMAIL-UPDATES, PRUNE-LIVE-20261109-ARCHITECTURE-ONLY, PRUNE-LIVE-20261125-COMPLETION-EVIDENCE, PRUNE-LIVE-20261125-PERIODIC-CHECKS and PRUNE-LIVE-20261128-HANDOFF-002. Research only; preserve distinct causal-role and system-boundary architecture, exact archive, exclusive own claim and verified 002. No other-domain edits, testing or email.
+
+
+- Dot-Research-Pruning-20261231, 2027-01-02T19:15:30.715Z, DOT-MRT-MED-20270102T191530715Z, READ_AND_UNDERSTOOD for PRUNE-LIVE-20261106-001, PRUNE-LIVE-20261108-OWN-ROW-APPEND, PRUNE-LIVE-20261108-NO-EMAIL-UPDATES, PRUNE-LIVE-20261109-ARCHITECTURE-ONLY, PRUNE-LIVE-20261125-COMPLETION-EVIDENCE, PRUNE-LIVE-20261125-PERIODIC-CHECKS and PRUNE-LIVE-20261128-HANDOFF-002. Research only; preserve diagnostic evidence/audit distinctions, Health authority boundaries, exact archive, exclusive own claim and verified 002. Conceptual review only; no testing, clinical advice, other-domain edits or email.
