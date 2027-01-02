@@ -945,7 +945,7 @@ They should not constitutionalise the mechanism merely because it is Concord-der
 
 # Chapter 1138 — Judiciary–Resource Stewardship Interface
 
-Resource Stewardship remains partially unresolved within the wider Concord.
+The developed candidate Law interface *Commons and Ecological Integrity — Shared Resource Stewardship and Future Opportunity Base Offence Architecture 001* (§§4–9, 12–21, 42–46 and 56–60) distinguishes continuing shared ecological/resource function and fair future opportunity from ordinary property or individual injury. See Section 12 Chapter 465 for the judicial boundary: absence of an individually identified victim does not eliminate the protected interest; standing/representation is neither ownership nor allocation authority, and current use does not own future availability. Apply lawfully adopted constraints and remedies only; responsible domains retain the unresolved institutional, allocation, guardian/standing, cross-jurisdiction and sector procedures.
 
 The Judiciary may need to adjudicate:
 
