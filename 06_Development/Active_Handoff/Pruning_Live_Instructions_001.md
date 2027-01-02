@@ -570,3 +570,6 @@ _No active instructions at creation. Append new entries below this line using th
 
 
 - Dot-Research-Pruning-20261231 / DOT-LIBERLAND-PRECURSOR-20270102T024630744Z, 2027-01-02T02:46:30.744Z, READ_AND_UNDERSTOOD for PRUNE-LIVE-20261106-001, PRUNE-LIVE-20261108-OWN-ROW-APPEND, PRUNE-LIVE-20261108-NO-EMAIL-UPDATES, PRUNE-LIVE-20261109-ARCHITECTURE-ONLY, PRUNE-LIVE-20261125-COMPLETION-EVIDENCE, PRUNE-LIVE-20261125-PERIODIC-CHECKS and PRUNE-LIVE-20261128-HANDOFF-002. Research-only Liberland precursor review; preserve recognition resolution, interoperability readiness, contested standing, non-endorsement and research boundaries. Exact archive, own-row and append controls; no other-domain/native edits, schedule or email changes.
+
+
+- Dot-Research-Pruning-20261231 / DOT-KOREA-WRAPPER-20270102T031434313Z, 2027-01-02T03:14:34.313Z, READ_AND_UNDERSTOOD for PRUNE-LIVE-20261106-001, PRUNE-LIVE-20261108-OWN-ROW-APPEND, PRUNE-LIVE-20261108-NO-EMAIL-UPDATES, PRUNE-LIVE-20261109-ARCHITECTURE-ONLY, PRUNE-LIVE-20261125-COMPLETION-EVIDENCE, PRUNE-LIVE-20261125-PERIODIC-CHECKS and PRUNE-LIVE-20261128-HANDOFF-002. Research-only Korean boundary stress-case review; preserve interface persistence, civilian effects, domain-specific compatibility, non-governance and unresolved tests. Exact source/own-row/append checks; no other-domain/native edits, schedule or email changes.
