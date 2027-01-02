@@ -22,14 +22,14 @@ These 22 files together represent the complete source-text sequence. No chapters
 - Preserve architecture and substantive detail; do not compress, silently omit, or substitute summaries for original rules.
 - Keep operational rules in their relevant chapters; place editorial/source comparison commentary in separate working notes.
 - Treat unresolved architectural questions explicitly at the relevant location. Do not allow historic status labels or conflicting old passages to silently override current clarified architecture.
-- Reconcile with the [remaining Judicial Process Architecture material](Incorporate/JUD-INC-008_Case_Lifecycle_and_Procedural_State_Gates.md), Education, Research, Continuity and Official Concord Communications System.
+- Reconcile with the [incorporated Judicial Process Architecture](Sections/Section_04.md#881-common-case-state-map), Education, Research, Continuity and Official Concord Communications System.
 - Cross-reference shared architecture rather than copy entire domains into Judiciary; Portable Modules are subordinate independent outputs, not operational source authority.
 - At the end of each pass, synchronise changed sections to GitHub and preserve commit provenance.
 
 ## Next integration targets
 
 1. Verify sectional source preservation and inspect inherited inconsistencies.
-2. Chapter 1434.1 now contains the Judicial Process Section 73A recovery architecture; do not duplicate it. Continue with the remaining case-lifecycle material staged in Incorporate.
+2. Chapter 1434.1 now contains the Judicial Process Section 73A recovery architecture; do not duplicate it. The remaining case-lifecycle material is incorporated into Section 04; preserve the recovery gate and current legal-state interfaces.
 3. Reconcile Judiciary V2.1's judicial discipline/removal, three-month appeal and proof-standard interfaces against recent updates to V2 and companion documents.
 4. Address independent disciplinary adjudicator selection, exhausted replacement pools, bounded recursive oversight and ordinary appellate routing.
 
@@ -52,4 +52,4 @@ V2.1 is the **current operational Judiciary sectional edition**. Remaining archi
 
 ## Root-source incorporation preparation — 26 December 2026
 
-Six protected files were prepared from nine supporting Judiciary root sources. The 2 January 2027 linked set JUD-INC-001, 003 and 005 (six original sources) is incorporated into Sections 02, 04, 15_E and the Sentencing Stewardship appendix. Three protected files (007, 008 and 009) remain in [Incorporate/](Incorporate/) awaiting placement. The [Development Source Register](../Development%20Source%20Register.md) maps retired and staged sources to their replacements, exact V1.3 archives and preserved stage provenance. The monolithic V2 source is now retained in the Concord-1.3 archive rather than duplicated in V1.4a.
+Six protected files were prepared from nine supporting Judiciary root sources. On 2 January 2027 all six stages were incorporated: JUD-INC-001, 003 and 005 into Sections 02, 04, 15_E and the Sentencing Stewardship appendix; JUD-INC-007, 008 and 009 into Sections 02, 04, 12, 14, 15_B, 15_C and 15_D. The [Development Source Register](../Development%20Source%20Register.md) maps all nine sources to their published destinations, exact V1.3 archives and preserved stage provenance. No root-source incorporation stages remain; the remaining architectural and implementation issues are recorded in [Chapter 1215](Sections/Section_15_C.md#chapter-1215--remaining-open-questions-register) and at the applicable clauses, not presumed resolved or validated. The monolithic V2 source is now retained in the Concord-1.3 archive rather than duplicated in V1.4a.
