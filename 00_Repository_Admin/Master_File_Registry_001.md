@@ -487,7 +487,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 
 ### `02_Domains/03_Research/Active_Development/Layer_Zero_and_Minus_Zero/Source_Systems/01_PARTICIPANT_AND_MODELLING`
 | `1 Layer-Zero Systems Interface.md` | UNREVIEWED | PENDING | — | Live Git blob 670b3b7a7a75; no final review disposition matched |
-| `3. Participant Digital Twin System.md` | UNREVIEWED | PENDING | — | Live Git blob cc0eefe59924; no final review disposition matched |
+| `3. Participant Digital Twin System.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-DIGITAL-TWIN-20270102T064533204Z / 2027-01-02T06:45:33.204Z | Exact path `02_Domains/03_Research/Active_Development/Layer_Zero_and_Minus_Zero/Source_Systems/01_PARTICIPANT_AND_MODELLING/3. Participant Digital Twin System.md`; archive/live cc0eefe59924bb2d2d1f995c8dd5ef4788aefc86; Research source architecture review |
 
 ### `02_Domains/03_Research/Active_Development/Layer_Zero_and_Minus_Zero/Source_Systems/02_SUPPORT_AND_AUTONOMY`
 | `5. Predictive Support System.md` | UNREVIEWED | PENDING | — | Live Git blob 110f120bf5c3; no final review disposition matched |
