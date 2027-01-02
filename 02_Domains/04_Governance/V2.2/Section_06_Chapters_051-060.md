@@ -1549,7 +1549,7 @@ Stage 088 demonstrates that BTA continuity duties (081), succession records (082
 **Evidence and limits**
 - Stage 088 cross-stage test (12 tests) demonstrated that independent ledger states remain inconsistent after a succession transfer; this is a real **prototype interface gap**, not evidence of deployed system failure.
 - Stage 089 checks a proposed reconciliation event against three existing fixture ledgers (18 tests). Its verification inputs are caller-provided booleans, not cryptographically verified attestations; it makes no writes and cannot prove real-world authority.
-- Future validation: tamper-evident event signatures, authenticated owner services, transactional/idempotent acknowledgements, conflict handling, privacy-safe public projections, concurrency tests, revocation and replay resistance, complete BTA/KCS interface contract tests.
+- Future validation: tamper-evident event signatures, authenticated owner services, transactional/idempotent acknowledgements, conflict handling, privacy-safe public projections, concurrency tests, revocation and replay resistance, complete BTA/KCS interface contract tests. Specify durable transactional custody storage with retention and archival chain-of-custody requirements, preserving independent owner updates, concurrent conflict handling, revocation and privacy enforcement. Define competent-owner procedures for lawful issue, revocation, contestation and appeal of protective mandates; preserve existing independent protection, renewal and no-autonomous-intervention boundaries.
 
 
 
@@ -1570,13 +1570,36 @@ The fixture's `review_required` condition is true when the duty or custody proje
 
 ### G05 Transition Effects and Correction
 
-**Operational boundary and implementation interface:** BTA distinguishes proposed, partially effected, recovered, restored and closed states. Rollback or restoration claims must not erase externally realised effects, evidence or continuing duties. A technical receipt is not proof of effect or discharge; verify each with the appropriate owner and preserve independent Historical provenance. KCS downstream dependency propagation does not confer authority. G05 001 stages 074–081; ACKS 097–098.
+**Operational boundary and implementation interface:** BTA distinguishes proposed, partially effected, recovered, restored and closed states. Rollback or restoration claims must not erase externally realised effects, evidence or continuing duties. A technical receipt is not proof of effect or discharge; verify each with the appropriate owner and preserve independent Historical provenance. KCS downstream dependency propagation does not confer authority. Historical evidence: [archived G05 001 stages 074–081](https://github.com/ACBlainey/Concord-1.3/blob/main/02_Domains/04_Governance/V2.1/Completed/G05%20%E2%80%94%20Bounded%20Governance,%20Continuity%20and%20Recovery%20Integration%20001.md#functional-map-and-evidence-status); ACKS 097–098.
 
 **Architecture to be designed — owner-enforced implementation:** Define authenticated owner attestation, executable enforcement, constitutional competence and thresholds, and independent review. Prototype fixtures do not establish deployed authority.
 
+Specify cryptographic identity and issuer-trust validation for owner evidence, binding authority scope to tamper-evident provenance. Independently establish proof of **functional, custodial and Historical restoration equivalence**; restoration claims must account for all applicable dimensions rather than infer equivalence from operation resumption or a receipt.
+
+Specify combined end-to-end acceptance and validation of the BTA/KCS/GTP/emergency owner-interface contract, including overlapping mandates, surviving duties, tamper, concurrency, expiry and privacy interactions. Reuse the existing separate owner contracts and §§28.10–28.12, 199.19–199.20. Establish their combined behaviour without implying that local adapters possess Steward appointment or qualification authority.
+
 ### BTA Complete Field Contract and Legacy Mapping Safeguards
 
-The BTA transition interface defines **28 named fields**, materially optional except where an authorised host profile requires them. This is an interface description, not an architectural delegation from an independently published extract. An implementing host must distinguish omitted/irrelevant, unknown and materially required-but-missing, rather than demanding every field on every transition. The historical machine-readable YAML uses six differently named fields; mappings are *candidate semantic comparisons*, not automatic synonyms, especially externality review versus external consequence. Preserve original keys, values and provenance, quarantine ambiguous legacy conversions, and do not infer permission, restoration or discharge from transition status. Materially missing owner, scope, dependency or temporal proof blocks only the affected consequential step. Earlier small schema fixture tests do not establish complete BTA conformance. Actual owner attestations, durable transactional history and full field-level contract validation remain open.
+The BTA transition interface defines **28 named fields**, materially optional except where an authorised host profile requires them. This is an interface description, not an architectural delegation from an independently published extract. An implementing host must distinguish omitted/irrelevant, unknown and materially required-but-missing, rather than demanding every field on every transition.
+
+The named interface fields from BTA v1.0 §23 are:
+
+`TransitionID`, `ObjectOrFunctionRefs`, `Scope`, `TransitionClass`, `ObjectCardinality`, `ParticipatingOwnerRefs`, `PriorValidStateRefs`, `TransitionBasisRefs`, `TransitionPhaseRefs`, `TransitionStateRefs`, `PendingStateRefs`, `CompletionConditionRefs`, `ProtectedUnresolvedStateRefs`, `NonPropagationRules`, `ValidationRefs`, `RelationalEffectRefs`, `ExternalConsequenceRefs`, `SurvivingDutyRefs`, `SurvivingValueRefs`, `TerminatedAuthorityRefs`, `ReleasedResourceRefs`, `DependencyRefs`, `TemporalRelationRefs`, `RecoveryRefs`, `NextStateRefs`, `ReversibilityState`, `UncertaintyOrDisputeState`, `Provenance`.
+
+ The historical machine-readable YAML uses six differently named fields; mappings are *candidate semantic comparisons*, not automatic synonyms, especially externality review versus external consequence.
+
+| Historical YAML key | Current counterpart for comparison |
+| --- | --- |
+| `ParticipatingStateSystemRefs` | `ParticipatingOwnerRefs` |
+| `TransitionEpochOrPhaseRefs` | `TransitionPhaseRefs` |
+| `ScopedValidationRefs` | `ValidationRefs` |
+| `ExternalityReviewRefs` | `ExternalConsequenceRefs` |
+| `ClockTransitionRelationRefs` | `TemporalRelationRefs` |
+| `RollbackOrRecoveryRefs` | `RecoveryRefs` |
+
+ Preserve original keys, values and provenance, quarantine ambiguous legacy conversions, and do not infer permission, restoration or discharge from transition status. Explicitly reject duplicate YAML keys during BTA intake or mapping; this is a host-conformance requirement, not a requirement that every field be present in every transition. Materially missing owner, scope, dependency or temporal proof blocks only the affected consequential step. Earlier small schema fixture tests do not establish complete BTA conformance. Actual owner attestations, durable transactional history and full field-level contract validation remain open.
+
+**Architecture to be designed — field-level host validation:** Require a versioned lossless round-trip, including nested state values and unmatched original keys; validate mappings against actual source-object semantics and preserve ambiguous cases for competent review. Explicitly terminated authority remains non-active even if another represented field claims it is active. Validate dependency and temporal fields within their defined owner-system semantics: unknown material temporal ordering remains unresolved rather than artificially serialised. Explicitly flag malformed or absent provenance in high-consequence transitions. Include owner-verified current resource state in the existing queued-action prerequisite recheck (see §28.10). The mapping pairs remain candidate comparisons, not established equivalences.
 
 ## 54.27 Minority Reasoning
 
@@ -2511,7 +2534,7 @@ The operational principle is:
 
 ### G05 Custody and Surviving Obligations
 
-**Operational boundary and implementation interface:** Duty custody requires authenticated lawful transfer, beneficiary protections, provenance and acceptance. A nominated successor or Civil Contact referral is not an authorised custody assignment. When no valid owner accepts, preserve an orphan record and refer without claiming closure. Restoration of function does not extinguish unresolved compensation, privacy, remediation or archival duties. G05 001 stages 081–083; G05 Custody Reconciliation 002.
+**Operational boundary and implementation interface:** Duty custody requires authenticated lawful transfer, beneficiary protections, provenance and acceptance. A nominated successor or Civil Contact referral is not an authorised custody assignment. When no valid owner accepts, preserve an orphan record and refer without claiming closure. Restoration of function does not extinguish unresolved compensation, privacy, remediation or archival duties. See §54.26, Custody Reconciliation — Independent Owner Projections; historical evidence: [archived G05 001 stages 081–083](https://github.com/ACBlainey/Concord-1.3/blob/main/02_Domains/04_Governance/V2.1/Completed/G05%20%E2%80%94%20Bounded%20Governance,%20Continuity%20and%20Recovery%20Integration%20001.md#functional-map-and-evidence-status); G05 Custody Reconciliation 002.
 
 **Architecture to be designed — owner-enforced implementation:** Define authenticated owner attestation, executable enforcement, constitutional competence and thresholds, and independent review. Prototype fixtures do not establish deployed authority.
 
@@ -2864,7 +2887,9 @@ Periodic institutional review may therefore examine:
 
 ### G05 Cumulative and Distributed Control
 
-**Operational boundary and implementation interface:** Review successive restrictions and concurrent control across owners, domains and spatial resolutions to detect cumulative deprivation or de facto concentration. Exposure unions, uninterrupted intervals and concurrent-controller counts are review signals, not proof of illegality. Numerical fixture thresholds are not constitutional law. Any renewed mandate needs fresh lawful authority and proportionality assessment. G05 001 stages 084–087.
+**Operational boundary and implementation interface:** Review successive restrictions and concurrent control across owners, domains and spatial resolutions to detect cumulative deprivation or de facto concentration. Exposure unions, uninterrupted intervals and concurrent-controller counts are review signals, not proof of illegality. Numerical fixture thresholds are not constitutional law. Any renewed mandate needs fresh lawful authority and proportionality assessment. Historical evidence: [archived G05 001 stages 084–087](https://github.com/ACBlainey/Concord-1.3/blob/main/02_Domains/04_Governance/V2.1/Completed/G05%20%E2%80%94%20Bounded%20Governance,%20Continuity%20and%20Recovery%20Integration%20001.md#functional-map-and-evidence-status).
+
+For a single controller distinguish the union of controlled time intervals from that controller's longest uninterrupted control interval. For distributed restrictions measure the union across controllers and concurrent-controller counts. Specify scope harmonisation and cross-kind restriction aggregation before applying the independently authorised threshold and review interface.
 
 **Architecture to be designed — owner-enforced implementation:** Define authenticated owner attestation, executable enforcement, constitutional competence and thresholds, and independent review. Prototype fixtures do not establish deployed authority.
 
@@ -3040,7 +3065,7 @@ Branching should preserve shared foundational protections where those protection
 
 ### G05 Authenticated Owner Evidence and Privacy
 
-**Operational boundary and implementation interface:** Governance cannot infer authority from fixture booleans, self-reported status or technical capability. Obtain live owner-issued scope, expiry and validity evidence before consequential commit. CWA/CIBB protect a single authoritative record and issue only legitimate projections; public visibility must not expose restricted beneficiary, Steward or deliberation data. In-memory models are not deployed privacy or custody enforcement. G05 001 stages 070–075, 091.
+**Operational boundary and implementation interface:** Governance cannot infer authority from fixture booleans, self-reported status or technical capability. Obtain live owner-issued scope, expiry and validity evidence before consequential commit. CWA/CIBB protect a single authoritative record and issue only legitimate projections; public visibility must not expose restricted beneficiary, Steward or deliberation data. In-memory models are not deployed privacy or custody enforcement. See §54.26, Custody Reconciliation and Stage 091 public/restricted projections; historical evidence: [archived G05 001 stages 070–075](https://github.com/ACBlainey/Concord-1.3/blob/main/02_Domains/04_Governance/V2.1/Completed/G05%20%E2%80%94%20Bounded%20Governance,%20Continuity%20and%20Recovery%20Integration%20001.md#functional-map-and-evidence-status).
 
 **Architecture to be designed — owner-enforced implementation:** Define authenticated owner attestation, executable enforcement, constitutional competence and thresholds, and independent review. Prototype fixtures do not establish deployed authority.
 
@@ -3351,7 +3376,7 @@ Local variation should operate above, not erase, that floor.
 
 ### G05 Cross-Context Resource Coordination
 
-**Operational boundary and implementation interface:** GTP intersections and collisions indicate overlapping effects, not command rank. Reconciliation proposals cannot allocate another owner's resources or transfer authority. Independent resource and host owners must validate each consequential operation, including changed KCS dependencies and partial execution. Shared competence requires its own lawful mandate. G05 001 stages 076–080.
+**Operational boundary and implementation interface:** GTP intersections and collisions indicate overlapping effects, not command rank. Reconciliation proposals cannot allocate another owner's resources or transfer authority. Independent resource and host owners must validate each consequential operation, including changed KCS dependencies and partial execution. Shared competence requires its own lawful mandate. See §§54.26 and 132.5; historical evidence: [archived G05 001 stages 076–080](https://github.com/ACBlainey/Concord-1.3/blob/main/02_Domains/04_Governance/V2.1/Completed/G05%20%E2%80%94%20Bounded%20Governance,%20Continuity%20and%20Recovery%20Integration%20001.md#functional-map-and-evidence-status).
 
 **Architecture to be designed — owner-enforced implementation:** Define authenticated owner attestation, executable enforcement, constitutional competence and thresholds, and independent review. Prototype fixtures do not establish deployed authority.
 
@@ -3603,7 +3628,7 @@ The principle is to avoid unnecessarily making future decisions impossible.
 
 ### G05 Unknown Futures and Reversible Governance
 
-**Operational boundary and implementation interface:** Future unforeseen failures justify preserving adaptable bounded interfaces, not granting open-ended emergency powers. Recovery, replacement, hibernation and retirement may each leave duties. Treat claims of complete restoration and final closure as independently evidenced, reviewable states; preserve options and historical evidence. G05 001 stages 079–083.
+**Operational boundary and implementation interface:** Future unforeseen failures justify preserving adaptable bounded interfaces, not granting open-ended emergency powers. Recovery, replacement, hibernation and retirement may each leave duties. Treat claims of complete restoration and final closure as independently evidenced, reviewable states; preserve options and historical evidence. See §§54.26 and 56.19; historical evidence: [archived G05 001 stages 079–083](https://github.com/ACBlainey/Concord-1.3/blob/main/02_Domains/04_Governance/V2.1/Completed/G05%20%E2%80%94%20Bounded%20Governance,%20Continuity%20and%20Recovery%20Integration%20001.md#functional-map-and-evidence-status).
 
 **Architecture to be designed — owner-enforced implementation:** Define authenticated owner attestation, executable enforcement, constitutional competence and thresholds, and independent review. Prototype fixtures do not establish deployed authority.
 
