@@ -16,64 +16,7 @@ validation not established
 
 # 1. Purpose
 
-This Development Note extends work emerging from:
-
--   *Homelessness as a Layer-Zero Systems Failure*;
--   Reality Trees;
--   Layer −0 Digital Twins and counterfactual modelling;
--   Concord Metrics;
--   citizen data ownership, access and contestability;
--   Recursive Oversight;
--   provenance architecture;
--   and Outlier-First Design.
-
-The development began with a relatively simple question.
-
-If the Concord uses Reality Trees to examine possible outcomes for an
-individual case, what should happen to the knowledge gained after the
-case has concluded?
-
-A useful civilisation should be capable of learning from experience.
-
-However, civilisational learning should not require the permanent
-retention or unrestricted circulation of identifiable personal
-histories.
-
-This creates two simultaneous requirements:
-
-> **The Concord should be capable of learning from individual cases.**
-
-and:
-
-> **The individual should not unnecessarily become a permanent
-> identifiable object of civilisational observation merely because their
-> experience generated useful knowledge.**
-
-The resulting architecture separates:
-
-**PERSONAL EXPERIENCE**
-
-from:
-
-**GENERALISABLE CIVILISATIONAL KNOWLEDGE.**
-
-It also exposes an important exception.
-
-Some specific circumstances, particularly legitimate judicial or
-security investigations, may require authorised access to identifiable
-information.
-
-Such access must not become a general exemption from citizen privacy.
-
-Instead, exceptional access itself should become highly constrained,
-provenance-recorded and independently auditable.
-
-The resulting architecture therefore addresses two related problems:
-
-1.  how civilisation learns from individual cases without unnecessarily
-    retaining identity; and
-2.  how legitimately necessary identifiable access can occur without
-    creating an unobservable surveillance power.
+Develops the homelessness Layer-Zero case, Reality Trees, Layer −0 Digital Twins, Metrics, citizen data/contestability, Recursive Oversight, provenance and Outlier-First Design. Two linked candidate requirements: learn from individual cases without unnecessary identifiable retention, and permit only specifically necessary authorised identifiable access without unobservable surveillance. Distinguish personal experience from generalisable structural knowledge. See *Case-Learning and Structural Knowledge System* §§3–5 and *Exceptional Identifiable Access System* §§3–6.
 
 ------------------------------------------------------------------------
 
@@ -175,93 +118,13 @@ Therefore:
 
 # 4. Steering Toward Better Outcomes
 
-Reality Trees may nevertheless be useful.
-
-If evidence suggests that certain branches are:
-
--   highly probable;
--   substantially harmful;
--   difficult to reverse;
--   or likely to reduce future autonomy,
-
-the Concord may examine whether earlier support can reduce the
-probability of those branches.
-
-Likewise, if other branches appear:
-
--   beneficial;
--   sustainable;
--   autonomy-preserving;
--   and consistent with participant preference,
-
-services can be made easier to access.
-
-The preferred form of steering is therefore usually:
-
-> **change the availability of useful options before restricting the
-> participant's choices.**
-
-This follows the candidate principle developed through the homelessness
-work:
-
-> **Where possible, predictive civil architecture should steer by
-> improving the availability and accessibility of beneficial options
-> before attempting to steer through restrictions on individual
-> autonomy.**
+Consider probable, harmful, hard-to-reverse branches or anticipated autonomy loss; make beneficial, sustainable, autonomy-preserving options aligned with participant preferences easier to access. Improve availability/accessibility before restricting choices. See CA-05 and *System-Steering and Predictive Resource Allocation System* §§3–4.
 
 ------------------------------------------------------------------------
 
 # 5. Every Case Is Also a Learning Opportunity
 
-Every new case may provide evidence about the accuracy and completeness
-of the Concord's existing models.
-
-A case may:
-
--   follow an expected branch;
--   follow an expected branch for unexpected reasons;
--   move between existing branches;
--   contradict predicted probabilities;
--   reveal an overlooked variable;
--   expose an incorrect causal assumption;
--   reveal a rare circumstance;
--   or produce an entirely new branch.
-
-The case therefore has two simultaneous functions:
-
-### Individual Function
-
-Help the participant understand and navigate their own circumstances
-where they wish to do so.
-
-### Civilisational Learning Function
-
-Provide evidence about whether the general model of similar
-circumstances is accurate.
-
-This creates:
-
-**CASE**
-
-↓
-
-**PREDICTION**
-
-↓
-
-**ACTUAL OUTCOME**
-
-↓
-
-**COMPARISON**
-
-↓
-
-**LEARNING**
-
-↓
-
-**MODEL REVISION.**
+Individual function: help willing participants navigate circumstances. Civilisational function: compare prediction with outcome to identify confirmation (including unexpected reasons), transitions between branches, probability error, missing variables, causal error, rare circumstances and new branches. Case → prediction → actual outcome → comparison → learning → model revision. See *Case-Learning and Structural Knowledge System* §§4–9.
 
 ------------------------------------------------------------------------
 
@@ -318,93 +181,13 @@ Therefore:
 
 # 7. Model Mismatch as a Signal for Context
 
-The existence of a well-developed general model creates a new risk.
-
-As the model becomes increasingly accurate for typical cases,
-institutional confidence in the model may increase.
-
-That confidence must not cause unusual participants to be forced
-conceptually into the nearest common category.
-
-A candidate safeguard is therefore:
-
-> **The stronger the mismatch between an individual case and the general
-> predictive model, the greater the need for contextual and
-> case-specific analysis rather than stronger conformity to the model.**
-
-A model mismatch should therefore be capable of triggering:
-
-**MISMATCH**
-
-↓
-
-**REVIEW**
-
-↓
-
-**CONTEXT**
-
-↓
-
-**ALTERNATIVE REALITY TREE**
-
-↓
-
-**NEW VARIABLE SEARCH**
-
-↓
-
-**POSSIBLE NEW BRANCH**
-
-rather than:
-
-**MISMATCH → PARTICIPANT ASSUMED WRONG.**
+Increasing model accuracy for typical cases must not force outliers into common categories. Mismatch → review → context → alternative Reality Tree → new variable search → possible new branch, not participant presumed wrong. See §44 and *Case-Learning and Structural Knowledge System* §11, CP-04.
 
 ------------------------------------------------------------------------
 
 # 8. From Individual Reality Trees to General Reality Trees
 
-As cases accumulate, their useful structural information can contribute
-to a more general Layer −0 model.
-
-The architecture becomes:
-
-**INDIVIDUAL CASE REALITY TREE**
-
-↓
-
-**ACTUAL OUTCOME**
-
-↓
-
-**PREDICTION ERROR / CONFIRMATION**
-
-↓
-
-**NEW BRANCHES OR VARIABLES**
-
-↓
-
-**ANONYMISED STRUCTURAL LEARNING**
-
-↓
-
-**AGGREGATE CASE COMPARISON**
-
-↓
-
-**GENERAL LAYER −0 REALITY TREE**
-
-↓
-
-**UPDATED BRANCH WEIGHTINGS**
-
-↓
-
-**BETTER STARTING MODEL FOR FUTURE CASES.**
-
-This transforms Reality Trees from static analytical diagrams into a
-potentially recursive learning architecture.
+Individual Reality Tree → actual outcome → error/confirmation → branches or variables → anonymised structural learning → aggregate comparison → general Layer −0 tree → updated weights → better starting model. See *Case-Learning and Structural Knowledge System* §§5/15/27–29.
 
 ------------------------------------------------------------------------
 
@@ -454,44 +237,7 @@ It is:
 
 # 10. Reality Remains the Arbiter
 
-The learning cycle must always return to reality.
-
-**GENERAL MODEL**
-
-↓
-
-**CASE-SPECIFIC MODEL**
-
-↓
-
-**PREDICTION**
-
-↓
-
-**ACTUAL OUTCOME**
-
-↓
-
-**COMPARISON**
-
-↓
-
-**ERROR / CONFIRMATION**
-
-↓
-
-**MODEL REVISION.**
-
-The Concord should preserve the distinction:
-
-> **Simulation is not reality.**
-
-A model that repeatedly disagrees with actual outcomes should be revised
-regardless of its theoretical elegance.
-
-Failed predictions are therefore not merely failures.
-
-They are evidence.
+General model → case-specific model → prediction → actual outcome → comparison → error/confirmation → revision. Simulation is not reality; repeated contradiction warrants model revision, and failed predictions are evidence. See CP-01/02 and *Case-Learning and Structural Knowledge System* §§5–11.
 
 ------------------------------------------------------------------------
 
@@ -528,45 +274,7 @@ indefinitely retaining the second.
 
 # 12. Knowledge Extraction Without Permanent Case Retention
 
-Once a case has been examined, useful structural information may be
-extracted.
-
-For example:
-
-**IDENTIFIABLE CASE**
-
-↓
-
-**CASE ANALYSIS**
-
-↓
-
-**NEW VARIABLE IDENTIFIED**
-
-↓
-
-**NEW REALITY TREE BRANCH IDENTIFIED**
-
-↓
-
-**STRUCTURAL RELATIONSHIP VALIDATED AS WORTH RETAINING**
-
-↓
-
-**IDENTITY REMOVED**
-
-↓
-
-**GENERAL MODEL UPDATED.**
-
-The civilisational value may therefore survive independently of the
-identifiable case.
-
-This creates a candidate principle:
-
-> **Civilisation should learn from the structure of a participant's
-> experience without unnecessarily retaining the participant as the
-> object of that learning.**
+Identifiable case → analysis → new variables/branches → establish structural knowledge worth retaining → remove identity → update general model. Retain the lesson without unnecessarily retaining the participant as its object. See *Case-Learning and Structural Knowledge System* §§12–20/23–25. This is a candidate pathway, not proof of causal validity.
 
 ------------------------------------------------------------------------
 
@@ -651,47 +359,7 @@ The two should not silently recombine.
 
 # 15. Anonymisation Before Wider Distribution
 
-A particularly important architectural rule is that personal information
-should normally be anonymised **before** it enters general Concord
-systems where identity is unnecessary.
-
-This is stronger than allowing identifiable data to circulate widely and
-relying upon every downstream system to behave correctly.
-
-The proposed architecture is:
-
-**PERSONAL DATA ENVIRONMENT**
-
-↓
-
-**INTERMEDIARY DATA HANDLING BOUNDARY**
-
-↓
-
-**PURPOSE CHECK**
-
-↓
-
-**NECESSITY CHECK**
-
-↓
-
-**DATA MINIMISATION**
-
-↓
-
-**ANONYMISATION / APPROPRIATE AGGREGATION**
-
-↓
-
-**GENERAL CONCORD SYSTEMS.**
-
-This produces the candidate principle:
-
-> **Where identifiable information is unnecessary for a downstream
-> civilisational function, identity should be removed before the data
-> crosses into that function rather than relying solely upon downstream
-> restrictions.**
+Personal-data environment → intermediary boundary → purpose/necessity → minimisation → anonymisation or aggregation → general systems. Remove identity before distribution where unnecessary rather than relying on downstream restrictions. See *Intermediary Personal-Data Boundary* §§3–8.
 
 ------------------------------------------------------------------------
 
@@ -729,21 +397,7 @@ Its authority and operation would itself require:
 
 # 17. System Learning Without Universal Individual Observation
 
-The architecture creates an important wider proposition:
-
-> **A civilisation can learn extensively from experience without
-> requiring unrestricted visibility into every participant.**
-
-The objective is not to make individuals maximally observable.
-
-The objective is to make useful civilisational patterns sufficiently
-observable while preserving individual privacy wherever identity is
-unnecessary.
-
-This supports the earlier candidate proposition:
-
-> **Civilisational observability need not require unnecessary individual
-> observability.**
+Make civilisational patterns observable without unrestricted visibility of individuals. Learn extensively while preserving privacy where identity is unnecessary (see §91, *Intermediary Personal-Data Boundary* §§44–45).
 
 ------------------------------------------------------------------------
 
@@ -787,202 +441,37 @@ It is not a general law-enforcement exemption from citizen privacy.
 
 # 19. No General Law-Enforcement Access
 
-The existence of law enforcement does not grant law enforcement general
-access to citizen information.
-
-Investigators should not automatically have unrestricted visibility
-into:
-
--   health records;
--   financial records;
--   communications;
--   location;
--   Digital Twins;
--   service interactions;
--   civil participation;
--   personal Metrics;
--   or other protected information.
-
-Identifiable access requires an explicit process.
-
-The default remains:
-
-**PRIVATE**
-
-unless:
-
-**SPECIFIC LEGITIMATE PURPOSE**
-
--   
-
-**NECESSITY**
-
--   
-
-**JUSTIFICATION**
-
--   
-
-**AUTHORITY**
-
--   
-
-**PROPORTIONALITY**
-
-are established.
+Protected health, financial, communications, location, Digital Twin, service, participation and personal Metrics records remain private by default; law enforcement has no general access. Specific legitimate purpose, necessity, justification, independent lawful authority and proportionality are required. See *Exceptional Identifiable Access System* §§4–13.
 
 ------------------------------------------------------------------------
 
 # 20. Exceptional Access Threshold
 
-A candidate access sequence is:
-
-**INVESTIGATIVE NEED IDENTIFIED**
-
-↓
-
-**SPECIFIC CASE ESTABLISHED**
-
-↓
-
-**DATA REQUIRED DEFINED**
-
-↓
-
-**PURPOSE RECORDED**
-
-↓
-
-**NECESSITY TEST**
-
-↓
-
-**PROPORTIONALITY TEST**
-
-↓
-
-**REQUIRED LEGAL / JUDICIAL AUTHORITY**
-
-↓
-
-**ACCESS APPROVED**
-
-↓
-
-**MINIMUM NECESSARY IDENTIFIABLE DATA RELEASED**
-
-↓
-
-**USE PURPOSE-LIMITED**
-
-↓
-
-**ACCESS PROVENANCE RECORDED**
-
-↓
-
-**REVIEW / RETENTION / DELETION.**
-
-Failure to satisfy the required threshold should result in:
-
-**ACCESS DENIED.**
+Investigative need → specific case → define required data/purpose → necessity and proportionality tests → required legal/judicial authority → approval → minimum necessary identifiable data → purpose-limited use → provenance → review/retention/deletion. Deny if required thresholds fail. See *Exceptional Identifiable Access System* §6.
 
 ------------------------------------------------------------------------
 
 # 21. Minimum Necessary Access
 
-Even where identifiable access is justified, authorisation to
-investigate one matter should not provide unrestricted access to the
-participant's entire informational existence.
-
-The relevant principle is:
-
-> **Exceptional access should expose the minimum identifiable
-> information reasonably necessary for the authorised purpose.**
-
-For example, authority to inspect a particular financial transaction
-should not automatically grant access to:
-
--   unrelated medical information;
--   unrelated communications;
--   unrelated civil participation;
--   unrelated family records;
--   or the participant's entire Digital Twin.
-
-The scope of access should itself be defined and recorded.
+Define and record minimum necessary scope. Authorisation to inspect a specific financial transaction is not authorisation for unrelated health, communications, participation or family records, or the whole Digital Twin. See *Exceptional Identifiable Access System* §§11–15.
 
 ------------------------------------------------------------------------
 
 # 22. Purpose Limitation
 
-Information obtained for one authorised investigative purpose should not
-automatically become available for unrelated purposes.
-
-Therefore:
-
-> **Possession of personal information for one legitimate purpose does
-> not automatically authorise its use for another.**
-
-A new purpose may require:
-
--   new justification;
--   new authority;
--   expanded authority;
--   or a separate investigative process.
-
-This prevents:
-
-**SPECIFIC INVESTIGATION**
-
-from silently becoming:
-
-**GENERAL CITIZEN SURVEILLANCE.**
+Possession for one authorised investigation does not establish permission for new purposes. New justification, separately lawful authority/scope or a separate process may be needed. See CA-04 §8 and *Exceptional Identifiable Access System* §§65/77.
 
 ------------------------------------------------------------------------
 
 # 23. Provenance of Exceptional Power
 
-Exceptional access to private information should itself become a
-provenance-generating event.
-
-The system should not merely record:
-
-> **data accessed.**
-
-It should be capable of recording:
-
-> **which power was exercised, by whom or by which authorised system,
-> under what authority, for what purpose, over what scope, at what time,
-> and according to which procedure.**
-
-This allows the Concord to audit the exercise of investigative authority
-without requiring routine public disclosure of sensitive investigative
-content.
+Record which exceptional power was used, actor/system, authority, purpose, scope, timing and procedure; not merely that data were accessed. Review power without routine public disclosure of protected content. See *Exceptional Identifiable Access System* §§37–39 and *Dual-Provenance and Exceptional-Power Oversight System* §§6–7.
 
 ------------------------------------------------------------------------
 
 # 24. Dual Parallel Provenance
 
-Law-enforcement and similar exceptional-access processes create two
-competing requirements.
-
-The investigation may legitimately require knowledge of the
-participant's identity.
-
-External oversight usually does not.
-
-This leads to a **dual parallel provenance architecture**.
-
-### Provenance System A --- Internal Investigative Provenance
-
-This is the restricted identifiable record.
-
-### Provenance System B --- External Oversight Provenance
-
-This is the independently accessible procedural record in which
-participant identity is normally anonymised.
-
-The two systems are linked through a controlled case identifier.
+Two linked records: restricted identifiable investigative provenance and independently reviewable identity-minimised procedural oversight provenance; use a controlled case identifier. Detail and fields remain in §§25–29 and *Dual-Provenance and Exceptional-Power Oversight System* §§4–8.
 
 ------------------------------------------------------------------------
 
@@ -1058,30 +547,7 @@ rather than publicly exposing the name of the investigated participant.
 
 # 27. Why External Provenance Must Protect Identity
 
-Being investigated does not establish wrongdoing.
-
-Public disclosure of investigative identity could:
-
--   damage innocent participants;
--   create stigma;
--   prejudice proceedings;
--   expose witnesses;
--   reveal sensitive relationships;
--   compromise legitimate operations;
--   or itself become a form of punishment.
-
-Therefore:
-
-> **Oversight of investigative power does not normally require public
-> disclosure of the identity of the person being investigated.**
-
-The system should make the **exercise of power** observable without
-unnecessarily making the **subject of that power** publicly observable.
-
-This produces an important candidate principle:
-
-> **The exercise of public power should be highly observable even where
-> the person subject to that power must remain private.**
+Investigation is not guilt. Identity disclosure can harm innocents, stigmatise, prejudice proceedings, expose witnesses/relationships and compromise legitimate operations or become punishment. Make the exercise of power observable without unnecessarily exposing its subject (CP-11).
 
 ------------------------------------------------------------------------
 
@@ -1119,123 +585,19 @@ audit.
 
 # 29. Accessing the Identity Bridge Is Itself an Auditable Act
 
-A crucial recursive safeguard follows.
-
-If an auditor requests:
-
-> **Who is the participant associated with Case LE-2048-7F2A?**
-
-that request itself exercises exceptional informational authority.
-
-Therefore it should also create provenance.
-
-The architecture becomes:
-
-**AUDIT NEED**
-
-↓
-
-**AUTHORITY TO RESOLVE CASE ID**
-
-↓
-
-**JUSTIFICATION**
-
-↓
-
-**IDENTITY BRIDGE ACCESSED**
-
-↓
-
-**IDENTITY REVEALED TO AUTHORISED AUDITOR**
-
-↓
-
-**ACCESS RECORDED**
-
-↓
-
-**AUDIT CONTINUES.**
-
-This prevents oversight from becoming an unrecorded secondary route into
-private citizen information.
+Audit need → independently justified identity-resolution authority → bridge access → identity disclosed only to authorised auditor → access recorded → audit continues. Oversight must not create an unlogged secondary path into personal information. See *Dual-Provenance and Exceptional-Power Oversight System* §§25–30.
 
 ------------------------------------------------------------------------
 
 # 30. Who Watches the Watchers?
 
-The architecture directly addresses the classical governance problem:
-
-> **Who watches the watchers?**
-
-Law enforcement may legitimately exercise powers unavailable to ordinary
-participants.
-
-That creates an asymmetric risk.
-
-The Concordian answer should not be that such institutions are simply
-trusted.
-
-Instead:
-
-**LAW ENFORCEMENT WATCHES POSSIBLE UNLAWFUL CONDUCT**
-
-while:
-
-**PROVENANCE AND INDEPENDENT OVERSIGHT WATCH THE EXERCISE OF
-LAW-ENFORCEMENT POWER.**
-
-The objective is not to prevent law enforcement from functioning.
-
-It is to ensure that exceptional authority remains:
-
--   visible;
--   attributable;
--   procedurally constrained;
--   reviewable;
--   and contestable where appropriate.
+Law enforcement may investigate potentially unlawful conduct; independent provenance and oversight examine the exercise of investigative power so it remains attributable, constrained, reviewable and contestable, not trusted merely by office. See *Recursive Oversight V2* §§1–2 and §31 below.
 
 ------------------------------------------------------------------------
 
 # 31. Watching the Watchers Recursively
 
-The question does not disappear merely because an external auditor
-exists.
-
-The auditor may also misuse power.
-
-Therefore:
-
-> **Every legitimate exercise of exceptional access should generate
-> provenance, including the exercise of oversight access itself.**
-
-The chain becomes:
-
-**LAW-ENFORCEMENT ACTION**
-
-↓
-
-**PROVENANCE**
-
-↓
-
-**EXTERNAL AUDIT**
-
-↓
-
-**AUDIT ACCESS PROVENANCE**
-
-↓
-
-**RECURSIVE OVERSIGHT.**
-
-This follows the wider Concord principle:
-
-> **Recursion must never manufacture authority.**
-
-Oversight exists to examine authority.
-
-It should not silently become a superior unrestricted authority.
+Law-enforcement action → provenance → external audit → audit-access provenance → bounded Recursive Oversight. Every legitimate exceptional exercise, including oversight access, generates provenance. Recursion does not manufacture authority. See CP-11 and *Dual-Provenance and Exceptional-Power Oversight System* §§25–30.
 
 ------------------------------------------------------------------------
 
@@ -1296,157 +658,31 @@ merely initial acquisition.
 
 # 34. Separation from Ordinary Concord Systems
 
-Identifiable investigative data should not automatically enter:
-
--   general Metrics;
--   normal Governance systems;
--   general civilisational research;
--   public provenance;
--   general Digital Twin learning;
--   or ordinary service systems.
-
-The investigative environment should remain separated from normal
-Concord operations.
-
-If useful general knowledge emerges from an investigation, any later
-transfer into wider civilisational systems should undergo the same
-requirements for:
-
--   legitimate purpose;
--   data minimisation;
--   anonymisation;
--   and provenance.
-
-The existence of an investigation should not create a back door around
-the general privacy architecture.
+Keep identifiable investigative records out of ordinary Metrics, Governance, general research, public provenance, Digital Twin learning and services by default. Any useful general insight crosses only through legitimate purpose, minimisation, anonymisation and provenance. See §§92–94 and *Exceptional Identifiable Access System* §§55–58/65.
 
 ------------------------------------------------------------------------
 
 # 35. Transparency of Procedure Without Transparency of Identity
 
-The dual provenance model provides a middle position between two
-dangerous extremes.
-
-### Extreme One --- Complete Investigative Secrecy
-
-This can conceal:
-
--   unlawful surveillance;
--   discriminatory targeting;
--   procedural shortcuts;
--   misuse of emergency powers;
--   unauthorised access;
--   and institutional corruption.
-
-### Extreme Two --- Complete Public Transparency
-
-This can expose:
-
--   innocent participants;
--   witnesses;
--   active investigations;
--   sensitive evidence;
--   investigative methods;
--   and private information.
-
-The candidate Concordian solution is:
-
-> **Transparency of procedure without unnecessary transparency of
-> identity.**
-
-This allows civilisational oversight of power while protecting
-legitimate privacy.
+Complete secrecy can conceal unlawful surveillance, discrimination, shortcuts, emergency abuse and corruption; complete publication may expose innocents, witnesses, ongoing cases, evidence/methods and private information. Prefer transparency of procedure without unnecessary identity exposure. See *Dual-Provenance and Exceptional-Power Oversight System* §§16–24.
 
 ------------------------------------------------------------------------
 
 # 36. Authority and Provenance Should Scale Together
 
-A broader pattern now emerges across several Concord systems.
-
-As institutional power over a participant increases, the required
-justification and oversight should also increase.
-
-Conceptually:
-
-**AUTHORITY ↑**
-
-↓
-
-**JUSTIFICATION ↑**
-
-↓
-
-**PROVENANCE ↑**
-
-↓
-
-**INDEPENDENT OVERSIGHT ↑**
-
-This relationship appears in:
-
--   Guardian Stewardship;
--   emergency intervention;
--   predictive support;
--   judicial access;
--   law enforcement;
--   personal-data access;
--   and potentially constitutional emergency powers.
-
-This may represent a wider Concordian architectural principle.
+Authority ↑ → justification ↑ → provenance ↑ → independent oversight ↑. Candidate pattern across Guardian Stewardship, emergencies, predictive support, judicial/policing access, personal data and constitutional emergency powers (CP-09, *Dual-Provenance and Exceptional-Power Oversight System* §12).
 
 ------------------------------------------------------------------------
 
 # 37. Secrecy and Oversight Should Also Scale Together
 
-A second relationship follows.
-
-Some legitimate functions require secrecy.
-
-But secrecy removes ordinary public observation.
-
-Therefore:
-
-**REQUIRED SECRECY ↑**
-
-should normally imply:
-
-**INDEPENDENT OVERSIGHT ↑.**
-
-The existence of legitimate secrecy should not reduce accountability.
-
-It should change the form of accountability.
-
-This produces the candidate principle:
-
-> **Where legitimate secrecy prevents ordinary transparency, stronger
-> independent provenance and oversight should compensate for the lost
-> public observability.**
+Where legitimate secrecy removes public observability, stronger independent provenance and oversight should compensate. Secrecy changes accountability's form, not its necessity. See CP-11 and *Dual-Provenance and Exceptional-Power Oversight System* §§15–20.
 
 ------------------------------------------------------------------------
 
 # 38. Privacy Protects the Participant, Not Unaccountable Power
 
-The architecture reveals an important distinction.
-
-Privacy exists primarily to protect participants against unnecessary
-observation and exposure.
-
-It should not be used by institutions as a justification for concealing
-their own exercise of public power from legitimate oversight.
-
-Therefore:
-
-> **Privacy should protect the citizen from unnecessary observation; it
-> should not protect the exercise of public power from legitimate
-> oversight.**
-
-This principle requires careful implementation because oversight itself
-must still respect:
-
--   investigative secrecy;
--   participant privacy;
--   due process;
--   and security requirements.
+Privacy protects participants from unnecessary exposure, not institutional power from legitimate review. Oversight itself must respect investigative secrecy, participant privacy, due process and security. See §§27/35–37.
 
 ------------------------------------------------------------------------
 
@@ -1585,194 +821,43 @@ The underlying architecture may nevertheless remain reusable.
 
 # 47. Relationship to Citizen Data Ownership
 
-This Development Note should interface directly with:
-
-*Citizen Data Ownership, Access and Contestable Civilisational Metrics.*
-
-That paper establishes developing principles concerning:
-
--   primary control of identifiable personal information;
--   access;
--   correction;
--   context;
--   contestability;
--   purpose limitation;
--   anonymisation;
--   and Metrics auditing.
-
-The present architecture extends those ideas by addressing:
-
-1.  how individual cases contribute to general civilisational learning;
-2.  when temporary anonymised case data may be deleted;
-3.  how an intermediary anonymisation boundary might operate;
-4.  when identifiable access may legitimately occur;
-5.  and how exceptional access itself becomes subject to provenance and
-    Recursive Oversight.
+Interface with *Citizen Data Ownership, Access and Contestable Civilisational Metrics*: primary control, access, correction/context, contestability, purpose limitation, anonymisation and Metrics audit. This parent note adds case-learning/deletion, intermediary boundary, exceptional identifiable access and accountable oversight.
 
 ------------------------------------------------------------------------
 
 # 48. Relationship to Provenance
 
-Provenance is not merely a historical record in this architecture.
-
-It becomes an active constitutional safeguard.
-
-For ordinary civilisational learning, provenance can establish:
-
--   where information originated;
--   how it was transformed;
--   whether it was anonymised;
--   which model incorporated it;
--   and how probabilities changed.
-
-For exceptional access, provenance can establish:
-
--   what authority was exercised;
--   by whom;
--   against which anonymous case identifier;
--   for what purpose;
--   with what scope;
--   under which approval;
--   and with what subsequent use.
-
-Provenance therefore helps answer both:
-
-> **How did the Concord come to believe this?**
-
-and:
-
-> **How did this institution come to possess or use this information?**
+Ordinary provenance: origin, transformation/anonymisation, incorporating model, probability changes. Exceptional provenance: power, actor, anonymous case ID, purpose, scope, approval and subsequent uses. Trace both how knowledge emerged and how authority obtained/used information. See §§23–26.
 
 ------------------------------------------------------------------------
 
 # 49. Relationship to Recursive Oversight
 
-The architecture also gives Recursive Oversight a concrete operational
-role.
-
-Recursive Oversight need not decide whether an investigation is correct.
-
-Instead, it may examine whether the processes governing investigative
-authority are themselves behaving correctly.
-
-Examples include:
-
--   unusual access patterns;
--   procedural bypasses;
--   systematic overuse of exceptions;
--   repeated violations;
--   scope expansion;
--   audit failure;
--   or weaknesses in the provenance architecture.
-
-The distinction remains:
-
-> **Oversight examines authority. It does not automatically inherit that
-> authority.**
+Recursive Oversight reviews procedure rather than automatically deciding investigative merits: anomalous access, bypass, exception overuse, violations, scope expansion, audit failure and weak provenance. Reviewing authority does not inherit it (see §31 and *Recursive Oversight V2*).
 
 ------------------------------------------------------------------------
 
 # 50. Relationship to Judiciary
 
-Judiciary may become particularly important at the transition between:
-
-**protected identifiable data**
-
-and:
-
-**exceptional authorised access.**
-
-Possible judicial functions include:
-
--   approving defined access;
--   reviewing emergency access retrospectively;
--   resolving disputes;
--   authorising identity-bridge access;
--   adjudicating misuse;
--   ordering deletion or correction;
--   determining admissibility;
--   and providing remedies for unlawful access.
-
-This Development Note does not determine the exact judicial thresholds.
-
-Those remain open for development and testing.
+Potential Judiciary interface: defined access approval, retrospective emergency review, disputes, identity-bridge access, misuse adjudication, deletion/correction, admissibility and remedy. Exact lawful jurisdiction and thresholds remain to be developed. See *Exceptional Identifiable Access System* §§34–36/51–58 and *Dual-Provenance and Exceptional-Power Oversight System* §31.
 
 ------------------------------------------------------------------------
 
 # 51. Relationship to Metrics
 
-General Concord Metrics should normally consume:
-
--   anonymised;
--   aggregated;
--   appropriately minimised
-
-information where individual identity is unnecessary.
-
-The case-learning system may improve Metrics by contributing:
-
--   new branches;
--   new variables;
--   revised probabilities;
--   model failures;
--   contextual exceptions;
--   and previously unknown relationships.
-
-Metrics should not receive identifiable personal case histories merely
-because those histories are analytically interesting.
+General Metrics consume anonymised, aggregated, suitably minimised information; case learning supplies new branches/variables, revised probabilities, model failures, contextual exceptions and unknown relationships without unnecessary identifiable histories. See *Case-Learning and Structural Knowledge System* §§23–31.
 
 ------------------------------------------------------------------------
 
 # 52. Relationship to Layer −0
 
-Layer −0 becomes the principal modelling environment for this
-architecture.
-
-It can contain:
-
--   general Reality Trees;
--   probabilistic branches;
--   alternative interventions;
--   aggregate historical patterns;
--   uncertainty;
--   failure modes;
--   and counterfactual comparisons.
-
-The individual participant remains in Layer Zero.
-
-The general model should therefore remain subordinate to actual lived
-evidence.
-
-The objective is:
-
-**MODEL → INFORM → OFFER → OBSERVE → LEARN**
-
-rather than:
-
-**MODEL → CLASSIFY → CONTROL.**
+Layer −0 may represent general Reality Trees, probabilistic branches, interventions, aggregate history, uncertainty, failure modes and counterfactual comparisons; lived Layer Zero evidence remains primary. Model → inform → offer → observe → learn, not classify → control. See CA-02 and *Layer −0 Counterfactual Modelling Environment* §§4–5/46–48.
 
 ------------------------------------------------------------------------
 
 # 53. Relationship to Outlier-First Design
 
-This architecture reinforces Outlier-First Design.
-
-Unusual cases become valuable because they can expose:
-
--   missing assumptions;
--   missing branches;
--   inappropriate averages;
--   bad classifications;
--   inadequate services;
--   or hidden architecture.
-
-A system that learns only from common cases risks becoming increasingly
-effective for the average participant while becoming increasingly
-confident in its misunderstanding of everyone else.
-
-Outlier learning is therefore not merely a fairness mechanism.
-
-It is a model-quality mechanism.
+Outliers expose missing assumptions/branches, inappropriate averages, classification errors, inadequate services or hidden architecture. Outlier learning is both fairness and model-quality discipline. See CP-02 and *Portable Methodologies Extracted from the Layer-Zero Development Cycle* §2.
 
 ------------------------------------------------------------------------
 
@@ -2215,247 +1300,25 @@ canonical merely because it appears internally coherent.
 
 # 60. Conclusion
 
-The development began with the observation that individual Reality Trees
-could improve as the Concord encountered more cases.
-
-Following that observation exposes a larger architectural problem.
-
-A civilisation needs memory in order to learn.
-
-A participant needs privacy in order to remain free.
-
-Those requirements need not be opposites.
-
-The Concord may be able to preserve:
-
--   relationships;
--   branches;
--   probabilities;
--   failure modes;
--   interventions;
--   and general lessons
-
-without permanently preserving the identifiable participant who
-generated them.
-
-Where identity is legitimately required, the exception should remain
-narrow.
-
-Exceptional access should not create invisible authority.
-
-Instead:
-
-**GREATER ACCESS**
-
-should require:
-
-**GREATER JUSTIFICATION**
-
-and:
-
-**GREATER PROVENANCE**
-
-and:
-
-**GREATER OVERSIGHT.**
-
-The resulting architecture therefore attempts to satisfy two
-complementary requirements:
-
-> **Civilisation should be able to learn without unnecessarily watching
-> everyone.**
-
-and:
-
-> **Those who are legitimately permitted to watch must themselves remain
-> observable to appropriate independent oversight.**
-
-In this sense, the traditional question:
-
-> **Who watches the watchers?**
-
-does not require the creation of an all-seeing superior watcher.
-
-The Concordian answer may instead be:
-
-> **Make exceptional power provenance-visible, independently auditable
-> and recursively accountable, while keeping the identity of the
-> ordinary participant private wherever that identity is unnecessary.**
-
-That is the current developmental proposition.
+Retain structural relationships, branches, probabilities, failures, interventions and lessons without unnecessary identifiable histories. Where identity is specifically necessary, access remains bounded, justified, provenance-visible and independently/recursively reviewable; oversight is not an all-seeing superior power. This is a developmental proposition (§59).
 
 ------------------------------------------------------------------------
 
 # 61. Automatic Anonymised Metrics Extraction from Operational Systems
 
-The preceding architecture considered two principal pathways for
-citizen-derived information.
-
-The first was:
-
-**INDIVIDUAL CASE**
-
-↓
-
-**CASE-SPECIFIC REALITY TREE**
-
-↓
-
-**ANONYMISED STRUCTURAL LEARNING**
-
-↓
-
-**GENERAL CIVILISATIONAL MODEL.**
-
-The second was:
-
-**SPECIFIC AUTHORISED INVESTIGATION**
-
-↓
-
-**EXCEPTIONAL IDENTIFIABLE ACCESS**
-
-↓
-
-**DUAL PROVENANCE**
-
-↓
-
-**INDEPENDENT OVERSIGHT.**
-
-A third information pathway now emerges.
-
-Many useful civilisational observations already exist naturally inside
-ordinary operational systems.
-
-Examples include:
-
--   hospitals;
--   emergency departments;
--   schools;
--   transport systems;
--   housing services;
--   welfare systems;
--   emergency services;
--   infrastructure providers;
--   product-safety systems;
--   workplaces;
--   local government;
--   utilities;
--   and other organisations performing normal civil functions.
-
-These organisations may already possess information capable of revealing
-useful civilisational patterns.
-
-The challenge is to extract useful knowledge without unnecessarily
-transferring identifiable personal information into wider Concord
-systems.
-
-This suggests an architecture for:
-
-> **Automatic Anonymised Metrics Extraction.**
+Alongside individual case learning and separately authorised investigative access, a third path uses ordinary operational observations (health/education/transport/housing/welfare/emergency/infrastructure/product safety/workplaces/local government/utilities) through privacy-preserving extraction. See *Automatic Anonymised Metrics Extraction System* §§3–5 and §§92/128 below.
 
 ------------------------------------------------------------------------
 
 # 62. The Black-Box Anonymiser
 
-A possible implementation is an intermediary system positioned between
-an organisation's operational records and the wider Concord Metrics
-architecture.
-
-The organisation continues to use its existing records for its
-legitimate operational purpose.
-
-For example, a hospital emergency department may retain identifiable
-clinical records because it needs them to treat patients.
-
-However, a separate intermediary process may extract selected
-information such as:
-
--   injury category;
--   suspected cause;
--   confirmed cause;
--   product involved;
--   location category;
--   severity;
--   treatment pathway;
--   outcome;
--   or other predefined variables.
-
-Before this information enters the wider Concord Metrics architecture,
-unnecessary identifying information is removed.
-
-The architecture becomes:
-
-**ORGANISATIONAL OPERATIONAL SYSTEM**
-
-↓
-
-**BLACK-BOX EXTRACTION LAYER**
-
-↓
-
-**DEFINED DATA FIELDS**
-
-↓
-
-**PURPOSE CHECK**
-
-↓
-
-**DATA MINIMISATION**
-
-↓
-
-**ANONYMISATION**
-
-↓
-
-**PROVENANCE ATTACHMENT**
-
-↓
-
-**CONCORD METRICS.**
-
-The larger Metrics system therefore does not require access to the
-original identifiable record merely to learn that an event occurred.
+Operational system retains identity for legitimate service (e.g. care). Predefined extraction fields such as injury category, suspected/confirmed cause, product, location category, severity, treatment and outcome → purpose check → minimisation/anonymisation → provenance → Metrics. No routine source-identity access. See *Automatic Anonymised Metrics Extraction System* §§4/6–11.
 
 ------------------------------------------------------------------------
 
 # 63. Operational Records Remain Operational
 
-The black-box architecture should preserve a clear distinction between:
-
-**the operational record**
-
-and:
-
-**the civilisational metric.**
-
-For example:
-
-A hospital may need to know:
-
--   who the patient is;
--   their medical history;
--   medication;
--   next of kin;
--   previous conditions;
--   treatment decisions.
-
-Concord Metrics may only need to know:
-
--   one ladder-related fall occurred;
--   the approximate severity;
--   whether a specific product type was involved;
--   and the final confirmed cause.
-
-Therefore:
-
-> **The information necessary to treat an individual is not
-> automatically the information necessary to understand civilisation.**
-
-This separation reduces unnecessary transfer of personal information.
+Treating a patient can require identity, history, medication, contacts and decisions; a general Metric may only require a ladder fall, approximate severity, product category and confirmed cause. Operational record ≠ civilisational Metric. See *Automatic Anonymised Metrics Extraction System* §§6–7.
 
 ------------------------------------------------------------------------
 
@@ -2595,26 +1458,7 @@ This produces the candidate principle:
 
 # 67. Metrics as Shared Civil Infrastructure
 
-Metrics should therefore not be conceived solely as a Governance
-instrument.
-
-They may function as shared informational infrastructure.
-
-Potential users include:
-
--   citizens;
--   Governance;
--   Judiciary;
--   service providers;
--   researchers;
--   manufacturers;
--   infrastructure operators;
--   emergency planners;
--   and civil organisations.
-
-However, access should depend upon data resolution.
-
-Not every user necessarily needs access to every analytical layer.
+Metrics are shared informational infrastructure for participants, Governance, Judiciary, providers, researchers, manufacturers, infrastructure operators, planners and civil organisations. Access varies by necessary resolution, not universal access to every layer (see §68).
 
 ------------------------------------------------------------------------
 
@@ -2690,119 +1534,19 @@ with privacy increasing as information moves outward.
 
 # 69. Minimum Necessary Resolution
 
-The system should not automatically preserve the highest available
-resolution.
-
-Instead:
-
-> **Metrics should use the minimum resolution necessary for the
-> legitimate analytical purpose.**
-
-For example, a national injury trend may not require:
-
--   exact home address;
--   exact birth date;
--   full clinical history;
--   exact time;
--   or individual identity.
-
-A local road-safety study may need approximate location but still not
-need identity.
-
-A product-safety investigation may need manufacturer and model but still
-not need patient identity.
-
-The system should therefore ask:
-
-> **What information is actually required to answer the question?**
-
-rather than:
-
-> **What information is available?**
+Minimum resolution depends on purpose: national injury trends do not require exact address, date of birth, full history, time or identity; road safety may need approximate location, product safety manufacturer/model, neither normally patient identity. Ask what data the question requires. See *Automatic Anonymised Metrics Extraction System* §§10–13.
 
 ------------------------------------------------------------------------
 
 # 70. Automatic Extraction Reduces Discretionary Self-Reporting
 
-Traditional institutional reporting may create incentives for:
-
--   selective reporting;
--   delayed reporting;
--   omission;
--   classification changes;
--   target gaming;
--   favourable interpretation;
--   or under-reporting of inconvenient outcomes.
-
-Where Metrics are automatically extracted from ordinary operational
-records through predefined processes, organisations have less ability to
-decide selectively what reaches the wider system.
-
-The architecture becomes:
-
-**REAL OPERATIONAL EVENT**
-
-↓
-
-**NORMAL RECORD CREATED**
-
-↓
-
-**PREDEFINED EXTRACTION**
-
-↓
-
-**ANONYMISATION**
-
-↓
-
-**METRICS**
-
-rather than:
-
-**ORGANISATION DECIDES WHAT IT WANTS TO REPORT**
-
-↓
-
-**METRICS.**
-
-This does not eliminate manipulation.
-
-An organisation may still distort the source classification.
-
-However, the potential manipulation point becomes clearer and more
-auditable.
+Predefined extraction from ordinary operational records reduces discretion over selective/delayed/omitted/favourable reporting, classification changes and target gaming; source classification can still be distorted, making that manipulation point more visible for audit. See *Automatic Anonymised Metrics Extraction System* §§32–34.
 
 ------------------------------------------------------------------------
 
 # 71. Anti-Goodhart Function
 
-Automatic extraction may therefore strengthen resistance to
-Goodhart-style failures.
-
-If performance depends upon reported metrics, organisations may be
-incentivised to optimise the reporting process rather than the
-underlying outcome.
-
-The Concord should therefore distinguish:
-
-> **improvement in reality**
-
-from:
-
-> **improvement in reported indicators.**
-
-Automatic extraction from ordinary records reduces one form of
-discretionary manipulation.
-
-The remaining source data can then be audited through:
-
--   provenance;
--   consistency checks;
--   cross-source comparison;
--   downstream corrections;
--   citizen challenge;
--   and outcome comparison.
+Actual outcome ≠ reported indicator. Automatic extraction reduces one manipulation path; audit source records via provenance, consistency, cross-source comparison, downstream correction, participant challenge and outcome comparison. See *Metrics Reliability, Correction and Meta-Metrics System* §§42–44.
 
 ------------------------------------------------------------------------
 
@@ -2839,75 +1583,13 @@ to be answered.
 
 # 73. Black Box Does Not Mean Unaccountable Box
 
-The term **black box** in this context describes separation between the
-identifiable operational environment and the wider Metrics environment.
-
-It should not imply that the system's behaviour is unknowable or
-unauditable.
-
-A more precise requirement is:
-
-> **The system should be opaque to unnecessary personal identity but
-> transparent in its rules, transformations and provenance.**
-
-Thus:
-
-**PRIVATE CONTENT**
-
-may be hidden,
-
-while:
-
-**PROCESS**
-
-remains auditable.
-
-This follows the same wider Concordian distinction developed for law
-enforcement:
-
-> **Transparency of procedure does not require unnecessary transparency
-> of identity.**
+The black box separates identifiable operational content from wider Metrics; it must be opaque to unnecessary identity, not rules, transformations or provenance. Process remains independently auditable. See §§72/105–106.
 
 ------------------------------------------------------------------------
 
 # 74. Preliminary Data Versus Final Data
 
-Operational systems frequently contain provisional information.
-
-An emergency department may initially record:
-
--   suspected fracture;
--   suspected concussion;
--   suspected poisoning;
--   suspected road-traffic cause;
--   or suspected mechanism of injury.
-
-Later investigation may revise the diagnosis.
-
-Therefore, initial operational data should not automatically become
-permanent civilisational truth.
-
-The Metrics architecture must support temporal and evidential status.
-
-For example:
-
-**INITIAL OBSERVATION**
-
-↓
-
-**PROVISIONAL CLASSIFICATION**
-
-↓
-
-**ADDITIONAL EVIDENCE**
-
-↓
-
-**REVISED CLASSIFICATION**
-
-↓
-
-**FINAL / CURRENT BEST ASSESSMENT.**
+Initial suspected fracture/concussion/poisoning/road-traffic cause/mechanism → provisional classification → new evidence → revised/current best assessment. Preserve temporal and epistemic state; initial record is not permanent truth. See §75 and *Automatic Anonymised Metrics Extraction System* §§21–23.
 
 ------------------------------------------------------------------------
 
@@ -3012,51 +1694,7 @@ It may reveal opportunities for improvement.
 
 # 78. Metrics Are Signals, Not Automatic Interventions
 
-A recurring architectural danger is the assumption:
-
-**METRIC EXISTS**
-
-therefore:
-
-**ACTION REQUIRED.**
-
-That is incorrect.
-
-A metric establishes that a pattern has been observed.
-
-Its meaning still requires interpretation.
-
-The appropriate process is:
-
-**METRIC**
-
-↓
-
-**CONTEXT**
-
-↓
-
-**SIGNIFICANCE**
-
-↓
-
-**ALTERNATIVE EXPLANATIONS**
-
-↓
-
-**SEVERITY**
-
-↓
-
-**REVERSIBILITY**
-
-↓
-
-**POSSIBLE RESPONSE**
-
-rather than:
-
-**METRIC → INTERVENTION.**
+Metric → context → significance → alternatives → severity/reversibility → possible response. An observed pattern does not establish its interpretation or confer authority to act. See §§79–84.
 
 ------------------------------------------------------------------------
 
@@ -3127,25 +1765,7 @@ It may also consider:
 
 # 81. Metric Significance Is Contextual
 
-A useful general rule follows:
-
-> **A detected statistical pattern should trigger interpretation and
-> contextual examination before it triggers intervention.**
-
-This is the population-level equivalent of:
-
-> **Prediction creates grounds for attention, not authority.**
-
-The same anti-paternalistic principle therefore appears at both
-individual and civilisational scale.
-
-For individuals:
-
-**PREDICTION ≠ AUTHORITY.**
-
-For populations:
-
-**METRIC ≠ AUTOMATIC INTERVENTION.**
+Interpret detected patterns contextually before intervention. INDIVIDUAL PREDICTION ≠ AUTHORITY; POPULATION METRIC ≠ AUTOMATIC INTERVENTION. See §78 and CP-03.
 
 ------------------------------------------------------------------------
 
@@ -3211,131 +1831,25 @@ This becomes an additional data-quality requirement.
 
 # 84. Metrics Should Preserve Uncertainty
 
-Where denominators, causes or classifications are uncertain, the system
-should say so.
-
-A civilisational Metrics system should not create false precision merely
-because a numerical output is possible.
-
-Possible representation may include:
-
--   confidence intervals;
--   uncertainty bands;
--   reliability scores;
--   data-completeness indicators;
--   source-quality ratings;
--   or explicit unknown categories.
-
-The principle is:
-
-> **Uncertainty that exists in reality should remain visible in the
-> Metrics rather than being silently removed for presentation
-> convenience.**
+Where denominators, causes or classifications are uncertain, preserve uncertainty (intervals/bands, reliability or completeness indicators, source quality and unknown categories) instead of false precision. See *Metrics Reliability, Correction and Meta-Metrics System* §§23–24/35–36.
 
 ------------------------------------------------------------------------
 
 # 85. Cross-Source Confirmation
 
-Where appropriate, multiple independent sources may help verify
-patterns.
-
-For example, a road-traffic injury trend might appear across:
-
--   hospitals;
--   ambulance services;
--   police reports;
--   insurance claims;
--   vehicle telemetry where legitimate and anonymised;
--   road-maintenance data.
-
-Agreement between independent sources can increase confidence.
-
-Disagreement is also useful.
-
-It may expose:
-
--   reporting gaps;
--   classification differences;
--   missing populations;
--   institutional bias;
--   or measurement error.
-
-Convergence is evidence.
-
-It is not authority.
+Legitimate independent hospital, ambulance, police, insurance, anonymised telemetry and road-maintenance observations may converge on a road-injury trend. Disagreement exposes gaps, classification differences, missing populations, bias or error. Convergence is evidence, not authority. See *Automatic Anonymised Metrics Extraction System* §20.
 
 ------------------------------------------------------------------------
 
 # 86. Automated Metrics and Citizen Contestability
 
-The automatic extraction system should not bypass the participant's
-existing ability to contest identifiable source data.
-
-Suppose a hospital record contains an incorrect cause of injury.
-
-If that source record is corrected legitimately, future Metrics extracts
-should reflect the correction.
-
-Where possible, downstream aggregate models may also need revision.
-
-This links automatic Metrics directly to:
-
-**CITIZEN CORRECTION**
-
-↓
-
-**SOURCE RECORD UPDATED**
-
-↓
-
-**EXTRACTION UPDATED**
-
-↓
-
-**METRICS REVISION**
-
-↓
-
-**MODEL IMPROVEMENT.**
-
-The individual therefore remains a potential distributed auditor of the
-system's source data.
+Automated extraction preserves source contestability: citizen correction → source record update → extraction update → Metric revision → model improvement. Review downstream aggregates when material; the participant is a distributed auditor, not merely a data subject. See §§87/105 and *Automatic Anonymised Metrics Extraction System* §§23–26.
 
 ------------------------------------------------------------------------
 
 # 87. Corrections Should Propagate
 
-Where a significant source error is corrected, provenance should allow
-the system to determine which downstream metrics or models may have
-incorporated the previous value.
-
-The architecture may therefore support:
-
-**SOURCE CORRECTION**
-
-↓
-
-**PROVENANCE TRACE**
-
-↓
-
-**AFFECTED DATA PRODUCTS IDENTIFIED**
-
-↓
-
-**RECOMPUTATION WHERE NECESSARY**
-
-↓
-
-**UPDATED METRICS**
-
-↓
-
-**UPDATED MODELS.**
-
-This is important because a correction that remains trapped in the
-source system leaves the wider civilisation operating on known outdated
-information.
+Trace significant source correction through provenance to affected products, recompute where necessary and update Metrics/models. A correction must not remain trapped upstream. See CA-03 §10 and *Metrics Reliability, Correction and Meta-Metrics System* §§11–14.
 
 ------------------------------------------------------------------------
 
@@ -3396,97 +1910,19 @@ Each domain would require its own privacy and context rules.
 
 # 89. A Civilisational Sensory System
 
-Taken together, automatic anonymised extraction begins to resemble a
-distributed civilisational sensory system.
-
-Individual institutions observe different parts of reality.
-
-The Concord does not need to centralise all their raw records.
-
-Instead, appropriately filtered observations can contribute to a shared
-model.
-
-The architecture becomes:
-
-**HOSPITALS**
-
-**SCHOOLS**
-
-**TRANSPORT**
-
-**HOUSING**
-
-**UTILITIES**
-
-**EMERGENCY SERVICES**
-
-**OTHER CIVIC SYSTEMS**
-
-↓
-
-**LOCAL OPERATIONAL DATA**
-
-↓
-
-**ANONYMISATION / EXTRACTION BOUNDARIES**
-
-↓
-
-**METRICS**
-
-↓
-
-**CIVILISATIONAL MODEL.**
-
-This does not make the Concord omniscient.
-
-It makes it more capable of seeing aggregate reality.
+Hospitals, schools, transport, housing, utilities and emergency/civic systems observe different parts of reality → local operational data → filtered anonymised extraction → Metrics/shared model. Distributed sensory function does not require centralised raw records or imply omniscience. See *Automatic Anonymised Metrics Extraction System* §41.
 
 ------------------------------------------------------------------------
 
 # 90. Reality Should Enter Metrics Directly Where Practical
 
-A useful principle now emerges:
-
-> **Where practical and legitimate, civilisational Metrics should derive
-> from ordinary operational reality through predefined auditable
-> extraction processes rather than relying solely upon discretionary
-> institutional reporting.**
-
-This reduces one layer of subjective institutional filtration.
-
-It does not eliminate interpretation.
-
-It makes the origin of that interpretation more visible.
+Where practical and legitimate, predefined auditable extraction from ordinary operations may reduce discretionary institutional filtering without eliminating interpretation. See §§70–72 and *Automatic Anonymised Metrics Extraction System* §§3–8.
 
 ------------------------------------------------------------------------
 
 # 91. Identity Should Enter Only Where Necessary
 
-The complementary principle is:
-
-> **Reality should enter Metrics as directly as practical, while
-> identity should enter only where necessary.**
-
-This captures the relationship between:
-
--   measurement;
--   privacy;
--   and civilisational observability.
-
-The Concord does not need to choose between:
-
-**KNOW NOTHING**
-
-and:
-
-**KNOW EVERYTHING ABOUT EVERYONE.**
-
-A third architecture is possible:
-
-> **Know enough about reality to coordinate civilisation while knowing
-> as little identifying information about individuals as the purpose
-> permits.**
+Reality should enter Metrics directly where practical, with identity only where necessary. Know enough to coordinate civilisation while minimising identifying information. See *Intermediary Personal-Data Boundary* §§44–45.
 
 ------------------------------------------------------------------------
 
@@ -3586,75 +2022,13 @@ permanent surveillance.
 
 # 93. Information Path Separation
 
-A central architectural safeguard is therefore:
-
-> **Data pathways should remain purpose-separated unless a new
-> legitimate purpose, authority and provenance process justifies
-> crossing the boundary.**
-
-For example:
-
-**HOSPITAL METRICS**
-
-should not automatically become:
-
-**LAW-ENFORCEMENT SEARCH DATABASE.**
-
-Likewise:
-
-**LAW-ENFORCEMENT RECORD**
-
-should not automatically become:
-
-**GENERAL CIVILISATIONAL METRIC.**
-
-And:
-
-**CASE-SPECIFIC DIGITAL TWIN**
-
-should not automatically become:
-
-**PUBLIC RESEARCH DATASET.**
-
-Boundaries matter.
+Purpose-separated paths require a new legitimate purpose, independently justified authority where required and provenance to cross. Hospital Metrics ≠ law-enforcement search database; investigative record ≠ general Metric; personal Digital Twin ≠ public research dataset. See §92 and CA-04 §§8–10.
 
 ------------------------------------------------------------------------
 
 # 94. Cross-Path Transfer
 
-There may still be legitimate circumstances in which information crosses
-pathways.
-
-For example, a widespread product-safety pattern initially observed
-through hospital Metrics may justify an investigation.
-
-The transition should be explicit:
-
-**ANONYMISED METRIC**
-
-↓
-
-**PATTERN DETECTED**
-
-↓
-
-**CONTEXTUAL ANALYSIS**
-
-↓
-
-**LEGITIMATE INVESTIGATIVE BASIS**
-
-↓
-
-**SEPARATE AUTHORITY PROCESS**
-
-↓
-
-**SPECIFIC IDENTIFIABLE ACCESS IF NECESSARY.**
-
-The aggregate metric itself does not grant access to citizen identities.
-
-A new authority threshold must be crossed.
+Aggregate product-safety pattern → contextual assessment → legitimate investigative basis → separate authority process → minimum identifiable access only if necessary. The Metric itself confers no access to identity. See *Exceptional Identifiable Access System* §§6/23–26.
 
 ------------------------------------------------------------------------
 
@@ -3790,227 +2164,37 @@ separate consent or legitimate-authority process.
 
 # 100. Metrics as Early-Warning Architecture
 
-Automatic extraction may allow the Metrics system to detect emerging
-problems sooner.
-
-For example:
-
-**isolated incidents**
-
-↓
-
-**small repeated pattern**
-
-↓
-
-**statistical anomaly**
-
-↓
-
-**context review**
-
-↓
-
-**possible early warning.**
-
-Potential applications include:
-
--   defective products;
--   emerging disease;
--   infrastructure faults;
--   service failures;
--   environmental hazards;
--   unusual accident clusters;
--   medication side effects;
--   transportation risks.
-
-The system can therefore become anticipatory without automatically
-becoming coercive.
+Isolated incidents → repeated pattern → anomaly → context review → possible warning for defective products, disease, infrastructure/service failure, hazards, unusual accidents, medication effects and transport risk. Anticipation is not coercion (see §101).
 
 ------------------------------------------------------------------------
 
 # 101. Early Warning Still Does Not Equal Authority
 
-The earlier safeguard remains essential.
-
-An early-warning signal may justify:
-
--   investigation;
--   testing;
--   additional observation;
--   notification;
--   voluntary precaution;
--   or resource preparation.
-
-It does not automatically justify:
-
--   banning;
--   punishment;
--   forced treatment;
--   seizure;
--   or surveillance.
-
-The architecture remains:
-
-**SIGNAL**
-
-↓
-
-**CONTEXT**
-
-↓
-
-**EVIDENCE**
-
-↓
-
-**PROPORTIONATE RESPONSE.**
+Early warning may support legitimate inquiry, tests, observation, notification, voluntary precautions or resource preparation. It does not itself justify bans, punishment, forced treatment, seizure or surveillance. Signal → context → evidence → separately lawful proportionate response. See CP-03.
 
 ------------------------------------------------------------------------
 
 # 102. Automatic Metrics and Reality Trees
 
-Automatic Metrics can contribute directly to general Reality Trees.
-
-For example, aggregate injury information may reveal:
-
--   new causal pathways;
--   new risk variables;
--   revised branch probabilities;
--   unexpected recovery trajectories;
--   intervention side effects.
-
-This creates:
-
-**OPERATIONAL METRICS**
-
-↓
-
-**PATTERN**
-
-↓
-
-**REALITY TREE UPDATE**
-
-↓
-
-**LAYER −0 MODEL UPDATE**
-
-↓
-
-**FUTURE CASE ANALYSIS.**
-
-The three architectures therefore reinforce one another.
+Operational Metrics → pattern → general Reality Tree updates (causal paths, risk variables, probabilities, recovery or intervention effects) → Layer −0 model → future case analysis. See *Case-Learning and Structural Knowledge System* §§27–31.
 
 ------------------------------------------------------------------------
 
 # 103. Automatic Metrics and Resource Allocation
 
-The same information can support predictive resource allocation.
-
-For example:
-
-**RISING LADDER INJURY RATE**
-
-may indicate:
-
--   need for public guidance;
--   standards review;
--   product inspection capacity.
-
-**RISING RESPIRATORY CASES**
-
-may indicate:
-
--   hospital-resource demand;
--   environmental investigation;
--   medication demand.
-
-**RISING HOUSING INSTABILITY**
-
-may indicate:
-
--   emergency accommodation demand;
--   welfare-processing demand;
--   local service pressure.
-
-The system can therefore use aggregate reality to prepare capacity
-before crisis becomes severe.
+Aggregate ladder injuries may warrant guidance/standards/inspection capacity, respiratory cases hospital/environmental/medication planning, housing instability accommodation/welfare/local capacity. Prepare proportionate resources before crisis. See *System-Steering and Predictive Resource Allocation System* §§3–4.
 
 ------------------------------------------------------------------------
 
 # 104. Service Improvement Without Identifying Participants
 
-One of the strongest implications is that many service improvements do
-not require knowing who experienced the problem.
-
-If Metrics show:
-
-> emergency-department waiting times are rising,
-
-the system can add capacity.
-
-If Metrics show:
-
-> a road junction produces unusually high accident rates,
-
-the junction can be redesigned.
-
-If Metrics show:
-
-> a product has an unusual failure pattern,
-
-the product can be examined.
-
-None of these necessarily require central identification of the affected
-citizens.
-
-This reinforces:
-
-> **System steering should normally be preferred over individual
-> steering where the legitimate objective can be achieved at system
-> level.**
+Rising waiting times, junction accidents or product failure may warrant capacity, redesign or examination without central identity exposure. Prefer system steering where it can achieve the legitimate objective. See CA-05.
 
 ------------------------------------------------------------------------
 
 # 105. Provenance of Metrics Extraction
 
-Each automatically extracted metric should ideally have a traceable
-provenance lineage.
-
-For example:
-
-**PUBLIC METRIC**
-
-↓
-
-**AGGREGATION RULE**
-
-↓
-
-**ANONYMISED EVENT SET**
-
-↓
-
-**EXTRACTION RULE**
-
-↓
-
-**SOURCE CATEGORY**
-
-↓
-
-**ORIGINATING OPERATIONAL SYSTEM.**
-
-This does not require exposing the identities contained in the source
-system.
-
-It allows users to understand:
-
--   where the metric came from;
--   how it was constructed;
--   which rules were applied;
--   and when those rules changed.
+Trace public Metric → aggregation rule → anonymised event set → extraction rule → source category → originating system; record construction/rule changes without exposing source identities. See §§72/106 and CP-08.
 
 ------------------------------------------------------------------------
 
@@ -4045,33 +2229,7 @@ The architectural objective is clearer:
 
 # 107. Organisational Audit
 
-Automatic extraction can also reveal institutional anomalies.
-
-Suppose two comparable hospitals show dramatically different rates of:
-
--   diagnostic revision;
--   certain injury classifications;
--   waiting-time outcomes;
--   or complication rates.
-
-That difference does not prove that one is failing.
-
-It creates a reason for examination.
-
-Again:
-
-> **Metric difference creates grounds for inquiry, not automatic
-> judgement.**
-
-Context may explain the difference.
-
-Examples include:
-
--   specialist referral patterns;
--   regional demographics;
--   case severity;
--   different equipment;
--   unusual local risks.
+Differences in comparable hospitals' revision, classification, waiting-time or complication rates prompt inquiry, not automatic judgement; account for referral patterns, demographics, severity, equipment and local risk. See *Metrics Reliability, Correction and Meta-Metrics System* §§28–32/56–59.
 
 ------------------------------------------------------------------------
 
@@ -4306,121 +2464,19 @@ changed.
 
 # 114. Reality Is the Final Arbiter
 
-The entire automatic Metrics architecture remains subordinate to a
-foundational Concordian principle:
-
-> **Reality is the final arbiter.**
-
-Metrics are representations.
-
-They may be:
-
--   incomplete;
--   delayed;
--   biased;
--   provisional;
--   incorrectly classified;
--   over-aggregated;
--   or misinterpreted.
-
-Therefore:
-
-**METRIC**
-
-must continually return to:
-
-**OBSERVED OUTCOME.**
-
-When Metrics and reality diverge, the system should not demand that
-reality conform to the metric.
-
-It should investigate the metric.
+Metrics can be incomplete, delayed, biased, provisional, misclassified, over-aggregated or misinterpreted. Compare against actual outcomes and investigate the Metric when it diverges from reality. See CP-01.
 
 ------------------------------------------------------------------------
 
 # 115. Emerging Civilisational Learning Loop
 
-The larger architecture can now be represented as:
-
-**REALITY**
-
-↓
-
-**LOCAL OPERATIONAL SYSTEMS**
-
-↓
-
-**PREDEFINED EXTRACTION**
-
-↓
-
-**ANONYMISATION**
-
-↓
-
-**METRICS**
-
-↓
-
-**PATTERN DETECTION**
-
-↓
-
-**REALITY TREES**
-
-↓
-
-**LAYER −0 MODELLING**
-
-↓
-
-**SERVICE / SYSTEM OPTIONS**
-
-↓
-
-**REAL-WORLD OUTCOMES**
-
-↓
-
-**NEW OPERATIONAL DATA**
-
-↓
-
-**MODEL CORRECTION**
-
-↓
-
-**REPEAT.**
-
-This is a closed learning loop.
-
-But it remains open to correction because actual outcomes continually
-feed back into the architecture.
+Reality → local operational systems → predefined extraction/anonymisation → Metrics → pattern → Reality Trees/Layer −0 → service/system options → actual outcomes → new operational data → correction → repeat. The learning loop remains open to revision.
 
 ------------------------------------------------------------------------
 
 # 116. Three-Way Separation
 
-The developing data architecture should preserve three strong
-separations:
-
-### Personal Operational Data
-
-Used for the participant's direct service or legitimate individual
-relationship.
-
-### Civilisational Metrics Data
-
-Anonymised or aggregated knowledge used to understand patterns.
-
-### Exceptional Investigative Data
-
-Identifiable information accessed only under specific authorised
-conditions.
-
-These are not interchangeable datasets.
-
-The architecture should resist silent movement between them.
+Keep personal operational data (direct service), civilisational Metrics (anonymised/aggregate patterns), and specifically authorised identifiable investigative data separate. No silent cross-purpose reuse (see §§92–94/128).
 
 ------------------------------------------------------------------------
 
@@ -4721,145 +2777,19 @@ The objective is to preserve their boundaries.
 
 # 129. Integrated Proposition
 
-The combined architecture now suggests a wider Concordian proposition:
-
-> **A mature civilisation should be capable of becoming increasingly
-> knowledgeable about itself without becoming increasingly intrusive
-> toward every participant.**
-
-It can do this by combining:
-
--   local operational knowledge;
--   anonymisation before wider transfer;
--   data minimisation;
--   aggregate Metrics;
--   Reality Trees;
--   Layer −0 modelling;
--   public transparency at safe resolution;
--   citizen contestability;
--   provenance;
--   and narrow, explicitly authorised exceptions for identifiable
-    access.
-
-This creates a model of informational civilisation in which:
-
-**knowledge can increase**
-
-without requiring:
-
-**universal surveillance to increase at the same rate.**
+Candidate: grow civilisational knowledge without growing intrusion into each participant. Combine local records, upstream anonymisation/minimisation, aggregate/public safe-resolution Metrics, Reality Trees, Layer −0, contestability, provenance and narrow authorised exceptions. See §128.
 
 ------------------------------------------------------------------------
 
 # 130. Continuation Conclusion
 
-The automatic Metrics extraction concept extends the previous
-case-learning architecture from occasional complex cases into routine
-civilisational observation.
-
-The core insight is that useful observations are already generated
-continuously by ordinary civilisation.
-
-Hospitals observe illness and injury.
-
-Transport systems observe movement and failure.
-
-Housing systems observe instability and demand.
-
-Utilities observe infrastructure use.
-
-Emergency services observe crisis.
-
-The Concord does not need to centralise all of their identifiable
-records in order to learn from them.
-
-Instead, appropriately designed intermediary systems may extract only
-what is necessary, remove identity before wider transfer, preserve
-provenance and uncertainty, and feed useful observations into a shared
-Metrics architecture.
-
-The resulting Metrics can then contribute to:
-
--   public knowledge;
--   institutional improvement;
--   resource planning;
--   Reality Trees;
--   Layer −0 models;
--   and long-term civilisational learning.
-
-At the same time, the system must preserve the distinction:
-
-> **Observation is not judgement.**
-
-> **Metric is not intervention.**
-
-> **Prediction is not authority.**
-
-> **Aggregate knowledge is not entitlement to personal identity.**
-
-The architectural objective can therefore be summarised as:
-
-> **Reality should enter Metrics as directly as practical, while
-> identity should enter only where necessary.**
-
-And the deeper civilisational objective remains:
-
-> **Learn more about reality without unnecessarily learning more about
-> who every individual is.**
+Routine operational reality can feed shared Metrics via purpose-limited extraction, removing identity before transfer and preserving provenance/uncertainty. Public knowledge, institutional improvement, resource preparation, models and learning benefit without centralisation. Observation ≠ judgement; Metric ≠ intervention; prediction ≠ authority; aggregate knowledge ≠ entitlement to identity. Development only.
 
 ------------------------------------------------------------------------
 
 # 131. The Handrail Principle
 
-The preceding sections developed architectures for:
-
--   case-specific predictive modelling;
--   Layer −0 Reality Trees;
--   automatic anonymised Metrics extraction;
--   early detection of deteriorating trajectories;
--   voluntary support;
--   exceptional identifiable access;
--   and Recursive Oversight.
-
-These mechanisms raise a practical question:
-
-> **What should the normal relationship between a civil support system
-> and an autonomous participant actually feel like?**
-
-A useful analogy is the handrail beside a public path.
-
-Most people walking along the path may not need the handrail.
-
-They may pass it without touching it.
-
-The handrail does not:
-
--   direct where they walk;
--   require them to use it;
--   classify them as vulnerable;
--   monitor whether they use it;
--   or interfere with their movement.
-
-It simply remains available.
-
-If someone:
-
--   stumbles;
--   becomes temporarily unsteady;
--   is carrying a heavy load;
--   has an injury;
--   has reduced mobility;
--   becomes tired;
--   or simply wishes for additional support,
-
-the handrail is already there.
-
-This provides an intuitive model for Concordian civil support.
-
-> **Support should normally be available before it becomes compulsory,
-> useful before crisis, and ignorable where it is not needed.**
-
-This is the **Handrail Principle**.
+Handrail analogy: passive, accessible support can be ignored, used briefly or relied on more heavily by a person who stumbles, carries a load, is injured, tired or has reduced mobility. It does not direct, label, monitor or require use. Support should be available before crisis and normally ignorable. See *Handrail Civil Support Architecture* §§1–6.
 
 ------------------------------------------------------------------------
 
@@ -5002,147 +2932,25 @@ This mirrors the authority-provenance relationship developed earlier.
 
 # 135. The Handrail Is Normally Passive
 
-An important quality of a handrail is that it does nothing when it is
-not required.
-
-Its usefulness does not depend upon continuous intervention.
-
-This suggests:
-
-> **A well-designed support system may provide substantial protective
-> value precisely because it can remain inactive until voluntarily used
-> or genuinely required.**
-
-Civil support therefore need not continuously act upon participants in
-order to be useful.
-
-This is especially important in a civilisation capable of extensive
-predictive modelling.
-
-Capability to intervene should not be confused with obligation to
-intervene.
+Support can provide protective value while inactive until voluntarily used or genuinely necessary under separate authority. Capability to intervene ≠ obligation to intervene. See *Handrail Civil Support Architecture* §§3–5.
 
 ------------------------------------------------------------------------
 
 # 136. Availability Before Crisis
 
-Traditional systems often wait until a failure becomes severe before
-assistance becomes available.
-
-For example:
-
-**EARLY DIFFICULTY**
-
-↓
-
-**NO ELIGIBILITY**
-
-↓
-
-**FURTHER DETERIORATION**
-
-↓
-
-**CRISIS THRESHOLD**
-
-↓
-
-**SERVICE BECOMES AVAILABLE.**
-
-This may be structurally backwards.
-
-A handrail is most useful because it exists **before** the person falls.
-
-The Concord should therefore examine whether certain forms of
-low-intrusion support can be made available earlier.
-
-The preferred architecture may be:
-
-**POSSIBLE DIFFICULTY**
-
-↓
-
-**OPTIONAL SUPPORT AVAILABLE**
-
-↓
-
-**PARTICIPANT MAY USE OR IGNORE IT**
-
-↓
-
-**CRISIS POSSIBLY AVOIDED.**
-
-This does not mean every predicted problem requires intervention.
-
-It means support can exist without waiting for catastrophic failure.
+Replace early difficulty → ineligibility → deterioration → crisis eligibility with low-intrusion options available earlier, freely used or ignored; crisis may be avoided. Prediction does not require intervention. See *Predictive Support System* §§12–17.
 
 ------------------------------------------------------------------------
 
 # 137. Prevention as Autonomy Preservation
 
-Early support can sometimes preserve autonomy.
-
-If a participant receives useful assistance before circumstances
-deteriorate severely, they may retain more options.
-
-For example:
-
-**JOB DIFFICULTY**
-
-↓
-
-**EMPLOYMENT SUPPORT**
-
-may prevent:
-
-**JOB LOSS**
-
-↓
-
-**INCOME COLLAPSE**
-
-↓
-
-**HOUSING LOSS**
-
-↓
-
-**CRISIS INTERVENTION.**
-
-Thus early voluntary support can sometimes reduce the probability that
-more intrusive intervention will ever become necessary.
-
-This reinforces the existing candidate principle:
-
-> **Where appropriate, early voluntary support may preserve autonomy by
-> reducing the probability that later circumstances require more
-> intrusive intervention.**
-
-Prevention should therefore not automatically be understood as control.
-
-It may sometimes be the opposite.
+Job difficulty → early voluntary employment support may prevent job loss → income collapse → housing loss → crisis intervention, preserving autonomy. Prevention need not be control. See CP-05.
 
 ------------------------------------------------------------------------
 
 # 138. Returning Toward Autonomy
 
-Where support becomes necessary, the objective should not merely be to
-stabilise the participant under permanent institutional control.
-
-Where realistically possible, support should help the participant regain
-the greatest degree of self-direction they can sustain.
-
-This creates an **Autonomy Restoration Principle**:
-
-> **Where intervention or support becomes necessary, its continuing
-> objective should normally be to preserve or restore the greatest
-> reasonably achievable degree of participant autonomy.**
-
-This does not imply that every participant can return to their previous
-level of independence.
-
-It establishes autonomy as the direction of support rather than
-institutional dependency as the default endpoint.
+Where realistically possible, support should preserve/restore self-direction rather than stabilise people under permanent control. No assumption of return to previous independence; autonomy remains the direction, not institutional dependency. See §139 and *Handrail Civil Support Architecture* §16.
 
 ------------------------------------------------------------------------
 
@@ -5179,64 +2987,13 @@ dignity.
 
 # 140. Capacity Is Decision-Specific
 
-Reduced capability in one area should not automatically establish global
-incapacity.
-
-A participant may:
-
--   need physical assistance while retaining full cognitive capacity;
--   struggle with complex financial decisions while remaining capable of
-    ordinary personal decisions;
--   experience temporary confusion during illness;
--   require communication assistance while understanding their choices;
--   have fluctuating capacity.
-
-Therefore:
-
-> **Capacity should normally be evaluated in relation to the specific
-> consequential decision rather than treated as a single global
-> status.**
-
-This is important because broad incapacity labels can unnecessarily
-transfer authority away from participants.
+Physical assistance, difficulty with complex finances, temporary confusion, communication needs or fluctuating capacity do not establish global incapacity. Assess the particular consequential decision. See *Supported Decision-Making and Capacity Architecture* §§4–7.
 
 ------------------------------------------------------------------------
 
 # 141. Supported Decision-Making Before Substitution
 
-Where a participant has difficulty making a decision, the first question
-should not automatically be:
-
-> **Who should decide for them?**
-
-The system should first ask:
-
-> **What support might allow them to continue deciding for themselves?**
-
-Possible support includes:
-
--   clearer information;
--   additional time;
--   communication assistance;
--   trusted advisers;
--   simplified alternatives;
--   translation;
--   technical explanation;
--   decision aids;
--   temporary postponement;
--   or environmental changes.
-
-Therefore:
-
-**DIFFICULTY DECIDING**
-
-should preferably lead first to:
-
-**SUPPORT DECISION-MAKING**
-
-rather than:
-
-**REMOVE DECISION-MAKING AUTHORITY.**
+Before substitution, reduce barriers through clear information, time, communication support, trusted advisers, simplified alternatives, translation, technical explanation, decision aids, postponement or environmental change. See *Supported Decision-Making and Capacity Architecture* §§3–9/23–27.
 
 ------------------------------------------------------------------------
 
@@ -5270,61 +3027,13 @@ The aim should remain:
 
 # 143. The Handrail and Guardian Stewardship
 
-The Handrail Principle provides a simple way to understand Guardian
-Stewardship.
-
-Guardian Stewardship should not mean:
-
-> **The Guardian takes over because the participant is vulnerable.**
-
-Instead, the Guardian should behave more like progressively stronger
-support.
-
-At low need:
-
-**HANDRAIL AVAILABLE.**
-
-At moderate need:
-
-**PARTICIPANT USES HANDRAIL.**
-
-At greater need:
-
-**ADDITIONAL SUPPORT IS PROVIDED.**
-
-Only where genuine collapse of capacity occurs:
-
-**ANOTHER PERSON MAY NEED TO PHYSICALLY PREVENT THE FALL.**
-
-The analogy makes the proportionality requirement intuitive.
+Guardian Stewardship is progressively stronger support according to actual need, not takeover for vulnerability. Stronger protective action requires separate lawful justification; substituted decision-making requires actual loss of relevant capacity, not vulnerability alone. See §§134/140–144 and *Supported Decision-Making and Capacity Architecture* §§8/15/26.
 
 ------------------------------------------------------------------------
 
 # 144. Forced Support as Last Resort
 
-Automatic authoritarian intervention should therefore remain
-exceptional.
-
-The handrail analogy can be extended.
-
-A person walking normally should not be grabbed merely because they
-might someday stumble.
-
-Even someone who briefly loses balance may be capable of recovering
-themselves.
-
-Only when circumstances become sufficiently severe may directly catching
-or holding them become justified.
-
-Thus:
-
-> **The existence of predicted danger does not automatically justify
-> forced assistance.**
-
-and:
-
-> **The possibility of future incapacity is not equivalent to present
-> incapacity.**
+A predicted stumble does not justify grabbing a participant, and they may recover independently. Forced support is last resort on independently justified actual conditions. Future predicted incapacity ≠ present incapacity. See CP-03/05.
 
 ------------------------------------------------------------------------
 
@@ -5953,150 +3662,31 @@ Therefore:
 
 # 166. The Handrail as Universal Infrastructure
 
-A further strength of the handrail analogy is that a handrail is not
-reserved only for a legally defined class of vulnerable person.
-
-It can be used by:
-
--   an elderly participant;
--   an injured participant;
--   a healthy participant who stumbles;
--   a child;
--   someone carrying a load;
--   someone experiencing temporary dizziness;
--   someone with a permanent disability.
-
-It does not require a moral judgement.
-
-It does not require a permanent classification.
-
-This suggests:
-
-> **Good civil support should often be designed as universally
-> accessible capability rather than activated only after a participant
-> has been officially classified as failing.**
+Design universally accessible support capability where practical without requiring a permanent vulnerability classification or moral judgement; it may help older, injured, healthy, young, temporarily unsteady or disabled participants. See CP-06 and *Handrail Civil Support Architecture*.
 
 ------------------------------------------------------------------------
 
 # 167. Universal Support Reduces Stigma
 
-When useful support is available to everyone, participants may not need
-to acquire a stigmatising status before accessing it.
-
-Instead of:
-
-**PROVE FAILURE**
-
-↓
-
-**RECEIVE HELP**
-
-the architecture may sometimes become:
-
-**SUPPORT EXISTS**
-
-↓
-
-**USE IT WHEN USEFUL.**
-
-This can reduce:
-
--   stigma;
--   gatekeeping;
--   administrative burden;
--   intrusive eligibility assessments;
--   delayed assistance;
--   crisis dependence.
-
-Not every service can be universally available without constraints.
-
-But the Handrail Principle suggests that universal low-cost access
-should be considered wherever practical.
+Universal low-cost access where feasible can reduce stigma, gatekeeping, intrusive eligibility, administration, delayed help and crisis dependence. Not all services are unconstrained or universally available. See CP-06.
 
 ------------------------------------------------------------------------
 
 # 168. The Handrail and the Size 9 Shoe Problem
 
-The Handrail Principle also connects directly with the Size 9 Shoe
-Problem.
-
-Infrastructure developed because a minority particularly needs it may
-ultimately improve life for many participants.
-
-A handrail built for someone with reduced mobility may also assist:
-
--   an injured athlete;
--   a parent carrying a child;
--   a tired worker;
--   someone recovering from surgery;
--   or anyone who slips.
-
-Likewise, civil infrastructure designed for an outlier may reveal a
-better general architecture.
+Minority-need infrastructure can benefit many others (e.g. a mobility handrail assists injured athletes, parents with children, tired workers and recovering participants); outliers reveal better general design. See §169.
 
 ------------------------------------------------------------------------
 
 # 169. Outlier-First Support Design
 
-The emerging process becomes:
-
-**IDENTIFY BADLY SERVED OUTLIER**
-
-↓
-
-**IDENTIFY STRUCTURAL BARRIER**
-
-↓
-
-**CREATE LOW-INTRUSION SUPPORT**
-
-↓
-
-**MAKE SUPPORT GENERALLY ACCESSIBLE WHERE PRACTICAL**
-
-↓
-
-**OBSERVE WHO BENEFITS**
-
-↓
-
-**REDESIGN CORE INFRASTRUCTURE IF BENEFIT GENERALISES.**
-
-This is Outlier-First Design expressed at the service level.
+Badly served outlier → structural barrier → low-intrusion support → generally accessible where feasible → observe beneficiaries → redesign if benefit generalises. See *Portable Methodologies Extracted from the Layer-Zero Development Cycle* §2.
 
 ------------------------------------------------------------------------
 
 # 170. Civil Contact Points as a Handrail
 
-Civil Contact Points provide an existing example.
-
-They emerged partly from the problem of participants without stable
-residential addresses.
-
-However, separating:
-
-**CIVIL CONTACT**
-
-from:
-
-**RESIDENCE**
-
-may also benefit:
-
--   travellers;
--   temporary workers;
--   evacuees;
--   mobile participants;
--   abuse survivors;
--   off-world participants;
--   AIs;
--   hybrids;
--   people moving between jurisdictions.
-
-The support originally designed around an edge case becomes normal
-useful infrastructure.
-
-The handrail becomes part of the path.
+Civil Contact Points separate contact from residence, supporting travellers, temporary workers, evacuees, mobile people, abuse survivors, off-world participants, AIs, hybrids and cross-jurisdiction movement. The edge-case support becomes shared infrastructure. See *Civil Contact Points — Portable Participation and Onboarding Infrastructure*.
 
 ------------------------------------------------------------------------
 
@@ -6163,183 +3753,43 @@ It gives participants tools with which to exercise it.
 
 # 174. Metrics Can Identify Missing Handrails
 
-Aggregate Metrics may reveal where support infrastructure is absent.
-
-For example:
-
-**REPEATED TRAJECTORY**
-
-JOB LOSS
-
-↓
-
-FINANCIAL CRISIS
-
-↓
-
-HOUSING LOSS
-
-may indicate that a useful handrail is missing between:
-
-**JOB LOSS**
-
-and:
-
-**FINANCIAL CRISIS.**
-
-The appropriate question is then:
-
-> **Could low-intrusion support at this earlier point reduce later
-> severe failure?**
-
-Metrics therefore need not merely identify failing individuals.
-
-They can identify **missing civil infrastructure**.
+Repeated job loss → financial crisis → housing loss may reveal absent early support between the first two states. Examine whether low-intrusion help at that point reduces severe failure; Metrics can reveal infrastructure gaps rather than failing individuals. See §175 and *Handrail Civil Support Architecture*.
 
 ------------------------------------------------------------------------
 
 # 175. Shift the Diagnostic Question
 
-This suggests an important change in perspective.
-
-Instead of asking only:
-
-> **What is wrong with this participant?**
-
-the Concord should also ask:
-
-> **What support was absent at the point it could have helped?**
-
-and:
-
-> **Which feature of the system converted a manageable difficulty into a
-> crisis?**
-
-This keeps Layer-Zero analysis connected to architectural reform.
+Ask not only what is wrong with the participant, but what timely support was absent and which system feature converted a manageable difficulty into crisis. See *Layer-Zero Systems Interface* §§13–15/21/24.
 
 ------------------------------------------------------------------------
 
 # 176. A Failure May Reveal a Missing Handrail
 
-A participant experiencing crisis may therefore reveal:
-
--   missing support;
--   inaccessible support;
--   badly timed support;
--   over-restrictive eligibility;
--   excessive bureaucracy;
--   poor communication;
--   inappropriate thresholds;
--   or overly intrusive support that participants rationally avoid.
-
-The crisis may partly represent a civilisational design failure.
-
-This does not imply that every individual failure is caused by
-civilisation.
-
-It means:
-
-> **individual outcomes can contain information about infrastructure
-> quality.**
+Crisis may expose absent, inaccessible, mistimed, overrestricted, bureaucratic, poorly communicated or intrusive support participants avoid; not every individual failure is civilisationally caused. Individual outcomes can evidence infrastructure quality. See §§174–177.
 
 ------------------------------------------------------------------------
 
 # 177. Handrails Must Be Reachable
 
-A handrail that exists too far from the path is functionally useless.
-
-Similarly, a civil service may technically exist but remain inaccessible
-because of:
-
--   cost;
--   location;
--   waiting time;
--   paperwork;
--   communication barriers;
--   eligibility thresholds;
--   stigma;
--   digital exclusion;
--   fear of punitive consequences.
-
-Therefore the architecture should distinguish:
-
-**SERVICE EXISTS**
-
-from:
-
-**SERVICE IS MEANINGFULLY ACCESSIBLE.**
-
-Metrics should examine both.
+A service may exist yet be inaccessible through cost, location, waits, paperwork, communication barriers, eligibility, stigma, digital exclusion or fear of punitive consequences. Measure actual accessibility separately from service existence (CP-06).
 
 ------------------------------------------------------------------------
 
 # 178. Handrails Must Be Trustworthy
 
-A person will not use a handrail they believe may collapse.
-
-Likewise, participants may avoid support systems they do not trust.
-
-Trust can be damaged if:
-
--   support data is reused for punishment;
--   confidentiality is weak;
--   access creates stigma;
--   service use harms employment;
--   personal data leaks;
--   law enforcement routinely accesses support records;
--   systems are coercive.
-
-Therefore privacy and purpose separation are not merely abstract rights.
-
-They directly influence whether support infrastructure works.
+Support avoidance may reflect punitive reuse, weak confidentiality, stigma, employment harm, data leaks, routine policing access or coercion. Privacy and purpose separation are functional trust requirements as well as rights. See §§157–158/179.
 
 ------------------------------------------------------------------------
 
 # 179. Privacy as Functional Support Infrastructure
 
-Privacy itself may therefore be part of the handrail.
-
-A participant may seek help only if they know:
-
--   why data is collected;
--   who can access it;
--   what will be anonymised;
--   what will be retained;
--   what may legally be disclosed;
--   and how exceptional access is controlled.
-
-This connects the Handrail Principle directly to:
-
--   citizen data ownership;
--   anonymisation boundaries;
--   provenance;
--   purpose separation;
--   and exceptional-access architecture.
+Trust requires knowing purpose, access, anonymisation, retention, lawful disclosure and exceptional-access controls. Privacy is functional support infrastructure. See §§158/178, *Intermediary Personal-Data Boundary* and *Support-to-Investigation Firewall*.
 
 ------------------------------------------------------------------------
 
 # 180. The Handrail Must Not Become a Cage
 
-There is another failure mode.
-
-Support initially offered voluntarily may gradually become:
-
--   mandatory;
--   dependency-producing;
--   surveillance-heavy;
--   difficult to leave;
--   controlling;
--   or conditional upon behavioural conformity.
-
-The metaphor therefore provides another safeguard:
-
-> **A handrail should help the participant walk; it should not become a
-> cage around the path.**
-
-The continuing test is:
-
-> **Does this support expand practical autonomy, or is it gradually
-> replacing autonomy?**
+Voluntary support must not become mandatory, dependency-producing, surveillance-heavy, difficult to exit, controlling or conformity-conditioned. Ask whether practical autonomy expands or is replaced. See CP-05 and §184.
 
 ------------------------------------------------------------------------
 
@@ -6368,83 +3818,19 @@ This aligns Handrail architecture with Metrics.
 
 # 182. Successful Exit Is Often a Positive Outcome
 
-Many service systems can develop incentives to retain participants.
-
-However, where appropriate:
-
-> **a participant no longer needing the service may represent success.**
-
-For a handrail-like system, ideal outcomes may include:
-
-**USED WHEN NEEDED**
-
-↓
-
-**STABILITY RESTORED**
-
-↓
-
-**SUPPORT REDUCED**
-
-↓
-
-**PARTICIPANT CONTINUES AUTONOMOUSLY.**
-
-Metrics should not penalise systems merely because successful
-participants stop using them.
+When appropriate, restored stability → reduced support → autonomous continuation is success, not evidence of service failure. Metrics should not incentivise retaining successful participants. See §181 and CA-01 §10.4.
 
 ------------------------------------------------------------------------
 
 # 183. Ongoing Support Can Also Be Successful
 
-At the same time, not every participant should be expected to exit
-support.
-
-For some circumstances:
-
--   long-term disability;
--   chronic illness;
--   permanent communication needs;
--   progressive disease;
-
-continuing support may be appropriate.
-
-Success should therefore be measured against:
-
-> **the participant's realistically achievable autonomy and quality of
-> life**
-
-rather than a universal assumption that independence means zero
-assistance.
+Long-term disability, chronic illness, permanent communication needs and progressive disease may justify continuing support. Success is realistically achievable autonomy/quality of life, not zero assistance. See §139.
 
 ------------------------------------------------------------------------
 
 # 184. Dependency Versus Interdependence
 
-The Concord should distinguish:
-
-**harmful dependency**
-
-from:
-
-**ordinary interdependence.**
-
-All civilisation relies upon shared infrastructure.
-
-People depend upon:
-
--   roads;
--   electricity;
--   healthcare;
--   communication;
--   food systems;
--   law;
--   transport.
-
-Using a handrail does not make a participant improperly dependent.
-
-The question is whether support unnecessarily transfers control or
-suppresses capability.
+Ordinary interdependence on shared roads, energy, health, communications, food, law and transport is not harmful dependency. Examine unnecessary control transfer or capability suppression. See CP-05 and §180.
 
 ------------------------------------------------------------------------
 
@@ -6803,131 +4189,16 @@ The architecture therefore preserves a strong asymmetry:
 
 # 202. A General Concordian Support Architecture
 
-The developing system can now be summarised as:
-
-**OBSERVE REALITY**
-
-↓
-
-**MODEL POSSIBILITIES**
-
-↓
-
-**IDENTIFY SUPPORT GAPS**
-
-↓
-
-**BUILD HANDRAILS**
-
-↓
-
-**MAKE SUPPORT ACCESSIBLE**
-
-↓
-
-**PARTICIPANT REMAINS AUTONOMOUS WHERE POSSIBLE**
-
-↓
-
-**INCREASE SUPPORT ONLY WHERE NEEDED**
-
-↓
-
-**TRANSFER AUTHORITY ONLY WHERE STRONGLY JUSTIFIED**
-
-↓
-
-**PROVENANCE-RECORD CONSEQUENTIAL AUTHORITY**
-
-↓
-
-**RESTORE OR PRESERVE MAXIMUM ACHIEVABLE AUTONOMY**
-
-↓
-
-**LEARN FROM OUTCOMES**
-
-↓
-
-**IMPROVE THE HANDRAILS.**
+Observe actual conditions → model possibilities → identify gaps/build accessible handrails → preserve autonomy → increase support only with need → depart from participant-directed decision-making only where independently lawful and strongly justified → provenance → preserve/restore achievable autonomy → learn/improve. See §201 and CA-01.
 
 ------------------------------------------------------------------------
 
 # 203. Integrated Proposition
 
-The preceding work originally asked how prediction could prevent
-avoidable crisis without becoming paternalistic.
-
-The Handrail Principle offers an intuitive answer.
-
-Prediction need not mean control.
-
-It can mean that useful support is already present before the
-participant needs it.
-
-Metrics need not identify who should be controlled.
-
-They can reveal where civilisation should build better support.
-
-A civil system therefore does not need to choose only between:
-
-**DO NOTHING**
-
-and:
-
-**TAKE CONTROL.**
-
-It can instead:
-
-**MAKE SUPPORT AVAILABLE.**
-
-The participant may then remain free to walk.
+Prediction can prepare support before need without control; Metrics can identify infrastructure gaps rather than people to control. Between inaction and takeover, make support available. This remains the candidate Handrail proposition.
 
 ------------------------------------------------------------------------
 
 # 204. Continuation Conclusion
 
-The Handrail analogy provides a simple expression of a much larger
-Concordian architecture.
-
-A good handrail:
-
--   exists before the fall;
--   does not interfere with someone walking normally;
--   can be ignored;
--   is easy to reach;
--   assists different people for different reasons;
--   does not demand a permanent label;
--   and helps the person continue under their own power wherever
-    possible.
-
-Civil support systems can aspire to the same qualities.
-
-Layer −0 prediction can identify where handrails may be useful.
-
-Metrics can reveal where handrails are missing.
-
-Outlier-First Design can reveal who cannot reach the existing handrails.
-
-Citizen data protections can ensure that touching the handrail does not
-expose the participant unnecessarily.
-
-Purpose separation can prevent the handrail becoming a tripwire.
-
-Guardian Stewardship can govern the exceptional circumstances in which
-stronger support is required.
-
-Recursive Oversight can ensure that increased authority remains
-accountable.
-
-The emerging candidate principle is therefore:
-
-> **Build civilisation so that support is near enough to use before
-> crisis, light enough to ignore when unnecessary, strong enough to help
-> when needed, and constrained enough that it does not become control
-> merely because it exists.**
-
-And the underlying objective remains:
-
-> **Support the participant toward the greatest autonomy that reality
-> permits.**
+Candidate: make support available before crisis, ignorable when unnecessary, accessible, useful without permanent labels and strong enough to assist without replacing autonomy. Layer −0, Metrics and outlier analysis identify gaps; data protection/purpose separation prevent tripwires; Guardian Stewardship requires separate justification and Recursive Oversight ensures accountable authority. Aim for the greatest autonomy reality permits. No operational adoption or validation.
