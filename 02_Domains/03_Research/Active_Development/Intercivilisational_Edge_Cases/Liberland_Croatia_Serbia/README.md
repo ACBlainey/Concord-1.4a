@@ -7,20 +7,14 @@
 
 ## Purpose
 
-This folder is reserved for a case study examining how Concord Civilisational Wrapper architecture might operate where one participant has **uncertain, disputed or incomplete international legal standing**.
+This case examines the wrapper for a developing polity with disputed or incomplete international standing. Neither full statehood nor legal irrelevance is presumed. As background to the original September 2026 study, Liberland is a self-declared micronation founded in 2015 on the Gornja Siga area of the Danube frontier between Croatia and Serbia; the study records its own terms acknowledging limits on recognition and territorial control. Current positions require independent verification.
 
-The Free Republic of Liberland is a self-declared micronation founded in 2015 on the Gornja Siga area of the Danube frontier between Croatia and Serbia. Liberland presents itself as a sovereign constitutional republic. However, it is not recognised by the United Nations or by the majority of states, and its own published terms acknowledge that it lacks full territorial control and that its laws and legal acts may not be recognised externally.
-
-This makes Liberland useful for wrapper research because it is not a normal established-state case.
-
-The study should therefore avoid assuming in advance either:
-
-- that Liberland possesses full recognised statehood; or
-- that Liberland is legally irrelevant merely because that statehood is disputed.
-
-Instead, the wrapper question is:
+Current papers:
+- [Liberland and the Sovereignty-Neutral Wrapper](Liberland%20and%20the%20Sovereignty-Neutral%20Wrapper%20%E2%80%94%20Functional%20Interoperability%20Without%20Resolution%20of%20Political%20Status.md) — §§3–14 non-inference and disputed status; §§15–17 success, failure and provenance.
+- [Liberland as a Precursor Case for Emergent Polities and Multisubstrate Statehood](Liberland%20as%20a%20Precursor%20Case%20for%20Emergent%20Polities%20and%20Multisubstrate%20Statehood.md) — §§3–6 recognition and readiness; §§16–21 representational variables, portable modules and comparative research.
 
 > **Can an interoperability architecture represent and manage relationships involving a developing polity whose territorial control, recognition, jurisdiction and diplomatic standing are incomplete or disputed?**
+
 
 ## Research Relationship and Current Status
 
@@ -74,22 +68,12 @@ This separation is especially important because the case may later become experi
 
 ## Why This Is a Distinctive Test
 
-The previously proposed case studies mainly involve established states with clear international personalities, even where their political systems or bilateral relationships differ sharply.
+Unlike established-state boundary cases, this case separates sovereignty claims, recognition, contested control, neighbouring-state access and enforcement, citizenship/e-residency and representative activity. See *Precursor Case*, §§3–6 and 16, and *Sovereignty-Neutral Wrapper*, §§3–6.
 
-Liberland presents a different problem:
 
-**Polity claims sovereignty**  
-**Neighbouring states do not fully recognise that claim**  
-**Territorial control is incomplete or contested**  
-**Access and enforcement involve neighbouring-state authorities**  
-**Citizenship and e-residency systems exist**  
-**Diplomatic and representative activity exists without broad formal recognition**
+## Reported Scale in the Original Research Note
 
-The wrapper must therefore cope with uncertainty over who possesses authority to speak for a territory, which jurisdiction applies, which documents are recognised, who can make binding agreements, and what status individuals possess when interacting across the boundary.
-
-## Current Scale
-
-Liberland's own public materials currently report figures in roughly the following range:
+The September 2026 research note records figures from Liberland's own public materials in roughly the following range (historical, unverified):
 
 - approximately **700–1,000 registered citizens**;
 - more than **4,000 e-residents**;
@@ -118,26 +102,10 @@ This case should examine at least the following questions:
 
 ## Legal-Status Neutrality
 
-The wrapper should not decide statehood merely because the case needs an interface.
-
-A useful principle to test is:
-
 > **Interoperability does not require prior agreement on full political recognition.**
 
-A wrapper may be able to represent several layers separately:
+Represent recognition, claimed sovereignty, control, administration, document recognition, contracting capacity, access and civil standing independently (*Precursor Case*, §§3–6/16). Use the four-layer record and express non-inference condition in *Sovereignty-Neutral Wrapper*, §§12–13. Do not decide statehood merely because an interface is required.
 
-**Claimed sovereignty**  
-**External recognition**  
-**Effective territorial control**  
-**Administrative capacity**  
-**Document recognition**  
-**Treaty or contracting capacity**  
-**Physical access**  
-**Civil status of participants**
-
-These layers may not align.
-
-This could become an important general wrapper capability for disputed territories, autonomous regions, governments in transition, exile administrations, emerging settlements and future off-world polities.
 
 ## Croatia and Serbia
 
@@ -184,29 +152,8 @@ These distinctions may be central to this case.
 
 ## Developing Polity Rather Than Fixed State
 
-Liberland is also useful because its institutions are still developing.
+An emerging polity may lack settled constitutions, ministries, borders, courts, passports, infrastructure and diplomatic institutions. Assess function-specific interoperability readiness independently of statehood, including identifiable **legitimate** representatives and continuity through leadership changes; the ten readiness factors are set out in *Precursor Case*, §6.
 
-A wrapper designed only for mature states may assume stable constitutions, settled ministries, recognised borders, established courts, standard passports, mature infrastructure and long-standing diplomatic institutions.
-
-An emerging polity may have none of those in settled form.
-
-The wrapper therefore needs to ask:
-
-> **What minimum civil capabilities must exist before another civilisation can interact reliably with an emerging polity?**
-
-Possible capability dimensions include:
-
-- identifiable legitimate representatives;
-- persistent records;
-- predictable procedures;
-- capacity to honour commitments;
-- defined responsibility;
-- dispute-handling mechanisms;
-- identity verification;
-- continuity through leadership changes;
-- and sufficient control over the domain in which an agreement is supposed to operate.
-
-This may reveal a distinction between **statehood** and **interoperability readiness**.
 
 ## Portable-Module Applicability
 
@@ -257,27 +204,13 @@ The Ratchet should preserve the evidence, identify what actually failed, and det
 
 ## Concord Non-Governance Principle
 
-This case remains subject to the general Concord Wrapper Non-Governance Principle.
+Concord supplies architecture, not sovereign determinations, mediation, territorial administration, supervision or authority to redesign institutions. Any use or evaluation must be voluntary and properly authorised. Mediation is a separate, explicitly authorised function, not inherent in wrapper adoption. See *Precursor Case*, §17, and *Concord Wrapper Non-Governance and Optional Mediation Principle*, §§2–9.
 
-The Concord supplies an architectural toolset. It does not determine whether Liberland is a state, mediate its disputes with Croatia or Serbia, administer the territory, supervise any adopted wrapper, or acquire authority merely because parties use Concord-developed procedures.
-
-Any actual utilisation would depend upon the participating parties and whatever legitimate authorities they recognise.
-
-Optional Concord or third-party mediation would be a separate, explicitly authorised function rather than an inherent component of wrapper adoption.
-
-Likewise, the existence of an accessible developing polity does not give the Concord a mandate to redesign its institutions. Any portable-module evaluation or wrapper use would require voluntary, properly authorised participation.
 
 ## Comparative Value
 
-This case complements the other wrapper studies well:
+Contrast North–South Korea (high hostility/low interoperability), the proposed United States–China case (strategic rivalry/high interoperability) and Liberland (disputed standing/developing institutions). The *Precursor Case*, §§19–21, and *Sovereignty-Neutral Wrapper*, §19, add multisubstrate emergence and Kashmir comparators. A common grammar across differing political maturity, recognition and sovereignty would strengthen, not prove, the hypothesis. Experimental interest is not institutional engagement.
 
-- **North–South Korea:** high hostility, low interoperability, clear established state actors;
-- **United States–China:** strategic rivalry with extensive existing interoperability;
-- **Liberland–Croatia–Serbia:** uncertain recognition, disputed jurisdiction, small developing polity, incomplete territorial control, and a hypothetical future route to voluntary practical evaluation.
-
-If the same wrapper grammar remains useful across all three, this would provide stronger evidence that the architecture is capable of handling not only different political systems, but different **degrees of political maturity, recognition and sovereignty**.
-
-Liberland is therefore especially interesting experimentally, but that experimental interest must not be mistaken for existing institutional engagement.
 
 ## Initial Sources for Later Research
 
