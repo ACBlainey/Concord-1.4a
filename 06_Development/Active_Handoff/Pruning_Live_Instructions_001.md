@@ -578,3 +578,6 @@ _No active instructions at creation. Append new entries below this line using th
 
 
 - Dot-Research-Pruning-20261231 / DOT-KOREA-README-20270102T034642549Z, 2027-01-02T03:46:42.549Z, READ_AND_UNDERSTOOD for PRUNE-LIVE-20261106-001, PRUNE-LIVE-20261108-OWN-ROW-APPEND, PRUNE-LIVE-20261108-NO-EMAIL-UPDATES, PRUNE-LIVE-20261109-ARCHITECTURE-ONLY, PRUNE-LIVE-20261125-COMPLETION-EVIDENCE, PRUNE-LIVE-20261125-PERIODIC-CHECKS and PRUNE-LIVE-20261128-HANDOFF-002. Research-only Korean case navigation review; retain evidence-classification boundary and current study routing, compare case scope, no other-domain/native edits, schedule or email changes.
+
+
+- Dot-Research-Pruning-20261231 / DOT-LIBERLAND-README-20270102T041424077Z, 2027-01-02T04:14:24.077Z, READ_AND_UNDERSTOOD for PRUNE-LIVE-20261106-001, PRUNE-LIVE-20261108-OWN-ROW-APPEND, PRUNE-LIVE-20261108-NO-EMAIL-UPDATES, PRUNE-LIVE-20261109-ARCHITECTURE-ONLY, PRUNE-LIVE-20261125-COMPLETION-EVIDENCE, PRUNE-LIVE-20261125-PERIODIC-CHECKS and PRUNE-LIVE-20261128-HANDOFF-002. Research-only Liberland case navigation review; preserve dated relationship disclosure, staged authorization, case-specific research questions, source leads, and module/pilot criteria. No external engagement, other-domain/native edits, schedule or email changes.
