@@ -130,54 +130,27 @@ This is where ESCP becomes critical.
 
 ## 6. Anchoring test
 
-### Scenario
-A patient initially presents with findings strongly compatible with Diagnosis A.
-
-A becomes the working diagnosis.
-
-Later observations repeatedly conflict with A while supporting Diagnosis B.
-
-### Failure mode
-The clinician/system treats every new observation as a reason to refine A rather than reconsider A.
-
-### MIRT response
+The conceptual scenario tests anchoring: repeated conflicting observations favour B rather than the initially plausible A. The mirrored architecture requires reconsideration rather than forced refinement of A.
 
 **Accumulating Opposing Structure -> Diagnosis-Hypothesis Review**
-
-Then:
 
 **Current Diagnosis Weakens -> Differential Reopens -> Alternative Hypotheses Compared**
 
 ### Result
 PASS.
 
-The architecture transfers the anti-confirmation-bias behaviour intact.
-
 ## 7. High-quality test, narrow proposition
 
-### Scenario
-A highly reliable test establishes Biological Finding X.
-
-Finding X is associated with Diagnosis A but is not unique to it.
-
-### Required reasoning
-
-**Strong Evidence For Finding X != Conclusive Evidence For Diagnosis A**
-
-The Reality Tree makes the intermediate proposition explicit:
+Reliable evidence establishes Finding X, which is associated with A but not unique to it. Preserve the intermediate inference and its conditions.
 
 **Test -> Finding X -> Supports A Under Conditions**
 
-rather than collapsing:
+**Strong Evidence For Finding X != Conclusive Evidence For Diagnosis A**
 
-**Positive Test -> A**
+**Strong Evidence For Proposition X != Strong Evidence For Broader Proposition Y**
 
 ### Result
 PASS.
-
-This directly reproduces the policing stress-test finding:
-
-**Strong Evidence For Proposition X != Strong Evidence For Broader Proposition Y**
 
 ## 8. False-negative / contradictory evidence scenario
 
@@ -204,82 +177,34 @@ Mirrored trees preserve contradiction without prematurely resolving it.
 
 ## 9. Multiple simultaneous conditions
 
-### Initial question
-**Which single diagnosis explains the patient?**
-
-Several findings appear mutually inconsistent.
-
-### ESCP trigger
-The system tests the hidden assumption that there must be one diagnosis.
-
-Expanded hypothesis:
-
-**More Than One Condition / Cause Is Present**
-
-Previously contradictory branches may then become compatible.
-
-### Result
-PASS — HIGH VALUE.
-
-This reproduces the multiple-actor policing case almost exactly.
+Apparently contradictory findings may fit multiple simultaneous conditions. The conceptual test challenges the assumption of a single diagnosis rather than forcing exclusive branches.
 
 **Singular Root Question != Necessarily Singular Reality**
 
+### Result
+PASS — HIGH VALUE.
+
 ## 10. Wrong clinical framing
 
-### Initial question
-**Which disease explains Finding Y?**
-
-The candidate disease trees all fit poorly.
-
-### ESCP trigger
-The system asks whether the disease framing itself is wrong.
-
-Expanded possibilities may include:
-- normal variation;
-- measurement error;
-- medication effect;
-- environmental effect;
-- transient state;
-- interaction between systems;
-- unknown mechanism.
+When all disease hypotheses fit poorly, the conceptual test reopens the framing: normal variation, measurement error, medication effect, environmental effect, transient state, system interaction or unknown mechanism remain possibilities.
 
 ### Result
 PASS — HIGH VALUE.
 
-The method can detect a wrong question rather than merely selecting the least-bad diagnosis from an incomplete list.
-
 ## 11. Diagnostic consensus
 
-### Scenario
-An early diagnosis becomes accepted by several clinicians.
-
-Subsequent clinicians inherit it and interpret observations through that frame.
-
-### Required response
+An inherited interpretation repeatedly restated by clinicians is not new independent observation. Preserve the distinction in the record.
 
 **Clinical Consensus != Independent Evidence**
 
 **Repeated Restatement Of Diagnosis != Corroboration**
 
-The tree must distinguish new independent observations from repetition of the existing interpretation.
-
 ### Result
 PASS.
 
-This transfers the dependency/provenance safeguard intact.
-
 ## 12. Automated diagnostic model
 
-### Scenario
-An AI/analytical system gives Diagnosis A a high confidence value.
-
-### Required response
-The model output can be represented as a bounded analytical input with provenance and limitations.
-
-It does not automatically become the underlying medical evidence.
-
-Where possible, the observations on which it relies should remain separately represented.
+Automated confidence is a bounded analytical input with provenance and limitations; the underlying observations remain separately represented where possible.
 
 **Model Confidence != Clinical Fact**
 
@@ -288,45 +213,22 @@ Where possible, the observations on which it relies should remain separately rep
 ### Result
 PASS.
 
-The architecture remains substrate-neutral.
-
 ## 13. Treatment-response evidence
 
-### Scenario
-A treatment expected to improve Diagnosis A is followed by improvement.
-
-### Required response
-The improvement may support A but does not automatically prove A.
-
-Alternative explanations may include:
-- spontaneous improvement;
-- non-specific treatment effect;
-- treatment affecting several possible conditions;
-- simultaneous intervention;
-- measurement variation.
-
-Tree structure preserves the causal step:
+A conceptual improvement following treatment can support A without establishing unique causation; alternative explanations include spontaneous improvement, non-specific effects, effects on several conditions, simultaneous intervention and measurement variation.
 
 **Treatment -> Observed Change -> Supports Causal Proposition Under Assumptions**
 
 ### Result
 PASS.
 
-The method prevents outcome correlation from silently becoming unique causal proof.
-
 ## 14. Dynamic evidence
 
-Diagnostic trees change as the health state and available information change.
+New observations, tests, responses or corrected history may strengthen, weaken or invalidate a hypothesis as information or the participant's underlying state changes.
 
 **Past Diagnostic Support != Permanent Diagnostic Truth**
 
-New symptoms, tests, observations, treatment responses or corrected history may strengthen, weaken or invalidate a hypothesis.
-
-The method therefore supports:
-
 **Material Evidence Change -> Diagnostic Hypothesis Reassessment**
-
-This is structurally identical to the policing/prosecution architecture while producing a domain-specific consequence.
 
 ## 15. Consequential action remains separate
 
