@@ -186,20 +186,7 @@ It should not be interpreted as exhaustive.
 
 ## A. Judicial Steward Selection
 
-Unresolved:
-
-- nomination sources;
-- qualification thresholds;
-- selection stages;
-- public participation;
-- professional participation;
-- Governance participation;
-- judicial participation;
-- independent appointment bodies;
-- anti-guild safeguards;
-- anti-populist safeguards;
-- anti-political safeguards;
-- and final appointment authority.
+Section 05 §91.3 establishes civil progression, education and accreditation, role-specific eligibility/conflict checks, lawful independent selection/appointment, particular office and the separate case-specific decision gate. Participation and qualification do not confer appointment or authority. The open design is the exact role-specific qualification/participation mapping, nomination and selector arrangement (including initial bootstrap and the respective public, professional, Governance and Judiciary roles), independent appointment safeguards against guild, populist and political capture, shadow-service expectations and temporal/equivalent-experience gates, reinstatement and challenge mechanisms.
 
 The architecture must satisfy:
 
@@ -207,37 +194,11 @@ The architecture must satisfy:
 
 ## B. Terms and Rotation
 
-Unresolved:
-
-- fixed versus renewable terms;
-- staggered rotation;
-- age or capability limits;
-- continuity;
-- reappointment;
-- reappointment capture;
-- long-term independence;
-- and institutional memory.
-
-Permanent tenure may reduce some political pressure while increasing entrenchment.
-
-Short terms may increase accountability while increasing appointment dependency.
-
-Further analysis is required.
+Section 05 §§93.4–5 establish fixed terms, staggered rotation, no immediately consecutive appointment to the same position or area, patch education and appraisal/exit interview. Term expiry ends the particular mandate, not earned qualification. Further work concerns term length, geographical or jurisdictional boundaries, any longer-term return/lifetime occupancy restrictions, capacity/eligibility limits, continuity and anti-capture during renewal, institutional memory and lawful reappointment safeguards. Do not reopen the fixed-term principle as though no architecture exists.
 
 ## C. Judicial Removal
 
-Unresolved:
-
-- initiating authority;
-- investigative authority;
-- evidential standard;
-- adjudicating institution;
-- appeal;
-- temporary suspension;
-- incapacity;
-- misconduct;
-- corruption;
-- and system-wide conflict.
+Sections 05 §99.2 and 15_A §§1026.1–2 establish referral, independent investigation, separately authorised temporary restriction, conflict-screened fitness adjudication, disciplinary appeal, Education competence assessment and distinct case-impact review. Established grounds include serious misconduct, corruption, capacity/competence failure and material or repeated binding-standard failure; lawful dissent and reversal alone are not grounds. Unresolved: the exact independent selector and bootstrap, proof standard, suspension duration, appeal route, recusal/exhaustion and system-wide conflict contingencies.
 
 The architecture must protect:
 
@@ -245,67 +206,19 @@ The architecture must protect:
 
 ## D. Ordinary Appellate Architecture
 
-Unresolved:
-
-- number of appeal levels;
-- appeal as of right versus permission;
-- specialist appeals;
-- Triadic appellate panels;
-- final ordinary appellate court;
-- and relationship to the Constitutional Court.
-
-The Constitutional Court should not become the ordinary final court merely because it is constitutionally important.
+Sections 04 §§79.3–4 and 11 §389.1 establish the finite ordinary route, three-calendar-month ordinary merits interval (with separately authorised expedited and urgent protection routes) and independently gated extraordinary reopening. Remaining design: exact number of levels, automatic entitlement versus permission for each case type, specialist appeals/panels and Triadic appellate composition, final ordinary body and relationship to the Constitutional Court, admissibility/materiality and stay/enforcement effects. The Constitutional Court should not become the ordinary final court merely because it is constitutionally important.
 
 ## E. 3×3 Constitutional Court Aggregation
 
-Unresolved:
-
-- exact aggregation rule;
-- treatment of 1–1–1 Triad outcomes;
-- treatment of abstaining Triads;
-- partial jurisdiction;
-- mixed remedies;
-- fragmented reasoning;
-- remand;
-- rehearing;
-- incomplete panels;
-- emergency operation;
-- and replacement of recused Stewards.
-
-The current ordinary candidate is:
-
-> two of three independent Triad determinations establish operative Court concordance.
-
-But edge cases require formalisation.
+Sections 01 §§7.3A–B and 7.4 require a common lawful decision field, three complete independent equal Triad decision units and two mutually exclusive, exhaustive lawful outcomes for the mathematical binary guarantee: at least two agree. Missing, abstaining or invalid inputs cannot be silently reclassified into a binary merits vote; non-authorisation is not deadlock. The interaction with partial jurisdiction, mixed remedies, fragmented reasoning, abstention and genuinely nonbinary outcomes requires formal decomposition or a separately authorised resolution process. Remand, rehearing, emergency operation, incomplete panels and recusal/reconstitution must preserve the decision validity gates and §§1434.1, 1435.1. Formal testing remains required.
 
 ## F. Constitutional Court Deadlock
 
-A 1–1–1 result may occur.
-
-Possible responses include:
-
-- rehearing;
-- expanded reasoning;
-- new independent Triads;
-- reasoned constitutional abstention;
-- remand;
-- preservation of lower decision;
-- or another bounded mechanism.
-
-No answer should be selected merely because it guarantees an outcome.
+A 1–1–1 result cannot occur for three valid inputs to the same two-outcome binary gate (§7.3A). A genuinely nonbinary, mixed or incomparable result or a failed eligibility/validity gate can produce a non-decision or require further authorised process; the state must be recorded without manufacturing a majority. Lawful decomposition or another explicitly authorised resolution mechanism is to be designed and tested, including whether reasoned abstention, remand, rehearing or other bounded procedures are appropriate. No answer should be selected merely because it guarantees an outcome.
 
 ## G. Recursive Oversight Termination
 
-The architecture recognises that:
-
-- judges need accountability;
-- accountability institutions can fail;
-- their reviewers can fail;
-- and infinite oversight is impossible.
-
-A final architecture is required for bounded recursive oversight.
-
-This remains a major constitutional open question.
+Section 11 §389.1 establishes case-scoped review, finite ordinary routes, procedural finality without infallibility, an independently gated exceptional reopening route, and distinct disciplinary/audit/education functions. Neither a renamed application nor an allegation against the prior reviewer automatically reopens the original case. Remaining: precise independent exceptional gateway and admission threshold, terminal-body failure handling, materiality and limitation criteria, remedies, enforcement/stay effects and exact ordinary route. This is not a general cross-domain recursion terminator or a permanent superior overseer.
 
 ## H. Constitutional Amendment Hierarchy
 
@@ -374,33 +287,11 @@ These issues require dedicated development.
 
 ## L. Collective Entities
 
-The constitutional standing of:
-
-- corporations;
-- communities;
-- ecosystems;
-- AI collectives;
-- distributed organisations;
-- and future group minds
-
-requires further differentiation.
-
-Collective standing should not automatically erase the rights of constituent persons.
+Developed enterprise legal-person, fiduciary/guardian, affected-participant and commons standing interfaces inform collective representation. Representative standing is not ownership of the represented interest. Do not infer legal personhood for every ecosystem, community, AI collective, distributed organisation or future group mind; collective standing must not erase the rights of constituent persons. Remaining status, representation, authority and challenge procedures belong to the responsible domains.
 
 ## M. Resource Stewardship
 
-The wider Resource Stewardship architecture remains intentionally incomplete.
-
-Judicial questions will depend upon later resolution of:
-
-- stewardship authority;
-- commons;
-- ecological interests;
-- ownership;
-- allocation;
-- and intergenerational responsibility.
-
-The Judiciary should not silently complete this architecture through precedent.
+Law's developed candidate *Commons and Ecological Integrity — Shared Resource Stewardship and Future Opportunity Base Offence Architecture 001* (§§4–9, 12–21, 42–46 and 56–60) distinguishes continuing shared ecological/resource function and fair future opportunity. Absence of an individually identified victim does not eliminate the protected interest; standing or representation of commons confers neither allocation authority nor ownership, and current permission/use does not own future availability. See Section 12 Chapter 465 and Section 15_B Chapter 1138. Judiciary applies lawfully adopted constraints and remedies, not general allocation authority. The exact institutions, allocation, guardian/standing procedures, cross-jurisdiction effects, sector implementation, ecological thresholds and future claims remain to be finalised by responsible domains. The Judiciary should not silently complete this architecture through precedent.
 
 ## N. Interplanetary Jurisdiction
 
@@ -457,17 +348,7 @@ The invariant remains:
 
 ## R. Privacy and Permanent Memory
 
-Unresolved:
-
-- public archive versus protected archive;
-- rehabilitation;
-- expungement;
-- child records;
-- digital search;
-- AI training;
-- and long-term historical research.
-
-Preservation does not automatically imply universal publication.
+Historical, protected/public compartmentalisation, anonymisation, contestation/correction, archival access, and the changeable current legal state provide existing interfaces (Section 14 Chapters 821–826; Section 12 Chapter 497). Open design concerns lawful expungement/suppression, child and developmental records, digital search/discoverability, long-term historical research and AI training access, public-record decay and rehabilitation. Preservation does not automatically imply universal publication or perpetual operational consequences.
 
 ## S. Judicial Metrics
 
@@ -501,6 +382,20 @@ It requires:
 - pilots;
 - field evidence;
 - and long-term operation.
+
+## U. Prosecution threshold and adjudicative evidential burdens
+
+Law's *Independent Prosecution Function — Referral, Threshold and Adjudication Handoff 001* already establishes a substantial independent referral, sufficiency, return and sunset architecture. Its calibration and implementation remain open; it is not an undeveloped function. Prosecution referral sufficiency does not establish the court's decision burden or prove a claim. See Section 04 §§63.2–3, 67.2, 73.4 and Chapter 81, and Chapter 1273. Exact case-type standards, evidence gates and accountable application are design questions; empirical evaluation of performance is a separate Evidence Ladder question.
+
+## V. Protected consultation, silence and evidential completeness
+
+The existing custody and protected consultation design (§§63.2–3, 65.2–3), source-derived testimonial protection (§69.2), and mirrored adjudicative reasoning (§67.2) distinguish legitimately common evidence, protected representational material, lawful compelled-evidence boundaries and bounded proposition-relative completeness. Exact protected-evidence procedure, consent, exceptional boundaries, compelled participant evidence classifications, discovery and search/access authority, and empirical method validation remain open under the appropriate Law and Judiciary interfaces. Uncertainty does not create authority.
+
+## W. Citizen fact-finder and procedural implementation
+
+Compare the function, competence, independence, legitimacy, bias, failure modes and accountability of a citizen jury or citizen fact-finder (if any) with independently qualified Judicial Stewards, specialist assessors and AI assistance; do not presume an imported institution is necessary. Exact case-type allocation, standards, selector, service, deadlines, civil discovery, accommodation, default, evidential custody and enforcement failure routes remain design/implementation questions (Section 04 §§60.2–88.1). Empirical validation is separate.
+
+The wider questions of AI standing, digital identity, constitutional amendment, resource allocation, inter-civilisational sovereignty and general semantic governance remain dependencies of the responsible domains; requiring an answer for adjudication does not confer Judiciary authority to settle those architectures.
 
 # Chapter 1216 — Proposed Validation Programme
 
@@ -538,7 +433,7 @@ Examples:
 - corrupted evidence;
 - semantic drift;
 - incomplete Triad;
-- 1–1–1 Constitutional Court;
+- genuinely nonbinary 1–1–1 Constitutional Court outcomes and invalid binary gates;
 - and communication outage.
 
 ## Stage 3 — Simulation
@@ -548,7 +443,7 @@ Simulate:
 - court loads;
 - panel disagreement;
 - appeal pathways;
-- constitutional deadlock;
+- mixed/nonbinary constitutional outcomes and decision-gate failure (not numerical deadlock of three valid binary inputs);
 - common-source failure;
 - resource asymmetry;
 - and interplanetary latency.
@@ -567,6 +462,8 @@ Ask whether:
 Historical replay cannot prove counterfactual truth.
 
 It can identify mechanisms worth testing.
+
+For a historical replay of investigative/judicial reasoning, restrict the evaluator to evidence actually available at the historical decision point; later outcomes or corrected records must not leak into predictive validation. For evaluation of investigation, report observation context (more monitoring can produce more recorded incidents without a greater underlying incidence), dependencies across model-on-model inferences, and the authority-generated data feedback loop. Evaluate rights-cost as well as effectiveness: privacy loss, false accusations, chilling effects, discriminatory impact, avoidance of support, unnecessary investigation and loss of trust. Historical retention of a rejected capability or executable model is not permission for deployment; its custody may require stronger controls than documentary memory. Civil Security, Historical and Research own their respective investigative, preservation and testing implementations.
 
 ## Stage 5 — Synthetic Case Testing
 
