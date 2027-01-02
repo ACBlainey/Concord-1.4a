@@ -12,19 +12,7 @@
 
 ## 1. Purpose
 
-The Liberland–Croatia–Serbia case exposes a particularly important property of Concord wrapper architecture.
-
-A wrapper may function even where participants disagree fundamentally about what the relationship itself means.
-
-One participant may understand an interface as a relationship between sovereign political entities.
-
-Another may understand exactly the same interface as an administrative arrangement occurring within, adjacent to, or concerning its own sovereign jurisdiction.
-
-The operational mechanism can nevertheless function.
-
-This suggests that a Concord wrapper need not resolve sovereignty before enabling useful interoperability.
-
----
+Liberland–Croatia–Serbia is a hypothetical stress test of an interface that one participant treats as international and another treats as administrative or intra-jurisdictional. Can it function without first settling sovereignty?
 
 ## 2. Research Status
 
@@ -40,169 +28,53 @@ The case is being used as an architectural stress test.
 
 ## 3. The Central Paradox
 
-Suppose two participants establish a practical interface.
-
-One understands it as:
-
-> **An international interface between sovereign entities.**
-
-The other understands it as:
-
-> **A convenient administrative or political interface that does not recognise a separate sovereign state.**
-
-The two descriptions are politically incompatible.
-
-Yet both participants might still agree about who communicates with whom, how an emergency is reported, how access is handled, how an incident is recorded, how particular documents are treated, how environmental issues are communicated, how infrastructure is coordinated, or how responsibility is allocated.
-
-Therefore:
+A practical interface may be understood as either an international interface between sovereign entities or an administrative arrangement that does not recognise separate statehood. Parties may nevertheless agree on communication, emergency reports, access, incident records, document treatment, environmental or infrastructure coordination and responsibility.
 
 > **Agreement on Interface Function ≠ Agreement on Political Meaning**
 
----
-
 ## 4. The Wrapper Does Not Need to Decide
 
-A conventional political process may attempt to answer:
-
-> “Who is sovereign?”
-
-The wrapper asks a different question:
-
-> “What functions must occur between the participants despite the fact that sovereignty remains disputed?”
-
-This is not evasion.
-
-It is functional decomposition.
-
-The wrapper may record:
-
-**Liberland claims X**
-
-**Croatia claims Y**
-
-**Serbia holds position Z**
-
-while separately recording:
-
-**Operational procedure Q is mutually used**
-
-No logical requirement exists for Q to settle X, Y or Z.
-
----
+Record **Liberland claims X; Croatia claims Y; Serbia holds position Z** separately from **operational procedure Q is mutually used**. Q need not settle X, Y or Z. See *From Civilisational Wrappers to Fractal Interoperability* (Special Jurisdictions and Local Governance), §§21–23/32–35.
 
 ## 5. Operational Jurisdiction
 
-The case requires a distinction between operational reality and ultimate political legitimacy.
-
-An authority may currently patrol, regulate access, maintain infrastructure, issue documents, conduct emergency response, enforce particular laws or administer a service.
-
-Recording that fact does not automatically determine who possesses ultimate sovereignty.
-
-Therefore:
+Record current administration, enforcement, service and infrastructure operation separately from ultimate sovereignty.
 
 > **Operational Jurisdiction ≠ Ultimate Sovereignty**
 
-The wrapper should be capable of representing both.
-
----
-
 ## 6. Sovereignty-Neutral Interoperability
-
-The case supports a candidate principle:
 
 > **A Concord interoperability wrapper may permit participants with incompatible interpretations of sovereignty, jurisdiction or political status to establish a common functional interface without requiring either participant to adopt the other's interpretation.**
 
-This is sovereignty-neutral in a precise sense.
-
-The wrapper does not declare that Liberland is sovereign nor that Liberland is not sovereign merely because the wrapper exists.
-
-Instead:
+Use neither recognises nor denies Liberland sovereignty (Fractal Interoperability §22).
 
 > **Wrapper Use ≠ Sovereign Recognition**
 
----
-
 ## 7. Why General Wrapper Architecture Matters
 
-This neutrality becomes much easier to defend once wrappers are understood as general interoperability mechanisms rather than exclusively international mechanisms.
-
-If wrappers can also exist between US states, UK councils, GTP cells, regions, special jurisdictions and institutions, then use of a wrapper cannot logically imply statehood.
-
-The wrapper means only:
-
-> **A meaningful interface exists and requires structured interoperability.**
-
-This protects all participants from unintended political implications.
-
----
+Wrappers also apply between subnational, regional, local and institutional jurisdictions, so use cannot imply statehood (Fractal Interoperability §§3–6).
 
 ## 8. Same Interface, Opposite Interpretations
 
-The most interesting case occurs where the wrapper succeeds.
-
-Imagine prolonged peaceful operation.
-
-Liberland could potentially interpret that history as evidence that Croatia increasingly accepts its separate political existence.
-
-Croatia could potentially interpret the same history as a practical administrative mechanism that does not change its position concerning sovereignty.
-
-The same operational evidence is being interpreted through different political models.
-
-Both participants may believe successful operation supports their own position.
-
-Yet the underlying dispute may not have moved at all.
-
----
+Hypothetical prolonged peaceful operation might be interpreted by Liberland as increasing Croatian acceptance of separate existence, and by Croatia as unchanged administrative accommodation. Both could read the same history as favouring their position while the dispute remains unchanged.
 
 ## 9. Success-Induced Failure
 
-This creates a counterintuitive failure mode.
-
-**Functional Interoperability Succeeds**  
-→ **Conflict Declines**  
-→ **Interface Becomes Normal**  
-→ **Political Disagreement Becomes Less Visible**  
-→ **Each Participant Interprets Normality Differently**  
-→ **Each Assumes Tacit Support for Its Position**  
-→ **Expectations Diverge**  
-→ **Future Event Exposes the Divergence**  
-→ **Each Believes the Other Has Reversed or Betrayed the Established Arrangement**
-
-Peace itself has not failed.
-
-The interpretation of peace has failed.
-
----
+The success-induced failure sequence is generalised in Fractal Interoperability §27: operational normalisation → less visible disagreement → incompatible interpretations/tacit-consent assumptions → divergent expectations → later trigger/perceived betrayal and renewed escalation.
 
 ## 10. Tacit Recognition Drift
 
-This can be described as:
-
-> **Tacit Recognition Drift**
-
-It occurs where prolonged functional cooperation is gradually reinterpreted as evidence of political recognition that was never explicitly granted.
-
-Therefore:
+**Tacit Recognition Drift** is the reinterpretation of prolonged cooperation as recognition never explicitly granted (Fractal Interoperability §28).
 
 > **Operational Normalisation ≠ Tacit Recognition**
 
-and:
-
 > **Duration of Functional Accommodation ≠ Accumulated Political Consent**
-
----
 
 ## 11. Functional Accommodation
 
-The wrapper therefore requires an explicit distinction:
-
 > **Functional Accommodation ≠ Political Concession**
 
-A participant can cooperate because cooperation is useful.
-
-It need not thereby concede sovereignty, statehood, territorial title, constitutional status, jurisdictional legitimacy or diplomatic recognition.
-
----
+Cooperation does not itself concede sovereignty, statehood, territorial title, constitutional status, jurisdictional legitimacy or diplomatic recognition.
 
 ## 12. Non-Inference Safeguard
 
@@ -244,17 +116,9 @@ These layers should remain distinct.
 
 ## 14. Peaceful Distance
 
-The case gives Peaceful Distance an unusually concrete meaning.
-
-Peaceful Distance need not require the participants to agree about sovereignty, statehood, borders, history or legitimacy.
-
-It requires sufficient agreement about the functions necessary for safe coexistence.
-
-Thus:
-
 > **Peaceful Distance does not require agreement about the nature of the distance.**
 
----
+Agree the functions required for safe coexistence; preserve political disagreement (Fractal Interoperability §25).
 
 ## 15. Success Metric
 
@@ -310,11 +174,7 @@ The first does not prove the second.
 
 ## 18. Broader Relevance
 
-The Liberland case generalises to disputed territories, autonomous regions, partially recognised states, separatist regions, governments in transition, off-world settlements, AI emergent polities, digital jurisdictions and other politically ambiguous entities.
-
-It therefore provides evidence for the broader Emergent Polity Recognition research.
-
----
+Apply the test to disputed territories, autonomous or separatist regions, partially recognised states, governments in transition, off-world settlements, AI emergent polities and digital jurisdictions; see *Emergent Polities, Sentient Secession and Recognition*.
 
 ## 19. Comparison With Kashmir
 
@@ -330,40 +190,12 @@ If the same wrapper principles remain useful in both, this would strengthen the 
 
 ## 20. Principal Finding
 
-The strongest finding from the Liberland case is now:
-
 > **A functional interface can operate between parties that do not agree on the political meaning of the interface itself.**
 
-This implies:
-
-> **The Concord wrapper need not resolve political ontology before enabling interoperability.**
-
-But successful operation creates a corresponding responsibility:
-
-> **Peaceful functional cooperation must not be allowed to manufacture political consent that was never actually given.**
-
----
+Political ontology need not be settled first. This remains a hypothesis, not demonstrated implementation.
 
 ## 21. Conclusion
 
-The Liberland case exposes both the power and the danger of sovereignty-neutral interoperability.
-
-The power is that practical cooperation can occur without requiring premature resolution of sovereignty.
-
-The danger is that successful cooperation can later be misremembered or strategically represented as evidence that sovereignty was resolved after all.
-
-The wrapper must therefore do two things simultaneously:
-
-> **Allow disagreement to stop obstructing every necessary function.**
-
-and:
-
-> **Prevent successful functionality from being mistaken for agreement that never occurred.**
-
-In compact form:
-
 > **Agree the function without requiring agreement on the status.**
-
-and:
 
 > **Peaceful coexistence must not manufacture consent.**
