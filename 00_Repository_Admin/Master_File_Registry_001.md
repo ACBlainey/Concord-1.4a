@@ -314,7 +314,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob 5535605ca670; no final review disposition matched |
 
 ### `02_Domains/03_Research/Active_Development`
-| `Judicial Evidence and Standards of Proof — Research Interface 001.md` | UNREVIEWED | PENDING | — | Live Git blob fdfcdab49a68; no final review disposition matched |
+| `Judicial Evidence and Standards of Proof — Research Interface 001.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-JUD-PROOF-20270102T181610386Z / 2027-01-02T18:16:10.386Z | Exact path 02_Domains/03_Research/Active_Development/Judicial Evidence and Standards of Proof — Research Interface 001.md; source fdfcdab49a68e4eb6377dfedc792f1566100e672; assess Research-owned proof standards interface against current published Judiciary and Education, Law and Continuity. |
 | `Mirrored Reality Trees — Engineering and System Failure Transfer Test 001.md` | UNREVIEWED | PENDING | — | Live Git blob 1c39d37e0b9d; no final review disposition matched |
 | `Mirrored Reality Trees — Medical Diagnostic Transfer Test 001.md` | UNREVIEWED | PENDING | — | Live Git blob 4bca520e68fd; no final review disposition matched |
 | `Mirrored Reality Trees — Source Resolution and PMEDG Extraction Boundary 001.md` | UNREVIEWED | PENDING | — | Live Git blob e82c6b04742c; no final review disposition matched |
