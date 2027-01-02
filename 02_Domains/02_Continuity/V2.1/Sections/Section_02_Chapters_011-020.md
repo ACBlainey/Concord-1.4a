@@ -143,6 +143,8 @@ Stewardship therefore extends beyond preservation.
 
 It includes ensuring that preserved knowledge remains useful to future civilisation.
 
+Archives and other continuity infrastructure require preservation of their own enabling capability: storage, formats, parsers, software, hardware or emulation, energy, institutions and expertise. Physical or data survival does not establish future interpretability.
+
 ---
 
 ## 16. Honest Failure
@@ -172,6 +174,8 @@ Advance understanding.
 The Continuity Protocol therefore preserves honest failure as part of civilisation's accumulated experience.
 
 A failure record must distinguish contemporary evidence, later reconstruction, uncertainty and correction. Historical governs evidential custody and lawful disclosure; a failure account is not itself a judicial finding or a licence to expose protected participants. Where a failure implies misconduct or consequential harm, competent Governance or Judiciary processes must separately establish any remedy.
+
+A dormant failed approach can remain epistemically valuable without being operationally reinstated. Preserve the relation between hypothesis, assumptions, method, result, failure conditions, diagnosis and successor work where useful; recurrence may revive the lesson, not the failed method.
 
 ---
 
