@@ -13,72 +13,7 @@
 
 # 1. Purpose
 
-This paper develops homelessness as a deliberate **Layer-Zero Concord problem**.
-
-The immediate subject is homelessness.
-
-The deeper purpose is broader.
-
-The Concord currently contains considerably more mature material at higher levels of abstraction than at the level of everyday operational civilisational problems.
-
-It contains substantial work on:
-
-- ethics;
-- constitutional constraints;
-- governance;
-- judiciary;
-- recursive oversight;
-- metrics;
-- stewardship;
-- continuity;
-- participation;
-- multisubstrate civilisation.
-
-Those architectures are necessary.
-
-But a civilisation is ultimately judged not only by whether its highest principles are coherent, but by what actually happens to an individual when ordinary systems fail around them.
-
-Homelessness therefore provides an opportunity to take a concrete Layer-Zero problem and deliberately follow it **upward through the Concord architecture**.
-
-The aim is to examine a chain resembling:
-
-**Individual lived condition**
-
-↓
-
-**Immediate service failure**
-
-↓
-
-**Systems failure**
-
-↓
-
-**Institutional coordination**
-
-↓
-
-**Metrics and prediction**
-
-↓
-
-**Governance**
-
-↓
-
-**Rights and constitutional constraints**
-
-↓
-
-**Judicial safeguards**
-
-↓
-
-**Civilisational learning**
-
-This makes homelessness more than a policy issue.
-
-It becomes a test of whether the Concord can connect its highest abstractions to the conditions experienced by an individual participant.
+Homelessness is a Layer-Zero stress test of Concord's higher ethical, constitutional, governance, judicial, oversight, Metrics, stewardship, continuity, participation and multisubstrate architecture. Trace lived conditions → immediate service failure → system failure → institutional coordination → Metrics/prediction → Governance → rights/constitutional constraints → judicial safeguards → learning. The test is whether higher principles translate into actual participant outcomes. See §27 and *Layer-Zero Systems Interface*, §§4–5.
 
 ---
 
@@ -1054,45 +989,7 @@ The edge case therefore functions as an innovation laboratory.
 
 # 29. Outlier-First Design
 
-This suggests a broader Concordian research methodology:
-
-> **Outlier-First Design**
-
-Rather than designing only for the median participant and later creating exceptions, researchers deliberately examine difficult boundary conditions early.
-
-The method could be:
-
-**Identify normal architecture**
-
-↓
-
-**Find excluded or badly served outlier**
-
-↓
-
-**Trace why normal architecture fails**
-
-↓
-
-**Develop accommodation**
-
-↓
-
-**Examine whether accommodation reveals a general design improvement**
-
-↓
-
-**Redesign core architecture where justified**
-
-This reverses the normal approach.
-
-Instead of:
-
-> build for the average and patch the exceptions,
-
-it asks:
-
-> **what do the exceptions teach us about the design itself?**
+Identify normal architecture → find the excluded or badly served outlier → trace system failure → develop accommodation → test whether it reveals a general design improvement → redesign where justified. See *Portable Methodologies Extracted from the Layer-Zero Development Cycle*, §2, and *Outliers as Gateways to Hidden Architecture*, §§5–12.
 
 ---
 
@@ -1257,76 +1154,13 @@ A Concordian solution must not become worse than the failure it attempts to addr
 
 # 35. Predicting Trajectories Rather Than Waiting for Failure
 
-One of the central purposes of examining homelessness as a Layer-Zero systems problem is to move attention away from the final visible condition and toward the trajectory that preceded it.
-
-By the time an individual is experiencing severe homelessness, numerous earlier systems may already have failed.
-
-The Concord already contains several methodologies that could potentially be combined to examine such trajectories:
-
-- Metrics;
-- vectoral prediction;
-- Blaineyan Reasoning;
-- Reality Trees;
-- Ratchet-style trajectory analysis.
-
-Rather than developing an entirely separate predictive system for homelessness, these existing Concordian mechanisms could potentially be applied at the level of an individual participant.
-
-The central question becomes:
-
-> **Given the person's present state and recent direction of change, what plausible future states are emerging, and are there useful voluntary interventions that could be offered before serious deterioration occurs?**
-
-This is not intended to predict an individual's future with certainty.
-
-It is intended to identify plausible trajectories early enough that assistance can remain predominantly voluntary.
+Severe homelessness may follow multiple earlier failures. Combine existing Metrics, vectoral prediction, Blaineyan Reasoning, Reality Trees and Ratchet-style analysis rather than develop a separate homelessness prediction method: examine present state and direction of change for plausible future states where voluntary assistance could help before deterioration. Prediction remains conditional. See *Predictive Support System*, §§3–5/7–13, and *Layer −0 Counterfactual Modelling Environment*, §§10–11.
 
 ---
 
 # 36. Vectoral Prediction at the Individual Level
 
-The developing Ratchet vector concept examines not only where a system currently is, but:
-
-- direction;
-- magnitude of change;
-- continuation of trajectory;
-- potential future thresholds.
-
-A similar principle could potentially be applied to civil wellbeing.
-
-Instead of asking only:
-
-> Is this person homeless?
-
-the system might ask:
-
-> **What direction does the available evidence suggest their circumstances are moving?**
-
-A person may currently possess:
-
-- employment;
-- housing;
-- income;
-- communication;
-- social connections.
-
-Yet several of those indicators may be deteriorating simultaneously.
-
-The present state may therefore appear stable while the **trajectory** is not.
-
-Conceptually:
-
-**Present State A**
-
-→ **Observed Change B**
-
-→ **Projected State C**
-
-→ **Possible State D**
-
-→ **Potential Critical Threshold E**
-
-The purpose of projection is not to declare that E will occur.
-
-It is to recognise that the path toward E may warrant attention before E is reached.
+Ratchet-style analysis examines direction, magnitude, continuation and thresholds: current employment, housing, income, communication and social connections may appear stable while several indicators deteriorate together. Present A → observed change B → projected C → possible D → potential threshold E. E is not inevitable; it may warrant timely attention. See *Layer −0 Counterfactual Modelling Environment*, §§10–11.
 
 ---
 
@@ -1471,105 +1305,13 @@ Reality Trees therefore provide protection against a predictive system collapsin
 
 # 39. Prediction Does Not Grant Authority
 
-This must become a central safeguard.
-
-> **Prediction does not grant authority.**
-
-A system estimating that someone's circumstances may deteriorate does not thereby gain the right to control that person.
-
-The relationship should normally be:
-
-**Possible deterioration detected**
-
-↓
-
-**Context examined**
-
-↓
-
-**Uncertainty retained**
-
-↓
-
-**Appropriate support options identified**
-
-↓
-
-**Voluntary offer made**
-
-↓
-
-**Participant decides whether to engage**
-
-↓
-
-**Trajectory continues to be evaluated where monitoring is legitimate**
-
-This is fundamentally different from:
-
-**Risk detected**
-
-↓
-
-**Intervention authorised**
-
-The second architecture risks turning civil support into paternalistic surveillance.
+Possible deterioration → context → uncertainty → support options → voluntary offer → participant decision → further evaluation only where legitimate. A risk signal does not authorise intervention. See CP-03, *Predictive Support System*, §§4–6/11, and §45 below.
 
 ---
 
 # 40. Early Support as an Autonomy-Preserving Mechanism
 
-There is an important paradox.
-
-Waiting longer before offering support can appear less paternalistic.
-
-But waiting until severe deterioration occurs may eventually create circumstances in which stronger intervention becomes necessary.
-
-Early voluntary assistance may therefore preserve more autonomy than late compulsory intervention.
-
-The desired sequence is:
-
-**Early signal**
-
-↓
-
-**Voluntary support**
-
-↓
-
-**Participant choice**
-
-↓
-
-**Possible stabilisation**
-
-rather than:
-
-**Ignored deterioration**
-
-↓
-
-**Severe crisis**
-
-↓
-
-**Emergency**
-
-↓
-
-**Reduced decision-making capacity**
-
-↓
-
-**Potential coercive intervention**
-
-This suggests an important candidate principle:
-
-> **Where appropriate, early voluntary support may preserve autonomy by reducing the probability that later circumstances require more intrusive intervention.**
-
-The purpose of early detection is therefore not increased control.
-
-It may be precisely the opposite.
+Early voluntary support may preserve autonomy through stabilisation, whereas waiting for severe crisis may reduce meaningful choice or capacity and increase the need for separately justified intervention. See CP-05 and *Predictive Support System*, §§12–17.
 
 ---
 
@@ -1643,86 +1385,13 @@ Context and autonomy therefore have to remain part of the evaluation.
 
 # 43. Avoiding the Flashing Red Light Model
 
-The Concord should avoid constructing a system in which metrics generate metaphorical flashing red lights that automatically trigger institutional action.
-
-A warning signal should mean:
-
-> **something may deserve examination.**
-
-It should not mean:
-
-> **authority has been granted.**
-
-The appropriate sequence is closer to:
-
-**Signal**
-
-↓
-
-**Review**
-
-↓
-
-**Context**
-
-↓
-
-**Case-specific evaluation**
-
-↓
-
-**Possible explanations**
-
-↓
-
-**Proportionate options**
-
-↓
-
-**Voluntary offer where appropriate**
-
-↓
-
-**Engagement or non-engagement**
-
-↓
-
-**Further observation where legitimate**
-
-The human participant remains a participant in the reasoning process rather than merely the object being analysed.
+Signal → review/context → case-specific alternatives → proportionate options → voluntary offer → engagement or non-engagement → further observation where legitimate. The participant remains part of reasoning, not its object; a warning is not authority. See §§39/41/45 and *Predictive Support System*, §§4–11.
 
 ---
 
 # 44. Case-by-Case Evaluation
 
-Population-level patterns can identify risk.
-
-They cannot fully determine individual circumstances.
-
-For example:
-
-> Military veterans may statistically experience particular risks.
-
-does not imply:
-
-> This veteran is experiencing those problems.
-
-Likewise:
-
-> Absenteeism can correlate with depression.
-
-does not imply:
-
-> This employee is depressed.
-
-Population evidence can therefore inform:
-
-- questions;
-- hypotheses;
-- service availability;
-- resource planning.
-
-It should not automatically determine individual intervention.
+Population patterns can inform questions, hypotheses, service availability and resource planning, not decide individual intervention. Veterans' statistical risks do not establish individual illness; an absenteeism–depression correlation does not diagnose an employee. See CP-03/04 and §§37–38.
 
 ---
 
@@ -1832,33 +1501,7 @@ No system can or should attempt to eliminate every unconventional life trajector
 
 # 48. Preventing the Need for Guardian Stewardship
 
-This also provides a possible answer to one of the most difficult issues in the original homelessness paper: paternalism.
-
-Guardian Stewardship was proposed for circumstances in which severe impairment may eventually require stronger assistance.
-
-But the better outcome is often never reaching that stage.
-
-The architecture therefore becomes:
-
-**Early voluntary support**
-
-before
-
-**Supported decision-making**
-
-before
-
-**Guardian Stewardship**
-
-before
-
-**Emergency intervention**
-
-with increasing evidential and judicial thresholds at every step.
-
-The degree of authority should not increase merely because a prediction becomes more pessimistic.
-
-It should increase only where the actual circumstances satisfy the relevant constitutional and judicial threshold.
+Prefer early voluntary support before supported decisions, Guardian Stewardship or emergency intervention. Each higher stage needs increasing evidence and judicial/constitutional justification from actual circumstances, not a more pessimistic prediction. See §§14–16, *Handrail Civil Support Architecture*, §§5–6, and *Supported Decision-Making and Capacity Architecture*, §§8/15/26.
 
 ---
 
@@ -1918,21 +1561,7 @@ This is exactly the kind of vertical integration the Concord requires as it move
 
 # 50. Candidate Predictive Principles
 
-A candidate principle emerging from this case is:
-
-> **Predictive civil systems should use evidence of possible deterioration primarily to expand a participant's available choices, not to reduce them.**
-
-A second follows:
-
-> **Prediction creates grounds for attention, not authority.**
-
-And a third:
-
-> **Early voluntary support should be preferred where it can reasonably reduce the likelihood that later crisis will require more intrusive intervention.**
-
-These remain candidate principles.
-
-They require critical examination before any movement toward canonical architecture.
+Prediction should expand choices rather than reduce them; it creates grounds for attention, not authority. Prefer appropriate voluntary early support where it may prevent later need for intrusion. These remain candidates requiring critical examination (CP-03/05; §§80–81).
 
 ---
 
@@ -2000,61 +1629,13 @@ It must also be capable of recognising when:
 
 # 53. Revised Systems Proposition
 
-The homelessness case therefore suggests a more complete operational proposition:
-
-> **The Concord should not wait for a participant to cross a predefined failure threshold before becoming capable of offering assistance. Metrics, vectoral prediction, Blaineyan Reasoning and Reality Trees may allow possible deteriorating trajectories to be recognised earlier. Such recognition should normally trigger contextual evaluation and an offer of voluntary support, not automatic intervention or increased authority. The objective is to preserve autonomy by making useful choices available before circumstances deteriorate to the point where meaningful choice itself becomes constrained.**
-
-This turns prevention into more than an economic objective.
-
-It becomes an **autonomy-preservation mechanism**.
+Do not wait for a final failure threshold to make help available. Legitimate Metrics, vectoral analysis, Blaineyan Reasoning and Reality Trees may support early contextual evaluation and voluntary options, not automatic authority. Prevention aims to preserve meaningful autonomy as well as economic outcomes (see §81 and *Predictive Support System*, §§3–5/12–14).
 
 ---
 
 # 54. Layer −0: Digital Twins, Reality Trees and Counterfactual Intervention Modelling
 
-The development of predictive support creates a further connection to the Concord's concept of **Layer −0**.
-
-If Layer Zero represents the participant's actual lived condition, Layer −0 can represent a modelling environment in which possible future conditions are explored **before actions are applied to reality**.
-
-For homelessness and housing instability, this creates the possibility of constructing a limited **Digital Twin** representing relevant aspects of the participant's present circumstances and possible trajectories.
-
-Conceptually:
-
-**REAL PARTICIPANT — LAYER 0**
-
-↑
-
-**Observation and legitimate metrics**
-
-↓
-
-**DIGITAL TWIN — LAYER −0**
-
-↓
-
-**Vectoral Analysis**
-
-↓
-
-**Reality Trees**
-
-↓
-
-**Alternative Interventions**
-
-↓
-
-**Simulated / Estimated Outcomes**
-
-↓
-
-**Return to Layer 0 only through appropriately constrained real-world action**
-
-The purpose is not to create a perfect digital representation of a person.
-
-Such a representation is unlikely to be possible.
-
-The purpose is to construct a sufficiently useful model for exploring alternative possibilities before choosing whether any real-world support should be offered.
+Layer Zero is actual lived condition; Layer −0 models possible futures. Housing instability can be explored with a limited, purpose-specific Digital Twin: legitimate observation → model → vectoral analysis/Reality Trees → alternative interventions and estimated outcomes → return only through appropriately constrained real-world decisions. A useful model need not be a complete copy of the person. See *Layer −0 Counterfactual Modelling Environment*, §§4–5, and *Participant Digital Twin System*, §§4–8.
 
 ---
 
@@ -2120,34 +1701,7 @@ It is to understand the space of plausible futures.
 
 # 56. Steering Without Controlling
 
-This creates a potentially important distinction between **steering a system** and **controlling a participant**.
-
-Suppose modelling suggests that relatively inexpensive mental-health support substantially reduces the probability of later:
-
-- unemployment;
-- financial crisis;
-- family breakdown;
-- housing instability.
-
-The Concord might reasonably increase the **availability, accessibility or visibility** of that support.
-
-It does not follow that the participant should be forced to use it.
-
-The intervention can therefore occur partly at the systems level.
-
-Instead of:
-
-> **The model predicts that you require treatment, therefore treatment will be imposed.**
-
-the response could be:
-
-> **The model suggests that people in circumstances similar to yours may benefit from several forms of support. These options are available if you wish to use them.**
-
-The architecture attempts to steer the **environment of available choices** toward better outcomes without unnecessarily controlling the person making those choices.
-
-This suggests a candidate principle:
-
-> **Where possible, predictive civil architecture should steer by improving the availability and accessibility of beneficial options before attempting to steer through restrictions on individual autonomy.**
+If modelling suggests that relatively inexpensive mental-health support could reduce subsequent unemployment, financial crisis, family breakdown or housing instability, increase service availability, accessibility or visibility rather than compel use. Steer the environment of beneficial choices before restricting autonomy. See CA-05, *System-Steering and Predictive Resource Allocation System*, §§3–4, and §73.
 
 ---
 
@@ -2205,457 +1759,55 @@ Likewise, a highly probable but harmless lifestyle transition may require no int
 
 # 58. The Positive Branches Matter Too
 
-Reality Trees should not exist merely to identify danger.
-
-They should also identify positive possibilities.
-
-For example, a person reducing working hours could represent:
-
-**Depression**
-
-or
-
-**Illness**
-
-or
-
-**Career transition**
-
-or
-
-**Early retirement**
-
-or
-
-**Increased family time**
-
-or
-
-**Deliberate lifestyle simplification.**
-
-The Digital Twin should therefore model both:
-
-**negative trajectories**
-
-and
-
-**positive trajectories.**
-
-Otherwise the system will acquire a built-in assumption that deviation from conventional economic behaviour represents deterioration.
-
-That would recreate the Size 9 Shoe Problem inside the predictive architecture.
+Reduced working hours may reflect depression, illness, career change, retirement, increased family time or deliberate lifestyle simplification. Include positive and neutral branches; treating every deviation from conventional economic behaviour as deterioration recreates the Size 9 Shoe problem. See *Layer −0 Counterfactual Modelling Environment*, §15.
 
 ---
 
 # 59. System-Level Resource Steering
 
-The architecture becomes particularly interesting when Digital Twins are considered collectively.
-
-Individual modelling might reveal recurring patterns.
-
-For example, many participants in a particular occupation or region might show increased demand or risk associated with:
-
-- mental-health support;
-- childcare;
-- temporary accommodation;
-- financial advice;
-- addiction treatment;
-- occupational retraining.
-
-The appropriate response may not be intervention in those individuals.
-
-It may instead be:
-
-> **increase the capacity of the relevant support system.**
-
-This creates a connection between Layer −0 and civilisational resource allocation.
-
-Conceptually:
-
-**Individual Digital Twins**
-
-↓
-
-**Recurring patterns identified**
-
-↓
-
-**Aggregate Reality Trees**
-
-↓
-
-**Potential future service demand**
-
-↓
-
-**Resource allocation adjusted**
-
-↓
-
-**Services available before crisis develops**
-
-The system therefore becomes capable of preparing for possible problems rather than merely reacting after they become severe.
+Recurring patterns from legitimately used, identity-minimised individual modelling can inform aggregate Reality Trees, projected demand and resource capacity for mental-health support, childcare, temporary housing, financial advice, addiction treatment and retraining. Prepare services before crisis, not intervene in each individual. See CA-04/05 and *System-Steering and Predictive Resource Allocation System*, §§3–4.
 
 ---
 
 # 60. From Individual Prediction to Civilisational Foresight
 
-This provides a route from Layer −0 all the way to high-level governance.
-
-**Layer −0**
-
-Digital Twins, simulations and alternative futures.
-
-↓
-
-**Layer 0**
-
-Actual participant conditions.
-
-↓
-
-**Services**
-
-Voluntary support options.
-
-↓
-
-**Metrics**
-
-Observed effectiveness and changing trajectories.
-
-↓
-
-**Coordination**
-
-Service providers respond to emerging demand.
-
-↓
-
-**Resource Allocation**
-
-Capacity moves toward areas where it may be required.
-
-↓
-
-**Governance**
-
-Policy responds to persistent systemic patterns.
-
-↓
-
-**Judiciary**
-
-Rights and intervention disputes receive independent protection.
-
-↓
-
-**Constitutional Architecture**
-
-Limits on prediction, surveillance, coercion and authority remain binding.
-
-This creates a genuine vertical operational chain through the Concord.
+Layer −0 models possibilities; Layer Zero supplies actual conditions; services make voluntary options available; Metrics review effectiveness and trajectories; coordination/resource allocation adjust capacity; Governance addresses persistent systemic patterns; Judiciary protects rights and constitutional limits on surveillance, prediction, coercion and authority remain binding. See §67 for the integrated chain.
 
 ---
 
 # 61. Reality Remains the Arbiter
 
-A Digital Twin is a model.
-
-A Reality Tree is a set of possibilities.
-
-A vector is an extrapolation.
-
-None is reality.
-
-The existing Concord distinction therefore remains essential:
-
-> **Simulation is not reality.**
-
-The Digital Twin must be continually corrected against what actually happens.
-
-The cycle should therefore be:
-
-**Observe reality**
-
-↓
-
-**Update Digital Twin**
-
-↓
-
-**Generate possible trajectories**
-
-↓
-
-**Explore interventions**
-
-↓
-
-**Offer appropriate voluntary options**
-
-↓
-
-**Observe actual outcome**
-
-↓
-
-**Compare prediction with reality**
-
-↓
-
-**Correct model**
-
-↓
-
-**Preserve failures and unexpected outcomes**
-
-↓
-
-**Repeat where justified**
-
-This creates recursive learning without allowing the model to become sovereign over the person.
+Digital Twin, Reality Tree and vector are models, possibilities and extrapolations, not reality. Legitimate observation → model update → trajectories/interventions → voluntary options → actual outcome → compare → correct → preserve failures/unexpected outcomes → repeat where justified. See *Layer −0 Counterfactual Modelling Environment*, §§4–5/29–31, and *Case-Learning and Structural Knowledge System*, §§5–9.
 
 ---
 
 # 62. A New Source of Evidence
 
-The architecture also creates a valuable evidence mechanism.
-
-Suppose the model predicts:
-
-**A → B → C**
-
-but reality repeatedly produces:
-
-**A → D.**
-
-That failure is useful.
-
-It indicates that:
-
-- the model is incomplete;
-- an important variable may be missing;
-- an assumed causal relationship may be wrong;
-- the population may contain different subgroups;
-- context may matter more than expected.
-
-The failed prediction therefore becomes evidence.
-
-This connects directly to the Concord principle that:
-
-> **Branches are not failure.**
-
-A failed prediction is not merely something to hide or optimise away.
-
-It can improve the model.
-
-This also creates a direct interface with the developing citizen-data architecture.
-
-Where citizens identify:
-
-- incorrect source data;
-- missing contextual information;
-- incorrect interpretation;
-- repeated model failure,
-
-those challenges can contribute not only to correction of the individual model but to audit of the Metrics and prediction system itself.
-
-Thus the participant can become an additional source of evidence concerning model reliability.
+Predicted A→B→C but repeated A→D may expose missing variables, faulty causation, subgroups or contextual effects. Preserve failed predictions. Participant challenges to source data, omitted context, interpretation and repeated model failure can audit the Metrics/prediction system as well as correct the personal model. See §69 and *Case-Learning and Structural Knowledge System*, §§7–11.
 
 ---
 
 # 63. Constitutional Boundary
 
-Because Layer −0 may eventually contain highly detailed models of individuals, it also creates substantial constitutional risks.
-
-Digital Twins could become instruments of:
-
-- surveillance;
-- discrimination;
-- manipulation;
-- predictive policing;
-- employment control;
-- insurance exclusion;
-- political profiling;
-- paternalistic governance.
-
-The existence of a model must therefore never create automatic authority over its subject.
-
-The earlier principle becomes even more important:
-
-> **Prediction creates grounds for attention, not authority.**
-
-And Layer −0 adds another candidate principle:
-
-> **A simulated future must never be treated as though the participant has already chosen, caused or committed the acts represented within it.**
-
-People must not be punished for branches of a Reality Tree that never occurred.
+Detailed participant models carry surveillance, manipulation, discrimination, predictive policing, employment control, insurance exclusion, political profiling and paternalism risks. Prediction grants no authority; simulated futures are not chosen, caused or committed acts. No punishment for unrealised branches. See CP-03, *Participant Digital Twin System*, §§24–25/37–39/52–54, and HR-01, which remains high-risk research only.
 
 ---
 
 # 64. The Person Must Be Able to Contradict the Model
 
-An especially important safeguard follows.
-
-The participant knows things the model does not.
-
-If the system identifies apparent deterioration and the participant explains:
-
-> I am reducing my income deliberately because I have sufficient savings and want more time with my family,
-
-that information materially changes the model.
-
-The architecture must therefore permit:
-
-**Model predicts**
-
-↓
-
-**Participant responds**
-
-↓
-
-**Context changes**
-
-↓
-
-**Model updates**
-
-rather than:
-
-**Model predicts**
-
-↓
-
-**Participant disagrees**
-
-↓
-
-**Disagreement treated as further evidence of risk.**
-
-The latter would create an almost impossible paternalistic trap.
-
-Therefore:
-
-> **The subject of a predictive civil model must normally remain an important source of evidence about the meaning of their own circumstances.**
-
-This subsequently connects directly to the developing Personal Data and Metrics architecture.
-
-A participant should be able to distinguish between:
-
-- the underlying datum being wrong;
-- the datum being correct but incomplete;
-- the interpretation being wrong;
-- relevant context being absent.
-
-A Digital Twin therefore should not merely be observable by the system.
-
-It should be **contestable by the participant it represents**.
+A participant may explain reduced income as deliberate because savings permit more family time. Model prediction → participant response → revised context → update, not disagreement as further risk evidence. Distinguish wrong datum, incomplete datum, wrong interpretation and absent context. The participant normally remains an important source of evidence; the Digital Twin must be contestable. See *Participant Digital Twin System*, §§13–17, and §68.
 
 ---
 
 # 65. Layer −0 as an Autonomy-Preservation Tool
 
-Used badly, Digital Twins could become mechanisms of control.
-
-Used within strong Concordian constraints, they could potentially achieve the opposite.
-
-They allow civilisation to explore:
-
-> **What might happen if we do X?**
-
-without immediately doing X to a real person.
-
-They allow multiple possibilities to be compared.
-
-They allow less intrusive alternatives to be discovered.
-
-They allow resources to be prepared before crisis.
-
-And they allow assistance to be offered while meaningful voluntary choice remains available.
-
-Layer −0 can therefore function as a **constitutional buffer between prediction and action**.
-
-Rather than:
-
-**Prediction → Action**
-
-the Concord inserts:
-
-**Prediction**
-
-↓
-
-**Simulation**
-
-↓
-
-**Alternative branches**
-
-↓
-
-**Failure-mode analysis**
-
-↓
-
-**Autonomy assessment**
-
-↓
-
-**Proportionality assessment**
-
-↓
-
-**Voluntary options**
-
-↓
-
-**Real-world decision**
-
-That additional reasoning space may be one of the most important functions of Layer −0.
+Use Layer −0 as a candidate buffer between prediction and action: model alternative branches, analyse failure modes, compare autonomy/proportionality and offer voluntary options before real-world decision, where practical. Explore less intrusive alternatives and prepare resources while choice remains meaningful. See *Layer −0 Counterfactual Modelling Environment*, §§12–25, and CA-02 §§7–12.
 
 ---
 
 # 66. Candidate Layer −0 Principle
 
-The homelessness case therefore generates another potentially general Concordian principle:
-
-> **Where significant uncertainty or autonomy risk exists, alternative interventions should, where practical, be explored in Layer −0 before consequential action is applied at Layer Zero.**
-
-Combined with the earlier principles:
-
-> **Prediction creates grounds for attention, not authority.**
-
-> **Predictive civil systems should use evidence of possible deterioration primarily to expand a participant's available choices, not to reduce them.**
-
-> **Early voluntary support may preserve autonomy by reducing the likelihood that later crisis requires more intrusive intervention.**
-
-the result is the beginning of a coherent architecture:
-
-**PREDICT**
-
-→ **MODEL**
-
-→ **BRANCH**
-
-→ **COMPARE**
-
-→ **CONTEXTUALISE**
-
-→ **OFFER**
-
-→ **OBSERVE**
-
-→ **LEARN**
-
-rather than:
-
-**PREDICT**
-
-→ **CONTROL**
-
-That distinction should remain fundamental as the Concord develops Layer −0 operational architecture.
+Where significant uncertainty or autonomy risk exists, explore alternative interventions in Layer −0 before consequential action at Layer Zero where practical. Prediction should normally expand choice, not create authority: predict → model → branch → compare → contextualise → offer → observe → learn. Candidate only; see §§80–81 and CA-02.
 
 ---
 
@@ -2757,116 +1909,13 @@ This produces a genuine vertical connection between a concrete civilisational fa
 
 # 68. Relationship to Citizen Data Ownership, Access and Contestability
 
-The predictive and Digital Twin work exposes a further requirement.
-
-Individual prediction cannot be responsibly developed without answering questions concerning:
-
-- ownership of personal data;
-- access;
-- provenance;
-- consent;
-- context;
-- correction;
-- institutional access;
-- anonymisation;
-- aggregation;
-- re-identification;
-- purpose separation.
-
-The developing Concord architecture proposes that identifiable individual data should normally remain under the participant's primary ownership and control.
-
-Where it is used specifically for the participant's benefit, identity may be operationally necessary.
-
-Where data is used for civilisation-wide Metrics, planning or resource steering, individual identity should normally be removed where it is unnecessary.
-
-The participant should also be able to:
-
-- inspect consequential information;
-- challenge incorrect data;
-- add contextual information;
-- challenge interpretations.
-
-This strengthens the homelessness architecture because the system may otherwise interpret accurate measurements incorrectly.
-
-The older couple example demonstrates this directly.
-
-The measurements:
-
-- reduced working hours;
-- reduced income;
-- smaller house;
-- reduced expenditure
-
-may all be accurate.
-
-The interpretation:
-
-> deterioration
-
-may nevertheless be wrong.
-
-Citizen contextualisation therefore becomes part of the epistemic architecture rather than merely a privacy facility.
+Prediction requires unresolved ownership, access, provenance, consent, context, correction, institutional access, anonymisation, aggregation, re-identification and purpose-separation boundaries. Candidate direction: identifiable data normally remain under participant primary ownership/control; identity may be necessary for participant-directed support but normally removed for wider Metrics/planning where unnecessary. Participants should be able to inspect consequential information and challenge facts/interpretations/add context, including the retirement example (§42). See *Citizen Data Ownership, Access and Contestable Civilisational Metrics*, and *Intermediary Personal-Data Boundary*, §§7–8/32–49.
 
 ---
 
 # 69. Citizen Feedback as Metrics Audit
 
-If an individual repeatedly identifies incorrect information, that is important to their own case.
-
-If many participants identify the same kind of error, something more significant has occurred.
-
-Repeated correction may reveal:
-
-- faulty measurement;
-- bad sensors;
-- administrative failure;
-- flawed proxy variables;
-- systematic bias;
-- missing contextual information;
-- faulty inference;
-- model failure.
-
-This can produce a recursive pathway:
-
-**Personal metric**
-
-↓
-
-**Citizen challenge**
-
-↓
-
-**Local review**
-
-↓
-
-**Correction / context**
-
-↓
-
-**Anonymised error signal**
-
-↓
-
-**Aggregate error pattern**
-
-↓
-
-**Metrics system audit**
-
-↓
-
-**Measurement or model improvement**
-
-↓
-
-**Better future prediction**
-
-This is directly relevant to homelessness prediction.
-
-The system should not merely ask whether it correctly predicted the participant.
-
-The participant should also be able to help establish whether the system itself is measuring reality correctly.
+Repeated challenges may reveal faulty measurements/sensors, administrative error, bad proxies, bias, missing context, faulty inference or model failure. Personal Metric → citizen challenge → local review → correction/context → anonymised error signal → aggregate pattern → system audit → measurement/model improvement → better prediction. See *Citizen Data Ownership, Access and Contestable Civilisational Metrics*, §§9–12, and *Metrics Reliability, Correction and Meta-Metrics System*, §38.
 
 ---
 
@@ -2906,44 +1955,7 @@ This provides another mechanism of recursive oversight.
 
 # 71. Measurement Error and Contextual Error
 
-The integrated architecture should distinguish at least two important kinds of failure.
-
-## Measurement Error
-
-The recorded fact itself is wrong.
-
-Example:
-
-> The system records twelve days of absence when only two occurred.
-
-## Contextual Error
-
-The recorded facts are accurate but their interpretation is wrong.
-
-Example:
-
-> Reduced employment and smaller housing are classified as deterioration when they represent deliberate retirement.
-
-These failures require different remedies.
-
-Measurement error may require correction of:
-
-- sensors;
-- administrative records;
-- data integration;
-- interfaces.
-
-Contextual error may require improvement of:
-
-- Reality Trees;
-- models;
-- classifications;
-- interpretation;
-- citizen participation in reasoning.
-
-This distinction reinforces the Concordian requirement to ask:
-
-> **What exactly has been observed?**
+Measurement error: twelve recorded absence days instead of two; correct sensors, records, integration or interfaces. Context error: accurate reduced work/smaller housing wrongly interpreted as deterioration rather than retirement; improve trees, models, classifications, interpretation and participant reasoning. Ask what was actually observed. See *Metrics Reliability, Correction and Meta-Metrics System*, §§5–7.
 
 ---
 
@@ -2976,80 +1988,13 @@ These risks require independent development and testing.
 
 # 73. System Steering Versus Individual Steering
 
-The Layer −0 extension reveals an important distinction.
-
-Prediction does not always require acting on the individual.
-
-If many counterfactual models indicate increasing future need for:
-
-- mental-health support;
-- temporary accommodation;
-- retraining;
-- childcare;
-- financial advice,
-
-the Concord could respond by making those services:
-
-- more available;
-- geographically closer;
-- easier to access;
-- better resourced.
-
-This steers the **civilisational environment** rather than compelling participants.
-
-The preferred hierarchy may therefore be:
-
-**Improve environment and available choices**
-
-before
-
-**personal recommendation**
-
-before
-
-**supported decision-making**
-
-before
-
-**Guardian Stewardship**
-
-before
-
-**emergency coercive intervention**
-
-with progressively stronger justification at each stage.
-
-This may provide a powerful anti-paternalistic architecture.
+Aggregate projected demand may justify legitimate service capacity, proximity, accessibility or resourcing changes without compelling individuals. Candidate hierarchy: improve environment/choices → personal recommendation → supported decisions → Guardian Stewardship → emergency intervention, with progressively stronger independently justified authority. See CA-05, *System-Steering and Predictive Resource Allocation System*, §§3–4/18, and *Handrail Civil Support Architecture*, §6.
 
 ---
 
 # 74. Failed Prediction as Useful Knowledge
 
-The predictive architecture should preserve failed predictions.
-
-If a model predicts:
-
-**A → B → C**
-
-but the participant repeatedly experiences:
-
-**A → D**
-
-that failure should not simply be discarded.
-
-It may reveal:
-
-- missing variables;
-- false assumptions;
-- unexpected resilience;
-- alternative causal structures;
-- population diversity;
-- contextual effects;
-- participant strategies the model did not understand.
-
-The failure can therefore become part of Concord knowledge.
-
-This is consistent with the Reality Trees principle that unsuccessful branches remain informative.
+Preserve failed predictions: repeated A→D rather than predicted A→B→C can reveal missing variables, false assumptions, unexpected resilience, alternative causal structures, population diversity, context or previously unmodelled participant strategies. See CP-02 and *Case-Learning and Structural Knowledge System*, §§7–11/36–38.
 
 ---
 
@@ -3294,91 +2239,7 @@ The later predictive and modelling material should therefore be understood as ar
 
 # 79. Why This Paper Matters to Concord V1.1
 
-The significance of this work is broader than homelessness.
-
-The current Concord is strongest at relatively high levels:
-
-- ethical architecture;
-- constitutional architecture;
-- governance architecture;
-- recursive architecture.
-
-This paper deliberately travels in the opposite direction.
-
-It starts with:
-
-> **one individual at the point where civilisation is visibly failing them**
-
-and asks whether every higher layer can explain what it should do.
-
-The analysis then goes one stage further downward into **Layer −0**, asking whether possible interventions can be examined before they are applied to the actual person.
-
-The resulting structure is therefore not merely:
-
-**high principle → implementation**
-
-but a recursive movement:
-
-**real problem**
-
-↓
-
-**observation**
-
-↓
-
-**abstraction**
-
-↓
-
-**existing Concord methods**
-
-↓
-
-**counterfactual modelling**
-
-↓
-
-**candidate mechanism**
-
-↓
-
-**failure-mode discovery**
-
-↓
-
-**candidate principle**
-
-↓
-
-**constitutional question**
-
-↓
-
-**return to the real problem**
-
-That is necessary.
-
-A civilisational architecture that works beautifully in abstraction but cannot explain how a vulnerable individual receives:
-
-- an address;
-- communication;
-- assistance;
-- due process;
-- autonomy;
-- a path back into stable participation
-
-remains incomplete.
-
-Likewise, a predictive architecture that can model possible futures but cannot explain:
-
-- who owns the data;
-- who may see the model;
-- whether the participant can contradict it;
-- why a prediction grants no automatic authority;
-- how errors are discovered,
-
-would also remain incomplete.
+The case traces an individual service failure upward and uses Layer −0 to examine possible actions before they affect reality. The recurring research method is real problem → observation → abstraction → existing methods → counterfactual modelling → candidate mechanism → failure-mode discovery → candidate principle → constitutional question → return to real problem. A viable architecture must connect practical civil contact, communication, support, due process, autonomy and stable participation to data ownership, access, contestability, independent authority and error correction. See §§27/67.
 
 ---
 
@@ -3443,94 +2304,4 @@ It becomes simultaneously:
 
 # Conclusion
 
-Homelessness should not be treated merely as an isolated social-policy problem.
-
-Within the Concord it can serve as a **Layer-Zero stress test of civilisation itself**.
-
-It exposes assumptions concerning:
-
-- property;
-- identity;
-- communication;
-- autonomy;
-- responsibility;
-- service provision;
-- resource allocation;
-- institutional coordination;
-- judicial protection.
-
-The predictive extension then exposes further questions involving:
-
-- trajectory;
-- uncertainty;
-- context;
-- early intervention;
-- paternalism;
-- monitoring;
-- surveillance;
-- voluntary support;
-- evidential thresholds.
-
-The Layer −0 extension exposes another layer involving:
-
-- Digital Twins;
-- counterfactual futures;
-- weighted Reality Trees;
-- intervention modelling;
-- system-level resource steering;
-- model correction;
-- failed prediction;
-- data rights;
-- participant contestability.
-
-It also demonstrates why outliers deserve particular attention.
-
-> **Normal operation shows how a system behaves when its assumptions hold. Outliers show whether those assumptions were well designed.**
-
-A civilisation should therefore not treat edge cases as inconvenient exceptions to be addressed after the main architecture is complete.
-
-They can be among the most valuable sources of design information.
-
-If the Concord can understand why an individual falls through multiple civil systems, it may learn how to redesign those systems so that fewer people fall through them in the first place.
-
-If it can model alternative futures without mistaking those models for reality, it may also learn how to prepare useful support without unnecessarily controlling the individual.
-
-If the individual can inspect, contextualise and challenge the information used by those systems, the participant may in turn help the civilisation discover when its own measurements and assumptions are wrong.
-
-The wider lesson is therefore:
-
-> **Designing for the outlier is not a distraction from designing civilisation. It may be one of the most effective ways of discovering what civilisation actually needs to become.**
-
-And the operational direction emerging from the case is:
-
-**OBSERVE**
-
-→ **REASON**
-
-→ **PREDICT**
-
-→ **MODEL**
-
-→ **BRANCH**
-
-→ **COMPARE**
-
-→ **CONTEXTUALISE**
-
-→ **OFFER**
-
-→ **OBSERVE REALITY**
-
-→ **CORRECT**
-
-→ **LEARN**
-
-rather than:
-
-**OBSERVE**
-
-→ **CLASSIFY**
-
-→ **CONTROL**
-
-That distinction should remain central as this development note moves toward testing.
+Homelessness is a Layer-Zero stress test exposing service, property, identity, communication, autonomy, responsibility, resource, institutional and judicial dependencies. The evolving design connects predictive support, Layer −0 modelling, purpose-limited data and contestability to early voluntary assistance and system-level adaptation. Outliers can reveal hidden architectural assumptions; models remain subordinate to reality and participant context. **Observe → reason → predict → model → branch → compare → contextualise → offer → observe reality → correct → learn**, not **observe → classify → control**. No operational validation or adoption is established (§78).
