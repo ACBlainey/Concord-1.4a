@@ -331,7 +331,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `README.md` | KEEP | COMPLETED | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-00 | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/README.md`; retained unchanged 3362 bytes; same-path Concord-1.3/live 742be756ccc39bb0a228577f245c8499ee5468a8; import-only 04cad9db3e478106906175204afc8f46d19b5785; claim 10b0fca63f26b2f4d7ae8f0a41e3a18d5368eb05. Root live programme index, reciprocal legitimacy test, twelve workstreams and ten architecture interfaces. FQ-04 and TI-01 explicitly point here; no founding authority follows from design. Preserve navigation and unresolved research boundary. Concise functional active research scope, not duplicated developmental exposition. No source mutation or validation claim. |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/01_Founding_Legitimacy`
-| `README.md` | UNREVIEWED | PENDING | — | Live Git blob 69fae68d4e0a; no final review disposition matched |
+| `README.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-01 / 2027-01-02T05:17:00.885Z | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/01_Founding_Legitimacy/README.md`; source 69fae68d4e0a56a3eca7339d04dc44fd0a79f175; sequential active research outline review |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/02_Population_Constituency_and_Consent`
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob 7583f667f417; no final review disposition matched |
