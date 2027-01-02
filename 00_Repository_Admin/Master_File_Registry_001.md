@@ -337,7 +337,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `README.md` | KEEP | COMPLETED | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-02 | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/02_Population_Constituency_and_Consent/README.md`; retained unchanged 498 bytes; same-path Concord-1.3/live 7583f667f41713054773cfb9f73eded374a0c843; import-only 04cad9db3e478106906175204afc8f46d19b5785; claim 8a19f470b098689f5bc310afbc5b4697c7a541a0. Constituency and consent scope: humans/nonhuman intelligences, affected nonmembers, minority/dissent/exit, renewal/withdrawal/representation, participation not consent. FQ-04 remains design. Concise functional active research scope, not duplicated developmental exposition. No source mutation or validation claim. |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/03_Territory_Digital_Jurisdiction_and_Presence`
-| `README.md` | UNREVIEWED | PENDING | — | Live Git blob 16cdae02be62; no final review disposition matched |
+| `README.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-03 / 2027-01-02T05:17:18.663Z | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/03_Territory_Digital_Jurisdiction_and_Presence/README.md`; source 16cdae02be62f50623297d0941169fb4ae07100a; sequential active research outline review |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/04_Constitutional_Ratification`
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob da3e140bcec7; no final review disposition matched |
