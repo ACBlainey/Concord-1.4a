@@ -277,6 +277,46 @@ Therefore:
 
 > **Judicial independence requires attention not only to the decision-maker, but also to the infrastructure upon which the decision depends.**
 
+## 63.2 Independent judicial evidentiary function
+
+Civil Security remains the primary general investigator. On lawful referral the independent judicial evidentiary function receives the reconstructable whole evidential state, including material alternatives and opposing evidence, rather than a prosecution-selected dossier. It verifies reconstructability and integrity; preserves existence, status, provenance and custody; and maintains reviewable inclusion, exclusion, indexing, access, disclosure and status-change records. Neither fiduciary controls which evidence exists in the common state or owns its meaning.
+
+Where a material issue justifies a new adjudicative evidence envelope, the function may obtain or expose deeper archived evidence under the separately established judicial authority and minimum-necessary scope. This includes appropriate archived observations, operational records and evidence relating to alternative actors. It does not acquire a general police investigative mandate, adjudicative authority or authority to manufacture a preferred hypothesis. A genuinely new investigation returns to Civil Security. The prosecution function independently tests whether adjudication remains justified; the Judiciary determines legal and factual findings.
+
+Both fiduciaries may challenge omissions, classifications, restrictions and provenance. Quality measures for the evidence function concern completeness within recorded limits, integrity, access correctness, timeliness, error detection and correction, not conviction or acquittal production. A discovered custodian omission prompts separate accountability review and reassessment of affected thresholds/decisions; see §63.3.
+
+Where lawful full raw access is unavailable, a minimum-necessary CIBB query/projection, independent intermediary, redaction or protected examination may supply functionally equivalent material meaning with sufficient provenance to challenge it. Institutional clearance differences must not create automatic superior evidential standing. If meaningful contestability cannot be preserved, explicitly determine the procedural defect and whether/how the restricted evidence may be relied on; do not silently permit one-sided reliance. Detailed protected-evidence procedure is to be designed. Apply Chapter 294.1 where security is involved.
+
+## 63.3 Proposition-relative evidentiary completeness
+
+### Evidence-space representation
+
+Apply ESCP and KCS at the level of each material proposition and procedural stage. Accuracy over the represented set is not completeness over relevant reality. A record of all indexed objects does not establish completeness of sources, queries, relationships/dependencies, classifications/discoverability, access or hypothesis context.
+
+The independent evidentiary function maintains a proportionate, extensible Evidence Source Map, not an exhaustive checklist. Represent relevant source/object classes, including case-specific and other/unrepresented pathways, and the material query dimensions (time range, actors/objects, relationships and filters). Record searched, partially searched, identified not searched, restricted/denied, technically unavailable, destroyed/expired, expected missing, not material, deferred, newly discovered, and unknown completeness as distinct states; include reason and provenance where material. A known restricted source is not missing; search failure is not a negative evidential result; a recorded item can be undiscoverable through classification. Missing dependency links can invalidate apparent independent corroboration even when every object exists.
+
+A material negative search record identifies proposition, query, sources, time and subject/object scope, method, access boundary, result, limitations, unsearched alternatives and operator/system provenance. A later correction links to that earlier scope/version and does not rewrite what was then retrieved. Expected-evidence absence weakens a hypothesis only where the expectation is itself justified, the source existed/functioned, retention and access permit detection, and the legitimate query was adequate. Destroyed or never recorded evidence does not establish what it would have shown; irreducible uncertainty must remain explicit and never be filled with invented evidence.
+
+### Completeness challenge and stage gates
+
+For each plausible hypothesis use MRT to test support, opposition, neutrality, expected evidence, significance of absence, and evidence classes that could distinguish alternatives. Ask what could exist, be missing or be unrepresented that would make the conclusion wrong. A contradiction can mean evidence conflict, hypothesis failure or evaluation-space incompleteness. Hypothesis expansion may require source/query expansion. Do not restrict the map to the selected suspect when event-centred or alternative-actor evidence is materially plausible.
+
+Review triggers include material unresolved contradictions, timeline gaps, unexpected source failures, referenced-but-unrepresented evidence, hidden common origin, both fiduciaries sharing an untested premise, judicial propositions unsupported by represented evidence, newly known systems, indexing/classification defects, asymmetric access and material evidence discovered after a negative search. Prosecution/defence each may challenge the Evidence Source Map, including inadequate query scope, hidden dependencies, unjustified restrictions or irrelevant intrusion. Judiciary may challenge map adequacy even when both agree. Neither a challenge nor ESCP uncertainty grants search authority.
+
+Bounded state representation for the present proposition/stage:
+- evidential space sufficient for present decision, with recorded known limits;
+- materially incomplete, a known defect prevents responsible determination;
+- sufficient with restricted source, authorised representation and effects/limits recorded;
+- uncertain completeness, only the represented scope can be described and no specific defect necessarily bars present progression.
+
+These are evidential-sufficiency descriptions, not a universal completeness certificate or automatic decision authority. Triage, apprehension, prosecution, final adjudication and reopening have different evidential depth. Further search requires a materially relevant proposition, plausible source, legitimate purpose and authority, proportionality, privacy/CIBB, bounded recorded scope and review. Search may stop where material value no longer justifies intrusion/resource use and no unresolved material defect requires expansion; preserve the reason. Restricted evidence uses §63.2, protected consultations §65.2; absence of a lawful contestable mechanism affects what can responsibly be established.
+
+### Review cycle
+
+Map current proposition-relative space → record search/restriction/loss states → test MRT/dependencies and ESCP challenge → identify defect → test authority → perform bounded search if justified → update evidence/provenance → record sufficiency → proceed, pause, return or reassess according to applicable gate.
+
+The evidentiary custodian's self-audit requires independent challenge: proportionate map and search-provenance review, sample reconstruction, independent second pass for consequential cases, expected-source comparisons, anomaly indicators (not determinations), fiduciary/participant and Judicial MRT challenges. On later discovery preserve the former scope, add evidence with provenance, establish why it was omitted, reassess hypotheses/threshold/finding, review reasonable error versus negligence/systemic or deliberate omission, and improve taxonomy/search methods. Repeated structural omissions feed Historical and Research under proper authority; audit is not proof of completeness.
+
 # Chapter 64 — Expert Evidence
 
 Some cases require specialist knowledge.
@@ -348,6 +388,25 @@ from:
 
 Where possible, procedural systems should remain understandable enough that representation improves access without becoming the only realistic means of participation.
 
+## 65.2 Protected representational communication
+
+A legitimate legal consultation is a protected Contextual Wrapper, not dependent on a physical room or human substrate. Its function is candid representation, including authorised support, private questions and advice, draft reasoning, exploratory factual discussion, preparation, and fiduciary MRT. Protection attaches to function/material and continues beyond exit as lawful rules define; prosecution or access to the participant does not itself authorise entry. Distinguish four information classes:
+
+- A: independently existing evidence legitimately in the common evidential state. It remains subject to evidential integrity and applicable disclosure; a fiduciary may not remove, distort or conceal it.
+- B: independently existing evidence identified through protected discussion. The discussion and the external object are distinct; preservation and independent lawful discoverability remain. The positive duty, if any, to cause an otherwise undiscovered source to enter the common state is **to be designed** by Law. Transfer of an existing physical/digital object into fiduciary custody requires provenance/preservation; its status is not transformed by wrapper entry. The exact custody and disclosure procedure is to be designed.
+- C: communication and reasoning legitimately generated for representation, including private admissions and exploratory MRT branches. These are not automatically common evidence or assertions/admissions of fact. Neither fiduciary's reasoning space is a common cognitive workspace; external evidence formally relied upon follows ordinary disclosure and provenance rules.
+- D: misuse of the channel to facilitate ongoing/future unlawful harm or corrupt evidence/process. The wrapper does not legitimise harm, fabrication, destruction, coercion or obstruction; Law must define the exact boundary.
+
+The truth duty prohibits knowingly advancing false propositions, fabrication, alteration, destruction, material misrepresentation, and suppression subject to a legitimate disclosure duty. It does not compel volunteering every protected communication. Defence may require the state to establish each required proposition despite adverse private information, and does not become a compulsory witness. If a participant requests a known false assertion, refuse it, advise or narrow representation; a protected guidance/withdrawal/transfer mechanism is to be designed so withdrawal itself does not impermissibly disclose the communication. A private falsehood alone does not dissolve protection.
+
+The independent evidence custodian receives only legitimate case evidence, not every consultation. A completeness review may represent a protected category without revealing protected contents; incompleteness cannot create search authority (§63.3). Equal fiduciary truth duty does not imply identical information relationships: prosecution serves the authorised prosecution function, while defence needs confidential consultation with the participant exposed to consequence.
+
+## 65.3 Consultation continuity, contamination and disclosure
+
+Technical capture, interception or inadvertent access does not itself confer evidential permission. Quarantine affected material pending independent review instead of automatically indexing/disclosing it. Informed, context-bounded authorisation to disclose one item does not waive the whole wrapper. A replacement fiduciary does not extinguish prior protection; successor access must itself be authorised and bounded. Joint consultations require detection of materially divergent interests and separate representation where necessary; separation procedure is to be designed. Law must define valid consent/authorisation, survival after closure/death, incapacity, joint representation, AI/hybrid exercise and exceptional boundaries.
+
+Serious completed past harm alone does not terminate consultation protection; an alarming statement alone does not authorise unrestricted disclosure. Imminent serious harm or rescue may expose a genuine precedence question between autonomy and non-harm. If a protective override is lawfully established it needs its own credible/imminent material risk threshold, minimum necessary scope, provenance, review and sunset, not an ordinary investigative exception. Exact threshold and procedure remain to be designed.
+
 # Chapter 66 — Resource Asymmetry
 
 One party may possess vastly greater resources than another.
@@ -405,6 +464,12 @@ The Court must not become an advocate for one side.
 
 Its purpose is to reduce the risk that decisive truth remains invisible merely because neither party successfully presented it.
 
+## 67.2 Mirrored adjudicative reasoning
+
+Civil Security's investigative MRT tests what occurred, including alternative suspects, multiple causes/actors, accident, justification, system failure or no offence. Prosecution and defence may independently classify common evidence, preserving proposition scope, dependencies and contrary interpretations. Neither their trees nor their shared framing binds Judiciary. Judicial MRT independently tests the material legal/factual propositions, and may revise the root question or expand the hypothesis space when all parties share a wrong framing. Bounded judicial inquiry may resolve material contradictions, dependencies or omitted propositions without turning the Judiciary into an interested investigator.
+
+For criminal adjudication, separate event occurrence, attribution to the participant, each legal element, justification/defence, culpability and consequential aggravation/mitigation. Test supporting, opposing, neutral and conflicting evidence against each; an established act does not establish attribution, all elements or absence of justification. Coexisting actors or causes are permissible; inability to identify every actor does not invalidate independently established propositions, and evidence of collective involvement does not establish an individual's unproven conduct. Historical correlations may inform only the proposition legitimately supported, never substitute for current-case attribution. Where evidence reveals both participant conduct and unlawful authority conduct, retain both and route independent conduct/authority review; neither cancels the other.
+
 # Chapter 68 — Hearings and Submissions
 
 A fair judicial process should provide affected parties a meaningful opportunity to present their case.
@@ -459,6 +524,12 @@ A child, cognitively impaired person, remote settlement, non-native speaker or n
 This applies the broader Size 9 Shoe principle.
 
 > **Uniform procedure can become unequal where participants materially differ in their ability to use it.**
+
+## 69.2 Testimonial silence and compelled-evidence boundaries
+
+The source-derived proposed right is ordinary refusal to provide compelled self-accusatory testimonial expression, grounded in the fixed Ethical Kernel's Avoid Unnecessary Harm, Respect Autonomy, Preserve Safe Spaces and Respect Life and Dignity. Its exercise may be recorded as a procedural fact where necessary but must not itself add inculpatory weight or be treated as an admission. The state bears its applicable evidential burden. Speaking on one question does not waive silence on later questions; existing independent proof does not create authority to demand compelled confirmation. The protection does not authorise destruction/fabrication or prevent lawful independent evidence collection.
+
+This source-derived testimonial protection does not settle the complete compelled-evidence doctrine. The sentencing appendix's cooperation factor must not treat exercise of lawful silence as non-cooperation, an admission or inculpatory weight; any broader consequence assessment must be separately derived. Basic identity/status, procedural elections and safety communication may differ from self-accusatory expression. Imminent serious harm/rescue and non-testimonial extraction need separately derived rights/authority rules; do not assume identical treatment of biometrics/biological material, physical objects, device access, cryptographic keys/decryption, protected-space searches, machine state, AI memory or distributed/hybrid cognition. Use Law's *Compelled Participant Evidence — Substrate-Neutral Classification and Authority Boundaries 001* for the expanded C1–C9 functional classifications (expression, external observation, presentation, bodily extraction, surrender, access enablement, protected-space search, internal-state exposure and forced processing). Do not infer a conventional privilege or an exception from foreign law.
 
 # Chapter 70 — Delay as Justice Denial
 
@@ -1006,6 +1077,8 @@ New evidence may justify reconsideration where it is:
 - and not merely cumulative.
 
 The Judiciary should distinguish evidence that could reasonably have been presented earlier from evidence that genuinely could not.
+
+A material new evidential state triggers hypothesis, attribution and independent prosecution-threshold reassessment. Where the threshold ceases to be satisfied, prosecution authority sunsets and the current prosecution halts; institutional momentum is not authority. Alternative-actor evidence goes to Civil Security for a fresh or expanded neutral investigation and independent referral/threshold assessment. Do not substitute a new accused into the existing prosecution or infer its sufficiency from the old case's failure. For post-judgment discovery, cross-reference the existing new-evidence and controlled correction routes in Chapters 81–85 and §389.1.
 
 # Chapter 82 — Judicial Error
 
