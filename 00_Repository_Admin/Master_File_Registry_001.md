@@ -358,7 +358,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `README.md` | KEEP | COMPLETED | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-09 | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/09_Founding_Authority_and_Anti_Capture/README.md`; retained unchanged 635 bytes; same-path Concord-1.3/live de85474b11d332a87ddda4cfcba47230163f324f; import-only 04cad9db3e478106906175204afc8f46d19b5785; claim 5c90a9eb87426ff7926da64c6a7291812ffd8256. Founding authority scope: temporary authority, review/expiry, transition and constitutional transfer, self-validation, conflicts/anti-entrenchment; founding necessity not permanent authority. FQ-04 remains design. Concise functional active research scope, not duplicated developmental exposition. No source mutation or validation claim. |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/10_Forks_Secession_and_Peaceful_Distance`
-| `README.md` | UNREVIEWED | PENDING | — | Live Git blob 4f75e93a414a; no final review disposition matched |
+| `README.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-10 / 2027-01-02T05:18:28.542Z | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/10_Forks_Secession_and_Peaceful_Distance/README.md`; source 4f75e93a414a117a5ab2c78aec7b964515f490ed; sequential active research outline review |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/11_Adversarial_Testing`
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob 57ddbb43bdea; no final review disposition matched |
