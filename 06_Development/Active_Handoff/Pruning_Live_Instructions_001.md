@@ -658,3 +658,6 @@ _No active instructions at creation. Append new entries below this line using th
 
 
 - Dot-Research-Pruning-20261231, 2027-01-02T17:14:24.208Z, DOT-HOMELESSNESS-LZ-20270102T171424208Z, READ_AND_UNDERSTOOD for PRUNE-LIVE-20261106-001, PRUNE-LIVE-20261108-OWN-ROW-APPEND, PRUNE-LIVE-20261108-NO-EMAIL-UPDATES, PRUNE-LIVE-20261109-ARCHITECTURE-ONLY, PRUNE-LIVE-20261125-COMPLETION-EVIDENCE, PRUNE-LIVE-20261125-PERIODIC-CHECKS and PRUNE-LIVE-20261128-HANDOFF-002. Research only; preserve unique case-specific architecture, unresolved validation, exact archived source, exclusive own claim and verified 002. No other-domain edits or email.
+
+
+- Dot-Research-Pruning-20261231, 2027-01-02T17:45:32.713Z, DOT-CASE-LEARNING-PARENT-20270102T174532713Z, READ_AND_UNDERSTOOD for PRUNE-LIVE-20261106-001, PRUNE-LIVE-20261108-OWN-ROW-APPEND, PRUNE-LIVE-20261108-NO-EMAIL-UPDATES, PRUNE-LIVE-20261109-ARCHITECTURE-ONLY, PRUNE-LIVE-20261125-COMPLETION-EVIDENCE, PRUNE-LIVE-20261125-PERIODIC-CHECKS and PRUNE-LIVE-20261128-HANDOFF-002. Research only; preserve distinct case-learning, privacy, authority and support architecture and high-risk non-adoption, exact archive, exclusive own claim and verified 002. No other-domain edits, model testing or email.
