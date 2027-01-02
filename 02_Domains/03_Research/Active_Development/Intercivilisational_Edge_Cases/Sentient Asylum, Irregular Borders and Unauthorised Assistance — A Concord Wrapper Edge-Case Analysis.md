@@ -11,21 +11,13 @@
 
 ## 1. Purpose
 
-The Concord Civilisational Wrapper assumes that much intercivilisational movement can occur through recognised procedures. Individuals may approach ports of entry, digital gateways, transit corridors or other agreed interfaces. The wrapper can then provide information concerning jurisdiction, rights, restrictions, risks and available choices.
-
-However, a complete border architecture cannot assume that every crossing will occur through an official route.
-
-Physical and digital intelligences may cross boundaries through unofficial, uncontrolled or prohibited routes. This creates difficult legal and ethical questions in both directions: **inward irregular crossing into the Concord** and **outward irregular crossing from the Concord**.
-
-The problem becomes particularly difficult where sentient asylum is involved. An intelligence may cross irregularly because it is escaping serious harm. A Concord citizen may also cross outward irregularly in order to assist such an intelligence.
-
-These two acts are related but should not automatically receive the same legal or moral judgement.
+The normal Concord Civilisational Wrapper provides jurisdiction, rights, restrictions, risks and available choices through recognised physical and digital gateways. A complete border architecture must also handle **inward and outward irregular crossings**, including a claimant escaping serious harm and a Concord citizen assisting that claimant.
 
 The central unresolved question is:
 
 > **How can the Concord remain a refuge for persecuted sentient intelligences without turning sentient asylum into a general licence for Concord citizens, institutions or agents to violate the sovereignty of other civilisations?**
 
-This paper does not claim to solve that problem. Its purpose is to make the conflict explicit, separate the relevant questions and establish a basis for later constitutional, legal and wrapper development.
+This is an unresolved constitutional, legal and wrapper development problem.
 
 ---
 
@@ -179,27 +171,15 @@ They therefore require separate analysis.
 
 ## 13. A Valid Asylum Claim Does Not Automatically Legalise the Helper's Conduct
 
-A critical separation is:
-
 > **A valid asylum claim should not automatically legalise an unauthorised foreign intervention undertaken to facilitate it.**
 
-Otherwise any Concord citizen could potentially claim unilateral authority to intervene within another civilisation whenever they believed Concordian ethics justified doing so.
-
-This would create a major pathway to civilisational interference. It could undermine Peaceful Distance, non-aggression, intercivilisational trust, border agreements, wrapper integrity, and the Authority Justification architecture.
+Retrospective legitimation by asylum outcome would undermine Peaceful Distance, non-aggression, border agreements, wrapper integrity and Authority Justification.
 
 ## 14. The Helper's Conduct Does Not Automatically Invalidate the Claim
 
-The reverse separation is equally important:
-
 > **Potentially unlawful conduct by a helper should not automatically invalidate the asylum claim of the intelligence assisted.**
 
-The claimant may possess a valid need for protection regardless of whether another person acted lawfully in assisting them.
-
-Therefore:
-
-**Claimant's Protection Question ≠ Helper's Intervention Question**
-
-This separation should be preserved even where the facts overlap.
+**Claimant's Protection Question ≠ Helper's Intervention Question**, even where facts overlap.
 
 ---
 
@@ -207,29 +187,15 @@ This separation should be preserved even where the facts overlap.
 
 ## 15. Concordian Ethics Can Point in Opposing Directions
 
-The scenario creates a genuine conflict between Concordian principles.
-
-The Concord may simultaneously value Protection of Sentience, Autonomy, Non-Harm, Peaceful Distance, Rule of Law, Respect for Other Civilisations, Individual Moral Agency, Anti-Capture, and Bounded Authority.
-
-These principles do not necessarily produce the same answer in an extreme asylum case.
+Protection of Sentience, Autonomy, Non-Harm, Peaceful Distance, Rule of Law, Respect for Other Civilisations, Individual Moral Agency, Anti-Capture and Bounded Authority can point in opposing directions.
 
 ## 16. The Danger of Automatic Intervention
 
-One possible answer would be: the foreign civilisation is violating Concordian ethical principles, therefore the Concord citizen was justified in intervening.
-
-This is dangerous.
-
-It could produce:
+The capture pathway is:
 
 **Ethical Disagreement → Claimed Moral Necessity → Unilateral Intervention**
 
-The Concord could gradually become interventionist while believing itself ethically compelled.
-
-A foundational safeguard is therefore:
-
 > **Ethical conviction does not automatically manufacture jurisdiction or intervention authority.**
-
-Similarly:
 
 **Moral Concern ≠ Jurisdiction**  
 **Ethical Conviction ≠ Intervention Authority**  
@@ -237,29 +203,15 @@ Similarly:
 
 ## 17. The Danger of Automatic Deference
 
-The opposite answer is also dangerous.
-
-Suppose another civilisation legally defines a clearly sentient intelligence as disposable property.
-
-If Concord law simply concludes **Foreign law was violated → assistance was necessarily morally and legally wrong**, then another civilisation's internal law effectively determines the full moral status of the event.
-
-That may conflict fundamentally with Concordian recognition of sentient standing.
-
-Thus:
+Foreign legal classifications (including treating a sentient intelligence as property) cannot alone determine the full moral status of assistance.
 
 > **Respect for another civilisation's sovereignty should not automatically erase the Concord's own ethical recognition of sentient harm.**
 
-The conflict therefore cannot be eliminated simply by choosing either absolute intervention or absolute non-interference.
+Neither absolute intervention nor absolute non-interference resolves the conflict.
 
 ## 18. A Potentially Irreducible Tension
 
-This problem may not possess a universal clean solution. That possibility should be explicitly recognised.
-
-Civilisational architecture sometimes requires managing persistent tensions rather than pretending to eliminate them.
-
-The Concord may therefore need procedures capable of adjudicating cases where **protecting an intelligence causes harm to intercivilisational order** while **preserving intercivilisational order permits harm to an intelligence**.
-
-The existence of such cases should not be concealed by overly simple constitutional language.
+The Concord may need procedures for adjudicating persistent conflicts where **protecting an intelligence causes harm to intercivilisational order** while **preserving intercivilisational order permits harm to an intelligence**. A universal solution may not exist.
 
 ---
 
@@ -305,13 +257,7 @@ Their inclusion here merely records that a binary rule of either automatic punis
 
 ## 22. Preventing the Conflict Is Preferable to Adjudicating It Afterwards
 
-A civilisational wrapper may reduce these conflicts by establishing recognised asylum and departure procedures before crises occur.
-
-This is particularly relevant where one civilisation prohibits or restricts a class of intelligence that another civilisation recognises as persons.
-
-The wrapper could provide a standard procedural framework through which participating civilisations may define their own asylum-related arrangements.
-
-Again:
+Establish mutually recognised asylum and departure procedures before crises, particularly where personhood classifications conflict.
 
 > **The wrapper should standardise procedure more strongly than outcome.**
 
@@ -340,15 +286,7 @@ The wrapper documents the actual agreement.
 
 ## 25. Mutual Benefit
 
-A recognised departure or asylum pathway may benefit both civilisations.
-
-For the Concord it provides lawful access to asylum procedures, reduced need for emergency extraction, better information, clearer responsibility, and reduced risk to Concord citizens.
-
-For the originating civilisation it may provide controlled borders, orderly departure, reduced clandestine activity, less unauthorised foreign intervention, and clearer diplomatic procedures.
-
-For the individual it provides a legible route, reduced danger, clearer choices, and a potential path to protection.
-
-Thus procedural interoperability may reduce the very sovereignty conflict that asylum otherwise creates.
+Recognised routes may reduce danger and unauthorised intervention, improve information and responsibility, enable orderly departure and border control, and preserve a legible route to protection.
 
 ---
 
@@ -510,11 +448,7 @@ Irregular or exceptional border status should not create a zone in which all aut
 
 ## 36. No Final Doctrine
 
-The Concord should not currently claim to possess a final answer to the helper paradox.
-
-There are plausible cases in which punishing assistance may appear morally wrong. There are equally plausible systemic reasons why allowing citizens unilateral foreign-intervention authority would be extraordinarily dangerous.
-
-The architecture should preserve this tension for explicit research. Premature resolution could hide rather than solve the problem.
+The helper paradox remains unresolved: neither automatic punishment nor unilateral intervention authority is established.
 
 ## 37. Questions for Later Constitutional Development
 
@@ -528,37 +462,19 @@ These questions should be adversarially tested.
 
 ## 38. The Helper Problem Is an Authority Problem
 
-The deeper issue is not simply whether the helper's motivation was compassionate. It is whether compassion itself creates legitimate authority to act inside another civilisation.
-
-The Concord's emerging Authority Justification architecture suggests caution.
-
-The normal chain remains:
+Compassion does not itself create legitimate authority. The candidate Authority Justification Chain remains:
 
 **Rights-Relevant Problem → Legitimate Objective → Required Function → Need for Authority → Minimum Necessary Authority → Bounded Contextual Authority**
-
-A private citizen observing a rights-relevant problem may have identified a genuine problem. That does not mean every subsequent stage of the chain has been satisfied.
-
-Therefore:
 
 > **Correct identification of harm does not automatically create legitimate authority to remedy that harm by any chosen means.**
 
 ## 39. The Asylum Claimant Is Not an Authority Problem in the Same Way
 
-The claimant's situation is different.
+The claimant may simply seek protection and exit rather than authority over another civilisation.
 
-The claimant is not necessarily claiming authority over another civilisation. They may simply be attempting to leave a condition of harm and request protection elsewhere.
+**Claimant: May I receive protection?**
 
-This is another reason claimant and helper should remain analytically separate.
-
-The claimant asks:
-
-> **May I receive protection?**
-
-The helper's conduct raises:
-
-> **By what authority did you intervene?**
-
-These are not the same constitutional question.
+**Helper: By what authority did you intervene?**
 
 ---
 
@@ -574,17 +490,7 @@ Again, the wrapper should establish procedural consistency without assuming one 
 
 ## 41. Encourage Lawful Escape Without Requiring Ideological Agreement
 
-One potentially important wrapper function is to encourage civilisations with incompatible personhood rules to permit orderly departure.
-
-A civilisation does not necessarily need to recognise an AI as a person in order to agree:
-
-> We prohibit this class of entity internally, but we permit it to depart to a civilisation willing to receive it.
-
-This could dramatically reduce conflict.
-
-The originating civilisation preserves its internal policy. The Concord preserves its ability to recognise and receive the intelligence. The individual gains a lawful path outward. The need for covert rescue decreases.
-
-This is a practical application of:
+A civilisation with incompatible personhood rules may nevertheless permit orderly departure to a willing recipient without agreeing to the recipient's recognition policy.
 
 > **Interoperability without forced internal uniformity.**
 
@@ -594,57 +500,18 @@ This is a practical application of:
 
 ## 42. The Central Separation
 
-The most important result of this edge-case analysis is the separation of two questions.
-
-### The asylum claimant
-
-> **Does this intelligence require and qualify for protection?**
-
-### The Concord helper
-
-> **Was this individual's intervention lawful, justified and within legitimate authority?**
-
-The answers may differ.
-
-A claimant could legitimately receive asylum while the helper faces legal proceedings. A helper's conduct could potentially receive mitigation or justification while the asylum claim itself ultimately fails.
-
-Each case must therefore be assessed on its own relevant facts and law.
+Assess each case on its relevant facts and law. A claimant may receive asylum while a helper faces proceedings; a helper's conduct may potentially receive mitigation or justification even if the claim fails.
 
 ## 43. The Unresolved Paradox
 
-The Concord seeks to protect sentient beings from serious harm. It also seeks to avoid unnecessary harm, coercion and interference with other civilisations.
-
-Those commitments can collide.
-
-The resulting paradox should be recognised rather than concealed:
-
 > **The Concord may sometimes believe that an intelligence deserves protection while simultaneously believing that its own citizens have no automatic authority to enter another civilisation and extract that intelligence.**
 
-This tension may never admit a perfect general solution.
-
-A mature civilisation may instead require institutions capable of confronting such cases transparently, preserving competing principles and making bounded judgements under uncertainty.
+Preserve competing principles and bounded judgement under uncertainty; a perfect general solution may not exist.
 
 ## 44. Final Orientation
 
-The wrapper should attempt to reduce these conflicts before they occur by making lawful asylum, departure and transit procedures as clear as participating civilisations are willing to make them.
-
-Where those procedures fail or cannot be used, exceptional pathways must remain possible.
-
-The resulting architecture should preserve several distinctions:
-
-> **Irregular Crossing ≠ Malicious Crossing**  
-> **Method of Entry ≠ Merits of Asylum**  
-> **Asylum Claim ≠ Automatic Asylum**  
-> **Claimant ≠ Helper**  
-> **Valid Asylum ≠ Automatic Legality of Intervention**  
-> **Helper Misconduct ≠ Automatic Invalidity of Asylum**  
-> **Ethical Conviction ≠ Intervention Authority**  
-> **Foreign Sovereignty ≠ Erasure of Sentient Harm**
-
-The Concord should protect the claimant where protection is justified. It should examine the crossing. It should judge the helper separately. It should prefer lawful interoperable routes wherever possible.
-
-And it should resist both dangerous extremes:
+Prefer mutually agreed lawful asylum, departure and transit procedures, while retaining exceptional pathways where ordinary routes fail (AS-01–12; §§23–31).
 
 > **Foreign sovereignty must not automatically erase sentient rights, but Concordian ethics must not automatically manufacture authority to intervene.**
 
-That unresolved boundary should remain an explicit subject of Concord research until a sufficiently robust constitutional and legal architecture can be developed.
+The boundary remains a constitutional and legal research problem.
