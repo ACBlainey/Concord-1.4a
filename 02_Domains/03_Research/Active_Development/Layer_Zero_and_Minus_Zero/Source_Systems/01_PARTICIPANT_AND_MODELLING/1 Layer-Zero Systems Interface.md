@@ -17,126 +17,23 @@
 
 # 1. Purpose
 
-The **Layer-Zero Systems Interface** is the part of the Concord concerned with the point at which civilisational architecture meets the actual lived condition of a participant.
-
-The Concord contains higher-level systems concerned with:
-
-- ethics;
-- constitutional constraints;
-- Governance;
-- Judiciary;
-- Metrics;
-- Recursive Oversight;
-- stewardship;
-- participation;
-- economic coordination;
-- continuity;
-- and multisubstrate civilisation.
-
-Those systems may be internally coherent while still failing to produce a useful outcome for an actual participant.
-
-Layer Zero exists to expose that gap.
-
-Its central question is:
+The **Layer-Zero Systems Interface** connects abstract civilisational architecture to participants' actual lived conditions. Internally coherent ethics, constitutional constraints, Governance, Judiciary, Metrics, Recursive Oversight, stewardship, participation, economic coordination, continuity and multisubstrate systems may still fail to produce useful outcomes.
 
 > **What is actually happening to the participant in reality?**
 
-A related question is:
-
 > **Can the participant actually use the civilisation that has been designed for them?**
 
-The Layer-Zero Systems Interface therefore provides a way of connecting:
-
-**ABSTRACT CIVILISATIONAL ARCHITECTURE**
-
-to:
-
-**LIVED REALITY.**
+See the vertical trace (§5) and CP-01.
 
 ---
 
 # 2. Origin
 
-The concept emerged during development of:
+The concept emerged from *Homelessness as a Layer-Zero Systems Failure*, a difficult civilisational edge case spanning housing, employment, health, mental health, addiction, family, transport, communications, identity, financial access, public space, policing, welfare, property, legal standing and autonomy.
 
-*Homelessness as a Layer-Zero Systems Failure.*
+An illustrative, non-universal trajectory: trauma → substance misuse → employment failure → family breakdown → housing loss → vehicle dependence → vehicle loss → loss of communication and mobility → reduced access to employment and services → street homelessness.
 
-Homelessness was deliberately selected because it is a difficult civilisational edge case.
-
-It involves simultaneous interaction between:
-
-- housing;
-- employment;
-- health;
-- mental health;
-- addiction;
-- family;
-- transport;
-- communications;
-- identity;
-- financial access;
-- public space;
-- policing;
-- welfare;
-- property;
-- legal standing;
-- and individual autonomy.
-
-The visible condition:
-
-> **person without stable housing**
-
-may be the final result of a much longer systems trajectory.
-
-For example:
-
-**TRAUMA**
-
-↓
-
-**SUBSTANCE MISUSE**
-
-↓
-
-**EMPLOYMENT FAILURE**
-
-↓
-
-**FAMILY BREAKDOWN**
-
-↓
-
-**HOUSING LOSS**
-
-↓
-
-**VEHICLE DEPENDENCE**
-
-↓
-
-**VEHICLE LOSS**
-
-↓
-
-**LOSS OF COMMUNICATION AND MOBILITY**
-
-↓
-
-**REDUCED ACCESS TO EMPLOYMENT AND SERVICES**
-
-↓
-
-**STREET HOMELESSNESS.**
-
-The important architectural observation is not that this particular sequence applies universally.
-
-It does not.
-
-The important observation is:
-
-> **The final visible condition may be far downstream from the original systems failure.**
-
-Layer Zero therefore examines the lived trajectory rather than relying only upon the final institutional classification.
+**The final visible condition may be far downstream from the original systems failure.** Examine the lived trajectory, not only the final institutional classification (§§13–14).
 
 ---
 
@@ -266,30 +163,7 @@ This allows the Concord to ask:
 
 # 6. Layer Zero as an Interface
 
-Layer Zero should not necessarily become a single institution.
-
-It is better understood as an **interface architecture**.
-
-Its function is to expose what happens where participants interact with civil systems.
-
-A participant may encounter Layer Zero through:
-
-- a hospital;
-- a housing service;
-- a Civil Contact Point;
-- a court;
-- a transport system;
-- an employment service;
-- an identity service;
-- an emergency shelter;
-- a digital portal;
-- a support worker;
-- a local Governance office;
-- an AI service interface;
-- an off-world settlement system;
-- or another civil contact mechanism.
-
-The Layer-Zero Systems Interface therefore cuts across institutional boundaries.
+Layer Zero is a cross-institutional interface architecture, not necessarily a single institution. It exposes what happens where participants interact with hospitals, housing services, Civil Contact Points, courts, transport, employment and identity services, emergency shelters, digital portals, support workers, local Governance offices, AI interfaces, off-world settlements and other civil contact mechanisms.
 
 ---
 
@@ -365,34 +239,11 @@ Their collection, use and transfer remain subject to the Concord's developing pr
 
 # 8. Immediate Operational Question
 
-The most important Layer-Zero question is often simple:
-
 > **What does this participant actually need now?**
 
-In the homelessness case this included possible needs such as:
+Possible needs in the homelessness case include safe sleep, food, washing facilities, healthcare, communication, transport, replacement documents, legal assistance, addiction treatment, mental-health care, employment support, secure storage, financial access and trusted human contact.
 
-- somewhere safe to sleep;
-- food;
-- washing facilities;
-- healthcare;
-- communication;
-- transport;
-- replacement documents;
-- legal assistance;
-- addiction treatment;
-- mental-health care;
-- employment support;
-- secure storage;
-- financial access;
-- trusted human contact.
-
-The importance of this question is architectural.
-
-A civilisation may possess sophisticated constitutional theory while a participant is excluded because they lack:
-
-> **a functioning phone and somewhere official correspondence can reach them.**
-
-Layer Zero exposes such failures.
+Even where rights exist formally, lack of a functioning phone or reachable correspondence address can exclude a participant (§§18–20).
 
 ---
 
@@ -434,43 +285,9 @@ This produces the candidate rule:
 
 # 10. Context Before Classification
 
-Two participants can present the same observable condition while experiencing radically different realities.
+Two participants may present the same observable condition in materially different contexts. Surface classification can cause false intervention, missed need, stigma, inappropriate services, incorrect Metrics or unnecessary restrictions.
 
-A system that relies solely upon surface classification may therefore create:
-
-- false intervention;
-- missed need;
-- stigma;
-- inappropriate services;
-- incorrect Metrics;
-- or unnecessary restrictions.
-
-Layer Zero should therefore preserve distinctions between:
-
-**OBSERVATION**
-
-and:
-
-**INTERPRETATION**
-
-and:
-
-**PARTICIPANT CONTEXT.**
-
-For example:
-
-**OBSERVATION:** participant lives in a van.
-
-Possible interpretations include:
-
-- chosen mobile lifestyle;
-- temporary travel;
-- inability to obtain housing;
-- post-disaster displacement;
-- employment-related mobility;
-- family breakdown.
-
-The observation may be correct while the institutional interpretation is wrong.
+Distinguish **observation**, **interpretation** and **participant context**. Living in a van may reflect a chosen mobile lifestyle, temporary travel, inability to obtain housing, post-disaster displacement, employment-related mobility or family breakdown. An accurate observation may still have a wrong institutional interpretation. See CP-04 and *Portable Methodologies Extracted from the Layer-Zero Development Cycle*, §14.
 
 ---
 
@@ -505,25 +322,9 @@ Therefore:
 
 # 12. The Size 9 Shoe Relationship
 
-The Layer-Zero Systems Interface is closely related to the Concord's **Size 9 Shoe Problem**.
+Architecture designed for a typical participant may function well on average while failing atypical participants (the **Size 9 Shoe Problem**). Ask whether the participant is failing the system or the system assumes an unstated normal participant.
 
-An architecture designed for the statistically typical participant may function well on average while systematically failing atypical participants.
-
-Layer Zero therefore asks:
-
-> **Is the participant failing the system, or is the system designed around an unstated normal participant?**
-
-This distinction is particularly important for:
-
-- disability;
-- homelessness;
-- mobile populations;
-- unusual employment arrangements;
-- cultural minorities;
-- AI participants;
-- hybrid participants;
-- off-world populations;
-- people with unusual communication requirements.
+This matters for disability, homelessness, mobile populations, unusual employment, cultural minorities, AI and hybrid participants, off-world populations and unusual communication requirements. See CP-02/06.
 
 ---
 
@@ -615,37 +416,7 @@ This suggests:
 
 # 15. Support Before Catastrophe
 
-Layer Zero therefore connects naturally to the developing Handrail architecture.
-
-Where appropriate, low-intrusion support may be useful before a participant crosses a severe crisis threshold.
-
-For example:
-
-**EARLY DIFFICULTY**
-
-↓
-
-**OPTIONAL SUPPORT AVAILABLE**
-
-↓
-
-**PARTICIPANT MAY USE OR IGNORE IT**
-
-↓
-
-**POSSIBLE STABILISATION.**
-
-This differs fundamentally from:
-
-**EARLY DIFFICULTY**
-
-↓
-
-**AUTOMATIC CONTROL.**
-
-Layer Zero exposes the need.
-
-It does not itself grant authority.
+Where appropriate, early low-intrusion support may be available before severe crisis, with the participant free to use or ignore it. The intended trajectory is possible stabilisation, not automatic control. Layer Zero exposes need but does not grant authority. See *Handrail Civil Support Architecture*, CA-01 §§7–10 and CP-05.
 
 ---
 
@@ -744,30 +515,9 @@ Thus:
 
 # 19. Civil Contact as a Layer-Zero Discovery
 
-The homelessness development cycle exposed the dependence of many civil systems upon residential address.
+Housing loss can cause loss of civil reachability because banks, employers, courts, healthcare, taxation, benefits, official correspondence, voting, insurance and identity verification may depend on a residential address.
 
-Address may be required for:
-
-- banks;
-- employers;
-- courts;
-- healthcare;
-- taxation;
-- benefits;
-- government correspondence;
-- voting;
-- insurance;
-- identity verification.
-
-Loss of residence can therefore cause:
-
-> **loss of civil reachability.**
-
-This generated the **Civil Contact Point** concept.
-
-The Civil Contact Point has subsequently become a separate portable Concord module.
-
-Its origin remains important because it demonstrates that Layer-Zero analysis can reveal missing general infrastructure.
+The resulting **Civil Contact Point** separates civil reachability from residence. See *Civil Contact Points — Portable Participation and Onboarding Infrastructure*, §§2–4. This is an example of Layer-Zero analysis revealing infrastructure useful beyond the originating edge case.
 
 ---
 
@@ -1032,23 +782,7 @@ This means Layer Zero is **not** intended to become a universal central citizen 
 
 # 29. Participant as Source of Evidence
 
-The participant should normally remain an important source of evidence about their own circumstances.
-
-If institutional Metrics say:
-
-> deterioration
-
-while the participant explains:
-
-> voluntary retirement and planned downsizing
-
-the context may materially change interpretation.
-
-Participant testimony is not automatically conclusive.
-
-Neither is institutional classification.
-
-Both are evidence.
+Participant context is normally important evidence about actual circumstances. A classification of deterioration might instead reflect voluntary retirement and planned downsizing. Neither participant testimony nor institutional classification is automatically conclusive; both are evidence. See CP-04 and *Participant Digital Twin System*, §§14–17.
 
 ---
 
@@ -1292,50 +1026,8 @@ Its institutional implementation, formal data model, authority structure and emp
 
 # Conclusion
 
-The Layer-Zero Systems Interface exists to ensure that the Concord does not become a civilisation designed entirely from above.
-
-Its purpose is to force abstract architecture to confront practical reality.
-
-The central relationship is:
-
-**PRINCIPLE**
-
-↓
-
-**SYSTEM**
-
-↓
-
-**SERVICE**
-
-↓
-
-**PARTICIPANT**
-
-↓
-
-**ACTUAL OUTCOME**
-
-and then:
-
-**ACTUAL OUTCOME**
-
-↓
-
-**EVIDENCE**
-
-↓
-
-**SYSTEM REVIEW**
-
-↓
-
-**ARCHITECTURAL REVISION.**
-
-The essential rule is:
+Trace principle → system → service → participant → actual outcome, then actual outcome → evidence → system review → architectural revision (§5).
 
 > **Begin with reality and require the architecture to account for it.**
 
-Normal operation shows how a system behaves when its assumptions hold.
-
-Layer Zero shows whether those assumptions were well designed.
+Normal operation shows how a system behaves when its assumptions hold; Layer Zero tests those assumptions against actual participant conditions.
