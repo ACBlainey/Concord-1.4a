@@ -866,6 +866,10 @@ Therefore:
 
 Where AI materially transforms evidential information, that transformation should be identifiable and contestable.
 
+## 18.4 Evidence-state boundary
+
+Keep the event-to-finding sequence individually legible: reality/event → observation → recorded evidence → transformation/derivative → interpretation → investigative hypothesis → prosecution/party assessment → judicial finding → Historical record. A raw observation is not complete reality; a derivative (redaction, anonymisation, classification or summary) is not the raw observation. Preserve the relation between derivative and protected source without unrestricted disclosure; anonymisation need not remain non-identifying forever. Transfer into an investigative or adjudicative context does not upgrade the source's epistemic status. A consequential record must preserve both evidence provenance and distinct authority provenance (who accessed/acted, which scope and authority, when); a permitted record does not establish that all actions using it were permitted.
+
 # Chapter 19 — Judicial Uncertainty
 
 The Judiciary should not hide uncertainty merely because judicial institutions are expected to produce decisions.
