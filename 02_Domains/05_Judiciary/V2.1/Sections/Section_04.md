@@ -151,6 +151,12 @@ But early screening must not become an opaque administrative mechanism that prev
 
 Reasons for refusal or redirection should therefore be recorded and reviewable where appropriate.
 
+## 60.2 Matter types, intake and case identity
+
+A problem does not automatically constitute a judicial matter. Legitimate referral, filing or application may stem from prosecution, affected participants/representatives, petition, authorised authority referral, an appeal/review application or mandatory review trigger. Civil Contact makes legitimate routes discoverable. Classify criminal (alleged offence), civil (rights/obligations and remedy), protective (current need independently of fault), authority review (lawfulness of a consequential public act), constitutional (higher constraint), or administrative/regulatory (review without substitution of judicial preference for specialist competence). Classification determines lawful function, not a preselected institutional form.
+
+After preliminary standing and jurisdiction checks, create a formal case identity: case ID, matter type, parties, filing/referral, legal basis/version, jurisdiction, status, assigned process, access/protection and provenance. A charge specifies the promulgated offence/version, alleged conduct, required mental state, classifiers and sufficient factual basis for independent adjudication; a civil claim specifies the protected interest/obligation, alleged breach, factual basis and requested remedy without unnecessary pleading barriers. Standing is independent of merits, and challenges to jurisdiction must not be treated as obstruction; resolve material jurisdiction uncertainty before unnecessary coercive process.
+
 # Chapter 61 — Jurisdiction
 
 Jurisdiction defines the lawful scope of judicial authority.
@@ -239,6 +245,10 @@ The opposite failure also exists.
 If judges admit or reject evidence entirely through unstructured discretion, consistency and fairness may collapse.
 
 The Concord therefore seeks bounded flexibility rather than either extreme.
+
+## 62.4 Preliminary evidential decisions
+
+Where disputed evidence requires a separate hearing, determine source provenance, reliability, legality, scope, admissibility/weight and protection at an appropriate preliminary gate rather than confuse evidence management with case merits. Unlawfully acquired evidence is not automatically factually false. Evaluate factual reliability/weight/admissibility separately from the rights breach, authority misconduct, remedies and system correction. Use Law's *Unlawfully Obtained Evidence — Evidential Continuity and Independent Accountability 001* candidate interface in deriving the detailed procedure; do not adopt blanket exclusion or retroactively authorise acquisition simply because the evidence is useful. The applicable lawful admissibility rules remain controlling.
 
 # Chapter 63 — Evidence Integrity and Contestability
 
@@ -531,6 +541,12 @@ The source-derived proposed right is ordinary refusal to provide compelled self-
 
 This source-derived testimonial protection does not settle the complete compelled-evidence doctrine. The sentencing appendix's cooperation factor must not treat exercise of lawful silence as non-cooperation, an admission or inculpatory weight; any broader consequence assessment must be separately derived. Basic identity/status, procedural elections and safety communication may differ from self-accusatory expression. Imminent serious harm/rescue and non-testimonial extraction need separately derived rights/authority rules; do not assume identical treatment of biometrics/biological material, physical objects, device access, cryptographic keys/decryption, protected-space searches, machine state, AI memory or distributed/hybrid cognition. Use Law's *Compelled Participant Evidence — Substrate-Neutral Classification and Authority Boundaries 001* for the expanded C1–C9 functional classifications (expression, external observation, presentation, bodily extraction, surrender, access enablement, protected-space search, internal-state exposure and forced processing). Do not infer a conventional privilege or an exception from foreign law.
 
+## 69.3 Notice, readiness and protective review
+
+Notice identifies matter, legal basis, material allegation/claim, rights, response route/deadline and orders/restrictions. A bounded urgent protective action before full notice/hearing requires prompt independently authorised review, not permanent suspension of participation. Significant interim restrictions must have their own review trigger, maximum unreviewed duration and challenge route; exact periods to be designed. Protective need and interim action are not punitive liability. Do not automatically require competent participants to engage advocates; give proportionate warnings/support in serious or complex cases. Assistance or diminished capacity is not automatic loss of authorship; representation remains bounded.
+
+Adjudication-readiness gate checks standing/jurisdiction, notice, intelligible legal claim/charge, applicable threshold, disclosure/evidence status, independent conflicts and competence, and necessary representation/accommodation. Preliminary review is not determination on merits. Failure to participate is not proof of every allegation: default requires a separately lawful procedure checking valid notice, ability to participate, matter type, evidence and proportionality.
+
 # Chapter 70 — Delay as Justice Denial
 
 Justice delayed can become justice denied.
@@ -639,6 +655,12 @@ A reasoned abstention should be recorded by classification and rationale.
 
 It should not silently disappear from the decision record.
 
+## 73.4 Distinct findings and burden interface
+
+Separate each legally material claim, count and proposition where possible rather than treat a case as indivisible. Record applicable law/version, legal classification and justification/defence separately from the findings; the applicable burden and standard must be valid for the decision type.
+
+Chapter 1273 establishes the principle of consequence-sensitive evidential burdens. Specific criminal, civil, protective, interim and administrative decision standards are to be derived/calibrated, not imported from conventional formulae. An accusation does not shift the state's burden to the accused; bounded affirmative claims/defences may have defined evidential burdens, to be designed. Research evaluates methods and error; Education teaches and assesses competence against the lawfully adopted standards; Judiciary establishes and maintains operative procedural standards and decision gates under applicable Law. Research and education cannot amend binding law by themselves. A material failure to apply a binding standard prompts separate independent case review, expedited appeal where justified and, for serious/repeated defects, existing competence/fitness process (§1026.1–2); lawful disagreement or later evidence alone is not misconduct.
+
 # Chapter 74 — Remedies
 
 A right without a meaningful remedy may be practically hollow.
@@ -685,6 +707,10 @@ Where Governance action is unconstitutional, the Court may identify the required
 If several lawful implementation methods remain available, Governance should ordinarily choose among them.
 
 This preserves the non-executive principle.
+
+## 74.4 Distinct consequences
+
+Extend the existing separate guilt/sentence architecture in the sentencing appendix to distinguish an independently justified present-protection decision and its review/sunset from punishment and remedy. Victim standing and evidence of harm do not confer punishment authority. Past offence does not establish present dangerousness; protective restrictions after punishment require current legitimate justification. Use Law's aggravation/mitigation interface without duplicating the existing tariff, restoration and mitigation rules.
 
 # Chapter 75 — Remedy Overreach
 
@@ -741,6 +767,10 @@ It may seek legitimate amendment.
 It may not simply disregard a binding judgement because it prefers another interpretation.
 
 Likewise, judicial disagreement with Governance policy does not create authority to invalidate policy where no constitutional defect exists.
+
+## 77.2 Order transmission and execution state
+
+Apply the judiciary-specific order/receipt/independent execution and failure-state contract already defined in *Official Concord Communications System — Cross-Domain Channel Architecture 001* §§3–5. Use its decision ID/version and linked order/appeal/stay updates; do not infer execution from delivery or give Judiciary control of the recipient. Chapter 78's inability branch must not penalise impossible compliance as deliberate refusal; changed circumstances may require an authorised modification.
 
 # Chapter 78 — Noncompliance
 
@@ -1212,6 +1242,8 @@ Closure is not erasure.
 
 The record remains part of constitutional memory.
 
+Record required enforcement state, resolved appeal window and continuing review obligations before closure. Early closure can be due to no standing/jurisdiction/cognisable claim, insufficient prosecution threshold, lawful withdrawal/settlement, mootness, invalid law or other authorised resolution. Closure does not establish that the allegation was false. Authored civil settlement does not itself determine the underlying facts; criminal/public-interest settlement is bounded because the parties may not own the entire protected interest (see §475.1). Use the current legal-status safeguards in Chapter 823 and existing correction routes.
+
 # Chapter 88 — The Case Procedure Kernel
 
 The procedural architecture of the Concord Judiciary may be summarised provisionally as:
@@ -1249,4 +1281,14 @@ The procedural architecture of the Concord Judiciary may be summarised provision
 The objective is not procedural perfection.
 
 It is a judicial process capable of resolving disputes while remaining accessible, bounded, correctable and constitutionally legitimate.
+
+## 88.1 Common case state map
+
+The following shared lifecycle identifies state boundaries without assuming a single court form:
+- J0 pre-matter condition → J1 legitimate referral/application/filing → J2 standing and sourced jurisdiction → J3 case creation → J4 notice → J5 preliminary review.
+- Evidence/disclosure, interim authority and representation are separately bounded functions before J6 adjudication readiness and decision. Finding/judgment → J7 remedy/consequence → J8 appeal/review → J9 enforcement → J10 closure/Historical custody.
+- Transitions may branch, terminate, return for lawful correction or vary sequence under bounded emergency authority. J8 and J9 are not a universal suspension rule; any stay, interim measure, custody decision or early urgent review requires its own authorised gate (§79.3–4). Loss of a mandatory function invokes §1434.1 RESTORATION REQUIRED or RECOVERY BLOCKED, not a shortened quorum, and no committed vote or prior judgment is silently modified.
+- Exact specialist/first-instance allocation, service, deadlines, civil discovery, default, procedural accommodations, citizen fact-finder/jury role (if any), evidence custody and enforcement failure handling require development using existing court topology, proof, and communications architecture.
+
+Read this map with §7.3B (conviction and non-authorisation), §§79.3–4 and 389.1 (ordinary merits appeal interval and independently gated exceptional reopening), §§99.2 and 1026.1–2 (fitness and affected-case separation), §§1434.1 and 1435.1 (automatic recovery, exhausted pools and recusal cascade), Chapter 85 (wrongful judgment remedies), and Chapters 58, 65–72 (fairness and access). The map does not replace these gates.
 
