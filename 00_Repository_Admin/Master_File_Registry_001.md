@@ -355,7 +355,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `README.md` | KEEP | COMPLETED | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-08 | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/08_External_Relations_and_Wrappers/README.md`; retained unchanged 582 bytes; same-path Concord-1.3/live 24224821f8cad45ba2cfe87fd267d953f319cdfb; import-only 04cad9db3e478106906175204afc8f46d19b5785; claim a4af142635262c0a3dc5e572bceeb8d192e9996d. External relations scope: wrappers, diplomacy, trade, migration, recognition, disputes, infrastructure, sovereignty-neutral interfaces; Basic Operating Architecture §§2–21 identifies open implementation gaps. Concise functional active research scope, not duplicated developmental exposition. No source mutation or validation claim. |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/09_Founding_Authority_and_Anti_Capture`
-| `README.md` | UNREVIEWED | PENDING | — | Live Git blob de85474b11d3; no final review disposition matched |
+| `README.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-09 / 2027-01-02T05:18:18.974Z | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/09_Founding_Authority_and_Anti_Capture/README.md`; source de85474b11d332a87ddda4cfcba47230163f324f; sequential active research outline review |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/10_Forks_Secession_and_Peaceful_Distance`
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob 4f75e93a414a; no final review disposition matched |
