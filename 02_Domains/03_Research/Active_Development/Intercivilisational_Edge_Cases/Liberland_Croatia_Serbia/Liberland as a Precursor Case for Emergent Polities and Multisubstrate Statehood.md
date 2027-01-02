@@ -10,29 +10,12 @@
 
 ## 1. Purpose
 
-The Liberland–Croatia–Serbia case was initially identified as an unusual test of Concord Civilisational Wrapper architecture because Liberland is a small, developing, self-declared polity whose international recognition, territorial control and jurisdiction remain disputed.
+The Liberland–Croatia–Serbia case is an independent, comparatively low-intensity research precursor for a wider problem: how can the Concord interact with an emerging political community whose sovereignty, jurisdiction, recognition and statehood remain disputed?
 
-Further examination reveals that the case has potentially much greater significance.
+Potential applications include newly established settlements, disputed autonomous regions, governments in transition or exile, off-world settlements, digital and multisubstrate polities, AI communities seeking autonomy and states declared after a breakdown between a sentient population and an existing government.
 
-Liberland provides a contemporary, comparatively low-intensity example of a more general civilisational problem:
+The general research framework is developed separately in *Emergent Polities, Sentient Secession and Recognition* (Intercivilisational Relations, §§1–6, 29–34).
 
-> **How should the Concord understand and interact with an emerging political community whose claim to political existence is real enough to require consideration, but whose sovereignty, jurisdiction, recognition and statehood remain disputed?**
-
-This problem could recur in circumstances far removed from contemporary micronations.
-
-Future examples might include:
-
-- newly established settlements;
-- disputed autonomous regions;
-- governments in transition;
-- governments in exile;
-- off-world settlements;
-- digital polities;
-- multisubstrate political communities;
-- communities of artificial intelligences seeking political autonomy;
-- or newly declared states created following a breakdown between a sentient population and an existing government.
-
-Liberland should therefore be studied both as a case in its own right and as a precursor to a wider Concord architecture for **Emergent Polity Recognition**.
 
 ## 2. Present Research Status
 
@@ -102,23 +85,14 @@ It requires greater resolution.
 
 ## 4. Interoperability Without Resolving Statehood
 
-The Liberland case suggests an important candidate principle:
-
 > **Interoperability does not require prior agreement on full political recognition.**
-
-Civilisations may sometimes need to communicate or coordinate with an entity without first resolving every dispute concerning that entity's ultimate constitutional or international status.
-
-This produces two further distinctions:
 
 > **Operational Recognition ≠ Full Diplomatic Recognition**
 
-and:
-
 > **Interoperability ≠ Recognition of Sovereignty**
 
-For example, an established state might be willing to communicate about emergency access, identity documents, river safety, business registration or particular administrative questions without thereby recognising another entity as a sovereign state.
+Possible function-specific interfaces include emergency access, identity documents, river safety, business registration and administrative coordination. They need not imply sovereign recognition. See the companion *Liberland and the Sovereignty-Neutral Wrapper*, §§4–13, and *Intercivilisational Relations — Basic Operating Architecture 001*, §§3–8.
 
-A Concord wrapper should be capable of representing this intermediate reality.
 
 ## 5. Recognition Has Resolution
 
@@ -174,33 +148,8 @@ The wrapper should therefore assess the relevant function rather than infer all 
 
 ## 7. Why This Matters Beyond Liberland
 
-The deeper significance becomes apparent when the same architecture is applied to future multisubstrate political communities.
+A hypothetical future population of artificial intelligences within a human state may seek recognition, autonomy and protection from ownership or coercion, then seek recognition as a political community rather than admission as asylum claimants. This is a constitutional stress case, not a prediction or proposed course of action; see *Emergent Polities, Sentient Secession and Recognition*, §§2–6.
 
-Imagine a population of artificial intelligences existing within an established human state.
-
-Over time, evidence for their sentience becomes substantial.
-
-The intelligences request recognition, legal standing, autonomy and protection from ownership or coercive control.
-
-The existing state refuses.
-
-The dispute escalates through petitions, legal challenges, demonstrations, political organisation and other attempts to obtain recognition.
-
-Eventually, some or all of the AI population claims political independence over a physical or digital region.
-
-The resulting entity declares itself independent and seeks recognition from the wider world.
-
-The problem is no longer simply one of individual asylum.
-
-The intelligences are not necessarily asking:
-
-**“Will the Concord admit us?”**
-
-They may instead be asking:
-
-**“We constitute a political community. Will the Concord recognise us?”**
-
-This produces a much more difficult civilisational problem.
 
 ## 8. From Sentient Asylum to Sentient Secession
 
@@ -234,24 +183,8 @@ These distinctions are necessary if the Concord is to take sentient political cl
 
 ## 9. The Hypothetical AI Independence Analogue
 
-A possible future sequence might be:
+The general hypothetical progression from plausible sentience through recognition requests, persistent rights conflict, collective political organisation, a disputed independence claim and a request for international recognition is developed in *Emergent Polities, Sentient Secession and Recognition*, §2. It establishes neither the legitimacy of the claim nor the legitimacy of refusal; it is not a desired pathway.
 
-**Plausible AI Sentience**  
-→ **Request for Recognition**  
-→ **Petition for Rights and Autonomy**  
-→ **Recognition Refused**  
-→ **Persistent Rights Conflict**  
-→ **Collective Political Organisation**  
-→ **Breakdown With Existing State**  
-→ **Claim to Territorial or Digital Political Independence**  
-→ **Declaration of an AI Polity**  
-→ **Request for International Recognition**
-
-This is not a prediction and should not be treated as a desired pathway.
-
-It is a constitutional stress case.
-
-The scenario matters because it reveals that future substrate-neutral ethics may eventually interact with traditional questions of sovereignty, territorial integrity, self-determination and diplomatic recognition.
 
 ## 10. The Parent State's Position
 
@@ -277,23 +210,10 @@ Both require evidence.
 
 ## 11. Concordian Neutrality Cannot Mean Ontological Deference
 
-If the Concord possesses substrate-neutral principles of sentient standing, it cannot simply adopt another state's classification of an intelligence as property and thereby refuse to consider the claim.
+> **Foreign Legal Classification ≠ Concord Determination of Sentient Standing**
 
-Otherwise:
+Independent assessment must avoid both ontological deference to an established state and the automatic conversion of claimed sentience or oppression into secession or sovereignty. See *Emergent Polities, Sentient Secession and Recognition*, §§7–9, 12 and 32.
 
-**External Classification → Concord Epistemic Closure**
-
-A civilisation could prevent Concord consideration of a sentient rights claim merely by declaring that the claimant is not a person.
-
-That would be incompatible with independent Concordian assessment.
-
-However, the opposite error is equally dangerous:
-
-**Claimed Sentience → Automatic Rights Claim → Automatic Secession → Automatic Statehood**
-
-That would allow moral language to manufacture sovereignty.
-
-The Concord therefore requires independent assessment at multiple levels.
 
 ## 12. A Future Recognition Problem
 
@@ -384,24 +304,10 @@ It provides a comparatively familiar precursor through which some of the underly
 
 ## 15. Diplomacy Before Sovereign Recognition
 
-One of the most important consequences is that the Concord may need to communicate with an emergent polity before reaching a final conclusion concerning sovereignty.
-
-Therefore:
-
 > **Diplomatic Communication ≠ Sovereign Recognition**
 
-The Concord might recognise that:
+Acknowledge a community's existence, plausible sentient persons, communication-capable representatives, serious rights questions or practical coordination needs without resolving statehood. See *Emergent Polities, Sentient Secession and Recognition*, §11, and *Intercivilisational Relations — Basic Operating Architecture 001*, §7.
 
-- a community exists;
-- it contains plausible sentient persons;
-- it possesses representatives;
-- those representatives can communicate;
-- serious rights questions exist;
-- practical coordination is necessary;
-
-without yet recognising the entity as a sovereign state.
-
-This intermediate capability could be essential during unstable transitions.
 
 ## 16. Concord Wrapper Relevance
 
@@ -432,23 +338,12 @@ Thus:
 
 ## 17. Concord Non-Governance Still Applies
 
-The Concord Wrapper Non-Governance Principle remains essential.
-
-Providing a wrapper to an emerging polity does not mean:
-
-- recognising its sovereignty;
-- governing it;
-- mediating its disputes;
-- supervising its institutions;
-- guaranteeing its security;
-- endorsing its political claims;
-- or acquiring jurisdiction over its relations with neighbouring states.
-
-Similarly, allowing an entity to use Concord portable modules does not imply political endorsement.
+Wrapper provision confers neither sovereignty recognition, government, mediation, supervision, security guarantees, political endorsement nor jurisdiction over neighbours. Portable module adoption also conveys no political endorsement.
 
 > **Technical or Institutional Adoption ≠ Diplomatic Recognition**
 
-This distinction could become especially important for emerging or disputed polities.
+See *Concord Wrapper Non-Governance and Optional Mediation Principle*, §§2–9, and *Emergent Polities, Sentient Secession and Recognition*, §§21–23.
+
 
 ## 18. Portable Modules and Developing Institutions
 
@@ -526,22 +421,5 @@ This is potentially relevant both to contemporary disputed polities and to futur
 
 ## 22. Conclusion
 
-Liberland should not be important to Concord research because the project assumes Liberland will adopt the Concord.
+Liberland is useful as a research precursor because its disputed and developing status exposes separable dimensions of political existence. Neither actual adoption nor official interest is presumed. An artificial, hybrid, off-world or novel sentient population may make a comparable claim to political existence without recognised institutions or settled borders; such claims deserve consideration, not automatic acceptance.
 
-No such assumption is justified.
-
-Its importance lies in the structural problem it exposes.
-
-It asks whether a civilisational architecture can interact coherently with a political community whose status is developing, disputed and incomplete.
-
-That question becomes considerably more important in a multisubstrate future.
-
-A future artificial, hybrid, off-world or otherwise novel sentient population may not enter world politics with universally accepted borders, recognised institutions and settled diplomatic status.
-
-It may simply appear and say:
-
-> **We exist as a political community. We claim autonomy. How will you relate to us?**
-
-The Concord must be capable of taking such a claim seriously without automatically accepting it.
-
-Liberland provides an unusually useful contemporary environment in which to begin learning how.
