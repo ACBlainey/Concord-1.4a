@@ -361,7 +361,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `README.md` | KEEP | COMPLETED | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-10 | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/10_Forks_Secession_and_Peaceful_Distance/README.md`; retained unchanged 679 bytes; same-path Concord-1.3/live 4f75e93a414a117a5ab2c78aec7b964515f490ed; import-only 04cad9db3e478106906175204afc8f46d19b5785; claim cc21b2799c1604898d4817ed8d91f1b533b12872. Fork/secession scope: accommodation, consent, minorities, asset/obligation division, residual dependencies and wrappers; Design Family §§29–33 and Kashmir §§22–31 are not completed founding procedure. Concise functional active research scope, not duplicated developmental exposition. No source mutation or validation claim. |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/11_Adversarial_Testing`
-| `README.md` | UNREVIEWED | PENDING | — | Live Git blob 57ddbb43bdea; no final review disposition matched |
+| `README.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-11 / 2027-01-02T05:18:37.749Z | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/11_Adversarial_Testing/README.md`; source 57ddbb43bdea98181382bf522cc1d8856bb117e6; sequential active research outline review |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/12_Open_Questions`
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob ba75622f207e; no final review disposition matched |
