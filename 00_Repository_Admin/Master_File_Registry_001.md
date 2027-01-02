@@ -340,7 +340,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `README.md` | KEEP | COMPLETED | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-03 | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/03_Territory_Digital_Jurisdiction_and_Presence/README.md`; retained unchanged 590 bytes; same-path Concord-1.3/live 16cdae02be62f50623297d0941169fb4ae07100a; import-only 04cad9db3e478106906175204afc8f46d19b5785; claim 7160f54e27571d0cd7a17fbc1920b13cdcb6ab9b. Territory/digital presence scope: five location/jurisdiction distinctions, functional jurisdiction, off-world/GTP test. Emergent Polities §§17–19 and FQ-04/TI-01 do not close this research question. Concise functional active research scope, not duplicated developmental exposition. No source mutation or validation claim. |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/04_Constitutional_Ratification`
-| `README.md` | UNREVIEWED | PENDING | — | Live Git blob da3e140bcec7; no final review disposition matched |
+| `README.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-04 / 2027-01-02T05:17:28.124Z | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/04_Constitutional_Ratification/README.md`; source da3e140bcec77d1e5668f2d3e1f7ee10512409d8; sequential active research outline review |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/05_Citizenship_and_Membership`
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob d50e2c0be3ab; no final review disposition matched |
