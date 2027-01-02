@@ -352,7 +352,7 @@ This register inventories **every file currently present** in Concord-1.4a, grou
 | `README.md` | KEEP | COMPLETED | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-07 | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/07_Independence_Statehood_and_Recognition/README.md`; retained unchanged 665 bytes; same-path Concord-1.3/live 74bf47604b73b77dda11ddb08b87c68a773d3d6e; import-only 04cad9db3e478106906175204afc8f46d19b5785; claim b2e977bd15c095d80726bf59b0fe153594c481f4. Statehood/recognition scope: seven independent variables and political effect of external recognition without creating legitimacy; Emergent Polities §§6/10–12/25–26 and FQ-04 remain research dependencies. Concise functional active research scope, not duplicated developmental exposition. No source mutation or validation claim. |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/08_External_Relations_and_Wrappers`
-| `README.md` | UNREVIEWED | PENDING | — | Live Git blob 24224821f8ca; no final review disposition matched |
+| `README.md` | IN_EVALUATION | IN_PROGRESS | Dot-Research-Pruning-20261231 / DOT-NATION-FOUNDATION-20270102T051626343Z-08 / 2027-01-02T05:18:08.602Z | Exact path `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/08_External_Relations_and_Wrappers/README.md`; source 24224821f8cad45ba2cfe87fd267d953f319cdfb; sequential active research outline review |
 
 ### `02_Domains/03_Research/Active_Development/Concord_Nation_Foundation/09_Founding_Authority_and_Anti_Capture`
 | `README.md` | UNREVIEWED | PENDING | — | Live Git blob de85474b11d3; no final review disposition matched |
