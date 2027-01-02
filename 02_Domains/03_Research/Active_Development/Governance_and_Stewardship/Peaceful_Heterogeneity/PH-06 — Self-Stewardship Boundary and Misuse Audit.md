@@ -15,24 +15,7 @@ PH-05 proposes Self-Stewardship as:
 
 > **The responsible exercise of one's own autonomy with reasonable awareness of consequences for oneself, other participants and shared environments.**
 
-This is promising because it may reduce unnecessary coercion and unify several strands of Peaceful Heterogeneity.
-
-It is also dangerous.
-
-Terms such as:
-
-- responsibility;
-- respect;
-- good judgement;
-- consideration;
-- stewardship;
-- appropriate behaviour;
-
-can easily become moral cover for conformity, paternalism, victim blaming, social hierarchy or indirect compulsion.
-
-The purpose of this audit is therefore:
-
-> **Attempt to break Self-Stewardship before treating it as a stable Concordian concept.**
+**Audit objective:** attempt to break Self-Stewardship before promotion; responsibility and courtesy must not become conformity, paternalism, victim blaming, social hierarchy or indirect compulsion.
 
 The core test is:
 
@@ -54,15 +37,7 @@ ConformityPressure + Paternalism + BurdenShifting
 
 ## 2. Threat 1 — Majority Morality Disguised as Respect
 
-A majority could say:
-
-> "Your way of living is offensive, therefore respectful people should hide it."
-
-This is a direct capture risk.
-
-If accepted, Respectful Distance becomes a mechanism for making minorities socially invisible.
-
-The safeguard must therefore remain:
+Majority offence must not turn Respectful Distance into minority invisibility. Safeguards:
 
 \[
 Dislike \neq Harm
@@ -80,23 +55,7 @@ A Self-Stewardship norm should focus on **avoidable external effects**, not mere
 
 ## 3. Threat 2 — Courtesy Becomes Mandatory Conformity
 
-A civil norm may begin voluntarily and later become socially compulsory.
-
-For example:
-
-> "People should normally dress modestly in area X."
-
-could gradually become:
-
-> "Anyone who does not is irresponsible."
-
-and then:
-
-> "Irresponsible people should be excluded."
-
-This shows that even non-legal norms can coerce.
-
-Therefore:
+Even non-legal norms can coerce: voluntary attire expectation → irresponsibility label → exclusion. Therefore:
 
 > **Civil norms require anti-capture safeguards as well as laws.**
 
@@ -106,11 +65,7 @@ A norm should remain contestable, revisable and distinguishable from enforceable
 
 ## 4. Threat 3 — Victim Blaming
 
-The concept could be abused after harm:
-
-> "You entered voluntarily, so the outcome is your responsibility."
-
-This is unacceptable where:
+Voluntary entry does not transfer all responsibility, particularly where:
 
 - warnings were inadequate;
 - material facts were concealed;
@@ -137,15 +92,7 @@ Self-Stewardship must never erase shared or upstream responsibility.
 
 ## 5. Threat 4 — Paternalism Through Capacity Claims
 
-Authorities could say:
-
-> "You are not stewarding yourself properly, therefore you lack capacity."
-
-This reverses the intended architecture.
-
 A participant's unusual or risky choice does not establish incapacity.
-
-The safeguard remains:
 
 > **Disagreement with an individual's judgement is not evidence that the individual lacks capacity.**
 
@@ -155,11 +102,7 @@ Capacity assessment must be function-specific and evidence-based.
 
 ## 6. Threat 5 — Endless Personal Liability
 
-If every foreseeable consequence creates personal responsibility, autonomous life becomes impossible.
-
-Almost every action has remote consequences.
-
-Therefore:
+Remote foreseeable consequences do not automatically create liability:
 
 \[
 Foreseeable \neq ReasonablyAttributable
@@ -203,11 +146,7 @@ Reciprocity is therefore not optional.
 
 ## 8. Threat 7 — "Offence" Inflated Into Harm
 
-Participants may strategically describe discomfort as harm in order to obtain stronger restrictions.
-
-This creates a category error.
-
-The existing continuum is useful:
+Strategically inflating discomfort into harm risks disproportionate restriction. PH-04's continuum:
 
 \[
 Preference
@@ -241,15 +180,7 @@ CoerciveRestriction
 
 ## 9. Threat 8 — Actual Harm Dismissed as Mere Preference
 
-The opposite error is equally serious.
-
-Authorities or majorities might dismiss a rare but real vulnerability as:
-
-> "just a preference."
-
-For example, photosensitive seizure risk is not merely aesthetic dislike.
-
-Therefore the system needs mechanisms for outliers to demonstrate:
+Authorities or majorities must not dismiss rare vulnerabilities (e.g. photosensitive seizure risk) as mere preference. Outliers need ways to demonstrate:
 
 - functional impairment;
 - physical risk;
@@ -261,15 +192,7 @@ The answer is not to collapse all claims into subjective offence, but to preserv
 
 ## 10. Threat 9 — Government Outsources Its Duties
 
-Authorities might use Self-Stewardship to avoid maintaining safe infrastructure.
-
-For example:
-
-> "Citizens are responsible for checking whether bridges, streets or emergency systems are safe for them."
-
-That is not acceptable where the public system itself controls relevant conditions.
-
-Self-Stewardship does not remove institutional stewardship.
+Authorities retain institutional stewardship of infrastructure and emergency systems they control.
 
 Thus:
 
@@ -283,13 +206,7 @@ GovernmentAbdication
 
 ## 11. Threat 10 — Businesses Use Warnings as Liability Shields
 
-A venue could deliberately maintain dangerous conditions and simply post:
-
-> "Enter at your own risk."
-
-This would turn information into liability laundering.
-
-Warnings are only one element.
+An "enter at your own risk" notice cannot launder liability for dangerous conditions.
 
 Operators retain duties concerning:
 
@@ -318,13 +235,7 @@ One could therefore argue:
 GreaterPrediction \Rightarrow GreaterResponsibility
 \]
 
-Potentially yes, but this is dangerous if extended without limit.
-
-A powerful predictor could be held responsible for every foreseeable consequence that less capable citizens could not anticipate.
-
-This may create an impossible moral burden.
-
-A stronger rule is:
+Avoid imposing unlimited liability for every consequence a powerful predictor can anticipate:
 
 > **Predictive capacity may affect reasonable foreseeability, but responsibility also depends on control, role, duty and practical ability to prevent the outcome.**
 
@@ -334,13 +245,7 @@ Prediction alone does not grant authority, and prediction alone should not creat
 
 ## 13. Threat 12 — Designed Drives Become Excuses for Harm
 
-The opposite AI risk is:
-
-> "I was designed this way, so I bear no responsibility."
-
-That cannot be universally accepted either.
-
-Creator-installed constraints may affect responsibility, but mature autonomy may generate increasing responsibility over time.
+Designed drives do not automatically excuse harm. Creator-installed constraints may affect responsibility, but mature autonomy may generate increasing responsibility over time.
 
 Possible structure:
 
@@ -711,7 +616,7 @@ This strongly connects Self-Stewardship to Agency Graduation.
 
 ## 30. Threat 29 — Risk Avoidance Becomes the Highest Value
 
-A civilisation optimised around avoiding all risk would suppress:
+Universal risk avoidance would suppress:
 
 - exploration;
 - sport;
@@ -878,15 +783,7 @@ These are genuine falsification criteria.
 
 ## 37. Audit Finding
 
-The concept survives this first adversarial audit, but only in a **bounded form**.
-
-The strongest version is not:
-
-> **Responsible citizens should behave appropriately.**
-
-That is too vague and culturally capturable.
-
-The stronger Concordian form is:
+The initial audit supports only a bounded candidate, not a culturally capturable general duty of appropriate behaviour:
 
 > **Autonomous participants should have access to relevant information, remain free to accept proportionate personal risk, exercise reasonable care over foreseeable external effects, and tolerate lawful differences in others; responsibility should remain contextual, reciprocal and distributed rather than becoming a mechanism for paternalism, conformity or blame transfer.**
 
