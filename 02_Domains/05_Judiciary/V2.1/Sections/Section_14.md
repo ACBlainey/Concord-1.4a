@@ -1677,10 +1677,10 @@ Unresolved judicial questions should remain explicitly recorded.
 
 Possible examples include:
 
-- final Judicial Steward selection architecture;
-- final term and rotation structure;
-- precise 3×3 Constitutional Court aggregation;
-- Recursive Oversight termination mechanics;
+- remaining independent Judicial Steward selectors and qualification-to-appointment mapping (§91.3);
+- term duration, area boundaries and longer-term return restrictions (§§93.4–5);
+- genuinely nonbinary/mixed Constitutional Court outcomes and gate validation (§§7.3A–B, 7.4);
+- precise ordinary review routes, independent exceptional gateway and terminal-body failure (§389.1);
 - AI constitutional standing;
 - standards for synthetic personhood;
 - digital continuity;
@@ -1689,6 +1689,8 @@ Possible examples include:
 - and Resource Stewardship interfaces.
 
 An unresolved question should not silently disappear from later drafts.
+
+Before creating new architecture, source-resolve against living V2.1, its retained source lineage and current supporting Law/cross-domain material; distinguish already addressed elements, partial designs, Judiciary gaps, owner-domain dependencies and validation requirements. This prevents treating difficult-to-find architecture as absent. Update the existing chapter references when material advances; neither related development nor a historical open-register label proves completion or absence.
 
 # Chapter 798 — Question Status
 
@@ -2013,6 +2015,8 @@ from:
 
 > unrestricted publication.
 
+Retaining an earlier suspicion, judgment or sanction must not make it continuing punishment. A historical transgression does not establish persistent deficit or permanent exclusion; where standing is restored, operational systems use the current lawful state. Access and discoverability controls must prevent unofficial punishment beyond authorised consequence, while preserving correction and accountability history. Cross-reference Chapters 822 and 826 for correction and propagation.
+
 # Chapter 822 — Right to Correction of Factual Records
 
 Where a judicial record contains a factual error, legitimate correction mechanisms should exist.
@@ -2036,6 +2040,8 @@ A person should not be indefinitely represented by a judgement that was later:
 - or materially recontextualised.
 
 Search and memory systems should preserve legal status alongside the original record.
+
+Suspicion is a changeable procedural state, not a persistent participant identity: not subject → investigated → suspected → cleared, charged or otherwise resolved. Clearance ends operational force of suspicion without erasing accountability-critical history. False suspicion may then constitute evidence about the investigative system, not evidence against the cleared participant. A later resolution must not rewrite earlier uncertainty or erase material disconfirming evidence concerning investigation. Preserve allegation, charge, acquittal, conviction, reversal, expiry and restored current standing as distinct states.
 
 # Chapter 824 — Algorithmic Memory and Stale Law
 
